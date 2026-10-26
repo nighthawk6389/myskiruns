@@ -31,6 +31,11 @@ Everything else is scripted. Budget: about 30 minutes, most of it waiting for Go
 - [ ] 14. Safari → open `https://<you>.github.io/<repo-name>/` → Share → **Add to Home Screen**.
 - [ ] 15. Instagram → any post → Share → **Save to Map**. Expect a "Saved: …" notification; the pin is on the map after a refresh.
 
+## E. Optional
+
+- [ ] 16. Import your existing saved posts: request the export in Instagram (Your activity → Download your information → Saved → JSON), then `node tools/import_instagram_export.mjs <the zip>`. README → "Importing your existing saved posts".
+- [ ] 17. On the map, tap **＋** once and paste the shortcut secret, so you can add places by hand from the home-screen app.
+
 ## If something fails
 
 `README.md` → Troubleshooting. The Sheet's **Log** tab shows every error with the post's URL.

@@ -52,6 +52,16 @@ shortcuts sign --mode anyone --input SaveToMap.unsigned.shortcut --output SaveTo
 Then in the Shortcuts app, open the shortcut's **ⓘ** panel and confirm **Show in Share Sheet** is on.
 The plist is generated from the step list above and has not been executed on a device in this build; if it misbehaves, use Option A.
 
+## Optional: an "Add Place" shortcut (no Instagram involved)
+
+New shortcut **Add Place**:
+
+1. **Ask for Input** (Text), prompt *Where? (place, city)*.
+2. **Get Contents of URL**: your Backend URL, POST, JSON, fields `place` → *Provided Input*, `secret` → your secret.
+3. **Get Dictionary Value** key `message` → **Show Notification**.
+
+Assign it to the Action Button, a widget, or say "Hey Siri, Add Place". The map's **＋** button does the same thing from the home-screen app.
+
 ## Tips
 
 - Add the shortcut to the Home Screen or Action Button too: "Save to Map" → Ask for Text lets you paste any Instagram link.

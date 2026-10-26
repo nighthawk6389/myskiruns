@@ -18,6 +18,7 @@
   <header class="bar">
     <input id="search" type="search" placeholder="Search places, cities, notes…" autocomplete="off" aria-label="Search pins" />
     <button id="toggleView" class="btn" aria-pressed="false" title="List view">List</button>
+    <button id="addBtn" class="btn" title="Add a place">＋</button>
     <button id="menuBtn" class="btn" title="More">⋯</button>
   </header>
 
@@ -32,10 +33,31 @@
 
   <div id="menu" class="sheet" hidden>
     <button class="sheet-item" id="refreshBtn">Refresh pins</button>
+    <button class="sheet-item" id="secretBtn">Set the shortcut secret (for adding places here)</button>
     <button class="sheet-item" id="kmlBtn">Export KML (for Google My Maps)</button>
     <a class="sheet-item" id="sheetLink" href="#" target="_blank" rel="noopener">Open the Google Sheet</a>
     <button class="sheet-item" id="closeMenu">Close</button>
   </div>
+
+  <form id="addForm" class="sheet" hidden autocomplete="off">
+    <h2 class="sheet-title">Add a place</h2>
+    <input name="place" type="text" placeholder="Place, city (e.g. Tivoli Gardens, Copenhagen)" required />
+    <input name="note" type="text" placeholder="Note (optional)" />
+    <div class="row">
+      <select name="category">
+        <option value="">Category: let Claude decide</option>
+        <option>hotel</option><option>restaurant</option><option>cafe</option><option>kids activity</option>
+        <option>nature</option><option>beach</option><option>city sight</option><option>museum</option><option>shop</option><option>other</option>
+      </select>
+      <label class="check"><input name="kid_friendly" type="checkbox" /> Kid-friendly</label>
+    </div>
+    <input name="url" type="url" placeholder="Link (optional: Instagram, a blog, Google Maps…)" />
+    <div class="row">
+      <button type="submit" class="btn primary">Save</button>
+      <button type="button" class="btn" id="cancelAdd">Cancel</button>
+    </div>
+    <p class="hint" id="addHint"></p>
+  </form>
 
   <template id="cardTpl">
     <article class="card">

@@ -11,6 +11,13 @@ function selfTest() {
   return r;
 }
 
+/** Pins everything waiting in the Queue tab right now (the trigger does this every 5 minutes). */
+function runQueueNow() {
+  var r = processQueue();
+  Logger.log(JSON.stringify(r));
+  return r;
+}
+
 /** Lists which keys are present (never their values). */
 function showProperties() {
   var all = PropertiesService.getScriptProperties().getProperties();

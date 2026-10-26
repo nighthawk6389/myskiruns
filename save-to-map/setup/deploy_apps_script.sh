@@ -51,6 +51,7 @@ function installSecrets() {
     GOOGLE_MAPS_SERVER_KEY: $(node -p "JSON.stringify(process.env.GOOGLE_MAPS_SERVER_KEY)"),
     META_OEMBED_TOKEN: $(node -p "JSON.stringify(process.env.META_OEMBED_TOKEN||'')")
   }, true);
+  installTriggers(); // the Queue tab + its 5-minute trigger (Queue.js)
   Logger.log('Script Properties installed');
 }
 JS
@@ -63,6 +64,7 @@ cat <<MSG
    1. Open the script:   https://script.google.com/d/$SCRIPT_ID/edit
    2. In the file list choose Secrets.gs, pick "installSecrets" in the function dropdown, press Run.
    3. Approve the permissions dialog (Advanced > Go to Save to Map (unsafe) > Allow).
+      This also installs the Queue tab and its 5-minute trigger (for imports).
    4. Optionally run "selfTest" in Setup.gs: it should pin Grand Hotel Tremezzo.
 MSG
 read -r -p "Press Enter after installSecrets has run... "

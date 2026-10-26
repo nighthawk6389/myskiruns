@@ -19,6 +19,7 @@ Instagram ─share─▶ iOS Shortcut ─POST─▶ Apps Script web app ─▶ G
 | `web/` | The map: static PWA (Google Maps JS, marker clustering, filters, list by country, search, KML export) |
 | `shortcut/` | The iOS Shortcut: step-by-step build and an unsigned `.plist` |
 | `setup/` | `deploy_apps_script.sh`, `configure.sh`, `bootstrap_repo.sh` |
+| `tools/` | `import_instagram_export.mjs`: queues every post from an Instagram data export |
 | `test/` | `e2e.mjs` runs the backend in Node (live Instagram; Claude and Google live with `--live`); `web_check.cjs` drives the map in headless Chromium |
 
 ## Setup (in order)
@@ -87,12 +88,42 @@ Then go back to the browser key and make sure its referrer restriction matches t
 
 Categories: hotel, restaurant, cafe, kids activity, nature, beach, city sight, museum, shop, other.
 
+## Importing your existing saved posts
+
+Instagram has no API for your saved posts, but its data export lists them.
+
+1. Instagram app → profile → ☰ → **Your activity** → **Download your information** (or Accounts Center → *Your information and permissions* → *Download your information*) → **Download or transfer information** → *Some of your information* → tick **Saved** (and **Likes** if you want those too) → *Download to device* → format **JSON**, date range *All time*.
+2. Instagram emails a zip within a few minutes to a couple of days. Save it on your Mac/PC.
+3. Queue everything in it:
+
+   ```sh
+   node tools/import_instagram_export.mjs ~/Downloads/instagram-<you>-<date>.zip
+   node tools/import_instagram_export.mjs ~/Downloads/instagram-… --dry-run      # just list what it found
+   node tools/import_instagram_export.mjs my-links.txt --hint "Lake Como"       # any file of URLs; the hint is given to every post
+   ```
+
+   It reads `PINS_URL` and `SHARED_SECRET` from `secrets.env`, dedupes against pins already on the map, and fills the Sheet's **Queue** tab.
+4. The backend's trigger (installed by `installSecrets`) pins the queue about ten posts every five minutes, so 300 saved posts take a couple of hours. Progress: the **Queue** tab (`status` column) and the map's status line after a refresh. `runQueueNow` in `Setup.gs` processes a batch immediately.
+5. Posts whose caption named no place end up `needs_place`: type where it is in the **place_hint** column and they are retried on the next run. Private or deleted posts stay `needs_place` / `error`; delete those rows or hint them.
+
+Costs: each queued post is one Claude call (fractions of a cent on the default model) and one or two Google geocoding calls, inside Google's monthly free allowance for a few hundred pins.
+
+## Adding places without Instagram
+
+- **From the map**: tap **＋**, type the place (and optionally a note, a category, kid-friendly, a link). The first time, the app asks for the shortcut secret and keeps it in that browser only (⋯ → *Set the shortcut secret* to change it). Claude still fills in city, country and category; what you typed wins over what it infers.
+- **From a Shortcut**: an "Add Place" shortcut is three actions: *Ask for Input* ("Where?") → *Get Contents of URL* POST JSON `{place: <Provided Input>, secret: …}` → *Show Notification* with `message`. Put it on the Action Button or in a widget. Steps in `shortcut/README.md`.
+- **From the Sheet**: paste a URL into the **Queue** tab (column A, status `pending`) or type a row straight into **Pins** with `lat`/`lng`.
+
+Typed places dedupe by name (case-insensitive), so "tivoli gardens" twice is one pin.
+
 ## Endpoints
 
 | | |
 |---|---|
 | `POST <exec>` body `{url, sharedText?, place?, secret}` | → `{status: SAVED\|DUPLICATE\|NEEDS_PLACE\|ERROR, message, pin?}` |
-| `GET <exec>?token=<READ_TOKEN>` | → `{status: "OK", count, pins: [...]}` |
+| `POST <exec>` body `{place, note?, category?, kid_friendly?, url?, secret}` | a typed place; same statuses |
+| `POST <exec>` body `{action: "enqueue", urls: [...], hint?, secret}` | → `{status: "OK", queued, skipped}` into the Queue tab |
+| `GET <exec>?token=<READ_TOKEN>` | → `{status: "OK", count, pins: [...], queue: {pending, needs_place, …}}` |
 | `GET <exec>?token=<READ_TOKEN>&format=kml` | → KML download (one folder per category) |
 | `GET <exec>?ping=1` | → `{status: "OK", message: "alive"}` |
 
@@ -121,7 +152,7 @@ ANTHROPIC_API_KEY=… GOOGLE_MAPS_SERVER_KEY=… node test/e2e.mjs --live
 node test/web_check.cjs      # map UI in headless Chromium (needs Playwright + Chromium installed)
 ```
 
-`e2e.mjs` posts three real public posts, answers a `NEEDS_PLACE`, re-posts each to check deduplication, and reads the JSON and KML endpoints.
+`e2e.mjs` posts three real public posts, answers a `NEEDS_PLACE`, re-posts each to check deduplication, saves a typed place, queues an export's worth of URLs and runs the queue, and reads the JSON and KML endpoints. `node tools/import_instagram_export.mjs test/fixtures/ig-export --dry-run` shows the export parser on a sample.
 
 ## Troubleshooting
 
@@ -135,6 +166,9 @@ node test/web_check.cjs      # map UI in headless Chromium (needs Playwright + C
 | The map says "Google Maps failed to load" | Browser key referrer restriction doesn't match the Pages URL (include the trailing `/*`), or Maps JavaScript API isn't enabled |
 | Map shows "Offline or backend error" | `PINS_URL`/`READ_TOKEN` in `web/config.js` are stale (re-run `configure.sh`), or the deployment access isn't "Anyone" |
 | Thumbnails missing | Instagram CDN image URLs expire after a while; the pin and link still work |
+| Import queue never moves | The trigger is missing: run `installTriggers` in `Queue.gs` (Triggers page in the editor shows it); or run `runQueueNow` |
+| Many queued posts become `needs_place` at once | Instagram throttled the fetches from Google's servers; wait an hour and set their status back to `pending`, or add a `META_OEMBED_TOKEN` |
+| "+" on the map says "Bad secret" | The secret you pasted differs from `SHARED_SECRET`; ⋯ → *Set the shortcut secret* |
 | Pages workflow fails "web/config.js is missing" | Run `setup/configure.sh` and commit `web/config.js` |
 | `clasp create` fails with "User has not enabled the Apps Script API" | Step 2 above |
 | Browser pins the wrong spot | Edit `lat`/`lng` in the Sheet, or rename `place` to something Geocoding understands and delete the row to re-save |

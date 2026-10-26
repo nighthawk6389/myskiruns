@@ -41,3 +41,13 @@ main { flex: 1; position: relative; min-height: 0; }
 .iw p { margin: 4px 0; }
 .iw a { color: #1d4ed8; font-weight: 600; }
 .empty { padding: 40px 16px; text-align: center; color: var(--muted); }
+
+.sheet-title { margin: 6px 12px 10px; font-size: 18px; }
+.sheet input[type=text], .sheet input[type=url], .sheet select { display: block; width: 100%; margin: 0 0 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--chip); color: var(--fg); font-size: 16px; }
+.row { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.row select { margin: 0; flex: 1; }
+.check { white-space: nowrap; font-size: 15px; display: flex; align-items: center; gap: 6px; }
+.btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); flex: 1; }
+.hint { margin: 4px 4px 0; color: var(--muted); font-size: 13px; min-height: 1.2em; }
+.iw .links { display: flex; gap: 14px; }
+.queue { color: var(--muted); font-size: 13px; padding: 4px 12px 0; }

@@ -24,7 +24,7 @@ function readPins() {
   var pins = [];
   for (var i = 0; i < values.length; i++) {
     var row = values[i];
-    if (!row[9]) continue; // no URL: blank row
+    if (!row[1] && !row[9]) continue; // neither a place nor a URL: blank row
     var pin = {};
     for (var c = 0; c < PIN_COLUMNS.length; c++) {
       var v = row[c];
@@ -41,11 +41,30 @@ function readPins() {
 }
 
 function findPinByUrl(url) {
+  var code = instagramCode(url);
   var pins = readPins();
   for (var i = 0; i < pins.length; i++) {
-    if (canonicalInstagramUrl(pins[i].instagram_url) === url) return pins[i];
+    var u = String(pins[i].instagram_url || '');
+    if (!u) continue;
+    if (code ? instagramCode(u) === code : u === url) return pins[i];
   }
   return null;
+}
+
+/** A typed place is a duplicate when the same name is already pinned (case-insensitive). */
+function findPinByPlace(place) {
+  var want = norm_(place);
+  if (!want) return null;
+  var pins = readPins();
+  for (var i = 0; i < pins.length; i++) {
+    var have = norm_(pins[i].place);
+    if (have && (have === want || want.indexOf(have + ' ') === 0)) return pins[i]; // "tivoli gardens copenhagen" matches "Tivoli Gardens"
+  }
+  return null;
+}
+
+function norm_(s) {
+  return String(s || '').toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g, ' ').trim();
 }
 
 function appendPin(pin) {

@@ -1,8 +1,10 @@
 /**
  * Save to Map — Apps Script backend.
  *
- * POST  {url, sharedText?, place?, secret}      -> saves a pin (see handleSave)
- * GET   ?token=READ_TOKEN[&format=json|kml]     -> all pins
+ * POST  {url, sharedText?, place?, secret}      -> saves a pin from an Instagram post (see handleSave)
+ * POST  {place, note?, category?, kid_friendly?, url?, secret}   -> saves a pin you typed (no Instagram)
+ * POST  {action: "enqueue", urls: [...], secret} -> queues posts for processQueue (Queue.js)
+ * GET   ?token=READ_TOKEN[&format=json|kml]     -> all pins (+ queue counts)
  *
  * Every key lives in Script Properties (installed once by setup/deploy_apps_script.sh):
  *   SHARED_SECRET     the Shortcut's write secret
@@ -14,6 +16,7 @@
 
 var PINS_SHEET = 'Pins';
 var LOG_SHEET = 'Log';
+var QUEUE_SHEET = 'Queue';
 
 function doPost(e) {
   var body = {};
@@ -26,6 +29,7 @@ function doPost(e) {
     return jsonOut_({ status: 'ERROR', message: 'Bad secret' });
   }
   try {
+    if (body.action === 'enqueue') return jsonOut_(enqueueUrls(body.urls || [], body.hint || ''));
     return jsonOut_(handleSave(body));
   } catch (err) {
     log_('error', String(err && err.stack || err), body.url);
@@ -45,29 +49,37 @@ function doGet(e) {
       .setMimeType(ContentService.MimeType.XML)
       .downloadAsFile('save-to-map.kml');
   }
-  return jsonOut_({ status: 'OK', count: pins.length, pins: pins });
+  return jsonOut_({ status: 'OK', count: pins.length, pins: pins, queue: queueCounts() });
 }
 
 /**
- * The save pipeline. Returns the response object for the Shortcut.
+ * The save pipeline. Returns the response object for the Shortcut / the map.
  *   SAVED       pinned
  *   DUPLICATE   already pinned (returns the existing pin)
  *   NEEDS_PLACE no caption could be read and no `place` was given: ask the user
  *   ERROR
+ * With an Instagram URL the caption is read and interpreted. Without one (a place
+ * typed into the map or the "Add Place" shortcut) `place` is required and any
+ * other link given is kept as the pin's link.
  */
 function handleSave(body) {
-  var url = canonicalInstagramUrl(body.url || extractUrl_(body.sharedText || ''));
-  if (!url) return { status: 'ERROR', message: 'No Instagram URL in what was shared' };
+  var rawUrl = String(body.url || '').trim() || extractUrl_(body.sharedText || '');
+  var igUrl = canonicalInstagramUrl(rawUrl);
+  var userPlace = String(body.place || '').trim();
+  var userNote = String(body.note || '').trim();
 
-  var existing = findPinByUrl(url);
+  if (!igUrl && !userPlace) {
+    return { status: 'ERROR', message: rawUrl ? 'Not an Instagram post: add a place name' : 'Nothing to save: no Instagram URL and no place' };
+  }
+
+  var existing = igUrl ? findPinByUrl(igUrl) : (rawUrl ? findPinByUrl(rawUrl) : findPinByPlace(userPlace));
   if (existing) {
     return { status: 'DUPLICATE', message: 'Already saved: ' + pinLabel_(existing), pin: existing };
   }
 
-  var post = fetchInstagramPost(url); // {caption, thumbnail, source} or null
-  var userPlace = String(body.place || '').trim();
+  var post = igUrl ? fetchInstagramPost(igUrl) : null; // {caption, thumbnail, source} or null
   var caption = post && post.caption ? post.caption : '';
-  var sharedText = String(body.sharedText || '').replace(url, '').trim();
+  var sharedText = String(body.sharedText || '').replace(rawUrl, '').trim();
 
   if (!caption && !userPlace && !sharedText) {
     return { status: 'NEEDS_PLACE', message: "I couldn't read that post. Where is this?" };
@@ -75,6 +87,7 @@ function handleSave(body) {
 
   var text = [
     userPlace ? 'The user says the place is: ' + userPlace : '',
+    userNote ? 'The user\'s note: ' + userNote : '',
     sharedText ? 'Text shared with the post: ' + sharedText : '',
     caption ? 'Instagram caption:\n' + caption : ''
   ].filter(Boolean).join('\n\n');
@@ -82,11 +95,16 @@ function handleSave(body) {
   var info = extractPlace(text);
   if (!info || !info.place) {
     if (userPlace) {
-      info = { place: userPlace, city: '', country: '', category: 'other', kid_friendly: null, note: '' };
+      info = { place: userPlace, city: '', country: '', category: 'other', kid_friendly: null, note: userNote };
     } else {
       return { status: 'NEEDS_PLACE', message: "I couldn't tell which place this is. Where is this?" };
     }
   }
+  // What the user typed outranks what Claude inferred.
+  if (body.category && CATEGORIES.indexOf(body.category) >= 0) info.category = body.category;
+  if (body.kid_friendly === true || body.kid_friendly === 'yes') info.kid_friendly = true;
+  if (body.kid_friendly === false || body.kid_friendly === 'no') info.kid_friendly = false;
+  if (userNote) info.note = userNote;
 
   var geo = geocodePlace(info);
   if (!geo) {
@@ -106,13 +124,13 @@ function handleSave(body) {
     note: info.note || '',
     lat: geo.lat,
     lng: geo.lng,
-    instagram_url: url,
+    instagram_url: igUrl || rawUrl || '',
     thumbnail_url: (post && post.thumbnail) || '',
     caption_source: (post && post.source) || (userPlace ? 'user' : 'shared_text'),
     caption: caption.slice(0, 1000)
   };
   appendPin(pin);
-  log_('saved', pinLabel_(pin), url);
+  log_('saved', pinLabel_(pin), pin.instagram_url);
   return { status: 'SAVED', message: 'Saved: ' + pinLabel_(pin), pin: pin };
 }
 
@@ -131,6 +149,12 @@ function canonicalInstagramUrl(url) {
   if (!m) return '';
   var kind = m[1] === 'reels' ? 'reel' : m[1];
   return 'https://www.instagram.com/' + kind + '/' + m[2] + '/';
+}
+
+/** The shortcode that identifies a post whatever the path kind (/p/, /reel/, /tv/); '' for other links. */
+function instagramCode(url) {
+  var c = canonicalInstagramUrl(url);
+  return c ? c.replace(/\/$/, '').split('/').pop() : '';
 }
 
 function jsonOut_(obj) {

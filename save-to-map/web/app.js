@@ -18,6 +18,12 @@
   function iconOf(cat) { return CATEGORY_ICONS[cat] || CATEGORY_ICONS.other; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 
+  function linkHtml(p) {
+    if (!p.instagram_url) return '';
+    const ig = /instagram\.com/.test(p.instagram_url);
+    return '<a href="' + esc(p.instagram_url) + '" target="_blank" rel="noopener">' + (ig ? 'Open on Instagram ↗' : 'Open link ↗') + '</a>';
+  }
+
   function status(msg, ms) {
     const el = $('status');
     el.textContent = msg; el.hidden = false;
@@ -36,7 +42,9 @@
       if (data.status !== 'OK') throw new Error(data.message || 'bad response');
       state.pins = data.pins.filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lng));
       try { localStorage.setItem('pins', JSON.stringify(state.pins)); } catch (e) { /* private mode */ }
-      status(state.pins.length + ' pins', 1500);
+      const q = data.queue || {};
+      const waiting = (q.pending || 0) + (q.needs_place || 0);
+      status(state.pins.length + ' pins' + (waiting ? ' · ' + (q.pending || 0) + ' queued, ' + (q.needs_place || 0) + ' need a place (see the Sheet\'s Queue tab)' : ''), waiting ? 5000 : 1500);
     } catch (err) {
       try { state.pins = JSON.parse(localStorage.getItem('pins') || '[]'); } catch (e) { state.pins = []; }
       status('Offline or backend error: showing ' + state.pins.length + ' cached pins (' + err.message + ')', 5000);
@@ -99,7 +107,8 @@
       '<p class="meta">' + esc([p.city, p.country].filter(Boolean).join(', ')) + ' · ' + iconOf(p.category) + ' ' + esc(p.category) +
       (p.kid_friendly === 'yes' ? ' · 👧 kid-friendly' : '') + '</p>' +
       (p.note ? '<p>' + esc(p.note) + '</p>' : '') +
-      '<p><a href="' + esc(p.instagram_url) + '" target="_blank" rel="noopener">Open on Instagram ↗</a></p>' +
+      '<p class="links">' + linkHtml(p) +
+      '<a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.lat + ',' + p.lng) + '" target="_blank" rel="noopener">Directions ↗</a></p>' +
       '</div>';
     state.infoWindow.setContent(html);
     state.infoWindow.open({ map: state.map, anchor: marker });
@@ -133,7 +142,9 @@
       card.querySelector('.card-title').textContent = iconOf(p.category) + ' ' + p.place;
       card.querySelector('.card-meta').textContent = [p.city, p.category, p.kid_friendly === 'yes' ? 'kid-friendly' : ''].filter(Boolean).join(' · ');
       card.querySelector('.card-note').textContent = p.note || '';
-      card.querySelector('.ig').href = p.instagram_url;
+      const ig = card.querySelector('.ig');
+      if (p.instagram_url) { ig.href = p.instagram_url; ig.textContent = /instagram\.com/.test(p.instagram_url) ? 'Open on Instagram' : 'Open link'; }
+      else ig.remove();
       card.querySelector('.show').addEventListener('click', () => showOnMap(p));
       list.appendChild(card);
     });
@@ -190,6 +201,36 @@
     status('KML saved: import it at mymaps.google.com', 4000);
   }
 
+  // ---------- adding a place from here ----------
+  function getSecret() { try { return localStorage.getItem('secret') || ''; } catch (e) { return ''; } }
+  function askSecret() {
+    const v = prompt('Paste the shortcut secret (SHARED_SECRET from setup). It stays in this browser only.', getSecret());
+    if (v === null) return getSecret();
+    try { localStorage.setItem('secret', v.trim()); } catch (e) { /* private mode */ }
+    return v.trim();
+  }
+  async function submitAdd(form) {
+    const secret = getSecret() || askSecret();
+    if (!secret) { $('addHint').textContent = 'A secret is needed to add places.'; return; }
+    const f = new FormData(form);
+    const body = { secret, place: f.get('place').trim(), note: f.get('note').trim(), url: f.get('url').trim(),
+      category: f.get('category') || undefined, kid_friendly: f.get('kid_friendly') ? 'yes' : undefined };
+    $('addHint').textContent = 'Saving…';
+    form.querySelector('[type=submit]').disabled = true;
+    try {
+      // text/plain keeps the browser from sending a preflight, which Apps Script cannot answer
+      const res = await fetch(CFG.PINS_URL, { method: 'POST', redirect: 'follow', headers: { 'content-type': 'text/plain' }, body: JSON.stringify(body) });
+      const r = await res.json();
+      $('addHint').textContent = r.message || r.status;
+      if (r.status === 'SAVED') { form.reset(); form.hidden = true; status(r.message, 3000); loadPins(); }
+      if (r.status === 'ERROR' && /secret/i.test(r.message || '')) { try { localStorage.removeItem('secret'); } catch (e) { /* ignore */ } }
+    } catch (err) {
+      $('addHint').textContent = 'Could not reach the backend: ' + err.message;
+    } finally {
+      form.querySelector('[type=submit]').disabled = false;
+    }
+  }
+
   // ---------- wiring ----------
   document.addEventListener('DOMContentLoaded', () => {
     $('search').addEventListener('input', (e) => { state.filters.q = e.target.value; render(); });
@@ -197,6 +238,10 @@
     $('menuBtn').addEventListener('click', () => { $('menu').hidden = false; });
     $('closeMenu').addEventListener('click', () => { $('menu').hidden = true; });
     $('refreshBtn').addEventListener('click', () => { $('menu').hidden = true; loadPins(); });
+    $('secretBtn').addEventListener('click', () => { $('menu').hidden = true; askSecret(); });
+    $('addBtn').addEventListener('click', () => { $('menu').hidden = true; $('addForm').hidden = false; $('addHint').textContent = ''; $('addForm').place.focus(); });
+    $('cancelAdd').addEventListener('click', () => { $('addForm').hidden = true; });
+    $('addForm').addEventListener('submit', (e) => { e.preventDefault(); submitAdd(e.target); });
     $('kmlBtn').addEventListener('click', () => { $('menu').hidden = true; exportKml(); });
     if (CFG.SHEET_URL) $('sheetLink').href = CFG.SHEET_URL; else $('sheetLink').hidden = true;
     document.addEventListener('visibilitychange', () => { if (!document.hidden && state.map) loadPins(); });

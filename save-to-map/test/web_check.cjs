@@ -15,6 +15,7 @@ const PINS = [
   { place: 'LX Factory', city: 'Lisbon', country: 'Portugal', category: 'city sight', kid_friendly: 'no', note: 'Street art and cafes', lat: 38.7036, lng: -9.1783, instagram_url: 'https://www.instagram.com/p/B1-1anfoD2O/', thumbnail_url: '' },
   { place: 'Praia da Marinha', city: 'Lagoa', country: 'Portugal', category: 'beach', kid_friendly: 'yes', note: 'Cliffs and caves', lat: 37.0896, lng: -8.4121, instagram_url: 'https://www.instagram.com/p/B00wA2BF0HM/', thumbnail_url: '' }
 ];
+const posted = [];
 const MAPS_STUB = `
 window.google = { maps: {
   Map: class { constructor(el, o){ this.el=el; this.zoom=o.zoom; this.center=o.center; } fitBounds(){ this.fitted=true; } setZoom(z){ this.zoom=z; } getZoom(){ return this.zoom; } panTo(c){ this.center=c; } },
@@ -54,9 +55,16 @@ const server = http.createServer((req, res) => {
   await page.route('https://maps.googleapis.com/**', (r) => r.fulfill({ contentType: 'text/javascript', body: MAPS_STUB }));
   await page.route('https://unpkg.com/**', (r) => r.fulfill({ contentType: 'text/javascript', body: CLUSTER_STUB }));
   await page.route('https://backend.test/**', (r) => {
+    if (r.request().method() === 'POST') {
+      const body = JSON.parse(r.request().postData());
+      posted.push(body);
+      if (body.secret !== 'shh') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ status: 'ERROR', message: 'Bad secret' }) });
+      PINS.push({ place: body.place, city: 'Copenhagen', country: 'Denmark', category: body.category || 'other', kid_friendly: body.kid_friendly || '', note: body.note, lat: 55.6737, lng: 12.5681, instagram_url: '', thumbnail_url: '' });
+      return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ status: 'SAVED', message: 'Saved: ' + body.place + ', Copenhagen' }) });
+    }
     const u = new URL(r.request().url());
     if (u.searchParams.get('token') !== 'r') return r.fulfill({ contentType: 'application/json', body: JSON.stringify({ status: 'ERROR', message: 'Bad token' }) });
-    r.fulfill({ contentType: 'application/json', body: JSON.stringify({ status: 'OK', count: PINS.length, pins: PINS }) });
+    r.fulfill({ contentType: 'application/json', body: JSON.stringify({ status: 'OK', count: PINS.length, pins: PINS, queue: { pending: 2, needs_place: 1 } }) });
   });
 
   const assert = (cond, msg) => { if (!cond) throw new Error('FAIL: ' + msg); console.log('ok  ', msg); };
@@ -102,6 +110,23 @@ const server = http.createServer((req, res) => {
   const manifest = await (await page.request.get(base + '/manifest.webmanifest')).json();
   assert(manifest.display === 'standalone' && manifest.icons.length >= 2, 'PWA manifest is valid');
   assert(await page.evaluate(() => !!document.querySelector('link[rel=manifest]') && !!document.querySelector('meta[name=apple-mobile-web-app-capable]')), 'home-screen meta tags present');
+
+  // adding a place from the map: the secret is asked once and kept in localStorage
+  page.once('dialog', (d) => d.accept('shh'));
+  await page.click('#addBtn');
+  await page.fill('#addForm [name=place]', 'Tivoli Gardens, Copenhagen');
+  await page.fill('#addForm [name=note]', 'Rides for small kids');
+  await page.selectOption('#addForm [name=category]', 'kids activity');
+  await page.check('#addForm [name=kid_friendly]');
+  await page.click('#addForm [type=submit]');
+  await page.waitForFunction(() => (window.__markers || []).length === 4);
+  assert(posted.length === 1 && posted[0].secret === 'shh' && posted[0].kid_friendly === 'yes' && posted[0].category === 'kids activity', 'add form posts place, note, category, kid-friendly with the secret');
+  assert(await page.evaluate(() => localStorage.getItem('secret')) === 'shh', 'secret remembered in this browser');
+  assert(await page.evaluate(() => document.getElementById('addForm').hidden), 'form closes after saving');
+  await page.evaluate(() => window.__markers[3].listeners.click());
+  const noLink = await page.evaluate(() => window.__lastInfo);
+  assert(!noLink.includes('Open on Instagram') && noLink.includes('Directions'), 'a typed place has Directions but no Instagram link');
+  assert((await page.locator('#status').textContent()).includes('2 queued, 1 need a place'), 'queue counts shown after a refresh');
 
   await page.screenshot({ path: path.join(__dirname, 'web_check.png') });
   await browser.close();
