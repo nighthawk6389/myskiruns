@@ -1,0 +1,43 @@
+:root {
+  --bg: #ffffff; --fg: #111827; --muted: #6b7280; --line: #e5e7eb; --accent: #1d4ed8; --chip: #f3f4f6; --chip-on: #1d4ed8;
+  --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b1220; --fg: #f3f4f6; --muted: #9ca3af; --line: #1f2937; --chip: #1f2937; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font: 15px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+body { display: flex; flex-direction: column; height: 100dvh; overflow: hidden; }
+.bar { display: flex; gap: 8px; padding: calc(8px + var(--safe-top)) 12px 8px; border-bottom: 1px solid var(--line); background: var(--bg); }
+#search { flex: 1; min-width: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--chip); color: var(--fg); font-size: 16px; }
+.btn { padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--chip); color: var(--fg); font-size: 15px; cursor: pointer; }
+.btn[aria-pressed="true"] { background: var(--chip-on); color: #fff; border-color: var(--chip-on); }
+.btn.link { background: none; border: none; color: var(--accent); padding: 6px 0; text-decoration: none; font-weight: 600; }
+.chips { display: flex; gap: 6px; padding: 8px 12px; overflow-x: auto; white-space: nowrap; border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--chip); color: var(--fg); font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.chip[aria-pressed="true"] { background: var(--chip-on); color: #fff; border-color: var(--chip-on); }
+.chip .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+main { flex: 1; position: relative; min-height: 0; }
+#map { position: absolute; inset: 0; }
+.list { position: absolute; inset: 0; overflow-y: auto; padding: 8px 12px calc(16px + var(--safe-bottom)); background: var(--bg); }
+.list h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 18px 4px 6px; position: sticky; top: 0; background: var(--bg); padding: 6px 0; }
+.card { display: flex; gap: 12px; padding: 10px; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; }
+.thumb { width: 72px; height: 72px; border-radius: 8px; object-fit: cover; background: var(--chip); flex: none; }
+.thumb[hidden] { display: none; }
+.card-body { min-width: 0; flex: 1; }
+.card-title { margin: 0 0 2px; font-size: 16px; }
+.card-meta { margin: 0; color: var(--muted); font-size: 13px; }
+.card-note { margin: 4px 0 0; font-size: 14px; }
+.card-actions { display: flex; gap: 16px; margin-top: 4px; }
+.status { position: absolute; left: 50%; bottom: calc(16px + var(--safe-bottom)); transform: translateX(-50%); background: var(--fg); color: var(--bg); padding: 8px 14px; border-radius: 999px; font-size: 14px; z-index: 5; max-width: 92vw; }
+.sheet { position: fixed; left: 0; right: 0; bottom: 0; background: var(--bg); border-top: 1px solid var(--line); border-radius: 16px 16px 0 0; padding: 8px 8px calc(8px + var(--safe-bottom)); box-shadow: 0 -8px 30px rgba(0,0,0,.25); z-index: 10; }
+.sheet-item { display: block; width: 100%; text-align: left; padding: 14px 12px; border: none; background: none; color: var(--fg); font-size: 16px; text-decoration: none; border-bottom: 1px solid var(--line); cursor: pointer; }
+.sheet-item:last-child { border-bottom: none; color: var(--muted); }
+.iw { max-width: 260px; font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #111; }
+.iw img { width: 100%; max-height: 160px; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 6px; }
+.iw h3 { margin: 0 0 2px; font-size: 16px; }
+.iw .meta { color: #6b7280; font-size: 13px; margin: 0 0 4px; }
+.iw p { margin: 4px 0; }
+.iw a { color: #1d4ed8; font-weight: 600; }
+.empty { padding: 40px 16px; text-align: center; color: var(--muted); }

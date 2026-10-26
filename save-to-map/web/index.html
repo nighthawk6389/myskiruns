@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Save to Map</title>
+  <meta name="description" content="Places saved from Instagram, pinned on a world map." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Save to Map" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="bar">
+    <input id="search" type="search" placeholder="Search places, cities, notes…" autocomplete="off" aria-label="Search pins" />
+    <button id="toggleView" class="btn" aria-pressed="false" title="List view">List</button>
+    <button id="menuBtn" class="btn" title="More">⋯</button>
+  </header>
+
+  <div id="chips" class="chips" role="group" aria-label="Filters"></div>
+
+  <main>
+    <div id="map" aria-label="Map of saved places"></div>
+    <section id="list" class="list" hidden></section>
+  </main>
+
+  <div id="status" class="status" hidden></div>
+
+  <div id="menu" class="sheet" hidden>
+    <button class="sheet-item" id="refreshBtn">Refresh pins</button>
+    <button class="sheet-item" id="kmlBtn">Export KML (for Google My Maps)</button>
+    <a class="sheet-item" id="sheetLink" href="#" target="_blank" rel="noopener">Open the Google Sheet</a>
+    <button class="sheet-item" id="closeMenu">Close</button>
+  </div>
+
+  <template id="cardTpl">
+    <article class="card">
+      <img class="thumb" alt="" loading="lazy" />
+      <div class="card-body">
+        <h3 class="card-title"></h3>
+        <p class="card-meta"></p>
+        <p class="card-note"></p>
+        <div class="card-actions">
+          <a class="btn link ig" target="_blank" rel="noopener">Open on Instagram</a>
+          <button class="btn link show">Show on map</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="config.js"></script>
+  <script src="https://unpkg.com/@googlemaps/markerclusterer@2.5.3/dist/index.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

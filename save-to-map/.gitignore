@@ -1,0 +1,6 @@
+node_modules
+secrets.env
+apps-script/.clasp.json
+apps-script/Secrets.js
+apps-script/.deployment
+.DS_Store
