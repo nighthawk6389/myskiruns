@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    59.14,
-    31.67
+    59.08,
+    31.88
    ]
   },
   "bone-crusher": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    54.1,
-    32.09
+    54.12,
+    32.3
    ]
   },
   "deepwater-bowl": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    77.9,
-    36.33
+    77.65,
+    36.45
    ]
   },
   "horseshoe-bowl": {
@@ -45,11 +45,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    75.55,
-    38.31
+    75.35,
+    38.44
    ]
   },
   "country-club": {
@@ -58,11 +58,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    59.41,
-    38.65
+    59.37,
+    38.78
    ]
   },
   "patrol-trees": {
@@ -71,11 +71,24 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    74.97,
-    41.32
+    74.76,
+    41.45
+   ]
+  },
+  "pk-ridge": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T11:44:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    50.48,
+    41.57
    ]
   },
   "stillwater-bowl": {
@@ -84,11 +97,37 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    68.05,
-    43.44
+    67.9,
+    43.52
+   ]
+  },
+  "st-alphonse-trees": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T11:44:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    56.63,
+    45.17
+   ]
+  },
+  "ore-cart": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T11:44:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    13.43,
+    45.22
    ]
   },
   "big-rock-tongue": {
@@ -97,11 +136,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    58.95,
-    45.17
+    58.91,
+    45.22
    ]
   },
   "sticks-stones": {
@@ -110,10 +149,10 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    63.4,
+    63.32,
     49.7
    ]
   },
@@ -123,11 +162,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    23.44,
-    54.23
+    23.78,
+    54.19
    ]
   },
   "elk-park-meadows-area": {
@@ -136,11 +175,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    23.44,
-    60.97
+    23.8,
+    60.84
    ]
   },
   "peru": {
@@ -149,11 +188,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    26.47,
-    64.27
+    26.79,
+    64.1
    ]
   },
   "bolivia": {
@@ -162,11 +201,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    27.44,
-    64.56
+    27.75,
+    64.39
    ]
   },
   "marlboro-country-area": {
@@ -175,11 +214,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    24.86,
-    67.27
+    25.2,
+    67.1
    ]
   },
   "cowpoke-park": {
@@ -188,11 +227,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:14.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    76.41,
-    81.29
+    76.18,
+    80.95
    ]
   }
  }

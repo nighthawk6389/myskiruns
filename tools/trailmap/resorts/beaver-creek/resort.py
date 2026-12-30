@@ -1,39 +1,33 @@
-"""Beaver Creek's 2025-26 trail map (VistaMap's painting, Gary Milliken): the resort publishes it only as an image on
-Vail Resorts' CDN (scene7 20251006_BC_winter-trail_map_001, 4990x4453 px); skimap.org keeps the 2023-24 export of
-the same artwork as a vector PDF (map 25267, 2023-10-04: trail lines as strokes, names as outlined glyphs, symbols
-as fills, the painting as vectors too). The map image is the 2025-26 image (its map, above the partners' band:
-BOX); the lines, names and symbols are the 2023 PDF's, registered on it (AFFINE). prepare.py extracts it; read by
-tools/trailmap/pdf_resort.py."""
+"""Beaver Creek's 2026-27 trail map (VistaMap's painting, Gary Milliken): the resort's vector PDF (trail lines as
+strokes, names as outlined glyphs, symbols as fills, the painting as vectors too), the first it has published since the
+2023-24 one: the same page and, but for Dakota Skiway and the Haymeadow Park inset, the same lines. prepare.py extracts
+it; read by tools/trailmap/pdf_resort.py."""
 import json
 import os
 import re
 
-# the 2025-26 image's map (px: x0, y0, x1, y1): all of it above the partners' band
-BOX = (0, 0, 4990, 3983)
-# the 2023 PDF's page (pt) on the 2025-26 image (px), registered with tools/trailmap/register_pages.py (SIFT matches
-# on the page's render, RANSAC: 2664 inliers, median residual 0.092 px): x = a pt_x + b pt_y + c, y = d pt_x + e pt_y
-# + f
-AFFINE = (4.2776363, 0.0001465, -16.0784, 0.0000212, 4.2780610, -6.8338)
-SCALE = (AFFINE[0] + AFFINE[4]) / 2  # map px per PDF point (the shear, under 0.2 px across the page, left out)
-_x0, _y0 = (BOX[0] - AFFINE[2]) / AFFINE[0], (BOX[1] - AFFINE[5]) / AFFINE[4]
-CLIP = (_x0, _y0, _x0 + (BOX[2] - BOX[0]) / SCALE, _y0 + (BOX[3] - BOX[1]) / SCALE)  # PDF points
-SOURCE = ('Beaver Creek 2025-26 trail map: the 2023 PDF (skimap.org 25267), its 0.66 pt green, blue and black strokes '
-          'registered on the 2025-26 image (Vail Resorts\' CDN), tools/trailmap/resorts/beaver-creek/prepare.py; '
-          'percent of the map image')
+# the map image: the page rendered above the partners' band, on the grid of the 2025-26 edition's CDN image (then the
+# only sharp copy, 4.27785 px per PDF point), so the points below and in decisions.py still hold
+BOX = (0, 0, 4990, 3983)  # map px
+SCALE = 4.27785  # map px per PDF point
+CLIP = (1.6591, 0.5733, 1.6591 + BOX[2] / SCALE, 0.5733 + BOX[3] / SCALE)  # PDF points
+INSET = (92, 2228, 821, 2760)  # map px: inside the Haymeadow Park inset's frame (the base area enlarged)
+SOURCE = ('Beaver Creek 2026-27 trail map PDF, its 0.66 pt green, blue and black strokes, '
+          'tools/trailmap/resorts/beaver-creek/prepare.py; percent of the map image')
 SYMBOL_REACH = 12  # pt from a name's first or last character (or its middle) to its symbol
 END_REACH = 6  # pt from a name's end (or its symbol, on the line) to the end of the line
 ALONG = 4  # pt: a name printed beside its line, about a character's height off it
 
 
 def is_name(label):
-    """The trail names: the names' layer (drawn after the lines, before the kids' adventure zones' list box from 239800
-    on, the notices and the partners); its elevations (eIevatiun: l and o in the elevations' font read as I and u) are
+    """The trail names: the names' layer (drawn after the lines, before the ski school's signs from 237810 on, the kids'
+    adventure zones' list box, the notices, the partners and the inset, whose names are the map's again); its elevations (eIevatiun: l and o in the elevations' font read as I and u) are
     no names."""
-    return 230000 < label['seq'] < 237000 and not re.search(r"eIevat|\d'\d", label['text'])
+    return 231000 < label['seq'] < 237810 and not re.search(r"eIevat|\d'\d", label['text'])
 
 
-# the resort's trail report (report.json: the terrain feed as Common Crawl captured it on 2026-02-07, every run with
-# its area and rating), its typos fixed (Holden SKiway, Gosawk Connector, Kestrel's double spaces)
+# the resort's trail report (report.json: the terrain feed of 2026-12-29, every run with its area and
+# rating), its typos fixed (Holden SKiway, Gosawk Connector, Kestrel's double spaces)
 REPORT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'report.json')))['trails']
 REPORT_FIX = {'Holden SKiway': 'Holden Skiway', 'Gosawk Connector': 'Goshawk Connector'}
 REPORT = [(REPORT_FIX.get(n, ' '.join(n.split())), a, r) for n, a, r in REPORT]
@@ -109,6 +103,7 @@ JOIN = [
     ('ELKHORN', 'SKIWAY'),
     ('SECOND', 'CHANCE'),
     ('RHUBARB', 'SKIWAY'),
+    ('DAKOTA', 'SKIWAY'),
     ('COYOTE', 'GLADE'),
     ("SOURDOUGH'S", 'SLIDE'),
     (('CABIN', (3599, 1991)), 'FEVER'),
@@ -155,11 +150,10 @@ RENAME = {
     'ASPEN ALLEY': 'Aspen Alley', 'WEST FALL ROAD': 'West Fall Road',
 }
 # names printed some other way (map px): the Toyota Race Center's logo (its course, the red line beside it, is traced in
-# decisions.py; no symbol is printed: the report's blue), and Dakota Skiway, which the 2025-26 image adds at Arrowhead
-# (its name and circle, and its dotted line, traced)
+# decisions.py; no symbol is printed: the report's blue)
 # President Ford's and Stacker turn blue partway down (a square on each line under the Strawberry Park lift, no name):
 # the report's - Lower, from the square
-EXTRA = [('Toyota Race Center', 1428, 1745, 'square'), ('Dakota Skiway', 4225, 3064, 'circle'),
+EXTRA = [('Toyota Race Center', 1428, 1745, 'square'),
          ("President Ford's - Lower", 2221, 2287, 'square'), ('Stacker - Lower', 2281, 2264, 'square')]
 # CENTENNIAL is printed three times, with a circle at the summit (the report's Hohum), a diamond above Spruce Saddle
 # (Spruce Face) and a diamond above the base (Finish Face), and once as CENTENNIAL (WILLY'S FACE): four runs, as the

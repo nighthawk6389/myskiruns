@@ -47,6 +47,8 @@ def build(panel):
         first, second = pts[:i] + [c], [c] + pts[i:]
         pct = lambda s: [[round(100 * x / W, 3), round(100 * y / H, 3)] for x, y in s]  # noqa: E731
         ln = lambda s: round(sum(math.dist(s[k - 1], s[k]) for k in range(1, len(s))))  # noqa: E731
+        if min(ln(first), ln(second)) < 3:
+            continue  # the piece already ends at the cut
         p['points'], p['lengthPx'] = pct(first), ln(first)
         P.append({'id': len(P), 'cls': p['cls'], 'lengthPx': ln(second), 'points': pct(second)})
     json.dump({'polylines': P}, open(work(f'pieces_{panel}.json'), 'w'))

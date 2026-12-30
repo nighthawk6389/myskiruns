@@ -13,11 +13,11 @@ the work folder:
 """
 import collections, json, math, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import PIECES, work  # noqa: E402
+from common import PIECES, piece_at, work  # noqa: E402
 from decisions import CHECKED, UNNAMED  # noqa: E402
 
 S, X0, Y0 = 3.0, 0, 80  # image px per PDF pt; the map clip's origin
-FIRST_STUB = 352  # the first piece of regen.sh's second extraction pass (the stubs under 4 pt)
+FIRST_STUB = 351  # the first piece of regen.sh's second extraction pass (the stubs under 4 pt)
 # names printed in a gap of their own line although another of their lines runs beside them (the test below would
 # take them for printed along it): Tom's Mom (stubs/358.png): the closure line's end, 358, its double diamond, the
 # name, 274; its other line, 67, runs below the name from an access gate to the same catwalk
@@ -25,10 +25,12 @@ IN_GAP = {'Tom’s Mom'}
 N = json.load(open(work('names.json')))
 A = json.load(open(work('assign.json')))
 P = {p['id']: p for p in json.load(open(PIECES))['polylines']}
+CHECKED = {piece_at(P.values(), q): n for q, n in CHECKED.items()}
+UNNAMED = {piece_at(P.values(), q): n for q, n in UNNAMED.items()}
 for p in P.values():
     p['pt'] = [(X0 + x * 14.58, Y0 + y * 8.45) for x, y in p['points']]
 
-PARKS = {'American Terrain Park', 'Eldorado Terrain Park', 'Freeway Terrain Park', 'Toyota Banked Slalom'}
+PARKS = {'American Terrain Park', 'Eldorado Terrain Park', 'Freeway Terrain Park'}
 SYM = {'circle': 'circle', 'square': 'square', 'diamond': 'diamond', 'double-diamond': 'double-diamond',
        'ex': 'double-diamond'}
 # names printed with no symbol of their own: the symbol of the bowl / zone they are printed in (checked on crops)

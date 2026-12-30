@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Big Sky Resort's 2025-26 trail maps from bigskyresort.com's trail-maps page:
+// Big Sky Resort's 2026-27 trail maps from bigskyresort.com's trail-maps page:
 // three PDFs, three panels (the main map of all three mountains, and its South
 // Face and Bowl insets), each with its own overlay. Trail lines are vector
 // strokes in the difficulty colours (the main green and blue routes drawn wide,
@@ -18,34 +18,34 @@ import type { Trail, PeakData } from '../../../types';
 // where the two Powder Rivers join it and Cinnabar on, Trapline down to where
 // Pine Marten's branch rejoins it and Pine Marten below, Colter's Hell and Mine
 // Shaft, Alpine Meadows and Hideaway, K1 Return and Clubhouse Loop, the two
-// Calamity Janes, Swift Bear from Middle River's circle, and a link down to
-// White Otter Access; Lobo Meadows' line runs on past where Chuck's Run leaves
-// it; Mr. Ed's starts at its circle, on Mr. K's stroke; Sacajawea's, Lone
-// Wolf's and Yellow Mule's thin lines run on under wider ones (Yellow Brick
-// Road, White Wing, Lupine), and Liberty Bowl's and Ace's along the traverses
-// they leave: each stops where it meets the other line. Coulee is drawn as two
-// strokes, its line and a loop from Meriwether's round to its name. Lines the
-// maps don't name have no overlay: links between runs, a blue run-out from
-// Colter's Hell to the Mountain Village, the pink access lines at the White
-// Otter and Cascade lifts, a blue loop off Horseshoe, the traverses under the
-// Headwaters' triple diamonds, a green run-out along the Madison base, and
-// Ponderosa's cut-off to Bighorn (OpenStreetMap's Big Horn Cut-Off, not on the
-// trail report). Names are as the resort's trail report spells them (the maps
-// print capitals); a name printed twice for two runs is the report's upper and
-// lower one (Calamity Jane, Take a Bough, Powder River; the insets' Calamity
-// Jane is the upper), and PB & J Way's is printed on its black lower part, its
-// blue upper part marked only by its double square; DTM is Don't Tell Mama;
-// CLASS 4, 5 and 6 are the report's Whitewater (Class 4, 5, 6): three chutes,
-// three trails; the six numbered chutes are The Gullies. Difficulty: the symbol
-// printed by the name (two blue squares, advanced intermediate, are blue; the
-// expert double diamond and the high-exposure triple diamond, double black),
-// else one printed on the run's line, else the line's colour (Black & Blue,
-// Claim Jumper, Diamond Hitch, Porcupine; the terrain parks, with no symbol,
-// blue); Hells Half Acre and Ace leave Hellroaring's and King's lines below the
-// top symbol they share (double black, as the report rates them). All 323
-// trails' ratings and mountains agree with the resort's trail report (September
-// 2026) but six it doesn't list: 17 Green and Lost Frontier (a diamond each),
-// Gullies Traverse (a double diamond) and the three Whitewater chutes. The
+// Calamity Janes, and a link down to White Otter Access; Lobo Meadows' line
+// runs on past where Chuck's Run leaves it; Sacajawea's, Lone Wolf's and Yellow
+// Mule's thin lines run on under wider ones (Yellow Brick Road, White Wing,
+// Lupine), and Liberty Bowl's and Ace's along the traverses they leave: each
+// stops where it meets the other line. Lines the maps don't name have no
+// overlay: links between runs, a blue run-out from Colter's Hell to the
+// Mountain Village, the pink access lines at the White Otter and Cascade lifts,
+// a blue loop off Horseshoe, the traverses under the Headwaters' triple
+// diamonds, a green run-out along the Madison base, and Ponderosa's cut-off to
+// Bighorn (OpenStreetMap's Big Horn Cut-Off, not on the trail report). Names
+// are as the resort's trail report spells them (the maps print capitals); a
+// name printed twice for two runs is the report's upper and lower one (Calamity
+// Jane, Take a Bough, Powder River; the insets' Calamity Jane is the upper),
+// and PB & J Way's is printed on its black lower part, its blue upper part
+// marked only by its double square; DTM is Don't Tell Mama; CLASS 4, 5 and 6
+// are the report's Whitewater (Class 4, 5, 6): three chutes, three trails; the
+// six numbered chutes are The Gullies. Difficulty: the symbol printed by the
+// name (two blue squares, advanced intermediate, are blue; the expert double
+// diamond and the high-exposure triple diamond, double black), else one printed
+// on the run's line, else the line's colour (Black & Blue, Claim Jumper,
+// Diamond Hitch, Porcupine; the terrain parks, with no symbol, blue); Hells
+// Half Acre and Ace leave Hellroaring's and King's lines below the top symbol
+// they share (double black, as the report rates them). All 322 trails' ratings
+// and mountains agree with the resort's trail report (December 2026) but seven
+// it doesn't list: 17 Green and Lost Frontier (a diamond each), Gullies
+// Traverse (a double diamond), Oglala (a real-estate access trail, green) and
+// the three Whitewater chutes. Runs renamed since last season keep their ids:
+// Taylor's Trees (Tango Trees), Marshal (Marshall), Blackrock Gully. The
 // report's Challenger, Ramcharger and Shedhorn lift lines, Dead Goat and the
 // three learning areas aren't on the maps. Names printed with no line of their
 // own (bowls, faces, chutes, cliffs, glades and the Cowpoke park) are markers
@@ -77,7 +77,7 @@ export const trails: Trail[] = [
   { id: 'big-tree-cutoff', name: 'Big Tree Cutoff', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'bitterroot', name: 'Bitterroot', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'black-blue', name: 'Black & Blue', difficulty: 'blue', peak: 'lone-mountain' },
-  { id: 'black-rock-gully', name: 'Black Rock Gully', difficulty: 'black', peak: 'lone-mountain' },
+  { id: 'black-rock-gully', name: 'Blackrock Gully', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'blue-moon', name: 'Blue Moon', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'bone-crusher', name: 'Bone Crusher', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'bootlegger', name: 'Bootlegger', difficulty: 'green', peak: 'lone-mountain' },
@@ -109,6 +109,7 @@ export const trails: Trail[] = [
   { id: 'crazy-horse', name: 'Crazy Horse', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'crons', name: "Cron's", difficulty: 'double-black', peak: 'lone-mountain' },
   { id: 'cupajo', name: 'Cupajo', difficulty: 'green', peak: 'lone-mountain' },
+  { id: 'cutbank', name: 'Cutbank', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'dakota-gully', name: 'Dakota Gully', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'dakota-road', name: 'Dakota Road', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'dakus-dip', name: "Daku's Dip", difficulty: 'blue', peak: 'lone-mountain' },
@@ -173,7 +174,6 @@ export const trails: Trail[] = [
   { id: 'lenin', name: 'Lenin', difficulty: 'double-black', peak: 'lone-mountain' },
   { id: 'liberty-bowl', name: 'Liberty Bowl', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'little-gullies', name: 'Little Gullies', difficulty: 'double-black', peak: 'lone-mountain' },
-  { id: 'little-thunder', name: 'Little Thunder', difficulty: 'green', peak: 'lone-mountain' },
   { id: 'little-tree', name: 'Little Tree', difficulty: 'double-black', peak: 'lone-mountain' },
   { id: 'lobo', name: 'Lobo', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'lobo-meadows', name: 'Lobo Meadows', difficulty: 'blue', peak: 'lone-mountain' },
@@ -189,7 +189,7 @@ export const trails: Trail[] = [
   { id: 'lupine', name: 'Lupine', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'magic-meadows', name: 'Magic Meadows', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'marmot-meadows', name: 'Marmot Meadows', difficulty: 'blue', peak: 'lone-mountain' },
-  { id: 'marshall', name: 'Marshall', difficulty: 'black', peak: 'lone-mountain' },
+  { id: 'marshall', name: 'Marshal', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'marx', name: 'Marx', difficulty: 'double-black', peak: 'lone-mountain' },
   { id: 'meriwether', name: 'Meriwether', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'meriwether-cutoff', name: 'Meriwether Cutoff', difficulty: 'blue', peak: 'lone-mountain' },
@@ -206,6 +206,7 @@ export const trails: Trail[] = [
   { id: 'never-sweat', name: 'Never Sweat', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'north-summit-snowfield', name: 'North Summit Snowfield', difficulty: 'double-black', peak: 'lone-mountain' },
   { id: 'obsidian', name: 'Obsidian', difficulty: 'double-black', peak: 'lone-mountain' },
+  { id: 'oglala', name: 'Oglala', difficulty: 'green', peak: 'lone-mountain' },
   { id: 'old-cow-flats', name: 'Old Cow Flats', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'old-faithful', name: 'Old Faithful', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'orbit', name: 'Orbit', difficulty: 'double-black', peak: 'lone-mountain' },
@@ -213,6 +214,7 @@ export const trails: Trail[] = [
   { id: 'oxbow', name: 'Oxbow', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'pb-j-way-lower', name: 'PB & J Way (Lower)', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'pb-j-way-upper', name: 'PB & J Way (Upper)', difficulty: 'blue', peak: 'lone-mountain' },
+  { id: 'pk-ridge', name: 'PK Ridge', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'pack-saddle', name: 'Pack Saddle', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'parachute-a-z-chutes', name: 'Parachute (A-Z Chutes)', difficulty: 'double-black', peak: 'lone-mountain' },
   { id: 'paradise', name: 'Paradise', difficulty: 'black', peak: 'lone-mountain' },
@@ -220,8 +222,6 @@ export const trails: Trail[] = [
   { id: 'patrol-trees', name: 'Patrol Trees', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'pine-marten', name: 'Pine Marten', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'plain-jane-park', name: 'Plain Jane Park', difficulty: 'blue', peak: 'lone-mountain', isTerrainPark: true },
-  { id: 'playground', name: 'Playground', difficulty: 'green', peak: 'lone-mountain' },
-  { id: 'plenty-coup', name: 'Plenty Coup', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'pony-express', name: 'Pony Express', difficulty: 'green', peak: 'lone-mountain' },
   { id: 'porcupine', name: 'Porcupine', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'powder-river', name: 'Powder River', difficulty: 'blue', peak: 'lone-mountain' },
@@ -262,7 +262,7 @@ export const trails: Trail[] = [
   { id: 'sunlight', name: 'Sunlight', difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'swift-bear', name: 'Swift Bear', difficulty: 'green', peak: 'lone-mountain' },
   { id: 'swifty-park', name: 'Swifty Park', difficulty: 'blue', peak: 'lone-mountain', isTerrainPark: true },
-  { id: 'tango-trees', name: 'Tango Trees', difficulty: 'blue', peak: 'lone-mountain' },
+  { id: 'tango-trees', name: "Taylor's Trees", difficulty: 'blue', peak: 'lone-mountain' },
   { id: 'tears', name: 'Tears', difficulty: 'double-black', peak: 'lone-mountain' },
   { id: 'the-bowl', name: 'The Bowl', difficulty: 'black', peak: 'lone-mountain' },
   { id: 'the-cache', name: 'The Cache', difficulty: 'blue', peak: 'lone-mountain', isTerrainPark: true },
@@ -370,17 +370,16 @@ export const trails: Trail[] = [
   { id: 'hook-em-home', name: "Hook 'em Home", difficulty: 'blue', peak: 'spanish-peaks' },
   { id: 'k1-return', name: 'K1 Return', difficulty: 'green', peak: 'spanish-peaks' },
   { id: 'moose-drop', name: 'Moose Drop', difficulty: 'black', peak: 'spanish-peaks' },
+  { id: 'ore-cart', name: 'Ore Cart', difficulty: 'blue', peak: 'spanish-peaks' },
   { id: 'outlook-way', name: 'Outlook Way', difficulty: 'green', peak: 'spanish-peaks' },
   { id: 'papa-bear', name: 'Papa Bear', difficulty: 'green', peak: 'spanish-peaks' },
   { id: 'pull-up-tow-line', name: 'Pull Up Tow Line', difficulty: 'green', peak: 'spanish-peaks' },
   { id: 'robbies-runout', name: "Robbie's Runout", difficulty: 'blue', peak: 'spanish-peaks' },
   { id: 'rudy', name: 'Rudy', difficulty: 'blue', peak: 'spanish-peaks' },
-  { id: 'six-shooter', name: 'Six Shooter', difficulty: 'green', peak: 'spanish-peaks' },
   { id: 'stumpys', name: "Stumpy's", difficulty: 'blue', peak: 'spanish-peaks' },
   { id: 'sugar-n-spice', name: "Sugar n' Spice", difficulty: 'green', peak: 'spanish-peaks' },
   { id: 'take-a-bough-lower', name: 'Take a Bough (Lower)', difficulty: 'green', peak: 'spanish-peaks' },
   { id: 'take-a-bough-upper', name: 'Take a Bough (Upper)', difficulty: 'black', peak: 'spanish-peaks' },
   { id: 'tweener-poma-line', name: 'Tweener Poma Line', difficulty: 'green', peak: 'spanish-peaks' },
-  { id: 'wolf', name: 'Wolf', difficulty: 'green', peak: 'spanish-peaks' },
   { id: 'woodlands-return', name: 'Woodlands Return', difficulty: 'green', peak: 'spanish-peaks' },
 ];

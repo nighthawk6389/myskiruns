@@ -9,7 +9,7 @@ import pymupdf
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from common import PDF, data  # noqa: E402
+from common import CH, CW, X0, Y0, PDF, data  # noqa: E402
 
 p = pymupdf.open(PDF)[0]
 x0, y0, x1, y1 = map(float, sys.argv[2].split(','))
@@ -24,7 +24,7 @@ im = Image.blend(im, Image.new('RGB', im.size, 'white'), 0.35)
 dr = ImageDraw.Draw(im)
 font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 13)
 doc = json.load(open(data('linePolylines.json')))
-CX0, CY0, CX1, CY1 = 0, 90, 1530, 1080
+CX0, CY0, CX1, CY1 = X0, Y0, X0 + CW, Y0 + CH
 for q in doc['polylines']:
     if only and q['id'] not in only:
         continue

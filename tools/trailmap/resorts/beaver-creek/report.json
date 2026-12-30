@@ -1,5 +1,5 @@
 {
- "_source": "Beaver Creek's terrain and lift status page (https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx), its trail widget's FR.TerrainStatusFeed, as Common Crawl captured it on 2026-02-07 (CC-MAIN-2026-08); tools/trailmap/reports/feed_trails.py",
+ "_source": "Beaver Creek's terrain and lift status page (https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx), its trail widget's FR.TerrainStatusFeed, on 2026-12-29 (tools/trailmap/reports/README.md, \"Vail Resorts\")",
  "trails": [
   [
    "Dakota Skiway",
@@ -25,11 +25,6 @@
    "Stirrup",
    "Arrowhead",
    "Green"
-  ],
-  [
-   "Cresta",
-   "Arrowhead",
-   "Blue"
   ],
   [
    "Cresta",
@@ -132,214 +127,9 @@
    "Blue"
   ],
   [
-   "Golden Eagle Flyway",
-   "Birds of Prey",
-   "Green"
-  ],
-  [
-   "Dally Alley",
-   "Birds of Prey",
-   "Blue"
-  ],
-  [
-   "Redtail",
-   "Birds of Prey",
-   "Blue"
-  ],
-  [
-   "Golden Eagle - Lower",
-   "Birds of Prey",
-   "Black"
-  ],
-  [
-   "Goshawk Lower",
-   "Birds of Prey",
-   "Black"
-  ],
-  [
-   "Goshawk Upper",
-   "Birds of Prey",
-   "Black"
-  ],
-  [
-   "Kestrel  Lower",
-   "Birds of Prey",
-   "Black"
-  ],
-  [
-   "Kestrel  Middle",
-   "Birds of Prey",
-   "Black"
-  ],
-  [
-   "Kestrel  Upper",
-   "Birds of Prey",
-   "Black"
-  ],
-  [
-   "Golden Eagle - Upper",
-   "Birds of Prey",
-   "DoubleBlack"
-  ],
-  [
-   "Middle Golden Eagle",
-   "Birds of Prey",
-   "DoubleBlack"
-  ],
-  [
-   "Peregrine - Lower",
-   "Birds of Prey",
-   "DoubleBlack"
-  ],
-  [
-   "Peregrine - Middle",
-   "Birds of Prey",
-   "DoubleBlack"
-  ],
-  [
-   "Peregrine - Upper",
-   "Birds of Prey",
-   "DoubleBlack"
-  ],
-  [
-   "Borders Loop",
-   "Elkhorn",
-   "Blue"
-  ],
-  [
-   "Gee",
-   "Elkhorn",
-   "Blue"
-  ],
-  [
-   "Haw",
-   "Elkhorn",
-   "Blue"
-  ],
-  [
-   "Home Run",
-   "Elkhorn",
-   "Blue"
-  ],
-  [
-   "Settlers Way",
-   "Elkhorn",
-   "Blue"
-  ],
-  [
-   "Camp Robber RD",
-   "Grouse Mountain",
-   "Black"
-  ],
-  [
-   "Raven Ridge - Lower",
-   "Grouse Mountain",
-   "Black"
-  ],
-  [
-   "Raven Ridge - Upper",
-   "Grouse Mountain",
-   "Black"
-  ],
-  [
-   "Royal Elk Glade",
-   "Grouse Mountain",
-   "Black"
-  ],
-  [
-   "Screech Owl",
-   "Grouse Mountain",
-   "Black"
-  ],
-  [
-   "Bald Eagle",
-   "Grouse Mountain",
-   "DoubleBlack"
-  ],
-  [
-   "Falcon Park",
-   "Grouse Mountain",
-   "DoubleBlack"
-  ],
-  [
-   "Osprey",
-   "Grouse Mountain",
-   "DoubleBlack"
-  ],
-  [
-   "Ptarmigan",
-   "Grouse Mountain",
-   "DoubleBlack"
-  ],
-  [
-   "Ruffed Grouse",
-   "Grouse Mountain",
-   "DoubleBlack"
-  ],
-  [
    "Leav the Beav",
    "Beaver Creek Landing",
    "Green"
-  ],
-  [
-   "BC Expressway - Lower",
-   "Larkspur",
-   "Green"
-  ],
-  [
-   "BC Expressway - Upper",
-   "Larkspur",
-   "Green"
-  ],
-  [
-   "Primrose- BG to AH",
-   "Larkspur",
-   "Green"
-  ],
-  [
-   "Blue Bell",
-   "Larkspur",
-   "Blue"
-  ],
-  [
-   "Larkspur - Lower",
-   "Larkspur",
-   "Blue"
-  ],
-  [
-   "Larkspur - Upper",
-   "Larkspur",
-   "Blue"
-  ],
-  [
-   "Paintbrush",
-   "Larkspur",
-   "Blue"
-  ],
-  [
-   "Loco",
-   "Larkspur",
-   "Black"
-  ],
-  [
-   "Lupine",
-   "Larkspur",
-   "Black"
-  ],
-  [
-   "Shooting Star",
-   "Larkspur",
-   "Black"
-  ],
-  [
-   "Three Tree Gully",
-   "Larkspur",
-   "Black"
-  ],
-  [
-   "Yarrow",
-   "Larkspur",
-   "Black"
   ],
   [
    "Beginner Area Ch. #2",
@@ -512,101 +302,6 @@
    "TerrainPark"
   ],
   [
-   "Bridle",
-   "Rose Bowl",
-   "Green"
-  ],
-  [
-   "Ripperoo's Retreat",
-   "Rose Bowl",
-   "Green"
-  ],
-  [
-   "C - Prime",
-   "Rose Bowl",
-   "Blue"
-  ],
-  [
-   "Stone Creek Meadows",
-   "Rose Bowl",
-   "Blue"
-  ],
-  [
-   "Cataract",
-   "Rose Bowl",
-   "Black"
-  ],
-  [
-   "Ripsaw",
-   "Rose Bowl",
-   "Black"
-  ],
-  [
-   "Spider",
-   "Rose Bowl",
-   "Black"
-  ],
-  [
-   "Web",
-   "Rose Bowl",
-   "Black"
-  ],
-  [
-   "Stone Creek Chutes",
-   "Rose Bowl",
-   "Extreme"
-  ],
-  [
-   "Intertwine - Lower",
-   "Strawberry Park",
-   "Green"
-  ],
-  [
-   "Primrose- Straw. Park to BG",
-   "Strawberry Park",
-   "Green"
-  ],
-  [
-   "Primrose-Larkspur to Straw",
-   "Strawberry Park",
-   "Green"
-  ],
-  [
-   "Bitterroot",
-   "Strawberry Park",
-   "Blue"
-  ],
-  [
-   "Overshot",
-   "Strawberry Park",
-   "Blue"
-  ],
-  [
-   "President Ford's - Lower",
-   "Strawberry Park",
-   "Blue"
-  ],
-  [
-   "Stacker - Lower",
-   "Strawberry Park",
-   "Blue"
-  ],
-  [
-   "President Ford's - Upper",
-   "Strawberry Park",
-   "Black"
-  ],
-  [
-   "Stacker - Upper",
-   "Strawberry Park",
-   "Black"
-  ],
-  [
-   "Thresher Glade",
-   "Strawberry Park",
-   "Black"
-  ],
-  [
    "Booth Gardens",
    "Beaver Creek Upper",
    "Green"
@@ -690,6 +385,296 @@
    "Zoom Room",
    "Beaver Creek Upper",
    "TerrainPark"
+  ],
+  [
+   "Golden Eagle Flyway",
+   "Birds of Prey",
+   "Green"
+  ],
+  [
+   "Dally Alley",
+   "Birds of Prey",
+   "Blue"
+  ],
+  [
+   "Redtail",
+   "Birds of Prey",
+   "Blue"
+  ],
+  [
+   "Golden Eagle - Lower",
+   "Birds of Prey",
+   "Black"
+  ],
+  [
+   "Goshawk Lower",
+   "Birds of Prey",
+   "Black"
+  ],
+  [
+   "Goshawk Upper",
+   "Birds of Prey",
+   "Black"
+  ],
+  [
+   "Kestrel  Lower",
+   "Birds of Prey",
+   "Black"
+  ],
+  [
+   "Kestrel  Middle",
+   "Birds of Prey",
+   "Black"
+  ],
+  [
+   "Kestrel  Upper",
+   "Birds of Prey",
+   "Black"
+  ],
+  [
+   "Golden Eagle - Upper",
+   "Birds of Prey",
+   "DoubleBlack"
+  ],
+  [
+   "Middle Golden Eagle",
+   "Birds of Prey",
+   "DoubleBlack"
+  ],
+  [
+   "Peregrine - Lower",
+   "Birds of Prey",
+   "DoubleBlack"
+  ],
+  [
+   "Peregrine - Middle",
+   "Birds of Prey",
+   "DoubleBlack"
+  ],
+  [
+   "Peregrine - Upper",
+   "Birds of Prey",
+   "DoubleBlack"
+  ],
+  [
+   "Borders Loop",
+   "Elkhorn",
+   "Blue"
+  ],
+  [
+   "Gee",
+   "Elkhorn",
+   "Blue"
+  ],
+  [
+   "Haw",
+   "Elkhorn",
+   "Blue"
+  ],
+  [
+   "Home Run",
+   "Elkhorn",
+   "Blue"
+  ],
+  [
+   "Settlers Way",
+   "Elkhorn",
+   "Blue"
+  ],
+  [
+   "Camp Robber RD",
+   "Grouse Mountain",
+   "Black"
+  ],
+  [
+   "Raven Ridge - Lower",
+   "Grouse Mountain",
+   "Black"
+  ],
+  [
+   "Raven Ridge - Upper",
+   "Grouse Mountain",
+   "Black"
+  ],
+  [
+   "Royal Elk Glade",
+   "Grouse Mountain",
+   "Black"
+  ],
+  [
+   "Screech Owl",
+   "Grouse Mountain",
+   "Black"
+  ],
+  [
+   "Bald Eagle",
+   "Grouse Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Falcon Park",
+   "Grouse Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Osprey",
+   "Grouse Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Ptarmigan",
+   "Grouse Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Ruffed Grouse",
+   "Grouse Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "BC Expressway - Lower",
+   "Larkspur",
+   "Green"
+  ],
+  [
+   "BC Expressway - Upper",
+   "Larkspur",
+   "Green"
+  ],
+  [
+   "Primrose- BG to AH",
+   "Larkspur",
+   "Green"
+  ],
+  [
+   "Blue Bell",
+   "Larkspur",
+   "Blue"
+  ],
+  [
+   "Larkspur - Lower",
+   "Larkspur",
+   "Blue"
+  ],
+  [
+   "Larkspur - Upper",
+   "Larkspur",
+   "Blue"
+  ],
+  [
+   "Paintbrush",
+   "Larkspur",
+   "Blue"
+  ],
+  [
+   "Loco",
+   "Larkspur",
+   "Black"
+  ],
+  [
+   "Lupine",
+   "Larkspur",
+   "Black"
+  ],
+  [
+   "Shooting Star",
+   "Larkspur",
+   "Black"
+  ],
+  [
+   "Three Tree Gully",
+   "Larkspur",
+   "Black"
+  ],
+  [
+   "Yarrow",
+   "Larkspur",
+   "Black"
+  ],
+  [
+   "Affinity",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Bliss",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Enchantment",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Exploration",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Harmony",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Journey",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Kinship",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Reflection",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Sanctuary",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Serenity",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Splendor",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Tranquility",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Unwind",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Venture",
+   "McCoy Park",
+   "Green"
+  ],
+  [
+   "Discovery",
+   "McCoy Park",
+   "Blue"
+  ],
+  [
+   "Endeavor",
+   "McCoy Park",
+   "Blue"
+  ],
+  [
+   "Freedom",
+   "McCoy Park",
+   "Blue"
   ],
   [
    "Anderson's Alley",
@@ -832,89 +817,99 @@
    "Blue"
   ],
   [
-   "Affinity",
-   "McCoy Park",
+   "Bridle",
+   "Rose Bowl",
    "Green"
   ],
   [
-   "Bliss",
-   "McCoy Park",
+   "Ripperoo's Retreat",
+   "Rose Bowl",
    "Green"
   ],
   [
-   "Enchantment",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Exploration",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Harmony",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Journey",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Kinship",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Reflection",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Sanctuary",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Serenity",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Splendor",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Tranquility",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Unwind",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Venture",
-   "McCoy Park",
-   "Green"
-  ],
-  [
-   "Discovery",
-   "McCoy Park",
+   "C - Prime",
+   "Rose Bowl",
    "Blue"
   ],
   [
-   "Endeavor",
-   "McCoy Park",
+   "Stone Creek Meadows",
+   "Rose Bowl",
    "Blue"
   ],
   [
-   "Freedom",
-   "McCoy Park",
+   "Cataract",
+   "Rose Bowl",
+   "Black"
+  ],
+  [
+   "Ripsaw",
+   "Rose Bowl",
+   "Black"
+  ],
+  [
+   "Spider",
+   "Rose Bowl",
+   "Black"
+  ],
+  [
+   "Web",
+   "Rose Bowl",
+   "Black"
+  ],
+  [
+   "Stone Creek Chutes",
+   "Rose Bowl",
+   "Extreme"
+  ],
+  [
+   "Intertwine - Lower",
+   "Strawberry Park",
+   "Green"
+  ],
+  [
+   "Primrose- Straw. Park to BG",
+   "Strawberry Park",
+   "Green"
+  ],
+  [
+   "Primrose-Larkspur to Straw",
+   "Strawberry Park",
+   "Green"
+  ],
+  [
+   "Bitterroot",
+   "Strawberry Park",
    "Blue"
+  ],
+  [
+   "Overshot",
+   "Strawberry Park",
+   "Blue"
+  ],
+  [
+   "President Ford's - Lower",
+   "Strawberry Park",
+   "Blue"
+  ],
+  [
+   "Stacker - Lower",
+   "Strawberry Park",
+   "Blue"
+  ],
+  [
+   "President Ford's - Upper",
+   "Strawberry Park",
+   "Black"
+  ],
+  [
+   "Stacker - Upper",
+   "Strawberry Park",
+   "Black"
+  ],
+  [
+   "Thresher Glade",
+   "Strawberry Park",
+   "Black"
   ]
  ]
 }

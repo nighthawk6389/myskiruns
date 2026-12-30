@@ -11,15 +11,15 @@ or "stroke <seqno>").
 - Fills in the trail colours (COL) at least 10.5 pt long are line outlines (smaller ones are glyphs: glyphs.py);
   the logo, the SEE INSET boxes, the slash between a bowl's two symbols, the closed-area sign, the Green Acres
   and Easy Rider zones, the highway 91 shields, the I-70 arrows and the snow-maze icon are left out (SKIP_SEQ,
-  SKIP_KINDS, LOGO: drawing numbers of this edition of the PDF).
+  SKIP_KINDS, LOGO: a drawing is known by the box it fills, PDF points).
 - Each outline is rasterised at R = 6 px/pt (XOR of its subpaths, so holes stay holes), thinned, built into a pixel
   graph without the diagonal steps a 4-neighbour path already joins (else every staircase forks), spurs under
   2.5 pt pruned, polylines traced between forks and simplified (0.25 pt).
 - The Tucker Mountain (Three Bears) lines are clip paths filled with a fading image: of each pair of clips (line,
   halo) the one with fewer items is the line.
 - A few lines are plain strokes (See & Ski / EZ Road, West Village Traverse, Lyman Lane, Timber Road, West Ten
-  Mile, Pine Cone Alley): their runs are taken as they are (dashed ones are uphill routes: left out; 4945 is the
-  Log Chute kids' zone outline: a marker at its label instead).
+  Mile, Pine Cone Alley): their runs are taken as they are (dashed ones are uphill routes: left out, and so is
+  the Log Chute kids' zone outline: a marker at its label instead).
 - Boulderado's line runs on under the COPPER MOUNTAIN peak label: cut at the label's box (BOXES).
 """
 import json, math
@@ -34,8 +34,22 @@ COL = {(0.14, 0.12, 0.13): 'black', (0.04, 0.52, 0.78): 'blue', (0.0, 0.52, 0.78
        (0.0, 0.65, 0.31): 'green', (0.0, 0.65, 0.32): 'green', (0.0, 0.0, 0.0): 'black'}
 LOGO = (75, 160, 450, 290)
 SKIP_KINDS = {'lclclclc'}  # rounded boxes (SEE INSET)
-SKIP_SEQ = {15, 192, 452, 5309, 5513, 5568, 5584, 5866}  # closed-area sign; Green Acres and Easy Rider zones;
-# highway 91 shields, I-70 arrows, the snow-maze icon
+SKIP = [(793.9, 724.8, 805.8, 731.5),  # the closed-area sign
+        (404.8, 815.0, 453.9, 865.7), (502.1, 839.3, 522.1, 877.6),  # the Green Acres and Easy Rider zones
+        (92.9, 708.9, 105.8, 722.5), (186.4, 984.1, 198.7, 998.1),  # the highway 91 shields
+        (335.4, 994.4, 347.3, 1001.6), (978.2, 982.4, 990.0, 989.6),  # the I-70 arrows
+        (306.0, 836.1, 318.9, 849.0),  # the snow-maze icon
+        (917.9, 559.1, 953.0, 597.6)]  # the Log Chute kids' zone outline (a marker at its label instead)
+used = set()
+
+
+def skipped(r):
+    """Is this drawing's box one of SKIP's? (within 0.5 pt a side)"""
+    k = next((k for k, b in enumerate(SKIP) if max(abs(p - q) for p, q in zip(b, r)) < 0.5), None)
+    used.add(k)
+    return k is not None
+
+
 R = 6.0  # raster px per PDF pt
 CLIP = (0, 150, 1303.44, 1052.54)  # the map image's area (PDF pt)
 
@@ -187,7 +201,7 @@ for d in p.get_drawings():
         continue
     cls = COL.get(tuple(round(v, 2) for v in d['fill']))
     r = d['rect']
-    if not cls or max(r.width, r.height) < 10.5 or d['seqno'] in SKIP_SEQ:
+    if not cls or max(r.width, r.height) < 10.5 or skipped(r):
         continue
     kinds = ''.join(it[0] for it in d['items'])
     if kinds in SKIP_KINDS or (kinds == 'cclcclc' and max(r.width, r.height) < 14):
@@ -217,11 +231,12 @@ for d in p.get_drawings():
         continue
     cls = COL.get(tuple(round(v, 2) for v in d['color']))
     r = d['rect']
-    if not cls or max(r.width, r.height) < 8 or d['seqno'] == 4945:
-        continue  # 4945: the Log Chute kids' zone outline (a marker at its label instead)
+    if not cls or max(r.width, r.height) < 8 or skipped(r):
+        continue
     for pl in polys(d['items']):
         strokes.append((cls, pl, f"stroke {d['seqno']}"))
 print(len(strokes), 'stroke runs')
+assert used >= set(range(len(SKIP))), ('no drawing in these boxes of SKIP', [b for k, b in enumerate(SKIP) if k not in used])
 
 pieces = []
 for cls, pls, src in shapes:
@@ -278,7 +293,7 @@ out = []
 for i, q in enumerate(pieces):
     out.append({'id': i, 'cls': q['cls'], 'lengthPx': round(q['len'] * S),
                 'points': [[round(100 * (x - x0) / (x1 - x0), 2), round(100 * (y - y0) / (y1 - y0), 2)] for x, y in q['pt']]})
-json.dump({'_source': 'Copper Mountain 2025-26 PDF: centre lines of the outlined trail lines (lines.py)', 'polylines': out},
+json.dump({'_source': 'Copper Mountain 2026-27 PDF: centre lines of the outlined trail lines (lines.py)', 'polylines': out},
           open(os.path.join(DATA, 'linePolylines.json'), 'w'))
 json.dump([{'id': i, 'src': q['src']} for i, q in enumerate(pieces)], open(work('piece_src.json'), 'w'))
 import collections

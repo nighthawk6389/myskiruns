@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "A bowl named on the map with no line drawn: marker at its name",
-   "at": "2026-10-01T21:59:19.000Z",
+   "at": "2026-12-30T11:57:00.000Z",
    "by": "claude",
    "labelAt": [
-    15.67,
-    28.35
+    18.04,
+    19.38
    ]
   },
   "sun-up-bowl": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "A bowl named on the map with no line drawn: marker at its name",
-   "at": "2026-10-01T21:59:19.000Z",
+   "at": "2026-12-30T11:57:00.000Z",
    "by": "claude",
    "labelAt": [
-    35.07,
-    29.88
+    37.31,
+    20.27
    ]
   },
   "china-bowl": {
@@ -45,11 +45,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "A bowl named on the map with no line drawn: marker at its name",
-   "at": "2026-10-01T21:59:19.000Z",
+   "at": "2026-12-30T11:57:00.000Z",
    "by": "claude",
    "labelAt": [
-    59.68,
-    27.66
+    61.36,
+    17.55
    ]
   },
   "tea-cup-bowl": {
@@ -58,11 +58,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "A bowl named on the map with no line drawn: marker at its name",
-   "at": "2026-10-01T21:59:19.000Z",
+   "at": "2026-12-30T11:57:00.000Z",
    "by": "claude",
    "labelAt": [
-    51.26,
-    54.29
+    51.18,
+    53.5
    ]
   },
   "siberia-bowl": {
@@ -71,11 +71,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "A bowl named on the map with no line drawn: marker at its name",
-   "at": "2026-10-01T21:59:19.000Z",
+   "at": "2026-12-30T11:57:00.000Z",
    "by": "claude",
    "labelAt": [
-    78.82,
-    37.62
+    76.59,
+    17.26
    ]
   }
  }

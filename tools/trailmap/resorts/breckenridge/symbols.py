@@ -22,6 +22,12 @@ def side_ok(items):
     return len(ls) == 4 and max(ls) < 1.35 * min(ls)
 
 
+def one_ring(items):
+    """One closed outline: the 2026-27 PDF's names are outlines too, and an o or e has a second one inside."""
+    ends = [(it[1], it[-1]) for it in items if it[0] in 'lc']
+    return all(math.dist(a[1], b[0]) < 0.05 for a, b in zip(ends, ends[1:]))
+
+
 raw, letters = [], []
 for d in p.get_drawings():
     if d['type'] not in ('f', 'fs') or not d.get('fill'):
@@ -34,9 +40,9 @@ for d in p.get_drawings():
     f = tuple(round(v, 2) for v in d['fill']); k = ''.join(it[0] for it in d['items'])
     c = ((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2); s = max(r.width, r.height)
     t = None
-    if f == (0.02, 0.53, 0.02) and k.count('c') >= 4 and abs(r.width - r.height) < 0.6 and 4.5 <= s <= 8: t = 'circle'
+    if f == (0.02, 0.53, 0.02) and k.count('c') >= 4 and one_ring(d['items']) and abs(r.width - r.height) < 0.6 and 4.5 <= s <= 8: t = 'circle'
     elif f == (0.01, 0.28, 0.82) and (k == 're' or (k == 'llll' and side_ok(d['items']))) and 4.5 <= s <= 9.5: t = 'square'
-    elif f == (0.0, 0.0, 0.0) and k == 'llll' and side_ok(d['items']) and 2.5 <= s <= 7.5: t = 'diamond'
+    elif f == (0.12, 0.11, 0.11) and k == 'llll' and side_ok(d['items']) and 2.5 <= s <= 7.5: t = 'diamond'
     elif f == (1.0, 1.0, 1.0) and k == 'l' * 12 and s <= 3: letters.append(c)  # white E / X inside an EX diamond
     if t:
         raw.append({'t': t, 'c': c, 's': s})

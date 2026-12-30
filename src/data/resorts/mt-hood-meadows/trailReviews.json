@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:26:40.000Z",
    "by": "claude",
    "labelAt": [
-    65.54,
-    16.09
+    65.16,
+    16.51
    ]
   },
   "dallas-bowl": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    53.36,
-    20.1
+    52.27,
+    19.96
    ]
   },
   "clark-canyon": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    72.61,
-    22.14
+    73.02,
+    22.11
    ]
   },
   "heather-canyon": {
@@ -45,11 +45,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    63.19,
-    22.25
+    62.63,
+    22.76
    ]
   },
   "a-zone": {
@@ -58,11 +58,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    59.45,
-    22.63
+    58.59,
+    23.04
    ]
   },
   "silver-bowl": {
@@ -71,11 +71,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    61.54,
-    24.81
+    60.85,
+    25.21
    ]
   },
   "gold-bowl": {
@@ -84,11 +84,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    62.17,
-    26.66
+    61.53,
+    27.06
    ]
   },
   "highlands": {
@@ -97,11 +97,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    67.1,
-    27.1
+    66.85,
+    27.5
    ]
   },
   "sunrise-bowl": {
@@ -110,11 +110,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    73.97,
-    27.42
+    74.24,
+    27.82
    ]
   },
   "marmot-ridge": {
@@ -123,11 +123,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    44.29,
-    28.0
+    42.22,
+    28.66
    ]
   },
   "diamond-bowl": {
@@ -136,11 +136,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    63.07,
-    28.79
+    62.5,
+    29.18
    ]
   },
   "hammer-bowl": {
@@ -149,11 +149,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    74.43,
-    29.17
+    74.77,
+    29.56
    ]
   },
   "lowlands": {
@@ -162,24 +162,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    68.78,
-    29.82
-   ]
-  },
-  "memorial-bowl": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
-   "by": "claude",
-   "labelAt": [
-    63.62,
-    30.77
+    68.67,
+    30.21
    ]
   },
   "conan-bowl": {
@@ -188,11 +175,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    74.75,
-    31.45
+    75.12,
+    31.85
    ]
   },
   "heather-woods": {
@@ -201,11 +188,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    71.19,
-    31.7
+    71.27,
+    32.09
    ]
   },
   "twilight-bowl": {
@@ -214,11 +201,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    65.01,
-    32.54
+    64.6,
+    32.93
    ]
   },
   "11-2-bowl": {
@@ -227,11 +214,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    44.81,
-    33.77
+    42.79,
+    34.16
    ]
   },
   "pluto": {
@@ -240,11 +227,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    65.54,
-    33.93
+    65.16,
+    34.32
    ]
   },
   "2-bowl": {
@@ -253,11 +240,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    42.52,
-    34.78
+    40.31,
+    35.16
    ]
   },
   "i-hear-cars": {
@@ -266,11 +253,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    16.61,
-    35.57
+    12.8,
+    35.6
    ]
   },
   "3-bowl": {
@@ -279,11 +266,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    40.52,
-    36.44
+    38.15,
+    36.82
    ]
   },
   "moon-bowl": {
@@ -292,11 +279,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    66.93,
-    36.57
+    66.67,
+    36.96
    ]
   },
   "3d": {
@@ -305,11 +292,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    56.41,
-    37.15
+    55.31,
+    37.53
    ]
   },
   "4-bowl": {
@@ -318,11 +305,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    37.3,
-    38.04
+    34.68,
+    38.43
    ]
   },
   "o-ring": {
@@ -331,11 +318,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    57.8,
-    38.29
+    56.78,
+    38.67
    ]
   },
   "roach-bowl": {
@@ -344,11 +331,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    53.91,
-    38.34
+    52.61,
+    38.73
    ]
   },
   "1-2-moon-bowl": {
@@ -357,11 +344,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    68.29,
-    38.59
+    68.14,
+    38.97
    ]
   },
   "5-bowl": {
@@ -370,11 +357,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    34.7,
-    39.79
+    31.86,
+    40.17
    ]
   },
   "rock-garden": {
@@ -383,11 +370,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    59.51,
-    40.63
+    58.65,
+    41.01
    ]
   },
   "banked-slalom": {
@@ -396,37 +383,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    23.22,
-    42.51
-   ]
-  },
-  "the-zoo": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
-   "by": "claude",
-   "labelAt": [
-    9.36,
-    43.82
-   ]
-  },
-  "absolute-magnitude": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
-   "by": "claude",
-   "labelAt": [
-    73.51,
-    43.98
+    19.47,
+    42.89
    ]
   },
   "nastar-park": {
@@ -435,11 +396,37 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    18.81,
-    44.14
+    14.43,
+    44.06
+   ]
+  },
+  "the-zoo": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T12:25:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    4.51,
+    44.19
+   ]
+  },
+  "absolute-magnitude": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T12:25:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    73.77,
+    44.36
    ]
   },
   "jacks-woods": {
@@ -448,11 +435,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    73.22,
-    45.97
+    73.46,
+    46.34
    ]
   },
   "superpipe": {
@@ -461,11 +448,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    21.54,
-    46.3
+    17.65,
+    46.67
    ]
   },
   "endor": {
@@ -474,11 +461,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    65.68,
-    49.56
+    65.32,
+    49.93
    ]
   },
   "private-reserve": {
@@ -487,11 +474,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    60.75,
-    50.6
+    60.34,
+    50.69
    ]
   },
   "rescue-hill": {
@@ -500,11 +487,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    72.09,
-    51.96
+    72.24,
+    52.33
    ]
   },
   "jds": {
@@ -513,11 +500,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    76.14,
-    52.45
+    76.62,
+    52.81
    ]
   },
   "elk-cliffs": {
@@ -526,11 +513,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    64.32,
-    52.53
+    63.85,
+    52.9
    ]
   },
   "mini-gods": {
@@ -539,11 +526,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    69.88,
-    54.06
+    69.86,
+    54.42
    ]
   },
   "s-r-cliffs": {
@@ -552,11 +539,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    75.91,
-    54.71
+    76.37,
+    55.07
    ]
   },
   "fbw": {
@@ -565,11 +552,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    79.01,
-    54.74
+    79.69,
+    55.1
    ]
   },
   "elk-bowl": {
@@ -578,11 +565,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    65.8,
-    55.45
+    65.45,
+    55.81
    ]
   },
   "the-curtains": {
@@ -591,11 +578,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    77.86,
-    56.07
+    78.47,
+    56.43
    ]
   },
   "yoda-bowl": {
@@ -604,11 +591,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    62.14,
-    57.79
+    61.5,
+    58.15
    ]
   },
   "picnic-rock": {
@@ -617,11 +604,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    55.91,
-    60.59
+    54.77,
+    60.95
    ]
   },
   "gods-wall": {
@@ -630,11 +617,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    59.77,
-    61.98
+    58.94,
+    62.33
    ]
   },
   "fright-trees": {
@@ -643,11 +630,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T12:14:26.000Z",
+   "at": "2026-12-30T12:25:44.000Z",
    "by": "claude",
    "labelAt": [
-    39.97,
-    69.74
+    37.56,
+    70.08
    ]
   }
  }

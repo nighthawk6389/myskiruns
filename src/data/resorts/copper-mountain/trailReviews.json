@@ -91,43 +91,17 @@
     74.96
    ]
   },
-  "reds-backyard": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:14:43.000Z",
-   "by": "claude",
-   "labelAt": [
-    50.83,
-    67.32
-   ]
-  },
   "kokos-progression-park": {
    "status": "no-line",
    "polylines": [],
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:14:43.000Z",
+   "at": "2026-12-30T12:38:06.000Z",
    "by": "claude",
    "labelAt": [
-    67.27,
-    73.23
-   ]
-  },
-  "peace-park": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:14:43.000Z",
-   "by": "claude",
-   "labelAt": [
-    53.03,
-    64.14
+    67.17,
+    70.16
    ]
   },
   "family-cross-adventure-zone": {
@@ -260,17 +234,30 @@
     30.43
    ]
   },
+  "peace-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
+   "at": "2026-12-30T12:38:06.000Z",
+   "by": "claude",
+   "labelAt": [
+    52.21,
+    63.52
+   ]
+  },
   "miners-progression-park": {
    "status": "no-line",
    "polylines": [],
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:14:43.000Z",
+   "at": "2026-12-30T12:38:06.000Z",
    "by": "claude",
    "labelAt": [
-    63.87,
-    77.18
+    63.79,
+    77.03
    ]
   },
   "jackstraw-trees": {
@@ -305,10 +292,10 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:14:43.000Z",
+   "at": "2026-12-30T12:38:06.000Z",
    "by": "claude",
    "labelAt": [
-    72.41,
+    72.39,
     48.97
    ]
   }

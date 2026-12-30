@@ -18,18 +18,21 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import data, work  # noqa: E402
+from common import X0, Y0, data, piece_at, work  # noqa: E402
 from decisions import CHECKED, UNNAMED  # noqa: E402
 
-S, X0, Y0 = 2.8, 0, 90  # image px per PDF pt; the map clip's origin
+S = 2.8  # image px per PDF pt
 N = json.load(open(work('names.json')))
 A = json.load(open(work('assign.json')))
 P = {p['id']: p for p in json.load(open(data('linePolylines.json')))['polylines']}
+CHECKED = {piece_at(P.values(), q): n for q, n in CHECKED.items()}
+UNNAMED = {piece_at(P.values(), q): n for q, n in UNNAMED.items()}
 for p in P.values():
     p['pt'] = [(X0 + x * 15.3, Y0 + y * 9.9) for x, y in p['points']]
 
-PARKS = {'Easy Street', 'Park Lane', 'Main Street', 'The Alley', 'I-70'}  # A51's freestyle-terrain runs (orange pills)
-KIDS = {'Lost Mine', 'Murphy’s Mine', 'Ripperoo’s Forest', 'Ripperoo’s Glade'}  # kids' adventure zones
+# A51's freestyle-terrain runs and the Deacon Seat night park (orange pills)
+PARKS = {'Easy Street', 'Park Lane', 'Main Street', 'The Alley', 'I-70 Cross Course', 'Deacon Seat'}
+KIDS = {'Lost Mine', 'Murphy’s Mine', 'Ripperoo’s Forest', 'Ripperoo’s Glade', 'Tornado Alley'}  # kids' adventure zones
 SYM = {'circle': 'circle', 'square': 'square', 'diamond': 'diamond', 'double-diamond': 'double-diamond',
        'ex': 'double-diamond'}
 

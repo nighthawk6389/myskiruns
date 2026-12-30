@@ -3,8 +3,8 @@
   "revolution": {
    "status": "confirmed",
    "polylines": [
-    18,
-    21
+    17,
+    20
    ],
    "drawn": [
     [
@@ -26,14 +26,14 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:09:02.000Z",
    "by": "claude"
   },
   "midnight-ride": {
    "status": "confirmed",
    "polylines": [
-    17,
-    20
+    16,
+    19
    ],
    "drawn": [
     [
@@ -59,14 +59,14 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:09:02.000Z",
    "by": "claude"
   },
   "patriot": {
    "status": "confirmed",
    "polylines": [
     15,
-    19
+    18
    ],
    "drawn": [
     [
@@ -84,7 +84,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:09:02.000Z",
    "by": "claude"
   },
   "liberty": {
@@ -115,8 +115,7 @@
   "liberty-trees": {
    "status": "confirmed",
    "polylines": [
-    12,
-    16
+    12
    ],
    "drawn": [
     [
@@ -138,7 +137,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:09:02.000Z",
    "by": "claude"
   },
   "indy-face": {
@@ -203,34 +202,10 @@
    "at": "2026-10-01T16:45:18.000Z",
    "by": "claude"
   },
-  "two-sled": {
-   "status": "confirmed",
-   "polylines": [
-    101
-   ],
-   "drawn": [
-    [
-     1300,
-     1730
-    ],
-    [
-     1330,
-     1736
-    ],
-    [
-     1357,
-     1740
-    ]
-   ],
-   "mapDifficulty": null,
-   "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T16:45:18.000Z",
-   "by": "claude"
-  },
   "go-devil": {
    "status": "confirmed",
    "polylines": [
-    130
+    129
    ],
    "drawn": [
     [
@@ -248,7 +223,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:09:02.000Z",
    "by": "claude"
   },
   "independence-bowl": {
@@ -257,7 +232,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     53.9,
@@ -270,7 +245,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     68.37,
@@ -283,7 +258,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     59.57,
@@ -296,7 +271,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     73.93,
@@ -309,7 +284,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     80.46,
@@ -322,7 +297,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     86.02,
@@ -335,7 +310,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     89.61,
@@ -348,11 +323,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
-    90.22,
-    14.43
+    91.62,
+    15.69
    ]
   },
   "tele-trees": {
@@ -361,24 +336,24 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
-    93.58,
-    13.35
+    93.02,
+    13.1
    ]
   },
-  "wombat-chutes": {
+  "snake-pit": {
    "status": "no-line",
    "polylines": [],
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
-    92.13,
-    11.11
+    58.85,
+    35.97
    ]
   },
   "the-windows": {
@@ -387,50 +362,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     58.89,
     21.25
-   ]
-  },
-  "endeavor": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
-   "by": "claude",
-   "labelAt": [
-    42.13,
-    34.88
-   ]
-  },
-  "ski-daddle": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
-   "by": "claude",
-   "labelAt": [
-    42.23,
-    36.8
-   ]
-  },
-  "scout": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
-   "by": "claude",
-   "labelAt": [
-    41.55,
-    31.75
    ]
   },
   "i-70": {
@@ -439,11 +375,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
-    36.69,
-    62.12
+    35.99,
+    62.45
    ]
   },
   "packsaddle-bowl": {
@@ -452,7 +388,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     29.6,
@@ -465,7 +401,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     33.61,
@@ -478,7 +414,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     35.57,
@@ -491,7 +427,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     34.57,
@@ -504,7 +440,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     35.78,
@@ -517,7 +453,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     66.18,
@@ -530,7 +466,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     31.44,
@@ -543,7 +479,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     24.18,
@@ -556,7 +492,7 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     29.48,
@@ -569,11 +505,37 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
-   "at": "2026-10-01T16:45:18.000Z",
+   "at": "2026-12-30T12:10:36.000Z",
    "by": "claude",
    "labelAt": [
     42.37,
     34.27
+   ]
+  },
+  "deacon-seat": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
+   "at": "2026-12-30T12:10:36.000Z",
+   "by": "claude",
+   "labelAt": [
+    40.01,
+    52.63
+   ]
+  },
+  "tornado-alley": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn (a bowl, open area, park or kids zone): marker at the label",
+   "at": "2026-12-30T12:10:36.000Z",
+   "by": "claude",
+   "labelAt": [
+    13.73,
+    75.47
    ]
   }
  }

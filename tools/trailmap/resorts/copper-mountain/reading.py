@@ -19,17 +19,21 @@ along the printed name, markers: name -> label position}).
 """
 import collections, json, math
 import os
+import sys
 from common import DATA, HERE, work
 
 S, X0, Y0 = 3.0, 0, 150  # image px per PDF pt; the map clip's origin
-exec(open(os.path.join(HERE, 'decisions.py')).read())
+sys.path.insert(1, os.path.join(HERE, '../..'))
+from decisions import CHECKED, UNNAMED  # noqa: E402
+from piece_points import by_id  # noqa: E402
 N = json.load(open(work('names.json')))
 A = json.load(open(work('assign.json')))
 P = {p['id']: p for p in json.load(open(os.path.join(DATA, 'linePolylines.json')))['polylines']}
+CHECKED, UNNAMED = (by_id(t, P.values(), (3911, 2708)) for t in (CHECKED, UNNAMED))
 for p in P.values():
     p['pt'] = [(X0 + x * 13.0344, Y0 + y * 9.0254) for x, y in p['points']]
 
-PARKS = {'CENTRAL PARK', 'PEACE PARK', 'PIPE DREAM', 'SUPERPIPE', 'RED’S BACKYARD', 'KOKO’S PROGRESSION PARK',
+PARKS = {'CENTRAL PARK', 'PEACE PARK', 'PIPE DREAM', 'SUPERPIPE', 'KOKO’S PROGRESSION PARK',
          'MINER’S PROGRESSION PARK', 'GREEN ACRES PROGRESSION PARK', 'FAMILY CROSS ADVENTURE ZONE'}
 SYM = {'circle': 'circle', 'square': 'square', 'diamond': 'diamond', 'double-diamond': 'double-diamond',
        'ex': 'double-diamond'}

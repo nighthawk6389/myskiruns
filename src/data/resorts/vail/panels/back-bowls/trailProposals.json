@@ -3,8 +3,8 @@
  "trails": {
   "apres-vous": {
    "polylines": [
-    38,
-    63
+    37,
+    60
    ],
    "confidence": "high",
    "mapName": "APRES VOUS",
@@ -12,9 +12,9 @@
   },
   "bolshoi-ballroom": {
    "polylines": [
-    91,
-    92,
-    98
+    41,
+    85,
+    94
    ],
    "confidence": "high",
    "mapName": "BOLSHOI BALLROOM",
@@ -22,8 +22,8 @@
   },
   "campbells": {
    "polylines": [
-    53,
-    94
+    50,
+    89
    ],
    "confidence": "high",
    "mapName": "CAMPBELL'S",
@@ -31,8 +31,8 @@
   },
   "chicken-yard": {
    "polylines": [
-    37,
-    87
+    36,
+    80
    ],
    "confidence": "high",
    "mapName": "CHICKEN YARD",
@@ -40,8 +40,8 @@
   },
   "cows-face": {
    "polylines": [
-    84,
-    114
+    79,
+    113
    ],
    "confidence": "high",
    "mapName": "COW'S FACE",
@@ -49,8 +49,8 @@
   },
   "dragons-teeth": {
    "polylines": [
-    49,
-    79
+    47,
+    62
    ],
    "confidence": "high",
    "mapName": "DRAGON'S TEETH",
@@ -58,8 +58,8 @@
   },
   "emperors-choice": {
    "polylines": [
-    42,
-    90
+    84,
+    87
    ],
    "confidence": "high",
    "mapName": "EMPEROR'S CHOICE",
@@ -67,10 +67,10 @@
   },
   "forever": {
    "polylines": [
-    55,
-    72,
-    106,
-    108
+    52,
+    101,
+    104,
+    106
    ],
    "confidence": "high",
    "mapName": "FOREVER",
@@ -78,8 +78,8 @@
   },
   "genghis-khan": {
    "polylines": [
-    50,
-    58
+    46,
+    55
    ],
    "confidence": "high",
    "mapName": "GENGHIS KHAN",
@@ -87,8 +87,8 @@
   },
   "gilletts-dream": {
    "polylines": [
-    30,
-    116
+    32,
+    115
    ],
    "confidence": "high",
    "mapName": "GILLETT'S DREAM",
@@ -96,8 +96,8 @@
   },
   "gorky-park": {
    "polylines": [
-    89,
-    107
+    83,
+    105
    ],
    "confidence": "high",
    "mapName": "GORKY PARK",
@@ -105,8 +105,8 @@
   },
   "headwall": {
    "polylines": [
-    82,
-    122
+    75,
+    123
    ],
    "confidence": "high",
    "mapName": "HEADWALL",
@@ -114,9 +114,9 @@
   },
   "inner-mongolia-bowl": {
    "polylines": [
-    54,
-    81,
-    95
+    51,
+    64,
+    76
    ],
    "confidence": "high",
    "mapName": "INNER MONGOLIA BOWL",
@@ -124,8 +124,8 @@
   },
   "jade-glade": {
    "polylines": [
-    80,
-    97
+    65,
+    93
    ],
    "confidence": "high",
    "mapName": "JADE GLADE",
@@ -133,8 +133,8 @@
   },
   "marmot-valley": {
    "polylines": [
-    112,
-    130
+    111,
+    131
    ],
    "confidence": "high",
    "mapName": "MARMOT VALLEY",
@@ -142,8 +142,8 @@
   },
   "milts-face": {
    "polylines": [
-    104,
-    110
+    100,
+    109
    ],
    "confidence": "high",
    "mapName": "MILT'S FACE",
@@ -151,8 +151,8 @@
   },
   "morning-side-ridge": {
    "polylines": [
-    59,
-    126
+    56,
+    127
    ],
    "confidence": "high",
    "mapName": "MORNING SIDE RIDGE",
@@ -160,8 +160,8 @@
   },
   "morning-thunder": {
    "polylines": [
-    113,
-    127
+    112,
+    128
    ],
    "confidence": "high",
    "mapName": "MORNING THUNDER",
@@ -169,8 +169,8 @@
   },
   "never": {
    "polylines": [
-    101,
-    103
+    97,
+    99
    ],
    "confidence": "high",
    "mapName": "NEVER",
@@ -178,8 +178,8 @@
   },
   "o-s": {
    "polylines": [
-    56,
-    128
+    53,
+    129
    ],
    "confidence": "high",
    "mapName": "O.S.",
@@ -187,8 +187,8 @@
   },
   "orient-express": {
    "polylines": [
-    41,
-    46
+    40,
+    44
    ],
    "confidence": "high",
    "mapName": "ORIENT EXPRESS",
@@ -196,8 +196,8 @@
   },
   "outer-mongolia-bowl": {
    "polylines": [
-    43,
-    115
+    42,
+    114
    ],
    "confidence": "high",
    "mapName": "OUTER MONGOLIA BOWL",
@@ -205,8 +205,8 @@
   },
   "over-yonder": {
    "polylines": [
-    66,
-    85
+    58,
+    63
    ],
    "confidence": "high",
    "mapName": "OVER YONDER",
@@ -214,17 +214,18 @@
   },
   "poppyfields": {
    "polylines": [
-    8,
-    25
+    9,
+    26,
+    116
    ],
    "confidence": "high",
    "mapName": "POPPYFIELDS",
-   "note": "checked on a crop"
+   "note": "checked on a crop | traced along the painted line"
   },
   "poppyfields-east": {
    "polylines": [
-    31,
-    34
+    20,
+    29
    ],
    "confidence": "high",
    "mapName": "POPPYFIELDS EAST",
@@ -233,7 +234,7 @@
   "poppyfields-west": {
    "polylines": [
     1,
-    131
+    132
    ],
    "confidence": "high",
    "mapName": "POPPYFIELDS WEST",
@@ -241,8 +242,8 @@
   },
   "ptarmigan-ridge": {
    "polylines": [
-    88,
-    100
+    91,
+    96
    ],
    "confidence": "high",
    "mapName": "PTARMIGAN RIDGE",
@@ -250,8 +251,8 @@
   },
   "rasputins-revenge": {
    "polylines": [
-    48,
-    65
+    61,
+    86
    ],
    "confidence": "high",
    "mapName": "RASPUTIN'S REVENGE",
@@ -259,8 +260,8 @@
   },
   "red-square": {
    "polylines": [
-    51,
-    109
+    48,
+    108
    ],
    "confidence": "high",
    "mapName": "RED SQUARE",
@@ -269,7 +270,7 @@
   "red-zinger": {
    "polylines": [
     3,
-    10
+    11
    ],
    "confidence": "high",
    "mapName": "RED ZINGER",
@@ -277,8 +278,8 @@
   },
   "rickys-ridge": {
    "polylines": [
-    111,
-    125
+    110,
+    126
    ],
    "confidence": "high",
    "mapName": "RICKY'S RIDGE",
@@ -286,8 +287,8 @@
   },
   "seldom": {
    "polylines": [
-    40,
-    102
+    39,
+    98
    ],
    "confidence": "high",
    "mapName": "SELDOM",
@@ -295,9 +296,9 @@
   },
   "shangri-la": {
    "polylines": [
-    52,
-    62,
-    76
+    49,
+    59,
+    66
    ],
    "confidence": "high",
    "mapName": "SHANGRI-LA",
@@ -313,19 +314,19 @@
   },
   "silk-road": {
    "polylines": [
-    0,
-    7,
-    12,
+    8,
     14,
     15,
+    17,
+    22,
     23,
     24,
-    27,
-    29,
-    32,
-    33,
-    120,
-    123
+    28,
+    31,
+    35,
+    117,
+    121,
+    124
    ],
    "confidence": "high",
    "mapName": "SILK ROAD",
@@ -334,14 +335,14 @@
   "sleepytime-road": {
    "polylines": [
     5,
-    9,
+    7,
+    12,
     16,
-    19,
-    21,
-    26,
-    35,
-    118,
-    129
+    18,
+    25,
+    34,
+    119,
+    130
    ],
    "confidence": "high",
    "mapName": "SLEEPYTIME ROAD",
@@ -349,8 +350,8 @@
   },
   "straight-shot": {
    "polylines": [
-    67,
-    121
+    71,
+    122
    ],
    "confidence": "high",
    "mapName": "STRAIGHT SHOT",
@@ -358,8 +359,8 @@
   },
   "sun-down-catwalk": {
    "polylines": [
-    39,
-    73
+    38,
+    70
    ],
    "confidence": "high",
    "mapName": "SUN DOWN CATWALK",
@@ -368,7 +369,7 @@
   "sun-up-catwalk": {
    "polylines": [
     2,
-    17
+    27
    ],
    "confidence": "high",
    "mapName": "SUN UP CATWALK",
@@ -376,8 +377,8 @@
   },
   "sweet-n-sour": {
    "polylines": [
-    57,
-    61
+    54,
+    57
    ],
    "confidence": "high",
    "mapName": "SWEET N SOUR",
@@ -385,9 +386,9 @@
   },
   "tea-cup-glades": {
    "polylines": [
-    64,
-    77,
-    99
+    74,
+    95,
+    103
    ],
    "confidence": "high",
    "mapName": "TEA CUP GLADES",
@@ -396,7 +397,7 @@
   "the-slot": {
    "polylines": [
     13,
-    22
+    33
    ],
    "confidence": "high",
    "mapName": "THE SLOT",
@@ -404,8 +405,8 @@
   },
   "wfo": {
    "polylines": [
-    83,
-    86
+    78,
+    81
    ],
    "confidence": "high",
    "mapName": "WFO",
@@ -413,8 +414,8 @@
   },
   "widges": {
    "polylines": [
-    71,
-    124
+    82,
+    125
    ],
    "confidence": "high",
    "mapName": "WIDGE'S",
@@ -422,8 +423,8 @@
   },
   "windows": {
    "polylines": [
-    45,
-    60
+    43,
+    107
    ],
    "confidence": "high",
    "mapName": "WINDOWS",
@@ -431,8 +432,8 @@
   },
   "wow": {
    "polylines": [
-    74,
-    75
+    72,
+    73
    ],
    "confidence": "high",
    "mapName": "WOW",
@@ -440,8 +441,8 @@
   },
   "yonder": {
    "polylines": [
-    69,
-    96
+    68,
+    92
    ],
    "confidence": "high",
    "mapName": "YONDER",
@@ -449,8 +450,8 @@
   },
   "yonder-gully": {
    "polylines": [
-    70,
-    93
+    69,
+    88
    ],
    "confidence": "high",
    "mapName": "YONDER GULLY",
@@ -458,8 +459,8 @@
   },
   "china-spur": {
    "polylines": [
-    11,
-    20
+    10,
+    19
    ],
    "confidence": "high",
    "mapName": "CHINA SPUR",
@@ -467,8 +468,8 @@
   },
   "cloud-9": {
    "polylines": [
-    6,
-    117
+    0,
+    118
    ],
    "confidence": "high",
    "mapName": "CLOUD 9",
@@ -476,8 +477,8 @@
   },
   "kellys-toll-road": {
    "polylines": [
-    18,
-    119
+    21,
+    120
    ],
    "confidence": "high",
    "mapName": "KELLY'S TOLL ROAD",

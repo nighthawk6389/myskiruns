@@ -1,23 +1,31 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Mt. Hood Meadows' 2025-26 trail map (skihood.com's 20x17 trail map PDF, its
-// second page; the first is its back). Everything on it is vectors, the
-// painting too: runs are 0.69 pt strokes in their colours, each name printed
-// in a gap of its own line in outlined glyphs (pdf_glyphs.py, shapes read on
-// contact sheets: letters.json, Beaver Creek's font; Dallas Bowl set as
-// text), its symbol on the line by it (a double diamond is one fill of two
-// overlapping diamonds). The bowls, canyons, cliffs and the Private Reserve
-// print a name and a symbol under it, no line: markers at their names. Names
-// as the map prints them (its I and hyphen, and hyphen and apostrophe, are
-// one shape turned: Private Reserve, A-Zone, O-Ring, Nettie's Run); ratings
-// are the printed symbols (Daisy Bowl's square is printed turned: blue), the
-// parks blue (The Zoo, NASTAR Park, Forest Park, the Superpipe, the Banked
-// Slalom). Gulch's line runs from its square down to Gingivitis's; a black
-// line from the trees below Elk Bowl into Heather Canyon Runout prints no
-// name: no trail. The resort published no trail list this off-season (its
-// trail report is empty): areas are the lifts each run is skied from, read on
-// the map, with each lift's top (printed, else OpenStreetMap's lift on the
-// USGS elevation model). x/y/baseY/width are unused layout fields.
+// Mt. Hood Meadows' 2026-27 trail map (skihood.com's 20x17 trail map, a JPEG)
+// on the lines, names and symbols of its 2025-26 PDF, the same artwork:
+// everything on that PDF is vectors, the painting too, runs are 0.69 pt strokes
+// in their colours, each name printed in a gap of its own line in outlined
+// glyphs (pdf_glyphs.py, shapes read on contact sheets: letters.json, Beaver
+// Creek's font; Dallas Bowl set as text), its symbol on the line by it (a
+// double diamond is one fill of two overlapping diamonds). The seventeen lines
+// the 2026-27 map redrew are routed along its own, the dozen names it moved
+// placed where it prints them (resort.py: REDRAWN, MOVED); Memorial Bowl is no
+// longer on it, and Superbowl is printed Super Bowl. The bowls, canyons, cliffs
+// and the Private Reserve print a name and a symbol under it, no line: markers
+// at their names. Names as the map prints them (its I and hyphen, and hyphen
+// and apostrophe, are one shape turned: Private Reserve, A-Zone, O-Ring,
+// Nettie's Run), but for NASTAR Park (misprinted Naster Park this season);
+// ratings are the printed symbols, the parks blue (The Zoo, NASTAR Park, Forest
+// Park, the Superpipe, the Banked Slalom), North Canyon by the blue square at
+// its top (it has a green circle lower down). Gulch's line runs from its top
+// past its square and name down to Gingivitis's; a black line from the trees
+// below Elk Bowl into Heather Canyon Runout prints no name: no trail. The
+// Nordic trails at the map's foot are left out. The resort's trail list
+// (report.json, 2026-12-29) agrees with every rating but two: North Canyon
+// green (its lower part) and Wee Bee Gee Bee blue (printed black); it lists
+// some eighty runs, roads and gates the map doesn't print. Areas are the lifts
+// each run is skied from, read on the map, with each lift's top (printed, else
+// OpenStreetMap's lift on the USGS elevation model). x/y/baseY/width are unused
+// layout fields.
 export const peaks: PeakData[] = [
   { id: 'cascade', name: 'Cascade Express', elevation: 7305, x: 0, y: 0, baseY: 0, width: 0 },
   { id: 'vista', name: 'Vista Express', elevation: 6568, x: 0, y: 0, baseY: 0, width: 0 },
@@ -41,7 +49,7 @@ export const trails: Trail[] = [
   { id: 'marmot-ridge', name: 'Marmot Ridge', difficulty: 'black', peak: 'cascade' },
   { id: 'outer-limits', name: 'Outer Limits', difficulty: 'blue', peak: 'cascade' },
   { id: 'sunburst', name: 'Sunburst', difficulty: 'blue', peak: 'cascade' },
-  { id: 'superbowl', name: 'Superbowl', difficulty: 'double-black', peak: 'cascade' },
+  { id: 'superbowl', name: 'Super Bowl', difficulty: 'double-black', peak: 'cascade' },
   { id: 'texas-trails', name: 'Texas Trails', difficulty: 'blue', peak: 'cascade' },
   { id: 'dental-floss', name: 'Dental Floss', difficulty: 'blue', peak: 'vista' },
   { id: 'gingivitis', name: 'Gingivitis', difficulty: 'blue', peak: 'vista' },
@@ -118,7 +126,6 @@ export const trails: Trail[] = [
   { id: 'jds', name: "JD's", difficulty: 'double-black', peak: 'heather' },
   { id: 'jacks-woods', name: "Jack's Woods", difficulty: 'double-black', peak: 'heather' },
   { id: 'lowlands', name: 'Lowlands', difficulty: 'double-black', peak: 'heather' },
-  { id: 'memorial-bowl', name: 'Memorial Bowl', difficulty: 'double-black', peak: 'heather' },
   { id: 'mini-gods', name: 'Mini Gods', difficulty: 'double-black', peak: 'heather' },
   { id: 'moon-bowl', name: 'Moon Bowl', difficulty: 'double-black', peak: 'heather' },
   { id: 'pluto', name: 'Pluto', difficulty: 'double-black', peak: 'heather' },

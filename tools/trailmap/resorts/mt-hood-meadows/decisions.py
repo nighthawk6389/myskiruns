@@ -10,30 +10,30 @@ TRACED   [(NAME, [(x, y), ...])]: a stretch drawn along the map's own line where
 CHECKED = [
     # q95.png: the blue line through Forest Park's orange band (its S/M/L sign on it), from Tamarack's name down to
     # Forest Park's
-    ((1571, 1989), 'FOREST PARK'),
+    ((1392, 2005), 'FOREST PARK'),
     # q120.png: a black stub above 1 Bowl's name and diamond, the bowl's only line
-    ((1622, 1146), '1 BOWL'),
+    ((1443, 1162), '1 BOWL'),
     # qgul.png: one stroke from Boulevard's line past Gulch's square and name, on down to Gingivitis' square (where
     # Gingivitis starts, its name below it): Gulch's
-    ((1451, 1029), 'GULCH'),
+    ((1291, 985), 'GULCH'),
     # q124.png: the green line from Mitchell Creek's into South Canyon's, above its name
-    ((990, 1391), 'SOUTH CANYON'),
+    ((805, 1405), 'SOUTH CANYON'),
     # q134.png: Discovery Ridge's line forks at its foot: the lower branch; Outer Limits' line forks above the
     # Shooting Star lift's top: the branch down to it
-    ((1868, 1291), 'DISCOVERY RIDGE'),
-    ((2059, 1109), 'OUTER LIMITS'),
+    ((1689, 1307), 'DISCOVERY RIDGE'),
+    ((1880, 1125), 'OUTER LIMITS'),
     # q137.png: the black lines below Accordion Bowl's name and Hinterlands', which meet and run on down the canyon to
     # Heather Canyon Runout's name
-    ((2697, 1471), 'ACCORDION BOWL'),
-    ((2637, 1510), 'HINTERLANDS'),
-    ((2772, 1899), 'HEATHER CANYON RUNOUT'),
+    ((2518, 1487), 'ACCORDION BOWL'),
+    ((2458, 1526), 'HINTERLANDS'),
+    ((2593, 1915), 'HEATHER CANYON RUNOUT'),
 ]
 UNNAMED = [
     # q0b.png: a black line from the trees below Elk Bowl into Heather Canyon Runout's bend, no name or symbol on it
-    ((2251, 2303), 'a way out of the trees below Elk Bowl into Heather Canyon Runout, with no name'),
+    ((2013, 2350), 'a way out of the trees below Elk Bowl into Heather Canyon Runout, with no name'),
 ]
 CUTS = [
     # q137.png: Hinterlands' line, then (below where Accordion Bowl's joins it) the canyon's way down to the runout
-    ((2637, 1510), (2680, 1556)),
+    ((2458, 1526), (2501, 1572)),
 ]
 TRACED = []

@@ -1,29 +1,27 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Seeded by tools/trailmap/seed_roster.py from the 2025-26 map PDF. Its names
-// are outlined glyphs, not text: tools/trailmap/pdf_glyphs.py groups the
-// glyph outlines by shape (each shape read once on a contact sheet) and joins
-// consecutive glyphs into labels. Names are as printed (Orfint Boy, Beger:
-// the trail report spells them so too), except 16 shown as the report spells
-// them (tools/trailmap/resorts/keystone/report.json, Keystone's terrain feed
-// of 2025-11-18): Wichita for the printed Witchita, Oh Bob, Grays, Two Sled
-// Road, Go Devil - Upper and - Lower, Cat South Glade, Big Horn, Black
-// Forest, Diamondback, Hoodoo, Ida Belle, Jack Face, Mineshaft, Powdercap,
-// Silverspoon (decisions.py, REPORT_NAMES; the ids stay the map's). Kept as
-// printed: Jackwhacker (the report's Jackwacker), Ripperoo's Forest and
-// Glade (Riperoo's), The Windows (Lower Windows). Every rating agrees with
-// the report's. Difficulty is the symbol printed with each name; "Extreme
-// Terrain" (EX) is double-black. No readers: each line piece was matched to
-// the name printed along it and checked on region crops. The five A51 park
-// runs (Easy Street, Park Lane, Main Street, The Alley, I-70) print no
-// symbol: seed_roster's default (blue). The four kids' adventure zones (Lost
-// Mine, Murphy's Mine, Ripperoo's Forest, Ripperoo's Glade) print no symbol
-// either and sit on green runs: green. 25 names have no drawn line (bowls,
-// glades and tree areas, Wombat Chutes, The Windows, the learning-area runs,
-// parks, kids' zones): markers at the label. The legend's "Number of Trails
-// 140" is this list less its five bowls (Bergman, Erickson, Independence,
-// North, South); the report also lists Discovery and H&H Mine, which this
-// map doesn't print. x/y/baseY/width are unused layout fields.
+// Seeded by tools/trailmap/seed_roster.py from the 2026-27 map PDF. Its names
+// are outlined glyphs, not text: tools/trailmap/pdf_glyphs.py groups the glyph
+// outlines by shape (each shape read once on a contact sheet) and joins
+// consecutive glyphs into labels. Names are as printed (Orfint Boy, Beger: the
+// trail report spells them so too), except 16 shown as the report spells them
+// (tools/trailmap/resorts/keystone/report.json, Keystone's terrain feed of
+// 2026-12-29): Wichita for the printed Witchita, Oh Bob, Grays, Two Sled Road,
+// Go Devil - Upper and - Lower, Cat South Glade, Big Horn, Black Forest,
+// Diamondback, Hoodoo, Ida Belle, Jack Face, Mineshaft, Powdercap, Silverspoon
+// (decisions.py, REPORT_NAMES; the ids stay the map's). Kept as printed:
+// Jackwhacker (the report's Jackwacker), Ripperoo's Forest and Glade
+// (Riperoo's), The Windows (Lower Windows). Every rating agrees with the
+// report's. Difficulty is the symbol printed with each name; "Extreme Terrain"
+// (EX) is double-black. No readers: each line piece was matched to the name
+// printed along it and checked on region crops. The six park names (Easy
+// Street, Park Lane, Main Street, The Alley, I-70 Cross Course, Deacon Seat)
+// print no symbol: seed_roster's default (blue). The five kids' adventure zones
+// (Lost Mine, Murphy's Mine, Ripperoo's Forest, Ripperoo's Glade, Tornado
+// Alley) print no symbol either and sit on green runs: green. 24 names have no
+// drawn line (bowls, glades and tree areas, Snake Pit, The Windows, parks,
+// kids' zones): markers at the label. The report also lists Discovery and H&H
+// Mine, which this map doesn't print. x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'keystone', name: 'Keystone', elevation: 12614, x: 0, y: 0, baseY: 0, width: 0 },
 ];
@@ -56,6 +54,7 @@ export const trails: Trail[] = [
   { id: 'coyote-caper', name: 'Coyote Caper', difficulty: 'black', peak: 'keystone' },
   { id: 'crap-game', name: 'Crap Game', difficulty: 'double-black', peak: 'keystone' },
   { id: 'cross-cut', name: 'Cross-cut', difficulty: 'blue', peak: 'keystone' },
+  { id: 'deacon-seat', name: 'Deacon Seat', difficulty: 'blue', peak: 'keystone', isTerrainPark: true },
   { id: 'dercums-dash', name: "Dercum's Dash", difficulty: 'blue', peak: 'keystone' },
   { id: 'diamond-back', name: 'Diamondback', difficulty: 'black', peak: 'keystone' },
   { id: 'eagles-nest', name: "Eagle's Nest", difficulty: 'black', peak: 'keystone' },
@@ -77,7 +76,7 @@ export const trails: Trail[] = [
   { id: 'gun-barrel', name: 'Gun Barrel', difficulty: 'double-black', peak: 'keystone' },
   { id: 'haywood', name: 'Haywood', difficulty: 'blue', peak: 'keystone' },
   { id: 'hoodoo', name: 'Hoodoo', difficulty: 'blue', peak: 'keystone' },
-  { id: 'i-70', name: 'I-70', difficulty: 'blue', peak: 'keystone', isTerrainPark: true },
+  { id: 'i-70', name: 'I-70 Cross Course', difficulty: 'blue', peak: 'keystone', isTerrainPark: true },
   { id: 'idabelle', name: 'Ida Belle', difficulty: 'black', peak: 'keystone' },
   { id: 'inas-way', name: "Ina's Way", difficulty: 'green', peak: 'keystone' },
   { id: 'independence-bowl', name: 'Independence Bowl', difficulty: 'black', peak: 'keystone' },
@@ -102,7 +101,7 @@ export const trails: Trail[] = [
   { id: 'mine-shaft', name: 'Mineshaft', difficulty: 'black', peak: 'keystone' },
   { id: 'miners', name: 'Miners', difficulty: 'green', peak: 'keystone' },
   { id: 'missouri', name: 'Missouri', difficulty: 'blue', peak: 'keystone' },
-  { id: 'modest-girl', name: 'Modest Girl', difficulty: 'green', peak: 'keystone' },
+  { id: 'modest-girl', name: 'Modest Girl', difficulty: 'blue', peak: 'keystone' },
   { id: 'mouse-trap', name: 'Mouse Trap', difficulty: 'double-black', peak: 'keystone' },
   { id: 'mozart', name: 'Mozart', difficulty: 'blue', peak: 'keystone' },
   { id: 'mr-toads-wild-ride', name: "Mr. Toad's Wild Ride", difficulty: 'black', peak: 'keystone' },
@@ -158,7 +157,9 @@ export const trails: Trail[] = [
   { id: 'the-windows', name: 'The Windows', difficulty: 'double-black', peak: 'keystone' },
   { id: 'the-wolf-den', name: 'The Wolf Den', difficulty: 'black', peak: 'keystone' },
   { id: 'thorne', name: 'Thorne', difficulty: 'blue', peak: 'keystone' },
+  { id: 'tiger-line', name: 'Tiger Line', difficulty: 'black', peak: 'keystone' },
   { id: 'timberwolf', name: 'Timberwolf', difficulty: 'black', peak: 'keystone' },
+  { id: 'tornado-alley', name: 'Tornado Alley', difficulty: 'green', peak: 'keystone' },
   { id: 'torreys', name: 'Torreys', difficulty: 'blue', peak: 'keystone' },
   { id: 'two-if-by-sea', name: 'Two If By Sea', difficulty: 'black', peak: 'keystone' },
   { id: 'two-sled', name: 'Two Sled Road', difficulty: 'green', peak: 'keystone' },

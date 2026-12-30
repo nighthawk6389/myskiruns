@@ -5,9 +5,9 @@ trail-map PDFs, for tools/trailmap/pdf_resort.py.
 
 Panels (resort.py PANELS; each one's settings in panels/<panel>/resort.py, its files in work/.../<panel>/), one PDF
 of one page each:
-- main: the whole resort (bigsky_main.pdf).
-- south-face: the South Face inset, Shedhorn, Dakota and the south side of Lone Peak (bigsky_south-face.pdf).
-- bowl: the Bowl inset, Lone Peak above the Powder Seeker and the tram (bigsky_bowl.pdf).
+- main: the whole resort (bigsky_main_2026-27.pdf).
+- south-face: the South Face inset, Shedhorn, Dakota and the south side of Lone Peak (bigsky_south-face_2026-27.pdf).
+- bowl: the Bowl inset, Lone Peak above the Powder Seeker and the tram (bigsky_bowl_2026-27.pdf).
 
 - Images: each painting is about 1.4 px/pt, so it is swapped for a Lanczos upscale before the page is rendered
   (tools/trailmap/matte_pdf_layer.py --resample).
@@ -45,22 +45,29 @@ PINK = (0.95, 0.52, 0.61)  # real estate access trails: the village's beginner r
 
 SETUP = {
     'main': {
-        'pdf': 'bigsky_main.pdf',
+        'pdf': 'bigsky_main_2026-27.pdf',
         'lines': {'green': [GREEN, PINK], 'blue': [BLUE, (0.11, 0.58, 0.82)], 'black': [BLACK], 'freestyle': [ORANGE]},
-        'widths': (1.1, 5.0),
+        'widths': (1.0, 5.0),  # four lines are 1.04 pt on the 2026-27 map (Rudy, three links)
         # the logo, the legend with the partners' logos beside it, the Moonlight Basin sign at the bottom right
-        'exclude': [(13, 13, 262, 262), (13, 950, 665, 1194), (2120, 1110, 2404, 1194)],
+        'exclude': [(13, 13, 262, 262), (13, 950, 665, 1194), (2060, 1110, 2404, 1194)],
         'diamond': (5, 8.5),  # a diamond's height range, pt
     },
     'south-face': {
-        'pdf': 'bigsky_south-face.pdf',
+        'pdf': 'bigsky_south-face_2026-27.pdf',
         'lines': {'blue': [(0.11, 0.58, 0.82), BLUE], 'black': [(0.0, 0.0, 0.0), BLACK]},
         'widths': (1.3, 2.5),
         'exclude': [(12, 12, 225, 232), (12, 1010, 510, 1204)],
-        'diamond': (12, 20),
+        # the 2026-27 PDF draws its names as outlines: their text is the 2025-26 one's, put on this page (its PDF
+        # points -> this one's, a, b, c, d, e, f; editions_diff.py: median 0.33 px)
+        'names': ('bigsky_south-face_2025-26.pdf',
+                  (0.997136, -0.000114, -0.061960, 0.000288, 0.996670, 3.193952)),
+        'diamond': (14, 20),
+        # its names' capitals, outlines this season: a slanted T is 9 pt high (what joins two diamonds, their overlap,
+        # is under 8)
+        'slant': (8.4, 14),
     },
     'bowl': {
-        'pdf': 'bigsky_bowl.pdf',
+        'pdf': 'bigsky_bowl_2026-27.pdf',
         'lines': {'green': [GREEN], 'blue': [BLUE], 'black': [BLACK], 'freestyle': [ORANGE]},
         'widths': (1.0, 2.5),
         'exclude': [(12, 12, 182, 192), (620, 12, 1184, 212)],
@@ -282,8 +289,17 @@ def lines(panel, R, S, W, pdf):
 
 def labels(panel, R, S, W, pdf):
     f = os.path.join(W, 'text.json')
-    run('python3', f'{T}/pdf_labels.py', pdf, '--out', f)
-    L = [lab for lab in json.load(open(f)) if inside(lab['c'], R.CLIP)
+    older = S.get('names')
+    run('python3', f'{T}/pdf_labels.py', os.path.join(ROOT, older[0]) if older else pdf, '--out', f)
+    L = json.load(open(f))
+    if older:
+        a, b, c, d, e, g = older[1]
+        for lab in L:
+            for k in ('c', 'pts'):
+                q = [lab[k]] if k == 'c' else lab[k]
+                q = [[a * x + b * y + c, d * x + e * y + g] for x, y in q]
+                lab[k] = q[0] if k == 'c' else q
+    L = [lab for lab in L if inside(lab['c'], R.CLIP)
          and not any(inside(lab['c'], e) for e in S['exclude'])]
     os.remove(f)
     json.dump(L, open(os.path.join(W, 'printed.json'), 'w'), indent=0)
@@ -294,6 +310,16 @@ def symbols(panel, R, S, W, page):
     """Symbol fills, clustered: overlapping diamonds are one symbol, and so are two squares side by side."""
     x0, y0 = R.CLIP[:2]
     lo, hi = S['diamond']
+    slant = S.get('slant', (0, 0))
+
+    def edges45(d):
+        """Every edge at 45 degrees: a diamond cut by its neighbour (names drawn as outlines: an A, a K or a V is
+        straight edges too, no curve); a whole one has four edges, and may be tilted."""
+        for it in d['items']:
+            dx, dy = abs(it[2].x - it[1].x), abs(it[2].y - it[1].y)
+            if max(dx, dy) > 0.5 and abs(dx - dy) > 0.15 * max(dx, dy):
+                return False
+        return True
     dark, whole, squares, out = [], [], [], []
     for d in page.get_drawings():
         if d['type'] not in ('f', 'fs') or not d.get('fill'):
@@ -302,7 +328,8 @@ def symbols(panel, R, S, W, page):
         if max(r.width, r.height) > 3 * hi or not inside((r.x0, r.y0), R.CLIP) \
                 or any(inside(((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2), e) for e in S['exclude']):
             continue
-        if c in DARK and 'c' not in kinds and kinds.count('l') >= 4:
+        if c in DARK and set(kinds) == {'l'} and len(kinds) >= 4 and (kinds == 'llll' or edges45(d)) \
+                and not slant[0] < r.height < slant[1]:
             # two or three diamonds drawn as one path (twice as wide as high, or more) are a symbol of their own
             (whole if r.width > 1.4 * r.height else dark).append(r)
         elif c in SQUARES and (kinds == 're' or kinds == 'llll') and abs(r.width - r.height) < 0.2 * r.width:

@@ -11,9 +11,12 @@ crop: two labels' lines meet there, or the label sits at a junction).
 import json, math, os, sys
 WORK = os.environ.get('WINTER_PARK_WORK', 'work/winter-park')
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(1, 'tools/trailmap')
 from decisions import CHECKED, UNNAMED  # noqa: E402 (was exec(open('wp_checked.py').read()))
+from piece_points import by_id  # noqa: E402
 N = json.load(open(os.path.join(WORK, 'wp_names.json')))
 P = {p['id']: p for p in json.load(open('src/data/resorts/winter-park/linePolylines.json'))['polylines']}
+CHECKED, UNNAMED = (by_id(t, P.values(), (4224, 3152)) for t in (CHECKED, UNNAMED))
 pt = lambda q: (40 + q[0] * 13.2, 165 + q[1] * 9.85)
 SEG = {pid: [pt(q) for q in p['points']] for pid, p in P.items()}
 

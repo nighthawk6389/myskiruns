@@ -1,0 +1,940 @@
+{
+ "_source": "Mt. Hood Meadows' trail list (https://www.skihood.com/api/weather/trails, its grooming report's), its downhill trails (the 11 gates and 16 cross-country trails left out), on 2026-12-29",
+ "trails": [
+  [
+   "Ballroom Carpet",
+   "Ballroom Carpet",
+   "Green"
+  ],
+  [
+   "Bermuda Triangle",
+   "Buttercup",
+   "Green"
+  ],
+  [
+   "Buttercup",
+   "Buttercup",
+   "Green"
+  ],
+  [
+   "Jelly Foot",
+   "Buttercup",
+   "Green"
+  ],
+  [
+   "T-Bar Hill",
+   "Buttercup",
+   "Green"
+  ],
+  [
+   "Arena",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Arena Climbing Route",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Arena East",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Beer Run",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Belch",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Boulevard",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Boulevard",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Catacombs",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Gulch",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Inner Limits",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Lower Texas Trails",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Marmot Ridge",
+   "Cascade Express",
+   "Black"
+  ],
+  [
+   "Outer Limits",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Popeye",
+   "Cascade Express",
+   "Black"
+  ],
+  [
+   "Sunburst",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Terminal Chute",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Texas Trail",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Upper Elevator",
+   "Cascade Express",
+   "Black"
+  ],
+  [
+   "Upper Texas Trails",
+   "Cascade Express",
+   "Blue"
+  ],
+  [
+   "Caper",
+   "Daisy",
+   "Green"
+  ],
+  [
+   "Daisy Bowl",
+   "Daisy",
+   "Blue"
+  ],
+  [
+   "PUD Road",
+   "Daisy",
+   "Green"
+  ],
+  [
+   "Red Road",
+   "Daisy",
+   "Green"
+  ],
+  [
+   "South Canyon",
+   "Daisy",
+   "Green"
+  ],
+  [
+   "Fireweed",
+   "Easy Rider",
+   "Blue"
+  ],
+  [
+   "Mitchell Creek",
+   "Easy Rider",
+   "Green"
+  ],
+  [
+   "Nastar Hill",
+   "Easy Rider",
+   "Blue"
+  ],
+  [
+   "Off the Wall",
+   "Easy Rider",
+   "Blue"
+  ],
+  [
+   "Wallflower",
+   "Easy Rider",
+   "Blue"
+  ],
+  [
+   "1 1/2 Bowl",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "1 Bowl",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "3 Bowl",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "4 Bowl",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "A-Zone to Heather Canyon",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "Accordian Bowl",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Ballroom Learning Features",
+   "Gated Access Terrain",
+   "TerrainPark"
+  ],
+  [
+   "Banked Slalom",
+   "Gated Access Terrain",
+   "TerrainPark"
+  ],
+  [
+   "Base Area",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "Buttercup Learning Features",
+   "Gated Access Terrain",
+   "TerrainPark"
+  ],
+  [
+   "Clark Canyon",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Discovery Ridge",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Elk Cliffs",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Face Connector",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "FBW",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Fireweed",
+   "Gated Access Terrain",
+   "TerrainPark"
+  ],
+  [
+   "Floor of the Halfpipe",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "Forest Park",
+   "Gated Access Terrain",
+   "TerrainPark"
+  ],
+  [
+   "Hammer Bowl Conan Bowl",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Heather Canyon",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Heather Woods",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Highlands",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Hinterlands",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Honeysuckle",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "Jacob's Ladder",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "JD's",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Kinnikinick",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Last Chance Road",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Little Carpets",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "Lower Blue Face",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "Lower Outrigger",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Lowlands",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Lucky Tucker",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Mini Gods",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Nameless Ridge",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "No Name",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "Picnic Rock",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Powder Keg",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "Ram's Head",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "Rescue Hill",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Roach Bowl",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "SCUD",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "Skier's Right HRM Face Entrance",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Skier's Right of the Pipe",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Skiway",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "Soul Train",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "South Boundary",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "Stadium Proper",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Sunrise Bowl",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "Super Pipe",
+   "Gated Access Terrain",
+   "TerrainPark"
+  ],
+  [
+   "Superbowl Road",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "T-Bar to the Lodge",
+   "Gated Access Terrain",
+   "Green"
+  ],
+  [
+   "The Curtains",
+   "Gated Access Terrain",
+   "DoubleBlack"
+  ],
+  [
+   "The Face",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "The Zoo",
+   "Gated Access Terrain",
+   "TerrainPark"
+  ],
+  [
+   "Tucker's Ravine",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Upper Eric's",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Upper Ridge Run",
+   "Gated Access Terrain",
+   "Blue"
+  ],
+  [
+   "Waterfall",
+   "Gated Access Terrain",
+   "Black"
+  ],
+  [
+   "1/2 Moon Bowl",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Absolute Magnitude",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Gold Bowl",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Heather Lift Line",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Jack's Woods",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Moon Bowl",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Pluto",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Silver Bowl",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Twilight Bowl",
+   "Heather Canyon Gates",
+   "DoubleBlack"
+  ],
+  [
+   "Heather Runout",
+   "Heather Chair",
+   "Black"
+  ],
+  [
+   "Private Reserve Runout",
+   "Heather Chair",
+   "Black"
+  ],
+  [
+   "The Foothills",
+   "Heather Chair",
+   "Black"
+  ],
+  [
+   "Breakaway",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "HRM Face",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "HRM Skiway",
+   "Hood River Express",
+   "Green"
+  ],
+  [
+   "Knot Hole",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Lady Finger",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Lady Slipper",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Lady Slipper Bowl",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Liftline HRM Face Entrance",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Lower Kinnikinick",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Lower Outrigger",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Lower Tamarack",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Outrigger",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Pipeline",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Skillit",
+   "Hood River Express",
+   "Black"
+  ],
+  [
+   "Tamarack",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Upper Kinnikinick",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "Willow",
+   "Hood River Express",
+   "Black"
+  ],
+  [
+   "Wy'East",
+   "Hood River Express",
+   "Blue"
+  ],
+  [
+   "2 Bowl",
+   "Mt. Hood Express",
+   "Black"
+  ],
+  [
+   "Beavertail",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Blue Face Runout",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Blue Road",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Breezeway",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Burial Hill",
+   "Mt. Hood Express",
+   "Black"
+  ],
+  [
+   "Cascade Skiway",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Chunky Swirly",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Dental Floss",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Eddy's Cutoff",
+   "Mt. Hood Express",
+   "Green"
+  ],
+  [
+   "Eric's Corner",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "False Teeth",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Gingivitis",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "La Pew",
+   "Mt. Hood Express",
+   "Black"
+  ],
+  [
+   "Lower Elevator",
+   "Mt. Hood Express",
+   "Black"
+  ],
+  [
+   "Lower Eric's",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Lower Face",
+   "Mt. Hood Express",
+   "Black"
+  ],
+  [
+   "Middle Fork",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "North Canyon",
+   "Mt. Hood Express",
+   "Green"
+  ],
+  [
+   "Panhandle",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Reservoir Cutoff",
+   "Mt. Hood Express",
+   "Green"
+  ],
+  [
+   "Reservoir Hill",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Ridge Run",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Showoff",
+   "Mt. Hood Express",
+   "Black"
+  ],
+  [
+   "Speedwell",
+   "Mt. Hood Express",
+   "Green"
+  ],
+  [
+   "Upper Face",
+   "Mt. Hood Express",
+   "Black"
+  ],
+  [
+   "Upper North",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Wee Bee Gee Bee",
+   "Mt. Hood Express",
+   "Blue"
+  ],
+  [
+   "Whoopee",
+   "Mt. Hood Express",
+   "Green"
+  ],
+  [
+   "Elk/Endor",
+   "Private Reserve",
+   "DoubleBlack"
+  ],
+  [
+   "Elk/Yoda",
+   "Private Reserve",
+   "DoubleBlack"
+  ],
+  [
+   "Endor",
+   "Private Reserve",
+   "DoubleBlack"
+  ],
+  [
+   "God's Wall",
+   "Private Reserve",
+   "DoubleBlack"
+  ],
+  [
+   "S&R Cliffs",
+   "Private Reserve",
+   "DoubleBlack"
+  ],
+  [
+   "3D",
+   "Shooting Star Express",
+   "Black"
+  ],
+  [
+   "Apollo",
+   "Shooting Star Express",
+   "Black"
+  ],
+  [
+   "Bucket Creek Runout",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "Columbia",
+   "Shooting Star Express",
+   "Black"
+  ],
+  [
+   "Discovery",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "Discovery Ridge",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "Gemini",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "Mercury",
+   "Shooting Star Express",
+   "Black"
+  ],
+  [
+   "Nettie's Run",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "O-Ring",
+   "Shooting Star Express",
+   "Black"
+  ],
+  [
+   "Shooting Star Ridge",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "Summer Road",
+   "Shooting Star Express",
+   "Green"
+  ],
+  [
+   "Tillicum",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "Trillium",
+   "Shooting Star Express",
+   "Green"
+  ],
+  [
+   "Voyager",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "Woodchuck",
+   "Shooting Star Express",
+   "Blue"
+  ],
+  [
+   "Ice Box",
+   "Stadium Express",
+   "Blue"
+  ],
+  [
+   "Lower Ram's Head",
+   "Stadium Express",
+   "Black"
+  ],
+  [
+   "Lower Stadium",
+   "Stadium Express",
+   "Green"
+  ],
+  [
+   "Upper Ram's Head",
+   "Stadium Express",
+   "Black"
+  ],
+  [
+   "Upper Stadium",
+   "Stadium Express",
+   "Blue"
+  ],
+  [
+   "Yellow Road",
+   "Stadium Express",
+   "Green"
+  ],
+  [
+   "Super Bowl",
+   "Super Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "I Hear Cars",
+   "Vista Express",
+   "Blue"
+  ],
+  [
+   "Jigsaw",
+   "Vista Express",
+   "Black"
+  ],
+  [
+   "Lucky Lady",
+   "Vista Express",
+   "Green"
+  ],
+  [
+   "My-Ty",
+   "Vista Express",
+   "Green"
+  ],
+  [
+   "Nate's Other Way",
+   "Vista Express",
+   "Green"
+  ],
+  [
+   "Nate's Way",
+   "Vista Express",
+   "Green"
+  ],
+  [
+   "Vista Ridge",
+   "Vista Express",
+   "Green"
+  ]
+ ]
+}

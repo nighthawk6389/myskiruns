@@ -20,7 +20,7 @@ import numpy as np
 from PIL import Image
 
 from common import PANELS, REPO, SIZE, load, pts_of, seg_dist, symbol_names, work
-from decisions import CUTS, TRACED
+from decisions import APART, CUTS, GAPS, TRACED
 from names import DISPLAY, EXTRA, PARKS, SHARED
 from raster_lines import masks
 
@@ -117,7 +117,8 @@ for panel in PANELS:
     json.dump({'zoom': 1, 'imageSize': [W, H], 'tiles': []}, open(work(f'tiles_{panel}/index.json'), 'w'))
     args = {'front-side': '--k 1 --text-max 36', 'back-bowls': '--k 1.75 --text-max 75', 'blue-sky': '--k 2.7 --text-max 80'}[panel]
     ncut = len(CUTS.get(panel, []))
-    doc = {'_source': (f'Vail 2025-26 trail map, {panel} panel (scene7 image 20251001_VL_winter-{panel}-trail_map_001, '
+    doc = {'_source': (f'Vail 2026-27 trail map, {panel} panel (scene7 image 20261014_VL_{panel}-winter-trail-partners_map_001, on '
+                       f'the 2025-26 image\'s grid, '
                        f'{W}x{H}): tools/trailmap/raster_lines.py {args} with the legend, inset frames and logos '
                        f'excluded; {ncut} piece(s) cut where one drawn line carries two trails (the second part '
                        f'appended); pieces {traced[0] if traced else "-"}+ (_traced) are stretches traced along the '
@@ -125,6 +126,9 @@ for panel in PANELS:
                        f'percent of the map image'),
            '_unnamed': {str(k): v for k, v in sorted(unnamed[panel].items())},
            '_traced': [str(k) for k in traced],
+           **({'apart': [tid(n) for n in APART[panel]]} if panel in APART else {}),
+           **({'gaps': {tid(n): [[round(100 * q[0] / W, 2), round(100 * q[1] / H, 2)]] for n, q in GAPS[panel]}}
+              if panel in GAPS else {}),
            'polylines': [{k: p[k] for k in ('id', 'cls', 'lengthPx', 'points')} for p in P]}
     json.dump(doc, open(work(f'linePolylines_{panel}.json'), 'w'))
     by = collections.defaultdict(lambda: {'positions': [], 'symbols': collections.Counter()})

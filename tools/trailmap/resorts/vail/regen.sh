@@ -16,11 +16,13 @@ export VAIL_WORK=${VAIL_WORK:-$PWD/work/vail}; W=$VAIL_WORK
 mkdir -p "$W"
 PANELS="front-side back-bowls blue-sky"
 
-# 1. the three panels from Vail's image CDN (plain curl works; vail.com pages need headless Chromium)
-for p in $PANELS; do
-  [ -f "$W/$p.png" ] || curl -sSf -o "$W/$p.png" \
-    "https://scene7.vailresorts.com/is/image/vailresorts/20251001_VL_winter-$p-trail_map_001?fmt=png-alpha&wid=4990&qlt=100"
-done
+# 1. the three panels from Vail's image CDN (plain curl works; vail.com pages need headless Chromium). The copies
+# with the partners' logos are the ones vail.com links; the Back Bowls' other copy is a 2700 px one.
+U=https://scene7.vailresorts.com/is/image/vailresorts/20261014_VL
+get() { [ -f "$W/$1_2026-27.png" ] || curl -sSf -o "$W/$1_2026-27.png" "${U}_$2?fmt=png-alpha&wid=4990&qlt=100"; }
+get front-side front-side-winter-trail-partners_map_001
+get back-bowls back-bowls-winter-trail-partners_map_001-1
+get blue-sky blue-sky-winter-trail-partners_map_001-1
 
 # the files this data was built from: another file (a new edition) stops the rebuild until its decisions are
 # checked (docs/trail-map-playbook.md, "A new season's map"); FORCE=1 runs on it anyway
@@ -30,19 +32,24 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/front-side.png" b64e3761040e8a8c69a1734289cf8559d708c46d374c37351452222e45d14f3e  # 24330864 bytes
-check "$W/back-bowls.png" 4d034ee0882c42beda143aa254099a72da48dc74cfc504f4ae1b854c9203d2b1  # 15927665 bytes
-check "$W/blue-sky.png" a957522cd75c3078b3807ef5e1aa1dc2e222a8183e16f7947025ce93cf0a7f9e  # 25585610 bytes
+check "$W/front-side_2026-27.png" adfd81c262ad9097f73bc457c57fb59b666eea470739f9c6f6cfe29665a476f7  # 23471780 bytes
+check "$W/back-bowls_2026-27.png" cb16cc184ddebdca53d3d8f3303632f71a42293da3489b85335605263d9280b5  # 15785026 bytes
+check "$W/blue-sky_2026-27.png" 62bd72f5bbbb64a9730ee0cab92b3f57ca0c4c15d3b696b13a88956150b40617  # 24686648 bytes
+
+# onto the 2025-26 images' grid, which every recorded point is on
+for p in $PANELS; do
+  if [ ! -f "$W/$p.png" ] || [ "$W/${p}_2026-27.png" -nt "$W/$p.png" ]; then python3 $V/align.py; FRESH=1; break; fi
+done
 
 # 2. line pieces and symbols. --exclude blanks the legend, info boxes, the Game Creek inset's frame, logos and
 # the header band; --k scales mark sizes (Back Bowls and Blue Sky are drawn bigger).
 declare -A LINES SYMS
-LINES[front-side]="--k 1 --text-max 36 --exclude 0,0,4990,70 --exclude 60,2085,1260,2594 --exclude 690,1935,1236,2055
+LINES[front-side]="--k 1 --text-max 36 --exclude 0,0,4990,70 --exclude 0,0,3182,200 --exclude 60,2085,1260,2594 --exclude 690,1935,1236,2055
   --exclude 1260,2100,1608,2594 --exclude 4335,876,4734,1008 --exclude 2100,2295,3000,2430 --exclude 4350,2145,4740,2310
   --exclude 3294,114,3900,204 --exclude 3600,2280,4990,2594 --exclude 3120,430,3250,660 --exclude 500,290,780,440
   --exclude 2875,280,3150,360 --exclude 3180,40,3262,700 --exclude 3180,684,4990,704 --exclude 4935,40,4990,704
   --exclude 3540,480,3740,540 --exclude 4330,870,4745,1020 --exclude 685,1925,1245,2060 --exclude 2210,1450,2390,1500"
-LINES[back-bowls]="--k 1.75 --text-max 75 --exclude 0,0,4990,40 --exclude 1686,84,2295,330 --exclude 45,1620,990,1980"
+LINES[back-bowls]="--k 1.75 --text-max 75 --exclude 0,0,4990,40 --exclude 1680,74,2300,336 --exclude 45,1620,990,1980"
 LINES[blue-sky]="--k 2.7 --text-max 80 --exclude 0,0,4990,40 --exclude 105,2790,600,3180 --exclude 300,1100,1110,1300
   --exclude 1100,600,1700,760 --exclude 1720,830,2250,1000 --exclude 4500,1180,5000,1320 --exclude 4800,2620,4990,2900
   --exclude 4000,2780,4500,3050"

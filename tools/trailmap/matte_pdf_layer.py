@@ -24,8 +24,7 @@ Used by the regen.sh or prepare.py of Copper Mountain (embedded painting) and Ke
 whole map, --flattened), Sugarloaf, Smugglers' Notch, Whistler Blackcomb, Big Sky and Park City (--resample);
 --replace swaps an image for a sharper raster of the same artwork from elsewhere (Crested Butte: this season's
 painting is embedded at 72 dpi, the 2022-23 PDF's identical one at 269), resampled to the output scale.
-Breckenridge's image comes from its own version of the same method (resorts/breckenridge/matte.py, which uses
-translucent_forms() from here). Save the result as public/maps/<id>.jpg.
+Save the result as public/maps/<id>.jpg.
 
 Requires: pip install pymupdf pillow numpy
 """

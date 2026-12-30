@@ -115,7 +115,8 @@ def glade_name(R, nm):
 def tid(name, R=None):
     """The trail's id: its name's slug, or the one resort.KEEP_ID gives it: {name: id} for a run the resort renamed
     in a later edition, which keeps its id under the new name (people's marks and votes are kept by it)."""
-    return getattr(R, 'KEEP_ID', {}).get(name) or sr.slug(sr.norm(name))
+    kept = {sr.norm(k): v for k, v in getattr(R, 'KEEP_ID', {}).items()}
+    return kept.get(sr.norm(name)) or sr.slug(sr.norm(name))
 
 
 def join_text(parts):

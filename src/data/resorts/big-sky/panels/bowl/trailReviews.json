@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:45:41.000Z",
    "by": "claude",
    "labelAt": [
     56.72,
-    31.15
+    31.05
    ]
   },
   "az-chutes": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    69.8,
-    46.04
+    69.86,
+    46.42
    ]
   },
   "the-bowl": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
     36.59,
-    49.3
+    49.23
    ]
   },
   "black-rock-gully": {
@@ -45,11 +45,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:48:28.000Z",
    "by": "claude",
    "labelAt": [
     27.92,
-    57.87
+    57.77
    ]
   },
   "cache-trees": {
@@ -58,11 +58,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    77.0,
-    67.68
+    77.27,
+    67.2
    ]
   },
   "little-gullies": {
@@ -71,11 +71,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    76.79,
-    73.28
+    76.93,
+    72.8
    ]
   },
   "zucchini-patch": {
@@ -84,11 +84,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    88.05,
-    75.51
+    87.99,
+    75.4
    ]
   }
  }

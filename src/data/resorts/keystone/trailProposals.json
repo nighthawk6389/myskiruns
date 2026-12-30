@@ -3,7 +3,7 @@
  "trails": {
   "acapulco-road": {
    "polylines": [
-    96
+    94
    ],
    "confidence": "high",
    "mapName": "ACAPULCO ROAD",
@@ -35,7 +35,7 @@
   },
   "badger": {
    "polylines": [
-    32
+    31
    ],
    "confidence": "high",
    "mapName": "BADGER",
@@ -43,7 +43,7 @@
   },
   "bald-mountain-glades": {
    "polylines": [
-    124
+    123
    ],
    "confidence": "high",
    "mapName": "BALD MOUNTAIN GLADES",
@@ -51,7 +51,7 @@
   },
   "ballhooter": {
    "polylines": [
-    105
+    104
    ],
    "confidence": "high",
    "mapName": "BALLHOOTER",
@@ -91,7 +91,7 @@
   },
   "black-jack": {
    "polylines": [
-    133
+    136
    ],
    "confidence": "high",
    "mapName": "BLACK JACK",
@@ -123,7 +123,7 @@
   },
   "buffalo": {
    "polylines": [
-    25
+    24
    ],
    "confidence": "high",
    "mapName": "BUFFALO",
@@ -147,7 +147,7 @@
   },
   "bushwhacker": {
    "polylines": [
-    33
+    32
    ],
    "confidence": "high",
    "mapName": "BUSHWHACKER",
@@ -163,7 +163,7 @@
   },
   "cat-south-glades": {
    "polylines": [
-    131
+    130
    ],
    "confidence": "high",
    "mapName": "CAT SOUTH GLADES",
@@ -171,7 +171,7 @@
   },
   "christmas-tree": {
    "polylines": [
-    125
+    124
    ],
    "confidence": "high",
    "mapName": "CHRISTMAS TREE",
@@ -179,7 +179,7 @@
   },
   "conquest": {
    "polylines": [
-    30
+    29
    ],
    "confidence": "high",
    "mapName": "CONQUEST",
@@ -227,7 +227,7 @@
   },
   "eagles-nest": {
    "polylines": [
-    121
+    120
    ],
    "confidence": "high",
    "mapName": "EAGLE'S NEST",
@@ -241,6 +241,14 @@
    "mapName": "ELK RUN",
    "note": "PDF label + checked crop"
   },
+  "endeavor": {
+   "polylines": [
+    132
+   ],
+   "confidence": "high",
+   "mapName": "ENDEAVOR",
+   "note": "PDF label + checked crop"
+  },
   "flying-dutchman": {
    "polylines": [
     74
@@ -251,7 +259,7 @@
   },
   "foxtrot": {
    "polylines": [
-    123
+    122
    ],
    "confidence": "high",
    "mapName": "FOXTROT",
@@ -259,7 +267,7 @@
   },
   "foxtrot-glades": {
    "polylines": [
-    117
+    116
    ],
    "confidence": "high",
    "mapName": "FOXTROT GLADES",
@@ -267,7 +275,7 @@
   },
   "fredas": {
    "polylines": [
-    97
+    95
    ],
    "confidence": "high",
    "mapName": "FREDA'S",
@@ -283,7 +291,7 @@
   },
   "gassy-thompson": {
    "polylines": [
-    104
+    103
    ],
    "confidence": "high",
    "mapName": "GASSY THOMPSON",
@@ -307,7 +315,7 @@
   },
   "go-devil": {
    "polylines": [
-    130
+    129
    ],
    "confidence": "high",
    "mapName": "GO DEVIL",
@@ -315,7 +323,7 @@
   },
   "goalpost-gully": {
    "polylines": [
-    126
+    125
    ],
    "confidence": "high",
    "mapName": "GOALPOST GULLY",
@@ -323,7 +331,7 @@
   },
   "grays": {
    "polylines": [
-    111
+    110
    ],
    "confidence": "high",
    "mapName": "GRAY'S",
@@ -339,7 +347,7 @@
   },
   "haywood": {
    "polylines": [
-    91
+    90
    ],
    "confidence": "high",
    "mapName": "HAYWOOD",
@@ -347,8 +355,8 @@
   },
   "hoodoo": {
    "polylines": [
-    98,
-    99
+    96,
+    97
    ],
    "confidence": "high",
    "mapName": "HOODOO",
@@ -364,7 +372,7 @@
   },
   "inas-way": {
    "polylines": [
-    85
+    137
    ],
    "confidence": "high",
    "mapName": "INA'S WAY",
@@ -381,7 +389,7 @@
   },
   "jackface": {
    "polylines": [
-    66
+    65
    ],
    "confidence": "high",
    "mapName": "JACKFACE",
@@ -405,7 +413,7 @@
   },
   "janes-journey": {
    "polylines": [
-    116
+    115
    ],
    "confidence": "high",
    "mapName": "JANE'S JOURNEY",
@@ -413,7 +421,7 @@
   },
   "jaybird": {
    "polylines": [
-    89
+    68
    ],
    "confidence": "high",
    "mapName": "JAYBIRD",
@@ -429,7 +437,7 @@
   },
   "last-chance": {
    "polylines": [
-    102
+    101
    ],
    "confidence": "high",
    "mapName": "LAST CHANCE",
@@ -437,7 +445,7 @@
   },
   "last-hoot": {
    "polylines": [
-    103
+    102
    ],
    "confidence": "high",
    "mapName": "LAST HOOT",
@@ -454,8 +462,7 @@
   },
   "liberty-trees": {
    "polylines": [
-    12,
-    16
+    12
    ],
    "confidence": "high",
    "mapName": "LIBERTY TREES",
@@ -471,7 +478,7 @@
   },
   "lower-go-devil": {
    "polylines": [
-    107
+    106
    ],
    "confidence": "high",
    "mapName": "LOWER GO DEVIL",
@@ -495,8 +502,8 @@
   },
   "midnight-ride": {
    "polylines": [
-    17,
-    20
+    16,
+    19
    ],
    "confidence": "high",
    "mapName": "MIDNIGHT RIDE",
@@ -512,7 +519,7 @@
   },
   "miners": {
    "polylines": [
-    114
+    113
    ],
    "confidence": "high",
    "mapName": "MINERS",
@@ -520,7 +527,7 @@
   },
   "missouri": {
    "polylines": [
-    68
+    67
    ],
    "confidence": "high",
    "mapName": "MISSOURI",
@@ -528,7 +535,7 @@
   },
   "modest-girl": {
    "polylines": [
-    90
+    89
    ],
    "confidence": "high",
    "mapName": "MODEST GIRL",
@@ -568,8 +575,8 @@
   },
   "nuchu": {
    "polylines": [
-    119,
-    122
+    118,
+    121
    ],
    "confidence": "high",
    "mapName": "NUCHU",
@@ -595,7 +602,7 @@
   "patriot": {
    "polylines": [
     15,
-    19
+    18
    ],
    "confidence": "high",
    "mapName": "PATRIOT",
@@ -603,7 +610,7 @@
   },
   "paymaster": {
    "polylines": [
-    95
+    93
    ],
    "confidence": "high",
    "mapName": "PAYMASTER",
@@ -611,7 +618,7 @@
   },
   "pika-glades": {
    "polylines": [
-    110
+    109
    ],
    "confidence": "high",
    "mapName": "PIKA GLADES",
@@ -643,7 +650,7 @@
   },
   "ptarmigan": {
    "polylines": [
-    113
+    112
    ],
    "confidence": "high",
    "mapName": "PTARMIGAN",
@@ -651,7 +658,7 @@
   },
   "puma-bowl": {
    "polylines": [
-    37
+    36
    ],
    "confidence": "high",
    "mapName": "PUMA BOWL",
@@ -659,7 +666,7 @@
   },
   "quandary": {
    "polylines": [
-    128
+    127
    ],
    "confidence": "high",
    "mapName": "QUANDARY",
@@ -667,7 +674,7 @@
   },
   "red": {
    "polylines": [
-    24
+    23
    ],
    "confidence": "high",
    "mapName": "RED",
@@ -675,8 +682,8 @@
   },
   "revolution": {
    "polylines": [
-    18,
-    21
+    17,
+    20
    ],
    "confidence": "high",
    "mapName": "REVOLUTION",
@@ -684,7 +691,7 @@
   },
   "richter": {
    "polylines": [
-    106
+    105
    ],
    "confidence": "high",
    "mapName": "RICHTER",
@@ -700,7 +707,8 @@
   },
   "river-run": {
    "polylines": [
-    67
+    66,
+    85
    ],
    "confidence": "high",
    "mapName": "RIVER RUN",
@@ -708,7 +716,7 @@
   },
   "roulette": {
    "polylines": [
-    132
+    135
    ],
    "confidence": "high",
    "mapName": "ROULETTE",
@@ -716,7 +724,7 @@
   },
   "santa-fe": {
    "polylines": [
-    65
+    64
    ],
    "confidence": "high",
    "mapName": "SANTA FE",
@@ -725,16 +733,24 @@
   "schoolmarm": {
    "polylines": [
     84,
-    92,
-    93
+    91,
+    92
    ],
    "confidence": "high",
    "mapName": "SCHOOLMARM",
    "note": "PDF label + checked crop"
   },
+  "scout": {
+   "polylines": [
+    133
+   ],
+   "confidence": "high",
+   "mapName": "SCOUT",
+   "note": "PDF label + checked crop"
+  },
   "silver-spoon": {
    "polylines": [
-    94
+    100
    ],
    "confidence": "high",
    "mapName": "SILVER SPOON",
@@ -742,7 +758,7 @@
   },
   "silverheels": {
    "polylines": [
-    120
+    119
    ],
    "confidence": "high",
    "mapName": "SILVERHEELS",
@@ -750,18 +766,18 @@
   },
   "silvermaster": {
    "polylines": [
-    100
+    98
    ],
    "confidence": "high",
    "mapName": "SILVERMASTER",
    "note": "PDF label + checked crop"
   },
-  "snake-pit": {
+  "ski-daddle": {
    "polylines": [
-    134
+    131
    ],
    "confidence": "high",
-   "mapName": "SNAKE PIT",
+   "mapName": "SKI-DADDLE",
    "note": "PDF label + checked crop"
   },
   "spillway": {
@@ -774,7 +790,6 @@
   },
   "spring-dipper": {
    "polylines": [
-    64,
     69
    ],
    "confidence": "high",
@@ -799,7 +814,7 @@
   },
   "ten-mile": {
    "polylines": [
-    27
+    26
    ],
    "confidence": "high",
    "mapName": "TEN MILE",
@@ -807,7 +822,7 @@
   },
   "tenderfoot-glades": {
    "polylines": [
-    118
+    117
    ],
    "confidence": "high",
    "mapName": "TENDERFOOT GLADES",
@@ -815,7 +830,7 @@
   },
   "the-corral": {
    "polylines": [
-    127
+    126
    ],
    "confidence": "high",
    "mapName": "THE CORRAL",
@@ -831,7 +846,7 @@
   },
   "the-grizz": {
    "polylines": [
-    31
+    30
    ],
    "confidence": "high",
    "mapName": "THE GRIZZ",
@@ -839,7 +854,7 @@
   },
   "the-stadium": {
    "polylines": [
-    29
+    28
    ],
    "confidence": "high",
    "mapName": "THE STADIUM",
@@ -847,7 +862,7 @@
   },
   "the-trap": {
    "polylines": [
-    34
+    33
    ],
    "confidence": "high",
    "mapName": "THE TRAP",
@@ -855,7 +870,7 @@
   },
   "the-willows": {
    "polylines": [
-    129
+    128
    ],
    "confidence": "high",
    "mapName": "THE WILLOWS",
@@ -863,7 +878,7 @@
   },
   "the-wolf-den": {
    "polylines": [
-    35
+    34
    ],
    "confidence": "high",
    "mapName": "THE WOLF DEN",
@@ -872,15 +887,23 @@
   "thorne": {
    "polylines": [
     52,
-    115
+    114
    ],
    "confidence": "high",
    "mapName": "THORNE",
    "note": "PDF label + checked crop"
   },
+  "tiger-line": {
+   "polylines": [
+    134
+   ],
+   "confidence": "high",
+   "mapName": "TIGER LINE",
+   "note": "PDF label + checked crop"
+  },
   "timberwolf": {
    "polylines": [
-    36
+    35
    ],
    "confidence": "high",
    "mapName": "TIMBERWOLF",
@@ -888,7 +911,7 @@
   },
   "torreys": {
    "polylines": [
-    23
+    22
    ],
    "confidence": "high",
    "mapName": "TORREYS",
@@ -905,7 +928,7 @@
   },
   "two-sled": {
    "polylines": [
-    101
+    99
    ],
    "confidence": "high",
    "mapName": "TWO SLED",
@@ -913,7 +936,7 @@
   },
   "uneva": {
    "polylines": [
-    22
+    21
    ],
    "confidence": "high",
    "mapName": "UNEVA",
@@ -929,7 +952,7 @@
   },
   "ute": {
    "polylines": [
-    26
+    25
    ],
    "confidence": "high",
    "mapName": "UTE",
@@ -937,7 +960,7 @@
   },
   "victory-chutes": {
    "polylines": [
-    28
+    27
    ],
    "confidence": "high",
    "mapName": "VICTORY CHUTES",
@@ -978,7 +1001,7 @@
   },
   "wildfire": {
    "polylines": [
-    109
+    108
    ],
    "confidence": "high",
    "mapName": "WILDFIRE",
@@ -986,7 +1009,7 @@
   },
   "witchita": {
    "polylines": [
-    112
+    111
    ],
    "confidence": "high",
    "mapName": "WITCHITA",
@@ -994,10 +1017,18 @@
   },
   "wolverine": {
    "polylines": [
-    108
+    107
    ],
    "confidence": "high",
    "mapName": "WOLVERINE",
+   "note": "PDF label + checked crop"
+  },
+  "wombat-chutes": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "WOMBAT CHUTES",
    "note": "PDF label + checked crop"
   }
  }

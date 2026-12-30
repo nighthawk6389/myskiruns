@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon and Sun Valley keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley and Mt. Hood Meadows keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -25,6 +25,8 @@ PLAYWRIGHT_PATH=$(npm root -g)/playwright node tools/trailmap/reports/fetch_page
 python3 -I tools/trailmap/reports/extract_feed.py work/park-city/terrain/page.html work/park-city/feed
 python3 -I tools/trailmap/reports/feed_trails.py work/park-city/feed/<the trail widget's feed>.json
 ```
+
+`tools/trailmap/reports/vail_feed.sh vail www.vail.com` does the three in one go.
 
 Out of season the feed lists no trails. Use a capture from the season in Common Crawl instead:
 
@@ -96,10 +98,9 @@ Stevens Pass has none to keep (2026-10-11): its status page (`/the-mountain/moun
 lists no trail out of season, and Common Crawl's only capture of it (CC-MAIN-2025-47, 2025-11-13, before opening)
 lists none either. Its printed symbols are the ratings.
 
-Mt. Hood Meadows has none to keep (2026-10-11): its site's trail list (`skihood.com/api/weather/trails`, the
-grooming report's) is empty out of season, Common Crawl's 2025-51 to 2026-08 crawls hold no capture of it, and the
-resort is on neither mtnfeed nor mountain.live. Its printed symbols are the ratings; OpenStreetMap's piste names
-were the spelling check.
+Mt. Hood Meadows' is its site's trail list (`https://www.skihood.com/api/weather/trails`, plain curl: its grooming
+report's, areas with their trails), empty out of season and full on 2026-12-29: `trailType` `DOWNHILL_SKIING` rows,
+rated by `trailLevel`.
 
 Snowshoe's (mtnfeed path `snowshoe`, resort 2) was fetched out of season (2026-10-11): 65 rows in two areas (Snowshoe,
 Silver Creek), the glades with a Glades icon of their own.

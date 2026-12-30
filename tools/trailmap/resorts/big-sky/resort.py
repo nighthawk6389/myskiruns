@@ -1,4 +1,4 @@
-"""Big Sky Resort's 2025-26 trail maps (bigskyresort.com, its trail-maps page; the PDFs are on cdn.sanity.io): three
+"""Big Sky Resort's 2026-27 trail maps (bigskyresort.com, its trail-maps page; the PDFs are on cdn.sanity.io): three
 PDFs, each one vector page over a painting: the main map and its two insets, the South Face (Shedhorn, Dakota and
 the south side of Lone Peak) and the Bowl (Lone Peak's bowl under the tram). Read by tools/trailmap/pdf_resort.py,
 panel by panel (panels/<panel>/resort.py and decisions.py, which take NAMES and AREA_OF from here); prepare.py
@@ -12,6 +12,9 @@ PANELS = [('main', 'All three mountains'), ('south-face', 'South Face'), ('bowl'
 # Spirit Mountain 8,028 ft, above the Spanish Peaks)
 AREAS = [('lone-mountain', 'Lone Mountain', 11166), ('andesite', 'Andesite Mountain', 8800),
          ('spanish-peaks', 'Spanish Peaks', 8028)]
+
+# renamed since last season (same line, same place): their ids stay, so marks on them do too
+KEEP_ID = {"Taylor's Trees": 'tango-trees', 'Marshal': 'marshall', 'Blackrock Gully': 'black-rock-gully'}
 
 # the resort's trail report (report.json: every trail with its lift area and rating)
 REPORT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'report.json')))['trails']

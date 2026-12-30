@@ -10,10 +10,9 @@ import pymupdf
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from common import PDF, data, work  # noqa: E402
+from common import CH, CW, X0, Y0, PDF, data, work  # noqa: E402
 
 page = pymupdf.open(PDF)[0]
-X0, Y0, CW, CH = 0, 90, 1530, 990
 P = json.load(open(data('linePolylines.json')))['polylines']
 A = json.load(open(os.environ.get('ASSIGN', work('assign.json'))))['assign']
 F = {k: str(v) for k, v in json.load(open(os.environ['FINAL'])).items()} if os.environ.get('FINAL') else None

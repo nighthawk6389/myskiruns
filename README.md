@@ -98,12 +98,12 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Sugarloaf | Maine | 175 (127 + 48) | 1 | this season's flattened PDF; last season's strokes, outlined names, numbered key circles, a raster inset | `tools/trailmap/resorts/sugarloaf/regen.sh` |
 | Snowshoe | West Virginia | 64 (54 + 10) | 1 | an image only; its interactive map's SVG as the vector layer (Steamboat's way), the Western Territory inset registered apart | `tools/trailmap/resorts/snowshoe/regen.sh` |
 | Vail | Colorado | 194 (173 + 21) | 3 | three raster paintings (no PDF); raster line detection | `tools/trailmap/resorts/vail/regen.sh` |
-| Beaver Creek | Colorado | 168 (148 + 20) | 1 | this season's map an image only; the 2023 export's strokes and outlined names registered on it, each run's symbol on its line | `tools/trailmap/resorts/beaver-creek/regen.sh` |
-| Breckenridge | Colorado | 197 (157 + 40) | 1 | PDF strokes and text over a sharper CDN painting | `tools/trailmap/resorts/breckenridge/regen.sh` |
-| Keystone | Colorado | 145 (120 + 25) | 1 | PDF strokes, outlined names, CDN painting | `tools/trailmap/resorts/keystone/regen.sh` |
+| Beaver Creek | Colorado | 168 (148 + 20) | 1 | PDF strokes, outlined names, each run's symbol on its line | `tools/trailmap/resorts/beaver-creek/regen.sh` |
+| Breckenridge | Colorado | 196 (157 + 39) | 1 | PDF strokes, and an older PDF's text | `tools/trailmap/resorts/breckenridge/regen.sh` |
+| Keystone | Colorado | 148 (124 + 24) | 1 | PDF strokes, outlined names, CDN painting | `tools/trailmap/resorts/keystone/regen.sh` |
 | Arapahoe Basin | Colorado | 148 (122 + 26) | 2 | one PDF of two paintings (the Frontside, Zuma Bowl): strokes and outlined names; the runs with no line along their printed names | `tools/trailmap/resorts/arapahoe-basin/regen.sh` |
-| Copper Mountain | Colorado | 128 (104 + 24) | 1 | PDF lines and names both as filled outlines | `tools/trailmap/resorts/copper-mountain/regen.sh` |
-| Winter Park | Colorado | 172 (114 + 58) | 1 | PDF strokes, text with no Unicode map | `tools/trailmap/resorts/winter-park/regen.sh` |
+| Copper Mountain | Colorado | 127 (104 + 23) | 1 | PDF lines and names both as filled outlines | `tools/trailmap/resorts/copper-mountain/regen.sh` |
+| Winter Park | Colorado | 173 (114 + 59) | 1 | PDF strokes, text with no Unicode map | `tools/trailmap/resorts/winter-park/regen.sh` |
 | Steamboat | Colorado | 189 (144 + 45) | 1 | the map as an image; its interactive map's SVG as the vector layer, routed onto the print's lines | `tools/trailmap/resorts/steamboat/regen.sh` |
 | Snowmass | Colorado | 125 (115 + 10) | 2 | PDF strokes and filled casings, names as text on pills in the run's colour | `tools/trailmap/resorts/snowmass/regen.sh` |
 | Aspen Mountain | Colorado | 129 (121 + 8) | 3 | Snowmass's kind: PDF strokes and casings, names on pills in the run's colour; no trail report | `tools/trailmap/resorts/aspen-mountain/regen.sh` |
@@ -117,7 +117,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Snowbird | Utah | 181 (156 + 25) | 1 | one image (its PDF the same image): the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/snowbird/regen.sh` |
 | Brighton | Utah | 91 (81 + 10) | 1 | PDF strokes, outlined names in a font of its own; long strokes each carrying a run and the next, cut where the next starts | `tools/trailmap/resorts/brighton/regen.sh` |
 | Solitude | Utah | 87 (61 + 26) | 1 | its PDF one flattened image; its interactive map's SVG as the vector layer (Steamboat's way), the runs rated by their colour | `tools/trailmap/resorts/solitude/regen.sh` |
-| Big Sky | Montana | 323 (290 + 33) | 3 | three PDFs of strokes and text | `tools/trailmap/resorts/big-sky/regen.sh` |
+| Big Sky | Montana | 322 (286 + 36) | 3 | three PDFs of strokes and text | `tools/trailmap/resorts/big-sky/regen.sh` |
 | Whitefish Mountain | Montana | 113 (76 + 37) | 3 | three small web JPEGs, no PDF: the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/whitefish/regen.sh` |
 | Jackson Hole | Wyoming | 141 (109 + 32) | 1 | one image, no PDF, thin lines blending into the snow: the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/jackson-hole/regen.sh` |
 | Grand Targhee | Wyoming | 93 (87 + 6) | 1 | PDF strokes and outlined names, each name in a gap of its line | `tools/trailmap/resorts/grand-targhee/regen.sh` |
@@ -129,7 +129,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Mammoth Mountain | California | 182 (175 + 7) | 2 | a PDF with names as text and no trail lines; its interactive maps' SVGs as the lines | `tools/trailmap/resorts/mammoth/regen.sh` |
 | Big Bear | California | 93 (91 + 2) | 3 | three images, no PDF (Snow Summit, Bear Mountain, Snow Valley): Snow Summit's print's own lines; the other two paint runs with no line, their interactive maps' lines and stretches along the printed names | `tools/trailmap/resorts/big-bear/regen.sh` |
 | Mt. Bachelor | Oregon | 110 (72 + 38) | 1 | PDF lines and names both as filled outlines over a painting | `tools/trailmap/resorts/mt-bachelor/regen.sh` |
-| Mt. Hood Meadows | Oregon | 126 (76 + 50) | 1 | a vector PDF (the painting too): strokes, outlined names and symbols | `tools/trailmap/resorts/mt-hood-meadows/regen.sh` |
+| Mt. Hood Meadows | Oregon | 125 (76 + 49) | 1 | the map image; last season's vector PDF registered on it: strokes, outlined names and symbols | `tools/trailmap/resorts/mt-hood-meadows/regen.sh` |
 | Crystal Mountain | Washington | 122 (76 + 46) | 2 | a vector PDF of strokes and text; its Northway inset image read on crops, the lines routed along the painted ones | `tools/trailmap/resorts/crystal-mountain/regen.sh` |
 | Stevens Pass | Washington | 71 (55 + 16) | 2 | one PDF of two paintings (Front Side, Mill Valley) under strokes and outlined names | `tools/trailmap/resorts/stevens-pass/regen.sh` |
 | Whistler Blackcomb | British Columbia | 232 (209 + 23) | 3 | one PDF read as a main map and two insets | `tools/trailmap/resorts/whistler-blackcomb/regen.sh` |
@@ -406,12 +406,11 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 18,515 of 18,524 points (2026-10-11). The nine misses are points where two trails'
-   overlays meet or share a stretch, where either name is right: Killington 2, Stowe 2, Beaver Creek 2, Big Sky's
-   Bowl 1, Heavenly 1, Mt. Bachelor 1 (each resort's numbers are in the playbook's Part 3).
-4. Whiteface, Winter Park, Breckenridge, Copper Mountain and Keystone key their decisions by piece id, valid for
-   their exact source file (the rebuild checks its SHA-256); Winter Park's and Copper Mountain's sites now serve
-   re-exports with other ids. Moving them onto `pdf_resort.py` would key them by points.
+3. The hover check passes 20,377 of 20,384 points (2026-12-30, all 55 resorts). The seven misses are points where
+   two trails' overlays meet or share a stretch, where either name is right: Killington 2, Stowe 2, Beaver Creek 1,
+   Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
+4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its
+   SHA-256); every other resort's are points on the map.
 5. **Areas:** Keystone, Breckenridge, Copper Mountain, Winter Park and Sunday River list every trail under one area
    for the whole map. Where a trail report groups the runs by mountain or peak (Keystone's `report.json`: Bergman,
    Dercum Mountain, North Peak, Outback), those groups would make the areas, as they do for the later resorts.

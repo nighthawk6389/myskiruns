@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    46.41,
-    29.14
+    46.26,
+    29.3
    ]
   },
   "dirt-bag-wall": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    65.16,
-    32.18
+    64.95,
+    32.39
    ]
   },
   "castros": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    46.02,
-    33.02
+    45.9,
+    33.23
    ]
   },
   "the-wave": {
@@ -45,11 +45,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    45.81,
-    37.21
+    45.69,
+    37.37
    ]
   },
   "vuarnet-cliffs": {
@@ -58,11 +58,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    45.93,
-    41.82
+    45.78,
+    41.98
    ]
   },
   "chicken-head-bowl": {
@@ -71,11 +71,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    68.44,
-    43.29
+    68.23,
+    43.45
    ]
   },
   "rockville-bowl": {
@@ -84,11 +84,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    46.59,
-    47.8
+    46.44,
+    47.96
    ]
   },
   "erikas": {
@@ -97,11 +97,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    42.92,
-    56.87
+    42.8,
+    56.97
    ]
   },
   "bavarian-forest": {
@@ -110,11 +110,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    38.74,
-    60.38
+    38.62,
+    60.43
    ]
   },
   "dude-park": {
@@ -123,11 +123,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    76.38,
-    63.89
+    76.13,
+    63.99
    ]
   },
   "aspen-meadows": {
@@ -136,11 +136,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-07T05:03:15.000Z",
+   "at": "2026-12-30T11:44:09.000Z",
    "by": "claude",
    "labelAt": [
-    47.16,
-    64.83
+    47.01,
+    64.88
    ]
   }
  }

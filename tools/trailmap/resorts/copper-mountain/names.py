@@ -50,7 +50,7 @@ for o in labs:
         o['cls'] = 'black'
 # names set on several lines
 JOIN = [['UPPER', 'ENCHANTED', 'FOREST'], ['LOWER', 'ENCHANTED', 'FOREST'], ['RESOLUTION', 'BOWL'], ['SPAULDING', 'BOWL'],
-        ['KOKO’S', 'PROGRESSION', 'PARK'], ['RED’S', 'BACKYARD'], ['CENTRAL', 'PARK'], ['PIPE', 'DREAM'],
+        ['KOKO’S', 'PROGRESSION', 'PARK'], ['PEACE', 'PARK'], ['CENTRAL', 'PARK'], ['PIPE', 'DREAM'],
         ['FAMILY CROSS', 'ADVENTUREZONE'], ['GREEN ACRES', 'PROGRESSION', 'PARK'], ['GREEN', 'ACRES'], ['UNION', 'BOWL'],
         ['JACKSTRAW', 'TREES'], ['KOKOMO', 'GLADE'], ['HIGH POINT', 'BYPASS'], ['WEST VILLAGE', 'TRAVERSE'],
         ['MINER’S', 'PROGRESSION', 'PARK']]

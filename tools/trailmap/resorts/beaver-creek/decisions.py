@@ -22,12 +22,15 @@ CHECKED = [
     # z7, p211.png, p45.png: each cut line's two parts, either side of the second run's symbol
     ((1336, 2438), 'Highlands Skiway'),
     ((1943, 2714), 'Charter Skiway'),
-    ((2886, 2253), 'Maverick'),
     ((3335, 2549), 'Second Chance'),
-    # z7, p75.png, p45.png: Upper Golden Eagle's line from its double diamond down to Middle Golden Eagle's; Barrel Stave's square on this line (Gold Dust's is on the one beside it); Meander's line from its circle down to where Maverick starts
+    # maverick.png and OpenStreetMap's runs: Maverick's line from its circle, on under its name to Sawbuck's; Bedstraw's
+    # dotted line from Maverick's circle down past the fork to its own circle
+    ((2996, 2220), 'Maverick'),
+    ((2886, 2253), 'Bedstraw'),
+    # z7, p75.png, p45.png: Upper Golden Eagle's line from its double diamond down to Middle Golden Eagle's; Barrel Stave's square on this line (Gold Dust's is on the one beside it); Meander's line from its circle down to Maverick's circle (the 2026-27 map prints the circle and the line, not the name)
     ((1982, 954), 'Golden Eagle - Upper'),
     ((1008, 1450), 'Barrel Stave'),
-    ((2938, 2220), 'Meander'),
+    ((2938, 2115), 'Meander'),
     # z5, p175.png, z6, p204b.png, p211.png, p222.png: the line each continues or forks from
     ((877, 937), 'Ripsaw'),
     ((1879, 698), 'Golden Eagle - Upper'),
@@ -46,6 +49,12 @@ CHECKED = [
     # crops/pf.png: President Ford's black line (20) runs on past the Intertwine catwalk as this blue line under the Strawberry Park lift, Stacker's (23) as the other; the blue squares on them mark where they turn blue (the report's President Ford's - Lower and Stacker - Lower)
     ((2208, 2298), "President Ford's - Lower"),
     ((2259, 2296), 'Stacker - Lower'),
+    # the Haymeadow Park inset (2026-27): the base area's runs drawn again, each named and marked there too
+    ((657, 2297), 'Bear Trap'),
+    ((536, 2460), 'Haymeadow'),
+    ((165, 2630), 'Saddleridge Skiway'),
+    ((172, 2700), 'Assay'),
+    ((236, 2664), 'Cinch'),
 ]
 UNNAMED = [
     # b262.png: no trail
@@ -67,14 +76,14 @@ CUTS = [
     # z7: the green line from Upper Stirrup's circle round past lift 17 to Lower Stirrup's circle and on down: Upper
     # Stirrup to the circle, Lower Stirrup from it
     ((3931, 2040), (3795, 2218)),
-    # p45.png: the line from Maverick's circle round to Second Chance's circle and on to lift 15: Maverick to the
-    # circle, Second Chance from it
-    ((2886, 2253), (3175, 2381)),
+    # p45.png, maverick.png: the dotted line from Maverick's circle round to Second Chance's circle and on to lift 15:
+    # Bedstraw to the fork above its circle, Second Chance from it (OpenStreetMap's runs start so)
+    ((2886, 2253), (2966, 2369)),
+    # maverick.png: the green line from the top of lift 14 past MAVERICK to Sawbuck: Meander to Maverick's circle,
+    # Maverick from it
+    ((2938, 2115), (2878, 2205)),
 ]
 TRACED = [
     # toyota.png: the Toyota Race Center's course, the red line between its two race icons beside the logo
     ('Toyota Race Center', [(1494, 1622), (1492, 1700), (1491, 1780), (1489, 1848)]),
-    # dakota.png: Dakota Skiway, new on the 2025-26 image: its dotted line from its circle to the base of lift 17
-    ('Dakota Skiway', [(4267, 3075), (4284, 3061), (4312, 3055), (4337, 3052), (4366, 3049), (4394, 3042), (4419, 3033),
-                       (4441, 3017), (4456, 3002), (4469, 2992)]),
 ]

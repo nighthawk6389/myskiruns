@@ -12,7 +12,7 @@ _spec.loader.exec_module(TOP)
 
 CLIP = (12, 12, 1184, 1178)  # PDF points: the page inside its black frame
 SCALE = 2.5  # map px per PDF point
-SOURCE = ('Big Sky Resort 2025-26 trail map PDF (bigskyresort.com, trail maps), Bowl inset: 1.4 pt green, blue and black '
+SOURCE = ('Big Sky Resort 2026-27 trail map PDF (bigskyresort.com, trail maps), Bowl inset: 1.4 pt green, blue and black '
           'strokes, tools/trailmap/resorts/big-sky/prepare.py; percent of the map image')
 SYMBOL_REACH = 28  # pt from a name's first or last character to its symbol
 END_REACH = 8  # pt from a name's end (or its symbol) to the end of the line that runs into it
@@ -21,6 +21,7 @@ ALONG_NEAREST = True
 ALONG_FIRST = True  # names are printed along their own line, the symbol at one end: that line is the name's
 SYMBOL_CENTRE = True  # symbols printed before or after the name, or under its middle
 NO_STRETCH_BESIDE = True
+WHOLE_LINES = True  # every line runs on under its name and symbol: only ends that touch join
 
 is_name = TOP.is_name
 
@@ -33,20 +34,24 @@ NO_STRETCH = {'The Gullies'}  # printed across its six chutes, not in a gap of a
 LABEL_LINE = set()
 # the Gullies' and A-Z Chutes' numbers, the TO of TO CRON'S, a name cut by the inset's frame (FORBIDDEN FOREST, its
 # letters drawn twice), Stutzman's Rock (a landmark: no symbol, not on the trail report)
-DROP = [(t, None) for t in ('1 2 3', '4 5 6', 'TO', 'FORBIDDEN FORE', 'STUTZMAN’S ROCK')]
+DROP = [(t, None) for t in ('1 2 3', '4 5 6', 'TO', 'FORBIDDEN FORE', 'STUTZMAN’S ROCK', '0', '1', 'A', 'Z',
+                            'Z)', 'A Z)')]
 # as the resort's trail report names them (NAMES spells the rest)
-RENAME = {'THE BIG COULOIR': 'Big Couloir', 'KASTLE ROCK (A-Z)': 'Kastle Rock (A-Z Chutes)',
-          'PARACHUTE (A-Z)': 'Parachute (A-Z Chutes)', 'STEEP & DEEP': 'Steep and Deep',
-          '0-3 CACHE TREES': 'Cache Trees', '1-3 LITTLE GULLIES': 'Little Gullies',
+# the 2026-27 PDF's dashes aren't text: 0-3 CACHE TREES reads as 0 and 3 CACHE TREES, KASTLE ROCK (A-Z) as KASTLE ROCK
+RENAME = {'THE BIG COULOIR': 'Big Couloir', 'KASTLE ROCK': 'Kastle Rock (A-Z Chutes)',
+          'KASTLE ROCK A Z': 'Kastle Rock (A-Z Chutes)', 'PARACHUTE': 'Parachute (A-Z Chutes)', 'Z CHUTES': 'A-Z Chutes', 'STEEP & DEEP': 'Steep and Deep',
+          '3 CACHE TREES': 'Cache Trees', '3 LITTLE GULLIES': 'Little Gullies',
           'BONECRUSHER HIKING AREA': 'Bone Crusher', 'PLAIN JANE': 'Plain Jane Park', 'FORBIDDEN FOR': 'Forbidden Forest',
           'CALAMITY JANE': 'Calamity Jane (Upper)'}  # its upper part, beside the Swift Current lift's top
 RENAME_AT = []
-EXTRA = []
+# UPPER A-Z CHUTES is outlines on the 2026-27 PDF, not text
+EXTRA = [('Upper A-Z Chutes', 1662, 905, 'double-diamond')]
 SYMBOL_FIX = []
 SYMBOL_OF = []
 DISPLAY = {}
 GLADES = set()
 PARKS = TOP.PARKS
+KEEP_ID = TOP.KEEP_ID
 NO_LINE = {}
 NAMES = TOP.NAMES
 AREA_OF = TOP.AREA_OF

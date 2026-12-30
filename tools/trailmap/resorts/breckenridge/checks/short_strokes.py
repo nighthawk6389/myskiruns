@@ -1,6 +1,6 @@
 """Every trail-coloured stroke run Breckenridge's first extraction pass drops as shorter than 4 pt (regen.sh's flags:
 0.95-1.05 pt, the three trail colours, the panels excluded), with its drawing number, length and ends in PDF points
-and map px: the 8 lead-in stubs of 2.8-4 pt that regen.sh's second pass appends (352-359), and two 0.74 pt scraps
+and map px: the 8 lead-in stubs of 2.8-4 pt that regen.sh's second pass appends (351-358), and two 0.74 pt scraps
 it leaves out (--min-length 2.5).
 
     python3 tools/trailmap/resorts/breckenridge/checks/short_strokes.py
@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../
 from common import PDF  # noqa: E402
 from extract_pdf_vectors import bezier  # noqa: E402
 
-CLASSES = {(0.0, 0.0, 0.0): 'black', (0.01, 0.28, 0.82): 'blue', (0.02, 0.53, 0.02): 'green'}
+CLASSES = {(0.12, 0.11, 0.11): 'black', (0.01, 0.28, 0.82): 'blue', (0.02, 0.53, 0.02): 'green'}
 EXCLUDE = [(1326, 400, 1458, 925), (1094, 520, 1326, 925), (964, 685, 1086, 915), (8, 735, 168, 925)]
 X0, Y0, X1, Y1 = 0, 80, 1458, 925
 

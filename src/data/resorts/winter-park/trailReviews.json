@@ -64,11 +64,11 @@
      1716
     ],
     [
-     2526,
+     2525,
      1704
     ],
     [
-     2491,
+     2490,
      1687
     ],
     [
@@ -80,12 +80,12 @@
      2143
     ],
     [
-     3093,
+     3092,
      2131
     ],
     [
-     3064,
-     2113
+     3063,
+     2112
     ],
     [
      3039,
@@ -102,7 +102,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "whistlestop": {
@@ -123,7 +123,7 @@
      1644
     ],
     [
-     2527,
+     2526,
      1653
     ],
     [
@@ -140,7 +140,7 @@
     ],
     [
      1710,
-     1148
+     1147
     ],
     [
      1685,
@@ -148,7 +148,7 @@
     ],
     [
      1653,
-     1125
+     1124
     ],
     [
      1622,
@@ -189,7 +189,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "waterfall": {
@@ -215,17 +215,13 @@
      797
     ],
     [
-     3097,
-     787
-    ],
-    [
      3107,
-     783
+     782
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "wagon-train": {
@@ -239,7 +235,7 @@
      2288
     ],
     [
-     3466,
+     3467,
      2296
     ],
     [
@@ -255,13 +251,13 @@
      2308
     ],
     [
-     3595,
+     3594,
      2308
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "vista-dome": {
@@ -295,7 +291,7 @@
   "village-way": {
    "status": "confirmed",
    "polylines": [
-    15,
+    14,
     16,
     17,
     18,
@@ -322,7 +318,7 @@
     ],
     [
      2069,
-     2501
+     2500
     ],
     [
      2099,
@@ -341,7 +337,7 @@
      1043
     ],
     [
-     2035,
+     2034,
      1020
     ],
     [
@@ -369,7 +365,7 @@
      2247
     ],
     [
-     2452,
+     2451,
      2234
     ],
     [
@@ -401,7 +397,7 @@
      540
     ],
     [
-     2176,
+     2175,
      545
     ],
     [
@@ -413,7 +409,7 @@
      1706
     ],
     [
-     2904,
+     2903,
      1686
     ],
     [
@@ -479,7 +475,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "cranmer": {
@@ -492,8 +488,8 @@
    ],
    "drawn": [
     [
-     2400,
-     1917
+     2399,
+     1916
     ],
     [
      2415,
@@ -508,13 +504,13 @@
      1993
     ],
     [
-     2451,
+     2450,
      2020
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "vasquez-cirque-access": {
@@ -578,7 +574,7 @@
    ],
    "drawn": [
     [
-     2758,
+     2757,
      784
     ],
     [
@@ -604,7 +600,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "upper-arrowhead-loop": {
@@ -623,7 +619,7 @@
     ],
     [
      1508,
-     1519
+     1518
     ],
     [
      1515,
@@ -635,7 +631,7 @@
     ],
     [
      1537,
-     1433
+     1432
     ],
     [
      1554,
@@ -651,12 +647,12 @@
     ],
     [
      1607,
-     1338
+     1337
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "turnpike": {
@@ -729,8 +725,8 @@
    ],
    "drawn": [
     [
-     3344,
-     2374
+     3343,
+     2373
     ],
     [
      3378,
@@ -751,7 +747,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "thunderbird-traverse": {
@@ -771,40 +767,40 @@
     ],
     [
      2255,
-     963
+     964
     ],
     [
-     2284,
+     2285,
      965
     ],
     [
-     2310,
-     967
+     2324,
+     968
     ],
     [
-     2345,
-     969
+     2359,
+     970
     ],
     [
-     2377,
-     971
-    ],
-    [
-     2404,
+     2390,
      972
     ],
     [
-     2429,
+     2417,
      972
     ],
     [
-     2466,
+     2455,
+     973
+    ],
+    [
+     2467,
      973
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "thunderbird": {
@@ -835,13 +831,13 @@
      909
     ],
     [
-     2531,
+     2530,
      919
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "switchyard": {
@@ -942,11 +938,11 @@
      1621
     ],
     [
-     3437,
+     3438,
      1634
     ],
     [
-     3465,
+     3466,
      1643
     ],
     [
@@ -960,7 +956,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "sterling-way": {
@@ -984,7 +980,7 @@
     ],
     [
      1747,
-     1462
+     1463
     ],
     [
      1753,
@@ -997,7 +993,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "stagecoach": {
@@ -1012,7 +1008,7 @@
      1483
     ],
     [
-     3490,
+     3489,
      1508
     ],
     [
@@ -1034,7 +1030,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "sober-englishman": {
@@ -1100,16 +1096,16 @@
     ],
     [
      1252,
-     1583
+     1582
     ],
     [
      1268,
-     1549
+     1548
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "sky-pilot": {
@@ -1200,7 +1196,7 @@
      1931
     ],
     [
-     3601,
+     3600,
      1947
     ],
     [
@@ -1210,7 +1206,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "sharp-nose": {
@@ -1221,7 +1217,7 @@
    ],
    "drawn": [
     [
-     2954,
+     2953,
      1030
     ],
     [
@@ -1247,7 +1243,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "runaway": {
@@ -1259,14 +1255,14 @@
    "drawn": [
     [
      792,
-     1400
+     1401
     ],
     [
      820,
      1394
     ],
     [
-     851,
+     850,
      1387
     ],
     [
@@ -1280,7 +1276,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "roundhouse": {
@@ -1305,7 +1301,7 @@
     ],
     [
      1055,
-     1121
+     1120
     ],
     [
      1080,
@@ -1321,7 +1317,7 @@
     ],
     [
      668,
-     1282
+     1281
     ],
     [
      694,
@@ -1342,7 +1338,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "rollins-ridge": {
@@ -1357,7 +1353,7 @@
     ],
     [
      1356,
-     1048
+     1049
     ],
     [
      1381,
@@ -1382,7 +1378,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "rettas-run": {
@@ -1445,13 +1441,13 @@
      2408
     ],
     [
-     3221,
+     3220,
      2395
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "rainbow-cut": {
@@ -1503,7 +1499,7 @@
      1579
     ],
     [
-     1006,
+     1005,
      1616
     ],
     [
@@ -1525,7 +1521,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "quickdraw": {
@@ -1553,7 +1549,7 @@
     ],
     [
      3559,
-     1831
+     1830
     ],
     [
      3576,
@@ -1562,7 +1558,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "primrose": {
@@ -1749,7 +1745,7 @@
     ],
     [
      2260,
-     1996
+     1995
     ],
     [
      2267,
@@ -1768,13 +1764,13 @@
      2122
     ],
     [
-     2299,
+     2298,
      2141
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "outhouse": {
@@ -1805,13 +1801,13 @@
      1916
     ],
     [
-     1865,
+     1864,
      1910
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "needles-eye": {
@@ -1867,7 +1863,7 @@
      802
     ],
     [
-     2572,
+     2571,
      817
     ],
     [
@@ -1876,7 +1872,7 @@
     ],
     [
      2635,
-     847
+     848
     ],
     [
      2648,
@@ -1885,7 +1881,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "march-hare": {
@@ -1900,7 +1896,7 @@
      1812
     ],
     [
-     2472,
+     2471,
      1804
     ],
     [
@@ -1909,7 +1905,7 @@
     ],
     [
      2412,
-     1789
+     1790
     ],
     [
      2386,
@@ -1936,17 +1932,17 @@
      2035
     ],
     [
-     2836,
-     2024
+     2835,
+     2025
     ],
     [
      2809,
-     2009
+     2010
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "mary-jane": {
@@ -1984,7 +1980,7 @@
     ],
     [
      1400,
-     2200
+     2199
     ],
     [
      1430,
@@ -2003,11 +1999,11 @@
      2141
     ],
     [
-     1524,
+     1523,
      2128
     ],
     [
-     1874,
+     1873,
      1376
     ],
     [
@@ -2021,7 +2017,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "lupin": {
@@ -2145,7 +2141,7 @@
     ],
     [
      1586,
-     1927
+     1926
     ],
     [
      1592,
@@ -2156,7 +2152,7 @@
      1866
     ],
     [
-     1596,
+     1595,
      1831
     ],
     [
@@ -2178,7 +2174,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "long-haul": {
@@ -2189,12 +2185,12 @@
    ],
    "drawn": [
     [
-     692,
+     693,
      1593
     ],
     [
      718,
-     1584
+     1583
     ],
     [
      750,
@@ -2211,7 +2207,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "lonesome-whistle": {
@@ -2309,11 +2305,11 @@
      1597
     ],
     [
-     2877,
+     2876,
      1576
     ],
     [
-     2847,
+     2846,
      1552
     ],
     [
@@ -2327,7 +2323,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "little-raven": {
@@ -2354,7 +2350,7 @@
      858
     ],
     [
-     2598,
+     2597,
      870
     ],
     [
@@ -2364,7 +2360,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "little-pierre": {
@@ -2380,28 +2376,28 @@
     ],
     [
      1676,
-     2365
+     2364
     ],
     [
      1687,
-     2336
+     2335
     ],
     [
      1705,
-     2299
+     2298
     ],
     [
      1719,
-     2270
+     2269
     ],
     [
-     1731,
+     1730,
      2246
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "left-hand": {
@@ -2428,13 +2424,13 @@
      764
     ],
     [
-     2645,
+     2644,
      771
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "larry-sale": {
@@ -2466,13 +2462,13 @@
      2680
     ],
     [
-     1647,
+     1646,
      2668
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "larkspur": {
@@ -2484,7 +2480,7 @@
    "drawn": [
     [
      1743,
-     560
+     559
     ],
     [
      1764,
@@ -2509,7 +2505,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "juniper": {
@@ -2527,7 +2523,7 @@
      534
     ],
     [
-     1627,
+     1628,
      510
     ],
     [
@@ -2536,12 +2532,12 @@
     ],
     [
      1653,
-     471
+     472
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "jack-kendrick": {
@@ -2564,7 +2560,7 @@
      2619
     ],
     [
-     2956,
+     2957,
      2615
     ],
     [
@@ -2582,7 +2578,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "jabberwocky": {
@@ -2623,20 +2619,20 @@
      1894
     ],
     [
-     2914,
-     1860
+     2906,
+     1850
     ],
     [
-     2898,
-     1840
+     2887,
+     1827
     ],
     [
-     2876,
-     1814
+     2867,
+     1804
     ],
     [
-     2858,
-     1795
+     2848,
+     1785
     ],
     [
      2829,
@@ -2645,7 +2641,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "johnstone-junction": {
@@ -2740,7 +2736,7 @@
      2702
     ],
     [
-     1451,
+     1452,
      2681
     ],
     [
@@ -2754,7 +2750,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "hughes": {
@@ -2787,7 +2783,7 @@
      2372
     ],
     [
-     1936,
+     1935,
      1982
     ],
     [
@@ -2809,7 +2805,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "hookup": {
@@ -2901,7 +2897,7 @@
      1388
     ],
     [
-     2900,
+     2899,
      1380
     ],
     [
@@ -2915,7 +2911,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "golden-spike": {
@@ -2943,7 +2939,7 @@
     ],
     [
      1644,
-     1566
+     1565
     ],
     [
      1647,
@@ -2956,7 +2952,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "gandy-dancer": {
@@ -3008,7 +3004,7 @@
    ],
    "drawn": [
     [
-     3075,
+     3074,
      1471
     ],
     [
@@ -3030,7 +3026,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "freeriders": {
@@ -3057,13 +3053,13 @@
      1342
     ],
     [
-     1229,
+     1228,
      1307
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "fireberry-glade": {
@@ -3078,12 +3074,12 @@
      779
     ],
     [
-     1752,
+     1751,
      766
     ],
     [
      1780,
-     750
+     751
     ],
     [
      1804,
@@ -3095,7 +3091,7 @@
     ],
     [
      1857,
-     716
+     717
     ],
     [
      1892,
@@ -3108,7 +3104,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "forget-me-not": {
@@ -3128,7 +3124,7 @@
     ],
     [
      1552,
-     444
+     443
     ],
     [
      1570,
@@ -3139,12 +3135,8 @@
      398
     ],
     [
-     1615,
-     381
-    ],
-    [
-     1635,
-     365
+     1624,
+     374
     ],
     [
      1645,
@@ -3153,7 +3145,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "engeldive": {
@@ -3246,7 +3238,7 @@
   "easy-way": {
    "status": "confirmed",
    "polylines": [
-    14,
+    15,
     157,
     158
    ],
@@ -3261,7 +3253,7 @@
     ],
     [
      2733,
-     2710
+     2709
     ],
     [
      2766,
@@ -3274,7 +3266,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "eagle-wind": {
@@ -3322,7 +3314,7 @@
    ],
    "drawn": [
     [
-     1803,
+     1802,
      1806
     ],
     [
@@ -3360,7 +3352,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "dormouse": {
@@ -3415,8 +3407,8 @@
      2577
     ],
     [
-     2145,
-     2549
+     2144,
+     2548
     ],
     [
      2148,
@@ -3429,7 +3421,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "derailer": {
@@ -3571,7 +3563,7 @@
      1983
     ],
     [
-     595,
+     594,
      1964
     ],
     [
@@ -3585,7 +3577,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "columbine": {
@@ -3621,7 +3613,7 @@
     ],
     [
      659,
-     1139
+     1140
     ],
     [
      687,
@@ -3629,7 +3621,7 @@
     ],
     [
      713,
-     1122
+     1123
     ],
     [
      762,
@@ -3638,7 +3630,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "chuck-wagon": {
@@ -3675,23 +3667,23 @@
    ],
    "drawn": [
     [
-     2985,
+     2984,
      1833
     ],
     [
-     3008,
+     3007,
      1848
     ],
     [
-     3031,
+     3030,
      1863
     ],
     [
      3047,
-     1883
+     1884
     ],
     [
-     3060,
+     3059,
      1916
     ],
     [
@@ -3699,13 +3691,13 @@
      1946
     ],
     [
-     3072,
+     3071,
      1959
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "cannonball": {
@@ -3753,15 +3745,15 @@
    "drawn": [
     [
      1247,
-     816
+     815
+    ],
+    [
+     1245,
+     777
     ],
     [
      1246,
-     790
-    ],
-    [
-     1246,
-     753
+     752
     ],
     [
      1248,
@@ -3770,7 +3762,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "butchs-breezeway": {
@@ -3801,7 +3793,7 @@
      2597
     ],
     [
-     2865,
+     2864,
      2587
     ],
     [
@@ -3819,7 +3811,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "buckaroo": {
@@ -3879,7 +3871,7 @@
      1756
     ],
     [
-     720,
+     721,
      1744
     ],
     [
@@ -3889,7 +3881,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "bradleys-bash": {
@@ -3917,7 +3909,7 @@
     ],
     [
      2057,
-     2111
+     2112
     ],
     [
      2058,
@@ -3934,7 +3926,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "boiler": {
@@ -3977,12 +3969,16 @@
      1087
     ],
     [
-     659,
-     1060
+     649,
+     1069
     ],
     [
-     686,
-     1035
+     668,
+     1051
+    ],
+    [
+     694,
+     1027
     ],
     [
      716,
@@ -3991,7 +3987,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "black-coal": {
@@ -4084,12 +4080,12 @@
     ],
     [
      1071,
-     1170
+     1171
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "belle-fourche": {
@@ -4117,11 +4113,11 @@
     ],
     [
      2290,
-     540
+     539
     ],
     [
      2316,
-     548
+     547
     ],
     [
      2341,
@@ -4130,7 +4126,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "balch": {
@@ -4178,12 +4174,12 @@
     ],
     [
      1032,
-     1261
+     1262
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "awe-chute": {
@@ -4197,7 +4193,7 @@
      1244
     ],
     [
-     996,
+     995,
      1238
     ],
     [
@@ -4205,7 +4201,7 @@
      1232
     ],
     [
-     1056,
+     1055,
      1227
     ],
     [
@@ -4215,7 +4211,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "allan-phipps": {
@@ -4271,7 +4267,7 @@
      1549
     ],
     [
-     3181,
+     3182,
      1591
     ],
     [
@@ -4279,7 +4275,7 @@
      1620
     ],
     [
-     3175,
+     3176,
      1648
     ],
     [
@@ -4287,13 +4283,13 @@
      1686
     ],
     [
-     3168,
+     3169,
      1698
     ]
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "willetts-way": {
@@ -4346,7 +4342,7 @@
     ],
     [
      1168,
-     643
+     642
     ],
     [
      1166,
@@ -4358,7 +4354,7 @@
     ],
     [
      1161,
-     549
+     548
     ],
     [
      1158,
@@ -4367,7 +4363,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "over-n-underwood": {
@@ -4390,23 +4386,19 @@
     ],
     [
      2641,
-     2372
+     2373
     ],
     [
      2666,
      2357
     ],
     [
-     2688,
-     2343
+     2702,
+     2334
     ],
     [
-     2716,
-     2325
-    ],
-    [
-     2740,
-     2309
+     2728,
+     2317
     ],
     [
      2760,
@@ -4415,7 +4407,7 @@
    ],
    "mapDifficulty": null,
    "note": "Label printed in a gap of its own line or at its end: the stretch along the printed name, plus its pieces",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude"
   },
   "wildwood-glade": {
@@ -4528,10 +4520,10 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a painted cut, glade, bowl, park or Cirque run): marker at the label",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude",
    "labelAt": [
-    36.65,
+    36.62,
     38.52
    ]
   },
@@ -4541,10 +4533,10 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a painted cut, glade, bowl, park or Cirque run): marker at the label",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude",
    "labelAt": [
-    27.06,
+    27.04,
     62.94
    ]
   },
@@ -4554,10 +4546,10 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a painted cut, glade, bowl, park or Cirque run): marker at the label",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude",
    "labelAt": [
-    53.12,
+    53.15,
     85.34
    ]
   },
@@ -4723,10 +4715,10 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a painted cut, glade, bowl, park or Cirque run): marker at the label",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude",
    "labelAt": [
-    35.3,
+    35.27,
     81.09
    ]
   },
@@ -4775,11 +4767,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn (a painted cut, glade, bowl, park or Cirque run): marker at the label",
-   "at": "2026-10-01T14:10:25.000Z",
+   "at": "2026-12-30T12:36:03.000Z",
    "by": "claude",
    "labelAt": [
-    76.4,
-    73.51
+    76.37,
+    73.54
    ]
   },
   "marmot-flats": {
@@ -4806,6 +4798,19 @@
    "labelAt": [
     69.82,
     68.05
+   ]
+  },
+  "dilly-dally-alley": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn (a painted cut, glade, bowl, park or Cirque run): marker at the label",
+   "at": "2026-12-30T12:36:03.000Z",
+   "by": "claude",
+   "labelAt": [
+    73.84,
+    59.42
    ]
   },
   "little-ten": {

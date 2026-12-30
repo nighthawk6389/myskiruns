@@ -1,15 +1,16 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Seeded by tools/trailmap/seed_roster.py from the 2025-26 map PDF's own text
-// (tools/trailmap/pdf_labels.py): every name is real text in its trail's
-// colour, with its symbol beside it. No readers: each line piece was matched
+// Seeded by tools/trailmap/seed_roster.py from the 2026-27 map PDF. That PDF
+// draws its names as outlines, on last season's map: they are the 2025-26
+// PDF's own text (names_2025-26.json) with this season's changes (names.py),
+// each with its symbol beside it. No readers: each line piece was matched
 // to the name printed along it, at its end or in a gap of it, and checked on
 // region crops. Difficulty is the printed symbol; "Extreme Terrain" (EX) is
 // double-black. Bowl and chute names printed with no symbol of their own take
 // their bowl's (Contest and Horseshoe Bowls, the Peak 7 bowls, Six Senses,
 // Serenity Bowl, South Col, Snow White, Lake Chutes / Imperial Bowl: double-
-// black; North Bowl's chutes: black), and Alpine Alley its black line. The four
-// terrain parks print no symbol: seed_roster's default (blue). 40 names have
+// black; North Bowl's chutes: black), and Alpine Alley its black line. The three
+// terrain parks print no symbol: seed_roster's default (blue). 39 names have
 // no drawn line (bowls, open areas, kids' zones, parks): markers at the label.
 // x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
@@ -191,7 +192,6 @@ export const trails: Trail[] = [
   { id: 'toms-baby', name: "Tom's Baby", difficulty: 'double-black', peak: 'breckenridge' },
   { id: 'toms-mom', name: "Tom's Mom", difficulty: 'double-black', peak: 'breckenridge' },
   { id: 'too-much', name: 'Too Much', difficulty: 'black', peak: 'breckenridge' },
-  { id: 'toyota-banked-slalom', name: 'Toyota Banked Slalom', difficulty: 'blue', peak: 'breckenridge', isTerrainPark: true },
   { id: 'trinity', name: 'Trinity', difficulty: 'double-black', peak: 'breckenridge' },
   { id: 'trygves', name: "Trygve's", difficulty: 'green', peak: 'breckenridge' },
   { id: 'tunnel', name: 'Tunnel', difficulty: 'black', peak: 'breckenridge' },

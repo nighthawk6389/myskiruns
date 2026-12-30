@@ -482,10 +482,10 @@ Final URL: https://www.myskiruns.app/?resort=winter-park (shown as myskiruns.app
 
 | Headlines | | Descriptions |
 |---|---|---|
-| Winter Park Trail Map *(pin 1)* | 21 | Tap any of the 172 runs on the Winter Park trail map to mark it skied. See what's left. |
+| Winter Park Trail Map *(pin 1)* | 21 | Tap any of the 173 runs on the Winter Park trail map to mark it skied. See what's left. |
 | Interactive Winter Park Map *(pin 1)* | 27 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Winter Park Run Tracker | 23 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| 172 Winter Park Runs, One Map | 29 | Rate today's conditions on any Winter Park run and see what other skiers report. |
+| 173 Winter Park Runs, One Map | 29 | Rate today's conditions on any Winter Park run and see what other skiers report. |
 | Ski Every Run at Winter Park | 28 |  |
 | Track Your Winter Park Runs | 27 |  |
 | Mary Jane and Winter Park | 25 |  |
@@ -508,10 +508,10 @@ Final URL: https://www.myskiruns.app/?resort=breckenridge (shown as myskiruns.ap
 
 | Headlines | | Descriptions |
 |---|---|---|
-| Breckenridge Trail Map *(pin 1)* | 22 | Tap any of the 197 runs on the Breckenridge trail map to mark it skied. See what's left. |
+| Breckenridge Trail Map *(pin 1)* | 22 | Tap any of the 196 runs on the Breckenridge trail map to mark it skied. See what's left. |
 | Interactive Breckenridge Map *(pin 1)* | 28 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Breckenridge Run Tracker | 24 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| 197 Breckenridge Runs, One Map | 30 | Rate today's conditions on any Breckenridge run and see what other skiers report. |
+| 196 Breckenridge Runs, One Map | 30 | Rate today's conditions on any Breckenridge run and see what other skiers report. |
 | Ski Every Run at Breckenridge | 29 |  |
 | Track Your Breckenridge Runs | 28 |  |
 | Peaks 6 Through 10 | 18 |  |
@@ -534,10 +534,10 @@ Final URL: https://www.myskiruns.app/?resort=copper-mountain (shown as myskiruns
 
 | Headlines | | Descriptions |
 |---|---|---|
-| Copper Mountain Trail Map *(pin 1)* | 25 | Tap any of 128 runs on the Copper Mountain trail map to mark it skied. See what's left. |
+| Copper Mountain Trail Map *(pin 1)* | 25 | Tap any of 127 runs on the Copper Mountain trail map to mark it skied. See what's left. |
 | Interactive Copper Trail Map *(pin 1)* | 28 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Copper Mountain Run Tracker | 27 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| 128 Copper Runs to Check Off | 28 | Rate today's conditions on any Copper run and see what other skiers report. |
+| 127 Copper Runs to Check Off | 28 | Rate today's conditions on any Copper run and see what other skiers report. |
 | Ski Every Run at Copper | 23 |  |
 | Track the Copper Runs You Ski | 29 |  |
 | Copper Mountain, Colorado | 25 |  |
@@ -560,10 +560,10 @@ Final URL: https://www.myskiruns.app/?resort=keystone (shown as myskiruns.app/Ke
 
 | Headlines | | Descriptions |
 |---|---|---|
-| Keystone Trail Map *(pin 1)* | 18 | Tap any of the 145 runs on the Keystone trail map to mark it skied. See what's left. |
+| Keystone Trail Map *(pin 1)* | 18 | Tap any of the 148 runs on the Keystone trail map to mark it skied. See what's left. |
 | Interactive Keystone Trail Map *(pin 1)* | 30 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Keystone Run Tracker | 20 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| 145 Keystone Runs to Check Off | 30 | Rate today's conditions on any Keystone run and see what other skiers report. |
+| 148 Keystone Runs to Check Off | 30 | Rate today's conditions on any Keystone run and see what other skiers report. |
 | Ski Every Run at Keystone | 25 |  |
 | Track Your Keystone Runs | 24 |  |
 | Dercum, North Peak, Outback | 27 |  |
@@ -690,10 +690,10 @@ Final URL: https://www.myskiruns.app/?resort=big-sky (shown as myskiruns.app/Big
 
 | Headlines | | Descriptions |
 |---|---|---|
-| Big Sky Trail Map *(pin 1)* | 17 | Tap any of the 323 runs on the Big Sky trail map to mark it skied. See what's left. |
+| Big Sky Trail Map *(pin 1)* | 17 | Tap any of the 322 runs on the Big Sky trail map to mark it skied. See what's left. |
 | Interactive Big Sky Trail Map *(pin 1)* | 29 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Big Sky Run Tracker | 19 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| 323 Big Sky Runs to Check Off | 29 | Rate today's conditions on any Big Sky run and see what other skiers report. |
+| 322 Big Sky Runs to Check Off | 29 | Rate today's conditions on any Big Sky run and see what other skiers report. |
 | Ski Every Run at Big Sky | 24 |  |
 | Track the Big Sky Runs You Ski | 30 |  |
 | Lone Peak to Spanish Peaks | 26 |  |
@@ -1314,10 +1314,10 @@ Final URL: https://www.myskiruns.app/?resort=mt-hood-meadows (shown as myskiruns
 
 | Headlines | | Descriptions |
 |---|---|---|
-| Mt. Hood Meadows Trail Map *(pin 1)* | 26 | Tap any of 126 runs on the Mt. Hood Meadows trail map to mark it skied. See what's left. |
+| Mt. Hood Meadows Trail Map *(pin 1)* | 26 | Tap any of 125 runs on the Mt. Hood Meadows trail map to mark it skied. See what's left. |
 | Interactive Hood Meadows Map *(pin 1)* | 28 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Mt. Hood Meadows Run Tracker | 28 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| 126 Hood Meadows Runs, One Map | 30 | Rate today's conditions on any Hood Meadows run and see what other skiers report. |
+| 125 Hood Meadows Runs, One Map | 30 | Rate today's conditions on any Hood Meadows run and see what other skiers report. |
 | Ski Every Run at Hood Meadows | 29 |  |
 | Track Your Hood Meadows Runs | 28 |  |
 | Cascade to Heather Canyon | 25 |  |
@@ -1471,25 +1471,25 @@ Negative keywords (this ad group): meadows, hiking, hike, gondola, summer, parki
 | Text | Line 1 | Line 2 | Page |
 |---|---|---|---|
 | Park City Mountain Map | 345 runs to check off | Park City and Canyons | https://www.myskiruns.app/?resort=park-city |
-| Big Sky Trail Map | 323 runs to check off | Lone Peak to Spanish Peaks | https://www.myskiruns.app/?resort=big-sky |
+| Big Sky Trail Map | 322 runs to check off | Lone Peak to Spanish Peaks | https://www.myskiruns.app/?resort=big-sky |
 | Palisades Tahoe Trail Map | 247 runs to check off | Palisades and Alpine Meadows | https://www.myskiruns.app/?resort=palisades-tahoe |
 | Alpine Meadows Trail Map | 106 runs to check off | Alpine's front and back sides | https://www.myskiruns.app/?resort=palisades-tahoe&panel=alpine-front |
 | Whistler Blackcomb Map | 232 runs to check off | Whistler and Blackcomb | https://www.myskiruns.app/?resort=whistler-blackcomb |
 | Deer Valley Trail Map | 207 runs to check off | Bald Mountain to East Village | https://www.myskiruns.app/?resort=deer-valley |
-| Breckenridge Trail Map | 197 runs to check off | Peaks 6 Through 10 | https://www.myskiruns.app/?resort=breckenridge |
+| Breckenridge Trail Map | 196 runs to check off | Peaks 6 Through 10 | https://www.myskiruns.app/?resort=breckenridge |
 | Vail Trail Map | 194 runs to check off | Back Bowls & Blue Sky Basin | https://www.myskiruns.app/?resort=vail |
 | Vail Back Bowls Map | 54 runs to check off | Sun Down, Sun Up, China, Siberia | https://www.myskiruns.app/?resort=vail&panel=back-bowls |
 | Blue Sky Basin Map | 21 runs to check off | Pete's Bowl and Earl's Bowl | https://www.myskiruns.app/?resort=vail&panel=blue-sky |
 | Steamboat Trail Map | 189 runs to check off | Mt. Werner to Mahogany Ridge | https://www.myskiruns.app/?resort=steamboat |
 | Mammoth Mountain Map | 182 runs to check off | Summit to the Back Side | https://www.myskiruns.app/?resort=mammoth |
 | Snowbird Trail Map | 181 runs to check off | Gad Valley to Mineral Basin | https://www.myskiruns.app/?resort=snowbird |
-| Winter Park Trail Map | 172 runs to check off | Mary Jane and Winter Park | https://www.myskiruns.app/?resort=winter-park |
+| Winter Park Trail Map | 173 runs to check off | Mary Jane and Winter Park | https://www.myskiruns.app/?resort=winter-park |
 | Beaver Creek Trail Map | 168 runs to check off | Birds of Prey to Arrowhead | https://www.myskiruns.app/?resort=beaver-creek |
 | Crested Butte Trail Map | 161 runs to check off | The Extremes to Ten Peaks | https://www.myskiruns.app/?resort=crested-butte |
 | Teocalli Bowls Map | 24 runs to check off | The High Lift's 16 numbered runs | https://www.myskiruns.app/?resort=crested-butte&panel=teocalli-bowls |
 | Sun Peaks Trail Map | 157 runs to check off | Tod, Sundance & Morrisey | https://www.myskiruns.app/?resort=sun-peaks |
+| Keystone Trail Map | 148 runs to check off | Dercum, North Peak, Outback | https://www.myskiruns.app/?resort=keystone |
 | Arapahoe Basin Trail Map | 148 runs to check off | Pallavicini to Zuma Bowl | https://www.myskiruns.app/?resort=arapahoe-basin |
-| Zuma Bowl Trail Map | 32 runs to check off | Zuma Cornice to Elk Meadows | https://www.myskiruns.app/?resort=arapahoe-basin&panel=zuma-bowl |
 
 **Callouts:** Free to Use · No App to Download · No Sign-Up Needed · Works Offline · No GPS Needed · Trip Recaps to Share · Skier-Rated Conditions · 7,472 Runs on 55 Maps · Phone, Tablet or Computer · Add to Your Home Screen
 
@@ -1626,7 +1626,7 @@ Keywords: [myskiruns], [my ski runs], [myskiruns app], "my ski runs", "my ski ru
 | Killington Trail Map | 135 runs to check off | Skye Peak to Bear Mountain | https://www.myskiruns.app/?resort=killington |
 | Stowe Trail Map | 125 runs to check off | Mt. Mansfield & Spruce Peak | https://www.myskiruns.app/?resort=stowe |
 | Vail Trail Map | 194 runs to check off | Back Bowls & Blue Sky Basin | https://www.myskiruns.app/?resort=vail |
-| Breckenridge Trail Map | 197 runs to check off | Peaks 6 Through 10 | https://www.myskiruns.app/?resort=breckenridge |
+| Breckenridge Trail Map | 196 runs to check off | Peaks 6 Through 10 | https://www.myskiruns.app/?resort=breckenridge |
 | Park City Mountain Map | 345 runs to check off | Park City and Canyons | https://www.myskiruns.app/?resort=park-city |
 | Whistler Blackcomb Map | 232 runs to check off | Whistler and Blackcomb | https://www.myskiruns.app/?resort=whistler-blackcomb |
 

@@ -18,11 +18,15 @@ import collections, json, math, os, re, sys
 S, X0, Y0 = 3.2, 40, 165  # image px per PDF pt; the map clip's origin
 WORK = os.environ.get('WINTER_PARK_WORK', 'work/winter-park')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from decisions import CHECKED, UNNAMED  # noqa: E402,F401 (was exec(open('wp_checked.py').read()))
+sys.path.insert(1, 'tools/trailmap')
+from decisions import CHECKED, UNNAMED  # noqa: E402 (was exec(open('wp_checked.py').read()))
+from piece_points import by_id  # noqa: E402
 N = json.load(open(os.path.join(WORK, 'wp_names.json')))
 TXT = json.load(open(os.path.join(WORK, 'wp_labels.json')))
 P = {p['id']: p for p in json.load(open('src/data/resorts/winter-park/linePolylines.json'))['polylines']}
 W, H = 4224, 3152
+CHECKED, UNNAMED = by_id(CHECKED, P.values(), (W, H)), by_id(UNNAMED, P.values(), (W, H))
+assert sorted([*CHECKED, *UNNAMED]) == sorted(P), ('undecided pieces', sorted(set(P) - set(CHECKED) - set(UNNAMED)))
 for p in P.values():
     p['pt'] = [(X0 + x * 13.2, Y0 + y * 9.85) for x, y in p['points']]
 

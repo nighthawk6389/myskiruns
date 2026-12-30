@@ -1,5 +1,5 @@
 #!/bin/bash
-# Winter Park: rebuild the app data (src/data/resorts/winter-park/) from the 2025-26 trail-map PDF, whose trail
+# Winter Park: rebuild the app data (src/data/resorts/winter-park/) from the 2026-27 trail-map PDF, whose trail
 # lines are vector strokes and whose names are text in a font with no Unicode map (pdf_labels.py decodes them),
 # the reading scripts in this folder and the name of every line piece settled on crops (decisions.py; header.txt:
 # the trails.ts header). Run from anywhere; working files go to $WINTER_PARK_WORK (default work/winter-park,
@@ -7,7 +7,7 @@
 #
 #   tools/trailmap/resorts/winter-park/regen.sh            # data only
 #   IMAGES=1 tools/trailmap/resorts/winter-park/regen.sh   # also rewrite public/maps/winter-park.jpg
-#   FORCE=1 tools/trailmap/resorts/winter-park/regen.sh    # run on a PDF whose SHA-256 is not the 2025-26 one
+#   FORCE=1 tools/trailmap/resorts/winter-park/regen.sh    # run on a PDF whose SHA-256 is another edition's
 #
 # A person's reviews in trailReviews.json are kept; Claude's ("by": "claude") are rebuilt, keeping their
 # timestamps when nothing changed.
@@ -17,20 +17,22 @@ T=tools/trailmap; R=$T/resorts/winter-park; D=src/data/resorts/winter-park
 export WINTER_PARK_WORK=${WINTER_PARK_WORK:-$PWD/work/winter-park}; W=$WINTER_PARK_WORK
 mkdir -p "$W/tiles" "$D"
 
-# 1. the PDF: skimap.org's copy of the resort's 2025-26 map (map 36019, "2025-2026 Downhill Ski Map" by James
-#    Niehues; the page redirects to https://files.skimap.org/be74hf0apl2iydiexnnzcz095xgm.pdf; plain curl works).
-#    A copy put at $W/winterpark.pdf by hand is used as is.
+# 1. the PDFs: skimap.org's copies (byte for byte the resort's exports) of the 2026-27 map (map 47103, title
+#    26-27_WP_Winter-Trail-Map-FINAL) and of the 2025-26 one (map 36019, 25-26_WP_Winter-Trail-Map-FINAL), whose
+#    embedded copy of the painting is sharper; plain curl works. Copies put in $W by hand are used as they are.
+#    align.py brings the new page onto the old one's frame, with that painting: winterpark.pdf, which the rest reads.
+get() {
+  [ -f "$W/$1" ] || { curl -sSfL -A 'Mozilla/5.0 (X11; Linux x86_64) Chrome/124.0' -o "$W/$1.part" "https://skimap.org/skimaps/view/$2" && mv "$W/$1.part" "$W/$1"; }
+  GOT=$(sha256sum "$W/$1" | cut -d' ' -f1)
+  if [ "$GOT" != "$3" ]; then
+    echo "$1 is not the edition this data was built from (SHA-256 $GOT, expected $3)." >&2
+    [ -n "$FORCE" ] || { echo "A new edition: README, \"A new season's map\"; FORCE=1 runs anyway." >&2; exit 1; }
+  fi
+}
+get winterpark_2026-27.pdf 47103 5428ac1732e5366c3e122df66aa811391f0109309394dce919e7ff4a1707df1e  # 6,131,982 bytes
+get winterpark_2025-26.pdf 36019 2323f3d992472b223f5dd354b0eff72049b514334ffdba8179950e040da08e94  # 34,921,233 bytes
 PDF=$W/winterpark.pdf
-SHA=2323f3d992472b223f5dd354b0eff72049b514334ffdba8179950e040da08e94  # 34,921,233 bytes, fetched 2026-10-01
-if [ ! -f "$PDF" ]; then
-  curl -sSfL -A 'Mozilla/5.0 (X11; Linux x86_64) Chrome/124.0' -o "$PDF.part" https://skimap.org/skimaps/view/36019
-  mv "$PDF.part" "$PDF"
-fi
-GOT=$(python3 -c "import hashlib, sys; print(hashlib.sha256(open(sys.argv[1], 'rb').read()).hexdigest())" "$PDF")
-if [ "$GOT" != "$SHA" ]; then
-  echo "winterpark.pdf is not the 2025-26 edition this data was built from (SHA-256 $GOT, expected $SHA)." >&2
-  [ -n "$FORCE" ] || { echo "A new edition needs its decisions redone (README, \"A new season's map\"); FORCE=1 runs anyway." >&2; exit 1; }
-fi
+if [ ! -f "$PDF" ] || [ "$W/winterpark_2026-27.pdf" -nt "$PDF" ] || [ $R/align.py -nt "$PDF" ]; then python3 $R/align.py; fi
 
 # 2. the map image: the page inside the map's frame (no logo band, legend panel or sponsor strip) at 3.2 px/pt,
 #    4224x3152; the pieces, stretches and markers are on the same grid
@@ -55,11 +57,13 @@ python3 $T/extract_pdf_vectors.py "$PDF" --clip $CLIP --scale 3.2 --color blue=0
   --min-width 0.95 --max-width 1.05 --append --out "$W/pieces.json"
 python3 - "$W/pieces.json" $D/linePolylines.json <<'PY'
 import json, sys
-sys.path.insert(0, 'tools/trailmap/resorts/winter-park')
+sys.path[:0] = ['tools/trailmap/resorts/winter-park', 'tools/trailmap']
 from decisions import UNNAMED
+from piece_points import by_id
 d = json.load(open(sys.argv[1]))
+UNNAMED = by_id(UNNAMED, d['polylines'], (4224, 3152))
 d['_source'] = ("PDF vector strokes (tools/trailmap/extract_pdf_vectors.py): the 1.25 pt green, blue and black strokes of "
-                "Winter Park's 2025-26 map, plus White Rabbit, Lower Parkway, Lonesome Whistle and Jabberwocky's blue "
+                "Winter Park's 2026-27 map, plus White Rabbit, Lower Parkway, Lonesome Whistle and Jabberwocky's blue "
                 "strokes, drawn at 1.0 pt (ids 221-231). Lifts are red; the wide green 'Easiest Route to WP Base' "
                 "bands are 6 pt strokes under green lines and are not extracted")
 d['_unnamed'] = {str(k): v for k, v in UNNAMED.items()}

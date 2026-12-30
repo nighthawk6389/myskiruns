@@ -1,5 +1,5 @@
 #!/bin/bash
-# Copper Mountain: rebuild the app data (src/data/resorts/copper-mountain/) from the 2025-26 trail-map PDF, the glyph
+# Copper Mountain: rebuild the app data (src/data/resorts/copper-mountain/) from the 2026-27 trail-map PDF, the glyph
 # letter table (letters.json), the naming decisions settled on crops (decisions.py) and the trail list's header
 # (header.txt), with the scripts in this folder (see README.md). Run from anywhere; working files go to
 # $COPPER_MOUNTAIN_WORK (default work/copper-mountain, git-ignored).
@@ -16,32 +16,32 @@ T=tools/trailmap; C=$T/resorts/copper-mountain; D=src/data/resorts/copper-mounta
 export COPPER_MOUNTAIN_WORK=${COPPER_MOUNTAIN_WORK:-$PWD/work/copper-mountain}; W=$COPPER_MOUNTAIN_WORK
 mkdir -p "$W"
 
-# 1. the PDF: the 2025-26 main map as exported on 2025-11-06 ("FY26_Main Trail Map_WEB"), kept by skimap.org as map
-#    36383 (plain curl works; the view URL redirects to the file). coppercolorado.com now links a re-export of
-#    2025-12-17 that is not this file (README.md, "Source"). A copy placed in the work folder by hand is used as is.
-SHA=a9a6134263c29bef51e495b9160467da2b2cf0d5b4fe447437b53c04e2cb49bc
+# 1. the PDF: the 2026-27 main map, "FY27_Maps_Web_MainTrailMap", linked from
+#    https://www.coppercolorado.com/the-mountain/trail-area-maps/winter-trail-map/ (plain curl works). A copy placed in
+#    the work folder by hand is used as is.
+SHA=7070b58fca1a96d1b183533d006bae82b68bdc7c7d47de19d4a56ffa4b44ca46
 if [ ! -f "$W/copper.pdf" ]; then
-  curl -sSfL -A 'Mozilla/5.0 (X11; Linux x86_64) Chrome/124.0' -o "$W/copper.pdf.part" https://skimap.org/skimaps/view/36383
+  curl -sSfL -A 'Mozilla/5.0 (X11; Linux x86_64) Chrome/124.0' -o "$W/copper.pdf.part" \
+    https://cms.coppercolorado.com/sites/default/files/2026-11/FY27_Maps_Web_MainTrailMap.pdf
   mv "$W/copper.pdf.part" "$W/copper.pdf"
 fi
 GOT=$(sha256sum "$W/copper.pdf" | cut -d' ' -f1)
 if [ "$GOT" != "$SHA" ]; then
   echo "$W/copper.pdf is not the PDF this data was built from:" >&2
-  echo "  SHA-256 $GOT, expected $SHA (2206732 bytes)." >&2
+  echo "  SHA-256 $GOT, expected $SHA (2192680 bytes)." >&2
   if [ -z "$FORCE" ]; then
-    echo "Another edition renumbers the PDF's drawings (lines.py's skips) and line pieces (decisions.py): see" >&2
-    echo "README.md, \"A new season's map\". To go on anyway: FORCE=1 $0" >&2
+    echo "Another edition: see README.md, \"A new season's map\". To go on anyway: FORCE=1 $0" >&2
     exit 1
   fi
   echo "FORCE=1: going on." >&2
 fi
 
 # 2. the map image (3911x2708): the PDF's vector layer rendered at 3 px/pt and matted over the embedded painting
-#    (xref 258, 1817x1465 px) upscaled with Lanczos, over the map's clip. Its size sets the overlays' percent
+#    (xref 251, 1817x1465 px) upscaled with Lanczos, over the map's clip. Its size sets the overlays' percent
 #    coordinates, so it is made whenever it is missing.
-if [ ! -f "$W/map.png" ] || [ -n "$IMAGES" ]; then
+if [ ! -f "$W/map.png" ] || [ "$W/copper.pdf" -nt "$W/map.png" ] || [ -n "$IMAGES" ]; then
   python3 $T/matte_pdf_layer.py --pdf "$W/copper.pdf" --out "$W/map.png" --scale 3.0 --clip 0,150,1303.44,1052.54 \
-    --xref 258 > "$W/matte.log"; cut -c1-120 "$W/matte.log"
+    --xref 251 > "$W/matte.log"; cut -c1-120 "$W/matte.log"
 fi
 if [ -n "$IMAGES" ]; then
   python3 -c "
@@ -77,11 +77,14 @@ old = s[s.index('// Seeded'):s.index('export const peaks')]
 open(f, 'w').write(s.replace(old, open('$C/header.txt').read()))
 PY
 python3 - <<PY
-import json
-exec(open('$C/decisions.py').read())
+import json, sys
+sys.path[:0] = ['$C', '$T']
+from decisions import UNNAMED
+from piece_points import by_id
 d = json.load(open('$D/linePolylines.json'))
+UNNAMED = by_id(UNNAMED, d['polylines'], (3911, 2708))
 d['_unnamed'] = {str(k): v for k, v in sorted(UNNAMED.items())}
-d['_source'] = ('Copper Mountain 2025-26 main map PDF: centre lines of the outlined trail lines (filled outlines thinned to a '
+d['_source'] = ('Copper Mountain 2026-27 main map PDF: centre lines of the outlined trail lines (filled outlines thinned to a '
                  'skeleton and traced between junctions) plus the few drawn as plain strokes; percent of the 3911x2708 map image')
 json.dump(d, open('$D/linePolylines.json', 'w'))
 PY

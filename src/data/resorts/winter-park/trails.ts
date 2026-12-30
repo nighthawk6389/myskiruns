@@ -1,20 +1,20 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Seeded by tools/trailmap/seed_roster.py from the 2025-26 map PDF's own text:
+// Seeded by tools/trailmap/seed_roster.py from the 2026-27 map PDF's own text:
 // every name is real text there, in its trail's colour, with its symbol beside
 // it (the name font has no Unicode map, so names were decoded from its glyph
-// ids). No readers: each line piece was matched to the name printed along it
-// or at its end, and checked on region crops. Difficulty is the printed
-// symbol. Winter Park's "More Difficult (Advanced Intermediate)" (a blue
-// square with a black diamond; its trails are drawn as black lines with black
-// names) is black here, and "Extreme Terrain" (EX) is double-black. The Cirque
-// key rates all Cirque terrain EX, so its nine numbered runs and the
-// unsymbolled G-Face, Go-Joe, JR South and JR North are double-black. A trail
-// printed with two ratings takes the majority, the harder one on a tie
-// (Columbine black; March Hare, White Rabbit, Mary Jane, Lonesome Whistle
-// blue; Village Way green). Parks print no symbol: seed_roster's default
-// (blue). 58 names have no drawn line (painted cuts, bowls, parks, the Cirque
-// runs): markers at the label. x/y/baseY/width are unused layout fields.
+// ids). No readers: each line piece was matched to the name printed along it or
+// at its end, and checked on region crops. Difficulty is the printed symbol.
+// Winter Park's "More Difficult (Advanced Intermediate)" (a blue square with a
+// black diamond; its trails are drawn as black lines with black names) is black
+// here, and "Extreme Terrain" (EX) is double-black. The Cirque key rates all
+// Cirque terrain EX, so its nine numbered runs and the unsymbolled G-Face, Go-
+// Joe, JR South and JR North are double-black. A trail printed with two ratings
+// takes the majority, the harder one on a tie (Columbine black; March Hare,
+// White Rabbit, Mary Jane, Lonesome Whistle blue; Village Way green). Parks
+// print no symbol: seed_roster's default (blue). 59 names have no drawn line
+// (painted cuts, bowls, parks, the Cirque runs): markers at the label.
+// x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'winter-park', name: 'Winter Park Resort', elevation: 12060, x: 0, y: 0, baseY: 0, width: 0 },
 ];
@@ -56,6 +56,7 @@ export const trails: Trail[] = [
   { id: 'coupler', name: 'Coupler', difficulty: 'black', peak: 'winter-park' },
   { id: 'cranmer', name: 'Cranmer', difficulty: 'blue', peak: 'winter-park' },
   { id: 'derailer', name: 'Derailer', difficulty: 'black', peak: 'winter-park' },
+  { id: 'dilly-dally-alley', name: 'Dilly Dally Alley', difficulty: 'blue', peak: 'winter-park' },
   { id: 'dogpatch', name: 'Dogpatch', difficulty: 'blue', peak: 'winter-park' },
   { id: 'dormouse', name: 'Dormouse', difficulty: 'green', peak: 'winter-park' },
   { id: 'drunken-frenchman', name: 'Drunken Frenchman', difficulty: 'black', peak: 'winter-park' },

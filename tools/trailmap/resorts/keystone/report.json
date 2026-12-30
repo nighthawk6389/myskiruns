@@ -1,15 +1,70 @@
 {
- "_source": "Keystone's trail report: the trail feed (FR.TerrainStatusFeed) of keystoneresort.com's terrain and lift status page (/the-mountain/mountain-conditions/terrain-and-lift-status.aspx) as Common Crawl captured it on 2025-11-18 (CC-MAIN-2025-47, WARC crawl-data/CC-MAIN-2025-47/segments/1762439653041.91/warc/CC-MAIN-20251118181934-20251118211934-00937.warc.gz, offset 642781431, length 68151; tools/trailmap/reports/README.md): name, area (Bergman, Dercum Mountain, North Peak, Outback, Terrain Park) and difficulty, 142 trails. The names shown in the app follow its spelling where the map's differs (decisions.py, REPORT_NAMES).",
+ "_source": "Keystone's trail report: the trail feed (FR.TerrainStatusFeed) of keystoneresort.com's terrain and lift status page (/the-mountain/mountain-conditions/terrain-and-lift-status.aspx) on 2026-12-29 (tools/trailmap/reports/README.md): name, area (Bergman, Dercum Mountain, North Peak, Outback, Terrain Park) and difficulty, 144 trails. The names shown in the app follow its spelling where the map's differs (decisions.py, REPORT_NAMES).",
  "trails": [
   [
-   "Bald Mountain Glades",
+   "Miners",
    "Bergman",
-   "Black"
+   "Green"
+  ],
+  [
+   "Quandary",
+   "Bergman",
+   "Green"
+  ],
+  [
+   "Ten Mile",
+   "Bergman",
+   "Green"
   ],
   [
    "Buffalo",
    "Bergman",
    "Blue"
+  ],
+  [
+   "Grays",
+   "Bergman",
+   "Blue"
+  ],
+  [
+   "Jane's Journey",
+   "Bergman",
+   "Blue"
+  ],
+  [
+   "Ptarmigan",
+   "Bergman",
+   "Blue"
+  ],
+  [
+   "Red",
+   "Bergman",
+   "Blue"
+  ],
+  [
+   "Thorne",
+   "Bergman",
+   "Blue"
+  ],
+  [
+   "Torreys",
+   "Bergman",
+   "Blue"
+  ],
+  [
+   "Ute",
+   "Bergman",
+   "Blue"
+  ],
+  [
+   "Wichita",
+   "Bergman",
+   "Blue"
+  ],
+  [
+   "Bald Mountain Glades",
+   "Bergman",
+   "Black"
   ],
   [
    "Eagle's Nest",
@@ -22,19 +77,9 @@
    "Black"
   ],
   [
-   "Grays",
-   "Bergman",
-   "Blue"
-  ],
-  [
    "Indy Face",
    "Bergman",
    "Black"
-  ],
-  [
-   "Jane's Journey",
-   "Bergman",
-   "Blue"
   ],
   [
    "Liberty",
@@ -52,11 +97,6 @@
    "Black"
   ],
   [
-   "Miners",
-   "Bergman",
-   "Green"
-  ],
-  [
    "Nuchu",
    "Bergman",
    "Black"
@@ -65,21 +105,6 @@
    "Patriot",
    "Bergman",
    "Black"
-  ],
-  [
-   "Ptarmigan",
-   "Bergman",
-   "Blue"
-  ],
-  [
-   "Quandary",
-   "Bergman",
-   "Green"
-  ],
-  [
-   "Red",
-   "Bergman",
-   "Blue"
   ],
   [
    "Revolution",
@@ -92,24 +117,9 @@
    "Black"
   ],
   [
-   "Ten Mile",
-   "Bergman",
-   "Green"
-  ],
-  [
    "Tenderfoot Glades",
    "Bergman",
    "Black"
-  ],
-  [
-   "Thorne",
-   "Bergman",
-   "Blue"
-  ],
-  [
-   "Torreys",
-   "Bergman",
-   "Blue"
   ],
   [
    "Two If By Sea",
@@ -122,17 +132,92 @@
    "Black"
   ],
   [
-   "Ute",
-   "Bergman",
-   "Blue"
-  ],
-  [
-   "Wichita",
-   "Bergman",
-   "Blue"
-  ],
-  [
    "Acapulco Road",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Discovery",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Endeavor",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Freda's",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "H&H Mine",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Ina's Way",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Jaybird",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Last Chance",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Lost Mine",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Murphy's Mine",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Riperoo's Forest",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Riperoo's Glade",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Schoolmarm",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Scout",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Silver Spoon",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Ski-Daddle",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Tornado Alley",
+   "Dercum Mountain",
+   "Green"
+  ],
+  [
+   "Two Sled Road",
    "Dercum Mountain",
    "Green"
   ],
@@ -152,14 +237,184 @@
    "Blue"
   ],
   [
-   "Black Jack",
-   "Dercum Mountain",
-   "DoubleBlack"
-  ],
-  [
    "Bobtail",
    "Dercum Mountain",
    "Blue"
+  ],
+  [
+   "Cross-cut",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Dercum's Dash",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Flying Dutchman",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Frenchman",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Gassy Thompson",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Haywood",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Hoodoo",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Jackwacker",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Jacques St. James",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Midland",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Missouri",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Modest Girl",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Mozart",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Orfint Boy",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Paymaster",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "River Run",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Santa Fe",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Silvermaster",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Spring Dipper",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Swandyke",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Whipsaw",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Wild Irishman",
+   "Dercum Mountain",
+   "Blue"
+  ],
+  [
+   "Diamondback",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Go Devil - Lower",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Go Devil - Upper",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Ida Belle",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Jack Face",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Last Hoot",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Mineshaft",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Packsaddle Bowl",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Richter",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "The Edge",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Tiger Line",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Upper Frenchman",
+   "Dercum Mountain",
+   "Black"
+  ],
+  [
+   "Black Jack",
+   "Dercum Mountain",
+   "DoubleBlack"
   ],
   [
    "Brahma",
@@ -177,124 +432,9 @@
    "DoubleBlack"
   ],
   [
-   "Cross-cut",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Dercum's Dash",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Diamondback",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Discovery",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Endeavor",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Flying Dutchman",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Freda's",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Frenchman",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Gassy Thompson",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Go Devil - Lower",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Go Devil - Upper",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
    "Gun Barrel",
    "Dercum Mountain",
    "DoubleBlack"
-  ],
-  [
-   "H&H Mine",
-   "Dercum Mountain",
-   "TerrainPark"
-  ],
-  [
-   "Haywood",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Hoodoo",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Ida Belle",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Ina's Way",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Jack Face",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Jackwacker",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Jacques St. James",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Jaybird",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Last Chance",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Last Hoot",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Lost Mine",
-   "Dercum Mountain",
-   "Green"
   ],
   [
    "Lower Windows",
@@ -302,39 +442,9 @@
    "DoubleBlack"
   ],
   [
-   "Midland",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Mineshaft",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Missouri",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Modest Girl",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
    "Mouse Trap",
    "Dercum Mountain",
    "DoubleBlack"
-  ],
-  [
-   "Mozart",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Murphy's Mine",
-   "Dercum Mountain",
-   "Green"
   ],
   [
    "Narrow Gauge",
@@ -342,74 +452,9 @@
    "DoubleBlack"
   ],
   [
-   "Orfint Boy",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Packsaddle Bowl",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Paymaster",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Richter",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Riperoo's Forest",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Riperoo's Glade",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "River Run",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
    "Roulette",
    "Dercum Mountain",
    "DoubleBlack"
-  ],
-  [
-   "Santa Fe",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Schoolmarm",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Scout",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Silvermaster",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Silverspoon",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Ski-Daddle",
-   "Dercum Mountain",
-   "Green"
   ],
   [
    "Snake Pit",
@@ -417,54 +462,44 @@
    "DoubleBlack"
   ],
   [
-   "Spring Dipper",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "Swandyke",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
-   "The Edge",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Two Sled Road",
-   "Dercum Mountain",
-   "Green"
-  ],
-  [
-   "Upper Frenchman",
-   "Dercum Mountain",
-   "Black"
-  ],
-  [
-   "Whipsaw",
-   "Dercum Mountain",
-   "Blue"
-  ],
-  [
    "Wild Card",
    "Dercum Mountain",
    "DoubleBlack"
   ],
   [
-   "Wild Irishman",
-   "Dercum Mountain",
+   "Lower Prospector",
+   "North Peak",
+   "Green"
+  ],
+  [
+   "Anticipation",
+   "North Peak",
+   "Blue"
+  ],
+  [
+   "Foxtrot",
+   "North Peak",
+   "Blue"
+  ],
+  [
+   "Last Alamo",
+   "North Peak",
+   "Blue"
+  ],
+  [
+   "Prospector",
+   "North Peak",
+   "Blue"
+  ],
+  [
+   "Spillway",
+   "North Peak",
    "Blue"
   ],
   [
    "Ambush",
    "North Peak",
    "Black"
-  ],
-  [
-   "Anticipation",
-   "North Peak",
-   "Blue"
   ],
   [
    "Black Hawk",
@@ -492,11 +527,6 @@
    "Black"
   ],
   [
-   "Foxtrot",
-   "North Peak",
-   "Blue"
-  ],
-  [
    "Geronimo",
    "North Peak",
    "Black"
@@ -507,29 +537,9 @@
    "Black"
   ],
   [
-   "Last Alamo",
-   "North Peak",
-   "Blue"
-  ],
-  [
-   "Lower Prospector",
-   "North Peak",
-   "Green"
-  ],
-  [
    "Powdercap",
    "North Peak",
    "Black"
-  ],
-  [
-   "Prospector",
-   "North Peak",
-   "Blue"
-  ],
-  [
-   "Spillway",
-   "North Peak",
-   "Blue"
   ],
   [
    "Starfire",
@@ -537,14 +547,39 @@
    "Black"
   ],
   [
-   "Badger",
-   "Outback",
-   "Black"
-  ],
-  [
    "Big Horn",
    "Outback",
    "Blue"
+  ],
+  [
+   "Elk Run",
+   "Outback",
+   "Blue"
+  ],
+  [
+   "Lodgepole",
+   "Outback",
+   "Blue"
+  ],
+  [
+   "Oh Bob",
+   "Outback",
+   "Blue"
+  ],
+  [
+   "Porcupine",
+   "Outback",
+   "Blue"
+  ],
+  [
+   "The Willows",
+   "Outback",
+   "Blue"
+  ],
+  [
+   "Badger",
+   "Outback",
+   "Black"
   ],
   [
    "Bingo",
@@ -577,19 +612,9 @@
    "Black"
   ],
   [
-   "Elk Run",
-   "Outback",
-   "Blue"
-  ],
-  [
    "Goalpost Gully",
    "Outback",
    "Black"
-  ],
-  [
-   "Lodgepole",
-   "Outback",
-   "Blue"
   ],
   [
    "Mr. Toad's Wild Ride",
@@ -597,19 +622,9 @@
    "Black"
   ],
   [
-   "Oh Bob",
-   "Outback",
-   "Blue"
-  ],
-  [
    "Pika Glades",
    "Outback",
    "Black"
-  ],
-  [
-   "Porcupine",
-   "Outback",
-   "Blue"
   ],
   [
    "Puma Bowl",
@@ -645,11 +660,6 @@
    "The Trap",
    "Outback",
    "Black"
-  ],
-  [
-   "The Willows",
-   "Outback",
-   "Blue"
   ],
   [
    "The Wolf Den",
@@ -692,7 +702,7 @@
    "TerrainPark"
   ],
   [
-   "I-70",
+   "I-70 Cross Course",
    "Terrain Park",
    "TerrainPark"
   ],

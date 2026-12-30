@@ -14,6 +14,13 @@ TRACED   {panel: [(NAME, [(x, y), ...])]}  stretches the detector missed (a name
                                     linePolylines.json as pieces (listed in its _traced)
 """
 CHECKED = {'front-side': [
+    # 2026-27 image: the same lines, their pieces split elsewhere (Vail Village Catwalk's upper line lost its printed name)
+    ((2263, 805), 'RAMSHORN'),
+    ((903, 1269), 'CHOKER CUT OFF'),
+    ((1650, 1415), 'NORTHFACE CATWALK'),
+    ((2625, 1180), 'COLD FEET'),
+    ((3754, 1818), 'BWANA LOOP'),
+    ((3216, 1688), 'VAIL VILLAGE CATWALK'),
     # r_fs_e0/e1, c_fs_gc1/gc2/gc4.png: Game Creek Bowl: Showboat, The Woods, Baccarat (its square is unlisted: the EXTRA label), Dealer's Choice, Ouzo, Ouzo Glade, Faro, Deuces Wild, Club Walk, Game Trail and Lost Boy resume past their printed names; two green lines leave the EAGLE'S NEST RIDGE label for Eagle's Nest (the lower one through an unnamed circle, #2) and merge; Bwana's blue line crosses under the Pride lift
     ((4376, 431), 'SHOWBOAT'),
     ((4552, 389), 'THE WOODS'),
@@ -47,7 +54,6 @@ CHECKED = {'front-side': [
     ((2788, 1609), "LINDSEY'S"),
     ((2724, 1870), "LINDSEY'S"),
     ((2640, 1803), 'HEAD FIRST'),
-    ((2641, 1866), 'HEAD FIRST'),
     ((2514, 2026), '38'),
     ((2506, 1902), '38'),
     ((2414, 1838), 'MILL CREEK ROAD'),
@@ -136,7 +142,6 @@ CHECKED = {'front-side': [
     ((3323, 940), 'PIKA'),
     ((3447, 1026), 'PRACTICE PARKWAY'),
     ((3570, 991), 'PRACTICE PARKWAY'),
-    ((3285, 1086), 'PRACTICE PARKWAY'),
     ((3554, 1261), 'PRACTICE PARKWAY'),
     ((3543, 1054), 'COYOTE CROSSING'),
     ((3373, 1117), 'COYOTE CROSSING'),
@@ -195,6 +200,8 @@ CHECKED = {'front-side': [
     ((972, 1092), 'HAIRBAG ALLEY'),
     ((1044, 972), 'HAIRBAG ALLEY'),
 ], 'back-bowls': [
+    # 2026-27 image: the same line, its piece split elsewhere
+    ((1621, 1183), 'SUN UP CATWALK'),
     # r2_bb_0..7, c_bb_sd/su/sr2/tc/oe/bs1/bs3/top2/72/24/29/35.png: Sun Down Bowl's runs funnel into Sun Down Catwalk; Forever crosses the lift into it; Sun Up Catwalk and WFO run on to lift 5; Sleepytime Road east past its symbol; Tea Cup Glades' arrow to lift 36; Orient Express resumes below its label; Silk Road west from lift 21's top to Two Elk and along the bottom to lift 21's base; in the Blue Sky strip China Spur crosses its bridge down to Pete's Express, Cloud 9 runs from Pete's base to Skyline/Tea Cup, Kelly's Toll Road comes up to Skyline's base
     ((679, 1217), 'SUN DOWN CATWALK'),
     ((792, 1437), 'SUN DOWN CATWALK'),
@@ -210,7 +217,6 @@ CHECKED = {'front-side': [
     ((3406, 1540), 'SILK ROAD'),
     ((3756, 1456), 'SILK ROAD'),
     ((3765, 1465), 'SILK ROAD'),
-    ((3184, 1429), 'SILK ROAD'),
     ((2748, 467), 'SILK ROAD'),
     ((3014, 449), 'SILK ROAD'),
     ((3771, 1557), 'CHINA SPUR'),
@@ -273,6 +279,10 @@ CHECKED = {'front-side': [
     ((662, 909), 'STRAIGHT SHOT'),
     ((1179, 627), 'FOREVER'),
 ], 'blue-sky': [
+    # 2026-27 image: the same lines, their pieces split elsewhere
+    ((2552, 2813), 'SILK ROAD'),
+    ((1191, 3221), 'POPPYFIELDS'),
+    ((3787, 1546), "CJ'S GLADE"),
     # c_bs_ul/c9/mid/mid2/ml/cs/sk/top/ur/b1/b2/br/pf/21.png, g_bs_*.png: Blue Sky: each run's line resumes past its printed name (Resolution, Hornsilver, Skree Field, Steep & Deep, Lover's Leap, Iron Mask, Little Ollie, Heavy Metal, Champagne Glade, In The Wuides, The Divide, Encore, Grand Review); The Star's line starts beside Grand Review's and runs on past the slow zone; Cloud 9 comes from lift 37's top to its square and down (and round its dashed loop) to Big Rock Park's square; Big Rock Park's line runs from its square to lift 39's base, where Cloud 9 resumes (its second square) on to Tea Cup & Skyline; China Spur runs from its square to the bridge; Silk Road comes from the bridge past its square to lift 21's base and over the creek; Sleepytime Road comes from under the Tea Cup lift past Marmot Valley's top (diamond #22) and its square to lift 21's base; Marmot Valley from #22 to its label and on to lift 36; Kelly's Toll Road from lift 38's base to Skyline's base; Poppyfields from the panel's edge to lift 21's base
     ((2502, 791), 'SKREE FIELD'),
     ((2847, 848), "LOVER'S LEAP"),
@@ -304,7 +314,6 @@ CHECKED = {'front-side': [
     ((1150, 2125), 'CHINA SPUR'),
     ((971, 2240), 'CHINA SPUR'),
     ((1185, 2465), 'SILK ROAD'),
-    ((2745, 2763), 'SILK ROAD'),
     ((2756, 2747), 'SILK ROAD'),
     ((2224, 2847), 'SILK ROAD'),
     ((2921, 2869), 'SLEEPYTIME ROAD'),
@@ -323,12 +332,12 @@ CHECKED = {'front-side': [
     ((2078, 3054), 'POPPYFIELDS'),
 ]}
 UNNAMED = {'front-side': [
-    ((3140, 130), 'sky at the top edge, not a line'),
+    ((2438, 657), "the arrow on Windows Road's lower line, which is traced"),
+    ((3875, 896), 'Vail Sports icon, not a line'),
     ((4391, 204), 'black line through an unnamed diamond (#8) beside the Game Creek lift, no name printed'),
     ((4405, 320), 'black line through an unnamed diamond (#8) beside the Game Creek lift, no name printed'),
     ((4600, 562), "short blue run through an unnamed square (#15) to lift 7's base"),
     ((4511, 584), "short blue run through an unnamed square (#15) to lift 7's base"),
-    ((3587, 613), "Eagle's Nest services icon, not a line"),
     ((4968, 1801), "Gore Creek's edge, not a trail"),
     ((1731, 2354), "Gore Creek's edge, not a trail"),
     ((1979, 2424), "Gore Creek's edge, not a trail"),
@@ -339,28 +348,6 @@ UNNAMED = {'front-side': [
     ((2789, 2431), 'in-town bus route, not a trail'),
     ((2959, 2438), 'in-town bus route, not a trail'),
     ((3048, 2423), 'in-town bus route, not a trail'),
-    ((2252, 90), 'sky at the top edge, not a line'),
-    ((1747, 91), 'sky at the top edge, not a line'),
-    ((1855, 96), 'sky at the top edge, not a line'),
-    ((2024, 104), 'sky at the top edge, not a line'),
-    ((2245, 105), 'sky at the top edge, not a line'),
-    ((2422, 124), 'sky at the top edge, not a line'),
-    ((2449, 109), 'sky at the top edge, not a line'),
-    ((2550, 121), 'sky at the top edge, not a line'),
-    ((2574, 114), 'sky at the top edge, not a line'),
-    ((2595, 121), 'sky at the top edge, not a line'),
-    ((2667, 118), 'sky at the top edge, not a line'),
-    ((2697, 119), 'sky at the top edge, not a line'),
-    ((2728, 119), 'sky at the top edge, not a line'),
-    ((2784, 132), 'sky at the top edge, not a line'),
-    ((2756, 131), 'sky at the top edge, not a line'),
-    ((2813, 131), 'sky at the top edge, not a line'),
-    ((2912, 123), 'sky at the top edge, not a line'),
-    ((2873, 130), 'sky at the top edge, not a line'),
-    ((2926, 134), 'sky at the top edge, not a line'),
-    ((2954, 152), 'sky at the top edge, not a line'),
-    ((3100, 133), 'sky at the top edge, not a line'),
-    ((3100, 154), 'sky at the top edge, not a line'),
     ((3478, 2366), 'in-town bus route, not a trail'),
     ((3241, 2390), 'in-town bus route, not a trail'),
     ((3200, 2265), "Gore Creek's edge, not a trail"),
@@ -386,17 +373,14 @@ UNNAMED = {'front-side': [
     ((1148, 1637), "catwalk from lift 6's mid-station unloading west to lift 10's base, no name printed"),
     ((1564, 1632), 'kids-zone icon, not a line'),
     ((3841, 948), 'kids-zone icon, not a line'),
-    ((4039, 1183), 'kids-zone icon, not a line'),
-    ((2553, 1066), 'Vail Sports icon, not a line'),
     ((3065, 857), 'kids-zone icon, not a line'),
     ((3225, 869), 'kids-zone icon, not a line'),
-    ((3223, 988), 'kids-zone icon, not a line'),
     ((2082, 668), 'kids-zone icon, not a line'),
     ((568, 743), 'kids-zone icon, not a line'),
     ((1629, 570), "blue line from lift 11's top west along the ridge, no name printed"),
 ], 'back-bowls': [
+    ((921, 480), 'dashed black ridge road west to Wildwood, no name printed'),
     ((688, 489), 'dashed black ridge road west to Wildwood, no name printed'),
-    ((1002, 471), 'dashed black ridge road west to Wildwood, no name printed'),
     ((3926, 1801), "Blue Sky strip: dashed road from Pete's Express to Belle's Camp, no name printed here"),
     ((4461, 1958), "Blue Sky strip: dashed road on past Belle's Camp, no name printed here"),
     ((1986, 585), 'shared approach to Yonder and Yonder Gully from the top of Sun Up Express'),
@@ -404,6 +388,7 @@ UNNAMED = {'front-side': [
     ((2058, 546), 'shared approach to Yonder and Yonder Gully from the top of Sun Up Express'),
     ((606, 527), 'short line at the top of Sun Down Express, no name'),
 ], 'blue-sky': [
+    ((2550, 2350), 'the 9 of a CLOUD 9 label, not a line'),
     ((120, 3219), "Poppyfields' line where it comes out from under the legend at the panel's corner (its stretch right of the legend carries the name; joining the two would draw across the legend)"),
     ((2982, 764), "shared approach from lift 38's top (In The Wuides, Lover's Leap, Iron Mask and the runs below branch off it)"),
     ((3062, 1034), "shared approach to CJ's Glade, The Divide and Encore"),
@@ -429,7 +414,21 @@ CUTS = {'front-side': [
     ((3062, 1034), (3003, 907)),  # c_bs_top.png: the line from lift 38's top comes out from under the lift here and splits: Iron Mask west, the shared approach to CJ's Glade / The Divide / Encore east
 ]}
 
+# Trails drawn as separate sections with another run between them: trails:apply doesn't bridge them straight across
+# (Vail Village Catwalk's upper line ends at Born Free, 160 px over woods from the rest; Practice Parkway's loop at Coyote
+# Crossing, its lower line starting past the trees below)
+APART = {'front-side': ['VAIL VILLAGE CATWALK', 'PRACTICE PARKWAY']}
+# One gap to leave open (its middle): Silk Road's dashes stop on either side of the Mongolia lift, and the only lines
+# between are Bolshoi Ballroom's two branches, which trails:apply would follow (its --bridges lists such)
+GAPS = {'back-bowls': [('SILK ROAD', (3971, 513))]}
 TRACED = {'front-side': [
+    # 2026-27: stretches the re-exported image's detection breaks (z_2, z_3.png: the drawing is last season's)
+    ('WINDOWS ROAD', [(2388, 656), (2417, 659), (2438, 663), (2458, 667), (2467, 668)]),
+    ('WINDOWS ROAD', [(2530, 690), (2560, 693)]),
+    ('CHAOS CANYON', [(2576, 1195), (2586, 1193), (2596, 1189), (2603, 1184)]),
+    # 2026-27: its printed name (gone now) covered the start of this line last season; from Post Road's circle to Born Free
+    ('VAIL VILLAGE CATWALK', [(3156, 1640), (3166, 1652), (3176, 1664), (3186, 1674), (3198, 1684)]),
+    ('PRACTICE PARKWAY', [(3300, 1046), (3270, 1048), (3261, 1054), (3258, 1060), (3260, 1073), (3272, 1083), (3280, 1083), (3291, 1089), (3310, 1095), (3325, 1099), (3334, 1105), (3336, 1114)]),  # 2026-27: its loop, now under its name
     # symbol_audit.py --mode ends, audit e1: stubs past a symbol or a name that no piece covered
     ('S. RIM', [(1596, 656), (1605, 643), (1625, 630), (1645, 616), (1654, 608), (1665, 596), (1663, 585)]),  # along its name, which runs uphill from its diamond, to the hook above
     ('SOURDOUGH', [(854, 763), (861, 767), (869, 776), (871, 783), (868, 790), (859, 810), (859, 821), (861, 831), (871, 839), (886, 842)]),  # past its name, under the LIFT label, to its end
@@ -467,6 +466,9 @@ TRACED = {'front-side': [
     ('CHAOS CANYON', [(2560, 1197), (2500, 1207), (2468, 1220)]),  # c_fs_bf2.png: resumes below its name
     ('SPRUCE FACE', [(2370, 1119), (2353, 1150)]),  # c_fs_bf2.png: short line above its square
 ], 'back-bowls': [
+    # y_4.png: Poppyfields' solid line goes on under lift 21 to its arrow into Silk Road, which comes in from lift 21's foot
+    ('POPPYFIELDS', [(3083, 1358), (3107, 1367), (3123, 1371), (3140, 1377), (3152, 1389), (3179, 1412), (3207, 1437)]),
+    ('SILK ROAD', [(3218, 1449), (3192, 1445), (3162, 1442), (3130, 1443), (3097, 1445)]),
     # g_bb_st1/st2.png, s_bb_*.png: the Blue Sky roads along this panel's bottom edge, where the dashes run through
     # slow-zone hatching: Cloud 9 on past the bridge to Tea Cup & Skyline, Sleepytime Road down to lift 21, Kelly's Toll Road up to Skyline
     ('CLOUD 9', [(3180, 1653), (3150, 1649), (3118, 1641), (3084, 1631), (3058, 1613), (3033, 1593), (3015, 1577), (3012, 1564), (2978, 1564), (2941, 1563), (2908, 1562), (2871, 1565), (2833, 1574), (2801, 1582), (2764, 1590), (2730, 1601), (2689, 1615), (2660, 1609)]),
@@ -487,6 +489,8 @@ TRACED = {'front-side': [
     ('MARMOT VALLEY', [(2444, 1241), (2503, 1382)]),
     ('POPPYFIELDS WEST', [(2698, 514), (2712, 522), (2729, 531), (2746, 541), (2830, 588), (2912, 634)]),  # audit bb r02, g_bb_pw.png: its line from below Wapiti, then its name, to its square
 ], 'blue-sky': [
+    ('SILK ROAD', [(2192, 2802), (2200, 2814), (2212, 2836), (2215, 2848)]),  # y_6.png: the branch down to its arrow
+    ('SILK ROAD', [(2214, 2797), (2241, 2793), (2269, 2793), (2304, 2801), (2353, 2811), (2362, 2812)]),  # its dashes, now under lift 21's defibrillator icon
     ('HORNSILVER', [(647, 671), (662, 676), (680, 681), (700, 688), (719, 694), (729, 698), (765, 712), (799, 725)]),  # audit bs r00: from beside Grand Review under Pete's Express to its diamond
     ('CHAMPAGNE GLADE', [(3245, 788), (3643, 961)]),  # audit bs r02: along its printed name to its diamond
     ('IN THE WUIDES', [(3322, 1138), (3700, 1387)]),  # g_bs_all.png: along its printed name to its square

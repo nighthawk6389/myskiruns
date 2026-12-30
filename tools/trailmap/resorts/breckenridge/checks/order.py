@@ -1,10 +1,10 @@
 """The PDF's drawing order around given Breckenridge pieces: each piece's drawing number (first pass, the split's
-351 as its 250, and the second pass's stubs 352-359), with the reading's name for each, in a window around each
+350 as its 249, and the second pass's stubs 351-358), with the reading's name for each, in a window around each
 piece asked for. The artwork draws one trail's strokes one after another (the chutes' pairs: the line into the name,
-the line on past it), so a piece drawn inside another trail's group is that trail's (Frosty's Freeway: stubs 352
-and 353, then 16). Writes work/breckenridge/stubs/seq_of.json ({piece id: drawing number}).
+the line on past it), so a piece drawn inside another trail's group is that trail's (Frosty's Freeway: stubs 351
+and 352, then 15). Writes work/breckenridge/stubs/seq_of.json ({piece id: drawing number}).
 
-    python3 tools/trailmap/resorts/breckenridge/checks/order.py 16 352 353
+    python3 tools/trailmap/resorts/breckenridge/checks/order.py 15 351 352
 """
 import json, math, os, sys
 import pymupdf
@@ -15,8 +15,8 @@ from short_strokes import runs  # noqa: E402
 
 page = pymupdf.open(PDF)[0]
 seq_of = {i: s for i, (s, _, _) in enumerate(runs(page, 4, math.inf))}
-seq_of[351] = seq_of[250]
-seq_of.update({352 + k: s for k, (s, _, _) in enumerate(runs(page, 2.5, 4))})
+seq_of[350] = seq_of[249]
+seq_of.update({351 + k: s for k, (s, _, _) in enumerate(runs(page, 2.5, 4))})
 name_of = {l['id']: l['mapName'] for l in json.load(open(work('tiles/result_breck.json')))['lines']}
 os.makedirs(work('stubs'), exist_ok=True)
 json.dump(seq_of, open(work('stubs/seq_of.json'), 'w'))

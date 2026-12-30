@@ -3,8 +3,8 @@
  "trails": {
   "4-oclock": {
    "polylines": [
-    275,
-    276
+    274,
+    275
    ],
    "confidence": "high",
    "mapName": "4 O'CLOCK",
@@ -12,8 +12,8 @@
   },
   "9-lives": {
    "polylines": [
-    59,
-    60
+    58,
+    59
    ],
    "confidence": "high",
    "mapName": "9 LIVES",
@@ -21,9 +21,9 @@
   },
   "a-chair-line": {
    "polylines": [
+    166,
     167,
-    168,
-    169
+    168
    ],
    "confidence": "high",
    "mapName": "A CHAIR LINE",
@@ -31,8 +31,8 @@
   },
   "adios": {
    "polylines": [
-    9,
-    10
+    8,
+    9
    ],
    "confidence": "high",
    "mapName": "ADIOS",
@@ -40,9 +40,9 @@
   },
   "alpine-alley": {
    "polylines": [
+    342,
     343,
-    344,
-    345
+    344
    ],
    "confidence": "high",
    "mapName": "ALPINE ALLEY",
@@ -50,8 +50,8 @@
   },
   "amen": {
    "polylines": [
-    12,
-    13
+    11,
+    12
    ],
    "confidence": "high",
    "mapName": "AMEN",
@@ -59,8 +59,8 @@
   },
   "american": {
    "polylines": [
-    128,
-    129
+    127,
+    128
    ],
    "confidence": "high",
    "mapName": "AMERICAN",
@@ -68,8 +68,8 @@
   },
   "angels-rest": {
    "polylines": [
-    217,
-    218
+    216,
+    217
    ],
    "confidence": "high",
    "mapName": "ANGEL'S REST",
@@ -77,8 +77,8 @@
   },
   "barton-breezeway": {
    "polylines": [
-    190,
-    191
+    189,
+    190
    ],
    "confidence": "high",
    "mapName": "BARTON BREEZEWAY",
@@ -86,8 +86,8 @@
   },
   "behold": {
    "polylines": [
-    295,
-    296
+    294,
+    295
    ],
    "confidence": "high",
    "mapName": "BEHOLD",
@@ -95,8 +95,8 @@
   },
   "blackhawk": {
    "polylines": [
-    84,
-    85
+    83,
+    84
    ],
    "confidence": "high",
    "mapName": "BLACKHAWK",
@@ -104,8 +104,8 @@
   },
   "bliss": {
    "polylines": [
-    198,
-    199
+    197,
+    198
    ],
    "confidence": "high",
    "mapName": "BLISS",
@@ -113,9 +113,9 @@
   },
   "bonanza": {
    "polylines": [
-    3,
-    143,
-    144
+    2,
+    142,
+    143
    ],
    "confidence": "high",
    "mapName": "BONANZA",
@@ -123,8 +123,8 @@
   },
   "boreas": {
    "polylines": [
-    289,
-    290
+    288,
+    289
    ],
    "confidence": "high",
    "mapName": "BOREAS",
@@ -132,8 +132,8 @@
   },
   "breathless": {
    "polylines": [
-    187,
-    188
+    186,
+    187
    ],
    "confidence": "high",
    "mapName": "BREATHLESS",
@@ -141,8 +141,8 @@
   },
   "briar-rose": {
    "polylines": [
-    132,
-    133
+    131,
+    132
    ],
    "confidence": "high",
    "mapName": "BRIAR ROSE",
@@ -150,8 +150,8 @@
   },
   "brills-thrill": {
    "polylines": [
-    328,
-    329
+    327,
+    328
    ],
    "confidence": "high",
    "mapName": "BRILL'S THRILL",
@@ -159,8 +159,8 @@
   },
   "bronc": {
    "polylines": [
-    97,
-    98
+    96,
+    97
    ],
    "confidence": "high",
    "mapName": "BRONC",
@@ -168,8 +168,8 @@
   },
   "c-j-s": {
    "polylines": [
-    175,
-    176
+    174,
+    175
    ],
    "confidence": "high",
    "mapName": "C.J.'S",
@@ -177,8 +177,8 @@
   },
   "callies-alley": {
    "polylines": [
-    287,
-    288
+    286,
+    287
    ],
    "confidence": "high",
    "mapName": "CALLIE'S ALLEY",
@@ -186,10 +186,10 @@
   },
   "cashier": {
    "polylines": [
+    135,
     136,
     137,
-    138,
-    139
+    138
    ],
    "confidence": "high",
    "mapName": "CASHIER",
@@ -197,8 +197,8 @@
   },
   "centennial": {
    "polylines": [
-    101,
-    102
+    100,
+    101
    ],
    "confidence": "high",
    "mapName": "CENTENNIAL",
@@ -206,8 +206,8 @@
   },
   "chi": {
    "polylines": [
-    309,
-    310
+    308,
+    309
    ],
    "confidence": "high",
    "mapName": "CHI",
@@ -215,8 +215,8 @@
   },
   "cimarron": {
    "polylines": [
-    95,
-    96
+    94,
+    95
    ],
    "confidence": "high",
    "mapName": "CIMARRON",
@@ -224,9 +224,9 @@
   },
   "claimjumper": {
    "polylines": [
+    254,
     255,
-    256,
-    257
+    256
    ],
    "confidence": "high",
    "mapName": "CLAIMJUMPER",
@@ -234,8 +234,8 @@
   },
   "columbia": {
    "polylines": [
-    146,
-    147
+    145,
+    146
    ],
    "confidence": "high",
    "mapName": "COLUMBIA",
@@ -243,8 +243,8 @@
   },
   "columbine": {
    "polylines": [
-    258,
-    259
+    257,
+    258
    ],
    "confidence": "high",
    "mapName": "COLUMBINE",
@@ -252,8 +252,8 @@
   },
   "contact": {
    "polylines": [
-    303,
-    304
+    302,
+    303
    ],
    "confidence": "high",
    "mapName": "CONTACT",
@@ -261,9 +261,9 @@
   },
   "corsair": {
    "polylines": [
+    108,
     109,
-    110,
-    111
+    110
    ],
    "confidence": "high",
    "mapName": "CORSAIR",
@@ -271,9 +271,9 @@
   },
   "country-boy": {
    "polylines": [
+    139,
     140,
-    141,
-    142
+    141
    ],
    "confidence": "high",
    "mapName": "COUNTRY BOY",
@@ -281,10 +281,10 @@
   },
   "crescendo": {
    "polylines": [
+    265,
     266,
     267,
-    268,
-    269
+    268
    ],
    "confidence": "high",
    "mapName": "CRESCENDO",
@@ -292,8 +292,8 @@
   },
   "crosscut": {
    "polylines": [
-    233,
-    234
+    232,
+    233
    ],
    "confidence": "high",
    "mapName": "CROSSCUT",
@@ -301,8 +301,8 @@
   },
   "crystal": {
    "polylines": [
-    103,
-    104
+    102,
+    103
    ],
    "confidence": "high",
    "mapName": "CRYSTAL",
@@ -310,9 +310,9 @@
   },
   "dark-rider": {
    "polylines": [
+    81,
     82,
-    83,
-    349
+    348
    ],
    "confidence": "high",
    "mapName": "DARK RIDER",
@@ -320,8 +320,8 @@
   },
   "daydream": {
    "polylines": [
-    194,
-    195
+    193,
+    194
    ],
    "confidence": "high",
    "mapName": "DAYDREAM",
@@ -329,8 +329,8 @@
   },
   "debbies-alley": {
    "polylines": [
-    181,
-    182
+    180,
+    181
    ],
    "confidence": "high",
    "mapName": "DEBBIE'S ALLEY",
@@ -338,8 +338,8 @@
   },
   "deja-vu": {
    "polylines": [
-    200,
-    357
+    199,
+    356
    ],
    "confidence": "high",
    "mapName": "DEJA VU",
@@ -347,11 +347,11 @@
   },
   "delirium": {
    "polylines": [
+    202,
     203,
-    204,
+    206,
     207,
-    208,
-    209
+    208
    ],
    "confidence": "high",
    "mapName": "DELIRIUM",
@@ -359,8 +359,8 @@
   },
   "devils-crotch": {
    "polylines": [
-    68,
-    69
+    67,
+    68
    ],
    "confidence": "high",
    "mapName": "DEVIL'S CROTCH",
@@ -368,8 +368,8 @@
   },
   "double-barrel": {
    "polylines": [
-    11,
-    346
+    10,
+    345
    ],
    "confidence": "high",
    "mapName": "DOUBLE BARREL",
@@ -377,8 +377,8 @@
   },
   "doublejack": {
    "polylines": [
-    99,
-    100
+    98,
+    99
    ],
    "confidence": "high",
    "mapName": "DOUBLEJACK",
@@ -386,8 +386,8 @@
   },
   "dukes-run": {
    "polylines": [
-    262,
-    263
+    261,
+    262
    ],
    "confidence": "high",
    "mapName": "DUKE'S RUN",
@@ -395,8 +395,8 @@
   },
   "dyersville": {
    "polylines": [
-    245,
-    246
+    244,
+    245
    ],
    "confidence": "high",
    "mapName": "DYERSVILLE",
@@ -404,9 +404,9 @@
   },
   "e-lift-line": {
    "polylines": [
+    73,
     74,
-    75,
-    76
+    75
    ],
    "confidence": "high",
    "mapName": "E LIFT LINE",
@@ -414,8 +414,8 @@
   },
   "e-s-p": {
    "polylines": [
-    305,
-    306
+    304,
+    305
    ],
    "confidence": "high",
    "mapName": "E.S.P",
@@ -423,8 +423,8 @@
   },
   "eagles-nest": {
    "polylines": [
-    332,
-    333
+    331,
+    332
    ],
    "confidence": "high",
    "mapName": "EAGLE'S NEST",
@@ -432,8 +432,8 @@
   },
   "easy-street": {
    "polylines": [
-    61,
-    62
+    60,
+    61
    ],
    "confidence": "high",
    "mapName": "EASY STREET",
@@ -441,8 +441,8 @@
   },
   "echo": {
    "polylines": [
-    297,
-    298
+    296,
+    297
    ],
    "confidence": "high",
    "mapName": "ECHO",
@@ -450,8 +450,8 @@
   },
   "elan": {
    "polylines": [
-    86,
-    87
+    85,
+    86
    ],
    "confidence": "high",
    "mapName": "ELAN",
@@ -459,9 +459,9 @@
   },
   "eldorado": {
    "polylines": [
+    150,
     151,
-    152,
-    153
+    152
    ],
    "confidence": "high",
    "mapName": "ELDORADO",
@@ -469,8 +469,8 @@
   },
   "epiphany": {
    "polylines": [
-    307,
-    308
+    306,
+    307
    ],
    "confidence": "high",
    "mapName": "EPIPHANY",
@@ -478,8 +478,8 @@
   },
   "euphoria": {
    "polylines": [
-    201,
-    202
+    200,
+    201
    ],
    "confidence": "high",
    "mapName": "EUPHORIA",
@@ -487,8 +487,8 @@
   },
   "felicity": {
    "polylines": [
-    318,
-    319
+    317,
+    318
    ],
    "confidence": "high",
    "mapName": "FELICITY",
@@ -496,9 +496,9 @@
   },
   "flapjack": {
    "polylines": [
+    91,
     92,
-    93,
-    94
+    93
    ],
    "confidence": "high",
    "mapName": "FLAPJACK",
@@ -506,8 +506,8 @@
   },
   "forget-me-not": {
    "polylines": [
-    51,
-    52
+    50,
+    51
    ],
    "confidence": "high",
    "mapName": "FORGET-ME-NOT",
@@ -515,8 +515,8 @@
   },
   "fort-mary-b": {
    "polylines": [
-    228,
-    229
+    227,
+    228
    ],
    "confidence": "high",
    "mapName": "FORT MARY B",
@@ -524,9 +524,9 @@
   },
   "frontier": {
    "polylines": [
+    160,
     161,
-    162,
-    163
+    162
    ],
    "confidence": "high",
    "mapName": "FRONTIER",
@@ -534,9 +534,9 @@
   },
   "frostys-freeway": {
    "polylines": [
-    16,
-    352,
-    353
+    15,
+    351,
+    352
    ],
    "confidence": "high",
    "mapName": "FROSTY'S FREEWAY",
@@ -544,9 +544,9 @@
   },
   "gold-king": {
    "polylines": [
+    117,
     118,
-    119,
-    120
+    119
    ],
    "confidence": "high",
    "mapName": "GOLD KING",
@@ -554,8 +554,8 @@
   },
   "gondola-ski-back": {
    "polylines": [
-    249,
-    351
+    248,
+    350
    ],
    "confidence": "high",
    "mapName": "GONDOLA SKI BACK",
@@ -563,7 +563,7 @@
   },
   "goodbye-girl": {
    "polylines": [
-    37
+    36
    ],
    "confidence": "high",
    "mapName": "GOODBYE GIRL",
@@ -571,8 +571,8 @@
   },
   "grits": {
    "polylines": [
-    105,
-    106
+    104,
+    105
    ],
    "confidence": "high",
    "mapName": "GRITS",
@@ -580,8 +580,8 @@
   },
   "high-anxiety": {
    "polylines": [
-    283,
-    284
+    282,
+    283
    ],
    "confidence": "high",
    "mapName": "HIGH ANXIETY",
@@ -589,8 +589,8 @@
   },
   "hombre": {
    "polylines": [
-    25,
-    26
+    24,
+    25
    ],
    "confidence": "high",
    "mapName": "HOMBRE",
@@ -598,8 +598,8 @@
   },
   "humbug": {
    "polylines": [
-    334,
-    335
+    333,
+    334
    ],
    "confidence": "high",
    "mapName": "HUMBUG",
@@ -607,8 +607,8 @@
   },
   "imperial-ridge": {
    "polylines": [
-    63,
-    64
+    62,
+    63
    ],
    "confidence": "high",
    "mapName": "IMPERIAL RIDGE",
@@ -616,8 +616,8 @@
   },
   "inferno": {
    "polylines": [
-    72,
-    73
+    71,
+    72
    ],
    "confidence": "high",
    "mapName": "INFERNO",
@@ -625,9 +625,9 @@
   },
   "intuition": {
    "polylines": [
+    184,
     185,
-    186,
-    189
+    188
    ],
    "confidence": "high",
    "mapName": "INTUITION",
@@ -635,8 +635,8 @@
   },
   "irie": {
    "polylines": [
-    311,
-    312
+    310,
+    311
    ],
    "confidence": "high",
    "mapName": "IRIE",
@@ -644,8 +644,8 @@
   },
   "joker": {
    "polylines": [
-    338,
-    339
+    337,
+    338
    ],
    "confidence": "high",
    "mapName": "JOKER",
@@ -653,8 +653,8 @@
   },
   "king": {
    "polylines": [
-    336,
-    337
+    335,
+    336
    ],
    "confidence": "high",
    "mapName": "KING",
@@ -662,8 +662,8 @@
   },
   "kings-way": {
    "polylines": [
-    166,
-    355
+    165,
+    354
    ],
    "confidence": "high",
    "mapName": "KING'S WAY",
@@ -671,8 +671,8 @@
   },
   "lincoln-meadows": {
    "polylines": [
-    222,
-    223
+    221,
+    222
    ],
    "confidence": "high",
    "mapName": "LINCOLN MEADOWS",
@@ -680,10 +680,10 @@
   },
   "little-johnny": {
    "polylines": [
+    276,
     277,
     278,
-    279,
-    280
+    279
    ],
    "confidence": "high",
    "mapName": "LITTLE JOHNNY",
@@ -691,8 +691,8 @@
   },
   "lobo": {
    "polylines": [
-    17,
-    18
+    16,
+    17
    ],
    "confidence": "high",
    "mapName": "LOBO",
@@ -700,8 +700,8 @@
   },
   "lost-horizon": {
    "polylines": [
-    205,
-    206
+    204,
+    205
    ],
    "confidence": "high",
    "mapName": "LOST HORIZON",
@@ -709,8 +709,8 @@
   },
   "lower-4-oclock": {
    "polylines": [
-    250,
-    251
+    249,
+    250
    ],
    "confidence": "high",
    "mapName": "LOWER 4 O'CLOCK",
@@ -718,8 +718,8 @@
   },
   "lower-american": {
    "polylines": [
-    170,
-    171
+    169,
+    170
    ],
    "confidence": "high",
    "mapName": "LOWER AMERICAN",
@@ -727,8 +727,8 @@
   },
   "lower-forget-me-not": {
    "polylines": [
-    53,
-    54
+    52,
+    53
    ],
    "confidence": "high",
    "mapName": "LOWER FORGET-ME-NOT",
@@ -736,8 +736,8 @@
   },
   "lower-lehman": {
    "polylines": [
-    156,
-    157
+    155,
+    156
    ],
    "confidence": "high",
    "mapName": "LOWER LEHMAN",
@@ -745,9 +745,9 @@
   },
   "lower-peerless": {
    "polylines": [
+    122,
     123,
-    124,
-    125
+    124
    ],
    "confidence": "high",
    "mapName": "LOWER PEERLESS",
@@ -755,8 +755,8 @@
   },
   "lower-sawmill": {
    "polylines": [
-    272,
-    273
+    271,
+    272
    ],
    "confidence": "high",
    "mapName": "LOWER SAWMILL",
@@ -764,8 +764,8 @@
   },
   "lower-sundown": {
    "polylines": [
-    148,
-    172
+    147,
+    171
    ],
    "confidence": "high",
    "mapName": "LOWER SUNDOWN",
@@ -773,8 +773,8 @@
   },
   "lowest-4-oclock": {
    "polylines": [
-    252,
-    253
+    251,
+    252
    ],
    "confidence": "high",
    "mapName": "LOWEST 4 O'CLOCK",
@@ -782,8 +782,8 @@
   },
   "lulu": {
    "polylines": [
-    330,
-    331
+    329,
+    330
    ],
    "confidence": "high",
    "mapName": "LULU",
@@ -791,8 +791,8 @@
   },
   "mach-1": {
    "polylines": [
-    38,
-    39
+    37,
+    38
    ],
    "confidence": "high",
    "mapName": "MACH 1",
@@ -800,8 +800,8 @@
   },
   "magic-carpet": {
    "polylines": [
-    177,
-    178
+    176,
+    177
    ],
    "confidence": "high",
    "mapName": "MAGIC CARPET",
@@ -809,8 +809,8 @@
   },
   "mine-shaft": {
    "polylines": [
-    70,
-    71
+    69,
+    70
    ],
    "confidence": "high",
    "mapName": "MINE SHAFT",
@@ -818,9 +818,9 @@
   },
   "monte-cristo": {
    "polylines": [
+    211,
     212,
-    213,
-    214
+    213
    ],
    "confidence": "high",
    "mapName": "MONTE CRISTO",
@@ -828,8 +828,8 @@
   },
   "mule": {
    "polylines": [
-    326,
-    327
+    325,
+    326
    ],
    "confidence": "high",
    "mapName": "MULE",
@@ -837,9 +837,9 @@
   },
   "mustang": {
    "polylines": [
+    79,
     80,
-    81,
-    348
+    347
    ],
    "confidence": "high",
    "mapName": "MUSTANG",
@@ -847,8 +847,8 @@
   },
   "nirvana": {
    "polylines": [
-    192,
-    193
+    191,
+    192
    ],
    "confidence": "high",
    "mapName": "NIRVANA",
@@ -856,8 +856,8 @@
   },
   "no-name": {
    "polylines": [
-    27,
-    28
+    26,
+    27
    ],
    "confidence": "high",
    "mapName": "NO NAME",
@@ -865,8 +865,8 @@
   },
   "northstar": {
    "polylines": [
-    260,
-    261
+    259,
+    260
    ],
    "confidence": "high",
    "mapName": "NORTHSTAR",
@@ -874,8 +874,8 @@
   },
   "outlaw": {
    "polylines": [
-    321,
-    322
+    320,
+    321
    ],
    "confidence": "high",
    "mapName": "OUTLAW",
@@ -883,8 +883,8 @@
   },
   "park-lane": {
    "polylines": [
-    1,
-    2
+    0,
+    1
    ],
    "confidence": "high",
    "mapName": "PARK LANE",
@@ -892,8 +892,8 @@
   },
   "pathfinder": {
    "polylines": [
-    264,
-    265
+    263,
+    264
    ],
    "confidence": "high",
    "mapName": "PATHFINDER",
@@ -901,8 +901,8 @@
   },
   "peak-6-parkway": {
    "polylines": [
-    215,
-    216
+    214,
+    215
    ],
    "confidence": "high",
    "mapName": "PEAK 6 PARKWAY",
@@ -910,9 +910,9 @@
   },
   "peak-8-transfer": {
    "polylines": [
+    114,
     115,
-    116,
-    117
+    116
    ],
    "confidence": "high",
    "mapName": "PEAK 8 TRANSFER",
@@ -920,8 +920,8 @@
   },
   "peerless": {
    "polylines": [
-    121,
-    122
+    120,
+    121
    ],
    "confidence": "high",
    "mapName": "PEERLESS",
@@ -929,8 +929,8 @@
   },
   "pika": {
    "polylines": [
-    45,
-    46
+    44,
+    45
    ],
    "confidence": "high",
    "mapName": "PIKA",
@@ -938,8 +938,8 @@
   },
   "pioneer": {
    "polylines": [
-    224,
-    225
+    223,
+    224
    ],
    "confidence": "high",
    "mapName": "PIONEER",
@@ -947,8 +947,8 @@
   },
   "powerline": {
    "polylines": [
-    241,
-    242
+    240,
+    241
    ],
    "confidence": "high",
    "mapName": "POWERLINE",
@@ -956,8 +956,8 @@
   },
   "psychopath": {
    "polylines": [
-    5,
-    6
+    4,
+    5
    ],
    "confidence": "high",
    "mapName": "PSYCHOPATH",
@@ -965,8 +965,8 @@
   },
   "ptarmigan": {
    "polylines": [
-    47,
-    48
+    46,
+    47
    ],
    "confidence": "high",
    "mapName": "PTARMIGAN",
@@ -974,8 +974,8 @@
   },
   "quandary": {
    "polylines": [
-    65,
-    66
+    64,
+    65
    ],
    "confidence": "high",
    "mapName": "QUANDARY",
@@ -983,8 +983,8 @@
   },
   "queen": {
    "polylines": [
-    340,
-    341
+    339,
+    340
    ],
    "confidence": "high",
    "mapName": "QUEEN",
@@ -992,8 +992,8 @@
   },
   "quiver": {
    "polylines": [
-    90,
-    91
+    89,
+    90
    ],
    "confidence": "high",
    "mapName": "QUIVER",
@@ -1001,8 +1001,8 @@
   },
   "rapture": {
    "polylines": [
-    316,
-    317
+    315,
+    316
    ],
    "confidence": "high",
    "mapName": "RAPTURE",
@@ -1010,8 +1010,8 @@
   },
   "red-rover": {
    "polylines": [
-    154,
-    155
+    153,
+    154
    ],
    "confidence": "high",
    "mapName": "RED ROVER",
@@ -1019,8 +1019,8 @@
   },
   "rendezvous": {
    "polylines": [
-    35,
-    36
+    34,
+    35
    ],
    "confidence": "high",
    "mapName": "RENDEZVOUS",
@@ -1028,8 +1028,8 @@
   },
   "respite": {
    "polylines": [
-    293,
-    294
+    292,
+    293
    ],
    "confidence": "high",
    "mapName": "RESPITE",
@@ -1037,8 +1037,8 @@
   },
   "reverie": {
    "polylines": [
-    196,
-    197
+    195,
+    196
    ],
    "confidence": "high",
    "mapName": "REVERIE",
@@ -1046,7 +1046,7 @@
   },
   "rips-ravine": {
    "polylines": [
-    320
+    319
    ],
    "confidence": "high",
    "mapName": "RIP'S RAVINE",
@@ -1054,8 +1054,8 @@
   },
   "rounders": {
    "polylines": [
-    281,
-    282
+    280,
+    281
    ],
    "confidence": "high",
    "mapName": "ROUNDERS",
@@ -1063,8 +1063,8 @@
   },
   "rustler": {
    "polylines": [
-    324,
-    325
+    323,
+    324
    ],
    "confidence": "high",
    "mapName": "RUSTLER",
@@ -1072,8 +1072,8 @@
   },
   "sanctuary": {
    "polylines": [
-    291,
-    292
+    290,
+    291
    ],
    "confidence": "high",
    "mapName": "SANCTUARY",
@@ -1081,8 +1081,8 @@
   },
   "savor": {
    "polylines": [
-    301,
-    302
+    300,
+    301
    ],
    "confidence": "high",
    "mapName": "SAVOR",
@@ -1090,9 +1090,9 @@
   },
   "sawmill": {
    "polylines": [
-    41,
-    43,
-    354
+    40,
+    42,
+    353
    ],
    "confidence": "high",
    "mapName": "SAWMILL",
@@ -1100,8 +1100,8 @@
   },
   "shock": {
    "polylines": [
-    112,
-    113
+    111,
+    112
    ],
    "confidence": "high",
    "mapName": "SHOCK",
@@ -1109,9 +1109,9 @@
   },
   "silverthorne": {
    "polylines": [
+    157,
     158,
-    159,
-    160
+    159
    ],
    "confidence": "high",
    "mapName": "SILVERTHORNE",
@@ -1119,8 +1119,8 @@
   },
   "sizzler": {
    "polylines": [
-    134,
-    135
+    133,
+    134
    ],
    "confidence": "high",
    "mapName": "SIZZLER",
@@ -1128,8 +1128,8 @@
   },
   "snowbirds": {
    "polylines": [
-    14,
-    15
+    13,
+    14
    ],
    "confidence": "high",
    "mapName": "SNOWBIRDS",
@@ -1137,7 +1137,7 @@
   },
   "snowflake": {
    "polylines": [
-    271
+    270
    ],
    "confidence": "high",
    "mapName": "SNOWFLAKE",
@@ -1145,8 +1145,8 @@
   },
   "solitude": {
    "polylines": [
-    21,
-    22
+    20,
+    21
    ],
    "confidence": "high",
    "mapName": "SOLITUDE",
@@ -1154,8 +1154,8 @@
   },
   "southern-cross": {
    "polylines": [
-    31,
-    32
+    30,
+    31
    ],
    "confidence": "high",
    "mapName": "SOUTHERN CROSS",
@@ -1163,8 +1163,8 @@
   },
   "spitfire": {
    "polylines": [
-    107,
-    108
+    106,
+    107
    ],
    "confidence": "high",
    "mapName": "SPITFIRE",
@@ -1172,8 +1172,8 @@
   },
   "springmeier": {
    "polylines": [
-    238,
-    239
+    237,
+    238
    ],
    "confidence": "high",
    "mapName": "SPRINGMEIER",
@@ -1181,8 +1181,8 @@
   },
   "spruce": {
    "polylines": [
-    285,
-    286
+    284,
+    285
    ],
    "confidence": "high",
    "mapName": "SPRUCE",
@@ -1190,8 +1190,8 @@
   },
   "stampede": {
    "polylines": [
-    323,
-    359
+    322,
+    358
    ],
    "confidence": "high",
    "mapName": "STAMPEDE",
@@ -1199,8 +1199,8 @@
   },
   "sublime": {
    "polylines": [
-    313,
-    314
+    312,
+    313
    ],
    "confidence": "high",
    "mapName": "SUBLIME",
@@ -1208,8 +1208,8 @@
   },
   "sundown": {
    "polylines": [
-    149,
-    150
+    148,
+    149
    ],
    "confidence": "high",
    "mapName": "SUNDOWN",
@@ -1217,8 +1217,8 @@
   },
   "sundown-access": {
    "polylines": [
-    164,
-    165
+    163,
+    164
    ],
    "confidence": "high",
    "mapName": "SUNDOWN ACCESS",
@@ -1226,8 +1226,8 @@
   },
   "swan-city": {
    "polylines": [
-    226,
-    227
+    225,
+    226
    ],
    "confidence": "high",
    "mapName": "SWAN CITY",
@@ -1235,8 +1235,8 @@
   },
   "swinger": {
    "polylines": [
-    236,
-    237
+    235,
+    236
    ],
    "confidence": "high",
    "mapName": "SWINGER",
@@ -1244,8 +1244,8 @@
   },
   "tiger": {
    "polylines": [
-    33,
-    34
+    32,
+    33
    ],
    "confidence": "high",
    "mapName": "TIGER",
@@ -1253,8 +1253,8 @@
   },
   "toms-baby": {
    "polylines": [
-    77,
-    78
+    76,
+    77
    ],
    "confidence": "high",
    "mapName": "TOM'S BABY",
@@ -1262,9 +1262,9 @@
   },
   "toms-mom": {
    "polylines": [
-    67,
-    274,
-    358
+    66,
+    273,
+    357
    ],
    "confidence": "high",
    "mapName": "TOM'S MOM",
@@ -1272,8 +1272,8 @@
   },
   "too-much": {
    "polylines": [
-    23,
-    24
+    22,
+    23
    ],
    "confidence": "high",
    "mapName": "TOO MUCH",
@@ -1281,8 +1281,8 @@
   },
   "trinity": {
    "polylines": [
-    88,
-    89
+    87,
+    88
    ],
    "confidence": "high",
    "mapName": "TRINITY",
@@ -1290,8 +1290,8 @@
   },
   "trygves": {
    "polylines": [
-    247,
-    248
+    246,
+    247
    ],
    "confidence": "high",
    "mapName": "TRYGVE'S",
@@ -1299,8 +1299,8 @@
   },
   "tunnel": {
    "polylines": [
-    29,
-    30
+    28,
+    29
    ],
    "confidence": "high",
    "mapName": "TUNNEL",
@@ -1308,8 +1308,8 @@
   },
   "twister": {
    "polylines": [
-    243,
-    244
+    242,
+    243
    ],
    "confidence": "high",
    "mapName": "TWISTER",
@@ -1317,8 +1317,8 @@
   },
   "upper-4-oclock": {
    "polylines": [
-    7,
-    8
+    6,
+    7
    ],
    "confidence": "high",
    "mapName": "UPPER 4 O'CLOCK",
@@ -1326,8 +1326,8 @@
   },
   "upper-lehman": {
    "polylines": [
-    130,
-    131
+    129,
+    130
    ],
    "confidence": "high",
    "mapName": "UPPER LEHMAN",
@@ -1335,8 +1335,8 @@
   },
   "vertigo": {
    "polylines": [
-    179,
-    180
+    178,
+    179
    ],
    "confidence": "high",
    "mapName": "VERTIGO",
@@ -1344,8 +1344,8 @@
   },
   "volunteer": {
    "polylines": [
-    126,
-    127
+    125,
+    126
    ],
    "confidence": "high",
    "mapName": "VOLUNTEER",
@@ -1353,8 +1353,8 @@
   },
   "wackys-chute": {
    "polylines": [
-    55,
-    56
+    54,
+    55
    ],
    "confidence": "high",
    "mapName": "WACKY'S CHUTE",
@@ -1362,8 +1362,8 @@
   },
   "wanderlust": {
    "polylines": [
-    210,
-    211
+    209,
+    210
    ],
    "confidence": "high",
    "mapName": "WANDERLUST",
@@ -1371,8 +1371,8 @@
   },
   "way-out": {
    "polylines": [
-    19,
-    20
+    18,
+    19
    ],
    "confidence": "high",
    "mapName": "WAY OUT",
@@ -1380,8 +1380,8 @@
   },
   "whiff": {
    "polylines": [
-    299,
-    300
+    298,
+    299
    ],
    "confidence": "high",
    "mapName": "WHIFF",
@@ -1389,8 +1389,8 @@
   },
   "whiskey-river": {
    "polylines": [
-    183,
-    184
+    182,
+    183
    ],
    "confidence": "high",
    "mapName": "WHISKEY RIVER",
@@ -1398,8 +1398,8 @@
   },
   "white-crown": {
    "polylines": [
-    49,
-    50
+    48,
+    49
    ],
    "confidence": "high",
    "mapName": "WHITE CROWN",
@@ -1407,9 +1407,9 @@
   },
   "wirepatch": {
    "polylines": [
+    218,
     219,
-    220,
-    221
+    220
    ],
    "confidence": "high",
    "mapName": "WIREPATCH",
@@ -1417,9 +1417,9 @@
   },
   "y-chute": {
    "polylines": [
+    172,
     173,
-    174,
-    356
+    355
    ],
    "confidence": "high",
    "mapName": "Y-CHUTE",
@@ -1427,8 +1427,8 @@
   },
   "yugen": {
    "polylines": [
-    315,
-    347
+    314,
+    346
    ],
    "confidence": "high",
    "mapName": "YUGEN",
@@ -1436,8 +1436,8 @@
   },
   "zoot-chute": {
    "polylines": [
-    57,
-    58
+    56,
+    57
    ],
    "confidence": "high",
    "mapName": "ZOOT CHUTE",

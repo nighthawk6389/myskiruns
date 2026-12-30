@@ -2,7 +2,7 @@
 stub in magenta over the PDF rendered at 10 px/pt, the other pieces thin in their colour tagged id:name, and the
 current overlays (trailPaths.json) in orange. Writes work/breckenridge/stubs/<id>.png.
 
-    python3 tools/trailmap/resorts/breckenridge/checks/stubs.py [ids ...]   # default: every piece from 352 on
+    python3 tools/trailmap/resorts/breckenridge/checks/stubs.py [ids ...]   # default: every piece from 351 on
 """
 import json, os, sys
 import pymupdf
@@ -22,7 +22,7 @@ def pt(p):  # percent of the map clip (0,80-1458,925 pt) -> PDF pt
     return 14.58 * p[0], 80 + 8.45 * p[1]
 
 
-ids = [int(i) for i in sys.argv[1:]] or [p['id'] for p in pl if p['id'] >= 352]
+ids = [int(i) for i in sys.argv[1:]] or [p['id'] for p in pl if p['id'] >= 351]
 page = pymupdf.open(PDF)[0]
 os.makedirs(work('stubs'), exist_ok=True)
 for sid in ids:

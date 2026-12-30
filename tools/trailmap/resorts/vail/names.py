@@ -273,11 +273,11 @@ EXTRA = {'front-side': [
     ('BACCARAT', 4662, 361, 'square'), ('GAME CREEK BOWL', 3596, 159, 'bowl'),
 ], 'back-bowls': [
     ('SUN UP CATWALK', 1185, 1416), ('SUN DOWN CATWALK', 653, 1416),
-    ('SUN DOWN BOWL', 782, 575, 'bowl'), ('SUN UP BOWL', 1750, 606, 'bowl'),
-    ('CHINA BOWL', 2978, 561, 'bowl'), ('TEA CUP BOWL', 2558, 1101, 'bowl'), ('SIBERIA BOWL', 3933, 763, 'bowl'),
+    ('SUN DOWN BOWL', 900, 393, 'bowl'), ('SUN UP BOWL', 1862, 411, 'bowl'),
+    ('CHINA BOWL', 3062, 356, 'bowl'), ('TEA CUP BOWL', 2554, 1085, 'bowl'), ('SIBERIA BOWL', 3822, 350, 'bowl'),
     ('INNER MONGOLIA BOWL', 4398, 775, 'bowl'), ('OUTER MONGOLIA BOWL', 4760, 751, 'bowl'),
 ], 'blue-sky': [
-    ("PETE'S BOWL", 1980, 605, 'bowl'), ("EARL'S BOWL", 3900, 710, 'bowl'),
+    ("PETE'S BOWL", 1995, 586, 'bowl'), ("EARL'S BOWL", 3864, 720, 'bowl'),
 ]}
 
 # names the map prints in a case title() would get wrong

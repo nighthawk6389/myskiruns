@@ -12,7 +12,7 @@ p = pymupdf.open(PDF)[0]
 X0, Y0, CW, CH = 0, 80, 1458, 845
 P = json.load(open(PIECES))['polylines']
 first = {q['id']: (X0 + q['points'][0][0] * CW / 100, Y0 + q['points'][0][1] * CH / 100) for q in P}
-COL = {(0.0, 0.0, 0.0), (0.01, 0.28, 0.82), (0.02, 0.53, 0.02)}
+COL = {(0.12, 0.11, 0.11), (0.01, 0.28, 0.82), (0.02, 0.53, 0.02)}
 runs = []
 for d in p.get_drawings():
     if d['type'] != 's' or not d.get('color') or tuple(round(v, 2) for v in d['color']) not in COL or not (0.95 <= (d.get('width') or 0) <= 1.05):

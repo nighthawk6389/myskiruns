@@ -27,7 +27,10 @@ NOT = {'Montezuma Road', 'To Montezuma Road', 'River Run Road', 'East Keystone R
        'To I-70, Dillon', '& Nordic Center', '.6 Miles', '.75 Miles', '1 Mile', '1 .25 Mile', 'Closes at 2:00 p.m.',
        'Learning', 'Area', 'Adaptive Center', 'North & South Bowl Access', 'via Outback Express', 'closes at 1 :00 p.m.',
        'Access Closes at 1 :30pm', 'I ND E P E N D E N C E MOU NTAIN', '1 2,6 1 4', 'WAPITI PEAK', '1 2,3 5 4', 'Kindred',
-       'Resort', 'I I'}
+       'Resort', 'I I', 'rn', 'ey', 'i h r'}
+# names whose outlined letters are drawn once each, so read on a crop: Tornado Alley, a kids' zone by the Discovery
+# lift (its r n and e y are the only ones decoded; "(Night Park)" under Deacon Seat is the i h r)
+READ = [('Tornado Alley', 'kids', [[222.0, 865.0], [246.0, 857.0]])]
 
 
 def clean(t):
@@ -41,6 +44,9 @@ for o in D['labels']:
     if t is None or t in NOT:
         continue
     labs.append({'text': t, 'cls': o['color'], 'pts': o['pts'], 'c': o['c'], 'lines': [o['pts']], 'seq': o['seq']})
+for t, cls, pts in READ:
+    labs.append({'text': t, 'cls': cls, 'pts': pts, 'c': [round(sum(q[k] for q in pts) / len(pts), 1) for k in (0, 1)],
+                 'lines': [pts], 'seq': -1})
 # names set on two lines
 JOIN = [['Orfint', 'Boy'], ['Packsaddle', 'Bowl'], ['Ripperoo’s', 'Glade'], ['Jacques St. James']]
 
@@ -97,8 +103,8 @@ for s in S:
     if cands:
         labs[cands[0][1]]['syms'].append(s['t']); s['label'] = labs[cands[0][1]]['text']
 # symbols set off their name's text line (checked on crops): Witchita's and Red's squares sit below the start of
-# their rotated names; the green circle at (157, 1035) is a traffic light
-MANUAL = {(926, 272): 'Witchita', (1010, 230): 'Red'}
+# their rotated names; the green circle at (181, 1059) is a traffic light
+MANUAL = {(950, 296): 'Witchita', (1034, 254): 'Red'}
 for s in S:
     if s['label']:
         continue

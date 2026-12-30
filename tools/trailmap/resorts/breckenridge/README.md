@@ -1,43 +1,44 @@
 # Breckenridge's trail data pipeline
 
-Breckenridge's 2025-26 map is one vector PDF page: every trail line is a
-0.99 pt stroke in its difficulty colour, and every name is real (Unicode) text
-in its trail's colour with its symbol beside it, so no readers were needed.
-Each line piece was matched to the name printed along it, at its end or in a
-gap of it, and every unclear piece was settled on zoomed crops. The PDF's
-painting is only 1482x962 px, so the map image is the PDF's vector layer matted
-over the sharper copy on Vail Resorts' image CDN (scene7).
+Breckenridge's 2026-27 map is one vector PDF page: every trail line is a
+0.99 pt stroke in its difficulty colour. Its names are outlines, but the page
+is last season's with a few places redrawn, and last season's PDF held every
+name as text in its trail's colour, so the names are that text
+(`names_2025-26.json`) with this season's changes (`names.py`). Each line piece
+was matched to the name printed along it, at its end or in a gap of it, and
+every unclear piece was settled on zoomed crops. No readers were needed.
 
 The scripts here were the scratch scripts of the 2026-10-01 session that built
-the committed data (commit `8e4c999`). They are copied with relative paths and
-otherwise unchanged; each docstring names its scratch original.
+the first data (commit `8e4c999`), moved to the 2026-27 map on 2026-12-30.
 
 ## Source
 
-- **PDF:** `https://www.breckenridge.com/-/aemasset/sitecore/breckenridge/maps/winter-2025-2026/20250926_BR_winter-trail_map_001.pdf`,
+- **PDF:** `https://www.breckenridge.com/-/aemasset/digital-experience-assets-library/destination-resorts/breckenridge/mountain-operations/winter-2026-2027/20261103_BR_winter-trail_map_001.pdf`,
   linked from the trail-map page
-  `https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx`.
-  It is the 2025-26 edition (dated 2025-09-26 in its name), 1,316,376 bytes,
-  SHA-256 `cb6793d2aff7f98bae1049eb6d35ec4d1da898fd8012432cbf9cb1c44cdbe31c`.
-  It is one page, 1458 x 1039.5 pt, with no metadata.
-  breckenridge.com returns an error page to curl, so `regen.sh` fetches the
-  PDF from inside the page in headless Chromium (`tools/trailmap/fetch_pdf.cjs`).
-  Behind this sandbox's agent proxy, Chromium also needs the proxy CA's pin
-  (`PIN`, which `fetch_pdf.cjs` works out). skimap.org's map 39900
-  (`https://skimap.org/skimaps/view/39900`, plain curl) is the same file byte
-  for byte. The session first downloaded it there, then confirmed it against
-  the resort's own copy.
-- **Painting (CDN image):** scene7 `20250926_BR_winter-trail_map_001`. It is
-  3037x2166 px (`?req=imageprops`), requested as
-  `https://scene7.vailresorts.com/is/image/vailresorts/20250926_BR_winter-trail_map_001?wid=3037&hei=2166&fit=constrain,1&qlt=95`.
-  The JPEG is 3,214,831 bytes, SHA-256
-  `13bf2b96ce88ffee81b16f99e44a8a72b74757cf75b4d16854e8a31fa999fa5e`, and plain
-  curl works. It is the whole flattened map (painting, lines and labels) at
-  2.08 px/pt.
+  `https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx`:
+  one page, 1458 x 1039.5 pt, its SHA-256 in `regen.sh`. The site returns an
+  error page to curl, so `regen.sh` fetches it from inside the page in headless
+  Chromium (`tools/trailmap/fetch_pdf.cjs`). skimap.org's map 47907 is the same
+  file byte for byte, for plain curl.
+- **Last season's PDF**, the names' source: skimap.org's map 39900 (SHA-256
+  `cb6793d2aff7f98bae1049eb6d35ec4d1da898fd8012432cbf9cb1c44cdbe31c`). Its
+  names are kept here, so a rebuild doesn't need it.
 
-`regen.sh` checks both SHA-256 sums. If either file differs (a new edition, or
-the CDN re-encoding), it stops and says how to go on (`FORCE=1`). A copy placed
-in the work folder by hand is used as it is, after the same check.
+`regen.sh` checks the PDF's SHA-256. If it differs (a new edition), it stops
+and says how to go on (`FORCE=1`). A copy placed in the work folder by hand is
+used as it is, after the same check.
+
+## The 2026-27 edition
+
+Compared with last season's (`tools/trailmap/editions_diff.py`, the same page
+and scale), one place changed: the Toyota Banked Slalom course under the Five
+SuperChair is gone, and Park Lane's green line runs on through it to the
+lift's foot, with its circle and name further down. The other 348 pieces are
+the same to 1.5 px. The trail report still lists the course (2026-12-29).
+What the file itself does differently: the names are outlines; black is
+(0.12,0.11,0.11), not (0,0,0); the painting is embedded at 3089x2006 (last
+season's was 1482x962, and the image was matted over the resort's scene7 copy:
+`matte.py`, in the history until then).
 
 ## Rebuild
 
@@ -70,37 +71,37 @@ All coordinates are PDF points unless noted. The map is the clip
    text object with its characters' centres.
 3. `symbols.py` writes `symbols.json`: the fills that are a green circle, blue
    square, black diamond, double diamond or EX.
-4. `names.py` takes `printed.json` and `symbols.json` and writes `names.json`:
-   200 labels for 197 names, each with its symbol (`names.log` lists what has
+3. `names.py` takes `names_2025-26.json` and `symbols.json` and writes
+   `names.json`: 199 labels for 196 names, each with its symbol (`names.log` lists what has
    none).
-5. `tools/trailmap/extract_pdf_vectors.py` (the flags are in `regen.sh`)
-   writes `pieces.json`: 351 pieces (205 black, 89 blue, 57 green).
-6. `tools/trailmap/split_pieces.py` cuts piece 250 at (1898.7, 2028.3) px:
-   Lower 4 O'Clock above, Gondola Ski Back below (new piece 351). A second
+4. `tools/trailmap/extract_pdf_vectors.py` (the flags are in `regen.sh`)
+   writes `pieces.json`: 350 pieces (205 black, 89 blue, 56 green).
+5. `tools/trailmap/split_pieces.py` cuts piece 249 at (1898.7, 2028.3) px:
+   Lower 4 O'Clock above, Gondola Ski Back below (new piece 350). A second
    `extract_pdf_vectors.py` pass (`--min-length 2.5 --max-length 4 --append`)
    then adds the 8 lead-in stubs the first pass drops as under 4 pt, as pieces
-   352 to 359, so every earlier id stays put. An inline step sets `_source`
+   351 to 358, so every earlier id stays put. An inline step sets `_source`
    and `_unnamed` (from `decisions.py`). The result is
-   `src/data/resorts/breckenridge/linePolylines.json`, 360 pieces.
-7. `matte.py` writes `map.png` (and with `IMAGES=1` also
+   `src/data/resorts/breckenridge/linePolylines.json`, 359 pieces.
+6. The page rendered at 3 px/pt is `map.png` (and with `IMAGES=1` also
    `public/maps/breckenridge.jpg`, quality 82, progressive).
-8. `match.py` writes `assign.json`: 316 pieces get names, 16 of them several,
-   and 44 get none (`match.log`).
-9. `reading.py` combines `assign.json` and `decisions.py` into
+7. `match.py` writes `assign.json`: 316 pieces get names, 16 of them several,
+   and 43 get none (`match.log`).
+8. `reading.py` combines `assign.json` and `decisions.py` into
    `tiles/result_breck.json` (labels with symbols, 343 named pieces) and
-   `gaps.json` (92 stretches on 89 trails, 40 markers).
-10. `tools/trailmap/seed_roster.py`, then `header.txt`, write `trails.ts`
-    (197 trails) and `labels.json`.
-11. `tools/trailmap/render_tiles.py` writes `tiles/index.json`, which supplies
+   `gaps.json` (92 stretches on 89 trails, 39 markers).
+9. `tools/trailmap/seed_roster.py`, then `header.txt`, write `trails.ts`
+    (196 trails) and `labels.json`.
+10. `tools/trailmap/render_tiles.py` writes `tiles/index.json`, which supplies
     the image size to `aggregate_readings.py`.
-12. `tools/trailmap/aggregate_readings.py` writes `trailProposals.json` (157
+11. `tools/trailmap/aggregate_readings.py` writes `trailProposals.json` (157
     trails on pieces) and `review_data.json`.
-13. `traces.py` writes `trace_gaps.json`: 89 stretches plus pieces, and 40
+12. `traces.py` writes `trace_gaps.json`: 89 stretches plus pieces, and 39
     markers.
-14. `tools/trailmap/traces_to_reviews.py --replace-claude` writes
-    `trailReviews.json` (129 of Claude's reviews).
-15. `npm run trails:apply -- --resort breckenridge` writes `trailPaths.json`:
-    89 verified, 68 proposed, 40 label markers.
+13. `tools/trailmap/traces_to_reviews.py --replace-claude` writes
+    `trailReviews.json` (128 of Claude's reviews).
+14. `npm run trails:apply -- --resort breckenridge` writes `trailPaths.json`:
+    89 verified, 68 proposed, 39 label markers.
 
 ## Files
 
@@ -109,12 +110,12 @@ All coordinates are PDF points unless noted. The map is the clip
 | `regen.sh` | the whole rebuild: sources (with their SHA-256), extraction, naming, trail list, proposals, reviews, overlays |
 | `common.py` | where the repo, the work folder, the PDF and the pieces are |
 | `symbols.py` | difficulty symbols from the PDF's fills (scratch: `br_syms.py`) |
-| `names.py` | the trail names from the PDF text, deduplicated, two-line names joined, each symbol attached to its name (scratch: `br_names.py`) |
+| `names_2025-26.json` | the trail names' text and places in last season's PDF (one copy per name, two-line names joined) |
+| `names.py` | those names with this season's changes (`GONE`, `MOVED`), each symbol attached to its name |
 | `match.py` | each name → the pieces it is printed along, ends at or runs on from; names spread along continuations (scratch: `br_build.py`) |
-| `decisions.py` | hand-made: pieces settled on crops (`CHECKED`, piece id → name as printed) and lines with no printed name (`UNNAMED`), each with the crop that settled it (scratch: `br_checked.py`) |
-| `reading.py` | hand-made rules too: bowl and chute names that take their bowl's symbol (`ZONE`), the four parks (`PARKS`); writes the reading, the label-gap stretches and the markers (scratch: `br_reading.py`) |
+| `decisions.py` | hand-made: pieces settled on crops (`CHECKED`, a point on the piece → name as printed) and lines with no printed name (`UNNAMED`), each with the crop that settled it (scratch: `br_checked.py`) |
+| `reading.py` | hand-made rules too: bowl and chute names that take their bowl's symbol (`ZONE`), the three parks (`PARKS`); writes the reading, the label-gap stretches and the markers (scratch: `br_reading.py`) |
 | `traces.py` | stretches and markers → the traces `traces_to_reviews.py` takes (scratch: `br_traces.py`) |
-| `matte.py` | the map image (an inline script of the session, 2026-10-01T15:08:14) |
 | `header.txt` | the comment at the top of `trails.ts` |
 | `checks/crops.sh` | re-renders every crop and sheet `decisions.py` cites, then the region audit |
 | `checks/zoom.py` | map crops with every piece tagged `id:auto-name` (`reg/*.jpg`; scratch: `br_zoom.py`) |
@@ -123,7 +124,7 @@ All coordinates are PDF points unless noted. The map is the clip
 | `checks/sheet.py` | label crops by name, or every label with no symbol (`@nosym`) |
 | `checks/symsheet.py` | contact sheets of every label of a difficulty with its symbol (scratch: `br_symsheet.py`) |
 | `checks/seq.py` | pieces and labels in PDF drawing order: the order does not group them here (scratch: `br_seq.py`) |
-| `checks/stubs.py` | a crop of each lead-in stub (pieces 352-359) with the pieces around it and the overlays (`stubs/<id>.png`) |
+| `checks/stubs.py` | a crop of each lead-in stub (pieces 351-358) with the pieces around it and the overlays (`stubs/<id>.png`) |
 | `checks/short_strokes.py` | every trail-coloured stroke under 4 pt, with its drawing number and ends: the 8 stubs and two scraps |
 | `checks/order.py` | the PDF's drawing order around given pieces (stubs included), with their names (`stubs/seq_of.json`) |
 | `checks/net.py` | every piece in a box in its own colour, tagged `id:name` at its middle and dotted at both ends: how pieces connect at a junction |
@@ -137,7 +138,8 @@ Never hand-edit the generated files: `trails.ts`, `linePolylines.json`,
 ## Nuances of this map
 
 - **Legend:** the trail lines are thin strokes in three colours: green
-  (0.02,0.53,0.02), blue (0.01,0.28,0.82) and black (0,0,0), all 0.99 pt.
+  (0.02,0.53,0.02), blue (0.01,0.28,0.82) and black
+  (0.12,0.11,0.11), all 0.99 pt.
   They are solid, or dashed (1.505 pt dashes) for catwalks; dashed lines are
   kept. Lifts are thick red lines with white casings. The boundary is yellow
   dashes, and pale yellow bands mark the easiest routes. Terrain parks are
@@ -148,19 +150,19 @@ Never hand-edit the generated files: `trails.ts`, `linePolylines.json`,
   symbol fills, 3 belong to no name. They are lift notes ("■◆ Terrain Only"
   under the Kensho SuperChair, "◆ Terrain Only" by TenMile Station), and
   "Terrain Only" is in `NOT_TRAILS`.
-- **Names:** AvenirNextCondensed-Demi, 4.9 to 7 pt, in the trail colours. The
-  text holds many copies of each name: curved labels also as one object per
-  letter, objects holding several names, and two-line names (bowls, `JOIN`)
-  both as two lines and joined. `names.py` keeps one copy per position and
-  drops any label whose characters all belong to other, shorter labels.
-- **Last drawn wins:** three names are printed twice at one spot in two
-  colours, and the later copy is the one that shows: Lower Peerless (black,
-  then blue), Lower Sundown (blue, then green) and Freeway Terrain Park (blue,
-  then orange). `names.py` sorts copies so that the last drawn is kept.
-- **Not trails, ligatures:** subtitles and notes in the trail font are left
-  out (`NOT_TRAILS`: "Easiest Way to Peak 9" under Sawmill, "Hike-To",
-  "No Lift Access", the bus and coaster notes). The ﬁ/ﬂ ligatures are read as
-  fi/fl (Spitfire).
+- **Names (in the 2025-26 PDF's text):** AvenirNextCondensed-Demi, 4.9 to
+  7 pt, in the trail colours, many copies of each (curved labels also as one
+  object per letter, objects holding several names, two-line names both as two
+  lines and joined). `names_2025-26.json` keeps one copy per position, the last
+  drawn (the one that shows: Lower Peerless, Lower Sundown and Freeway Terrain
+  Park are printed twice in two colours), and drops any label whose characters
+  all belong to other, shorter labels.
+- **Outlined letters look like symbols:** the outline of an o is round and an l
+  is a small square. `symbols.py` takes a circle only if it is one closed
+  outline, and `names.py` drops a symbol that sits on a name's character.
+- **Not trails:** subtitles and notes in the trail font are left out ("Easiest
+  Way to Peak 9" under Sawmill, "Hike-To", "No Lift Access", the bus and
+  coaster notes).
 - **Lines run into their names**, as the legend shows ("-◆ Name-"). A piece
   ends at the name's symbol, or at the far end of its text and continues from
   there, and `match.py` uses both. The PDF's drawing order does not group lines
@@ -175,10 +177,10 @@ Never hand-edit the generated files: `trails.ts`, `linePolylines.json`,
   take their bowl's (`ZONE` in `reading.py`). The chutes of Contest Bowl,
   Horseshoe Bowl, the Peak 7 bowls, Six Senses, Serenity Bowl, South Col,
   Snow White and Lake Chutes / Imperial Bowl are double-black. North Bowl's
-  chutes are black, and Alpine Alley takes its black line. The four terrain
+  chutes are black, and Alpine Alley takes its black line. The three terrain
   parks print no symbol and get seed_roster's default, blue. An orange label
   matches blue pieces.
-- **Two names, one line:** piece 250 carries Lower 4 O'Clock and then Gondola
+- **Two names, one line:** piece 249 carries Lower 4 O'Clock and then Gondola
   Ski Back, so it is cut where Lowest 4 O'Clock leaves it.
 - **Stretches and markers:** a name printed in a gap of its own line gets a
   stretch drawn along its characters (two-line names along their midline),
@@ -189,48 +191,27 @@ Never hand-edit the generated files: `trails.ts`, `linePolylines.json`,
   lead-in stubs don't count for this (they touch a name's end), and Tom's Mom,
   whose second line runs just below its name, is in a gap of its own line
   (`IN_GAP` in `reading.py`).
-  The 40 names with no line of their own (bowls, open areas, kids' zones, the
-  four parks, Hades and Purgatory by the E-Chair, Windows) are markers at
+  The 39 names with no line of their own (bowls, open areas, kids' zones, the
+  three parks, Hades and Purgatory by the E-Chair, Windows) are markers at
   their label.
-- **Unnamed lines:** 17 real lines carry no printed name: connectors,
+- **Unnamed lines:** 16 real lines carry no printed name: connectors,
   catwalks, park exits, the access path to Windows. They are recorded in
   `UNNAMED` with what each is, and hidden as not trails.
-- **The image:** the PDF's painting (xref 150, 1482x962) is placed at
-  -14.6,-37.4 to 1468,925.1 pt. `matte.py` renders the page with the painting
-  swapped for flat white and then flat black: alpha = 1 - (white - black) /
-  255, colour = black / alpha. It composites that layer over the scene7
-  raster, cropped to the clip and resized with Lanczos. (The generic
-  `tools/trailmap/matte_pdf_layer.py` places the background with a bicubic
-  affine transform instead, about 1.6 levels apart on average.)
-- **Translucent layers:** the PDF draws 20 form XObjects under a graphics
-  state with opacity below 1 or a Multiply blend: a 10% white wash right after
-  the painting (Fm0), the yellow easiest-route bands and slow zones (Multiply),
-  a 65% and three 60% fills (two of them the legend's Area Closed and Slow
-  Zone swatches). scene7's raster is the whole map flattened, so it shows them
-  already. `matte.py` therefore takes the layer's coverage from renders with
-  those forms emptied (`translucent_forms()` in `matte_pdf_layer.py` finds
-  them): opaque content is drawn with any translucent form over it, and the
-  raster shows as it is everywhere else. Until 2026-10-07 the full layer's
-  alpha was used, which applied them twice: the map was 10, 6 and 5 levels
-  (R, G, B) lighter than the PDF's own render where only the painting shows,
-  and the bands 27, 25 and 13 levels darker; now both equal scene7's raster
-  (within 1 and 4 levels of the PDF's render).
 - **Short lead-in stubs:** `extract_pdf_vectors.py`'s default `--min-length 4`
   drops 8 lead-in stubs of 2.8 to 4 pt drawn into a name's symbol or out of
   its last letter: Y-Chute, Deja Vu, Stampede, Tom's Mom, Frosty's Freeway's
-  two, Sawmill and King's Way. A second pass appends them (352-359, named in
+  two, Sawmill and King's Way. A second pass appends them (351-358, named in
   `decisions.py` on `checks/stubs.py`'s crops); re-extracting everything at a
   lower minimum would renumber the pieces the decisions are keyed by. With
-  them, `match.py` names four pieces it had given two names (75, 172, 199 and
-  326: as the crops had settled them) and no longer reaches Frosty's Freeway's
-  piece 16, which is now in `CHECKED`.
+  them, `match.py` no longer reaches Frosty's Freeway's second line, which is in
+  `CHECKED`.
 - **Two lines for one name:** Frosty's Freeway's line runs from the catwalk
   below the 6-Chair top into its label and out of its diamond to the Tunnel
-  catwalk, and a second line (16) runs from its diamond up to the catwalk's
+  catwalk, and a second line (piece 15) runs from its diamond up to the catwalk's
   far end beside the label (the PDF draws the three strokes one after another,
   between Snowbirds' and Lobo's pairs). Tom's Mom's runs from the end of the
-  closure line beside E Lift Line into its double diamond, the name, then 274
-  to the catwalk; its other line (67) comes from an access gate below the name
+  closure line beside E Lift Line into its double diamond, the name, then 273
+  to the catwalk; its other line (66) comes from an access gate below the name
   to the same catwalk.
 
 ## Checks done
@@ -271,28 +252,27 @@ Never hand-edit the generated files: `trails.ts`, `linePolylines.json`,
   PDF's own render and scene7's raster, as above, and on crops (the bands, the
   legend's swatches). Hover check 511/511.
 
+- The 2026-27 map (2026-12-30): every overlay was compared with last
+  season's; only Park Lane's differs, and it was looked at on a crop with its
+  neighbours. `symbol_audit.py`: no symbol off its overlay. (The piece ids in
+  the entries above are the 2025-26 PDF's: one higher.)
+
 ## A new season's map
 
 1. Find the new PDF on the trail-map page (a link like
-   `.../maps/winter-2026-2027/<date>_BR_winter-trail_map_001.pdf`) and the
-   painting's scene7 name in the page's image URLs. Get its size with
-   `?req=imageprops`. Put the URLs and the new SHA-256 sums in `regen.sh`,
-   and use `FORCE=1` until they are set.
+   `.../winter-2026-2027/<date>_BR_winter-trail_map_001.pdf`) or on
+   skimap.org, put its URL and SHA-256 in `regen.sh`, and compare it with this
+   one (`tools/trailmap/editions_diff.py`).
 2. Check what the code assumes:
-   - the stroke colours and widths, with a tally of `page.get_drawings()`;
-   - the name font, sizes and colours;
+   - the stroke colours and widths, with a tally of `page.get_drawings()`
+     (black changed in 2026-27);
    - the clip, and the panel boxes (`--exclude` in `regen.sh`, `PANELS` in
-     `symbols.py` and `names.py`);
-   - the painting's xref and size, and the page width, in `matte.py`;
+     `symbols.py`);
    - the symbol shapes in `symbols.py`.
-3. Rebuild `names.json` and check the two-line names (`JOIN`), `NOT_TRAILS`,
-   the labels with no symbol (`checks/sheet.py @nosym`, then `ZONE` and
-   `PARKS`), and the symbol sheets.
-4. Piece ids change with any new edition, so `decisions.py` and the split in
-   `regen.sh` have to be redone. Run `match.py`, then settle every piece with
-   no name or several on crops (`checks/zoom.py`, `checks/fine.py`), and
-   record `CHECKED` and `UNNAMED` again. Consider moving the resort onto
-   `tools/trailmap/pdf_resort.py`, which records decisions as points that
-   survive re-extraction.
-5. Rebuild, run the region audit, `symbol_audit.py` and the hover check, and
-   update `header.txt` and the playbook's Breckenridge entry.
+3. Put the names that moved, went or came into `names.py` (`MOVED`, `GONE`), and
+   check the symbols it lists with no name.
+4. `decisions.py`'s points find their pieces in the new edition (`piece_at` in
+   `common.py`), and stop the build where a line is gone. `reading.py` stops on
+   a piece with no name or several: settle it on crops (`checks/zoom.py`,
+   `checks/fine.py`).
+5. Compare the overlays with last season's, and look at each that changed.

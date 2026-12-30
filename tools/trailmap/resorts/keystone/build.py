@@ -17,9 +17,8 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import data, work  # noqa: E402
+from common import CH, CW, X0, Y0, data, work  # noqa: E402
 
-X0, Y0, CW, CH = 0, 90, 1530, 990  # the map image's clip
 N = json.load(open(work('names.json')))
 SKIPNAMES = set()
 CLS = {'circle': 'green', 'square': 'blue', 'diamond': 'black', 'double-diamond': 'black', 'ex': 'black'}

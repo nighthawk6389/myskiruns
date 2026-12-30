@@ -1,6 +1,6 @@
 # Winter Park's trail data pipeline
 
-Winter Park's 2025-26 trail map is one vector PDF page: the painting is one
+Winter Park's 2026-27 trail map is one vector PDF page: the painting is one
 big raster, and every trail line, name and difficulty symbol is a vector on
 top. The lines are strokes in the trail colours, and the names are real text,
 but in a font with no Unicode map, so they are decoded from the font's glyph
@@ -8,34 +8,39 @@ ids. No readers were needed: every line piece was matched to the name printed
 along it or at its end and settled on zoomed crops (`decisions.py`). This
 folder holds the scripts that built `src/data/resorts/winter-park/*` and
 `public/maps/winter-park.jpg` on 2026-10-01, cleaned up to run from the repo,
-and the decisions taken on crops.
+and the decisions taken on crops. The 2026-27 edition (2026-12-30) draws the
+same 232 lines and the same names, plus one: Dilly Dally Alley.
 
 ## Source
 
-- **URL:** <https://skimap.org/skimaps/view/36019> (skimap.org's Winter Park
-  Resort map 36019, "2025-2026 Downhill Ski Map", published 2025, by James
-  Niehues). It redirects to
-  `https://files.skimap.org/be74hf0apl2iydiexnnzcz095xgm.pdf`. Plain curl
-  works (`regen.sh` sends a browser user agent, as the session did).
-- **Edition:** PDF title `25-26_WP_Winter-Trail-Map-FINAL`, made with Adobe
-  Illustrator 29.8 on 2025-10-30; one page, 1728 x 1206 pt.
-- **File:** 34,921,233 bytes, SHA-256
-  `2323f3d992472b223f5dd354b0eff72049b514334ffdba8179950e040da08e94`. Fetched
-  on 2026-10-01; fetched again on 2026-10-07, same bytes. `regen.sh` checks the
-  hash and stops on any other file (`FORCE=1` overrides).
-- **The resort's own copy** is a later re-export of the same artwork:
-  <https://www.winterparkresort.com/the-mountain/mountain-information/maps>
-  links `25-26_wp_winter-trail-map-web.pdf` (title
-  `25-26_WP_Winter-Trail-Map-web`, Illustrator 30.0, 2025-12-02, 21,982,368
-  bytes, SHA-256 `d16e8fdb0b56de747277956734440196b7b8f27847bc5fc6aeabf30222883bab`).
-  Checked on 2026-10-07 and not used. It has the same 232 strokes and the same
-  names. Its colours are shifted (black 0,0,0; blue 0.1,0.53,0.79; green
-  0.02,0.62,0.29), so these flags extract nothing from it. Its text has 22
-  more name pieces (the same names), and four green strokes come in another
-  order, so pieces 14-17 would swap ids.
-- **No CDN image:** the painting inside the PDF is 9000x6375 px, about
-  5.2 px/pt. The map image is the page rendered at 3.2 px/pt, so no sharper
-  copy is needed.
+- **This season's map:** <https://skimap.org/skimaps/view/47103> (skimap.org's
+  Winter Park Resort map 47103; plain curl), PDF title
+  `26-27_WP_Winter-Trail-Map-FINAL`, exported on 2026-09-11; one page, 1764 x
+  1242 pt; 6,131,982 bytes, SHA-256
+  `5428ac1732e5366c3e122df66aa811391f0109309394dce919e7ff4a1707df1e`.
+- **Last season's**, for its painting: map 36019, title
+  `25-26_WP_Winter-Trail-Map-FINAL`, exported on 2025-10-30; 1728 x 1206 pt;
+  34,921,233 bytes, SHA-256
+  `2323f3d992472b223f5dd354b0eff72049b514334ffdba8179950e040da08e94`.
+- `regen.sh` checks both hashes and stops on any other file (`FORCE=1`
+  overrides).
+- **`align.py`** makes `winterpark.pdf`, the file the rest of the pipeline
+  reads, from the two. The 2026-27 page is the 2025-26 one drawn 0.777%
+  larger and moved (4.5, 18.1 pt), its trail lines still 1.25 pt wide; a `cm`
+  operator put before its contents scales it back, so the clip, the pixels and
+  every coordinate stay those of 2025-26. Its painting is the same picture
+  stored at 3600x3904 px (2.1 px/pt across); the 2025-26 PDF's 9000x6375 px
+  copy (5.2 px/pt) is put in its place. The two maps then agree to the pixel
+  wherever nothing was changed (median difference 0).
+- **What changed for 2026-27:** the lines are the same 232 (the ends within
+  0.03 px; four green ones in another order), every name and symbol is in its
+  place, and Dilly Dally Alley, a blue between Cheshire Cat and Lonesome
+  Whistle, is new: a name and a square, no line (a marker). The rest is signs:
+  "Ski Area Boundary", the closed areas labelled, two restaurants' names. Two
+  names are drawn a third time as a white halo in text (`names.py` skips white).
+- The resort's site links a web re-export of each season's map (2025-26:
+  `25-26_wp_winter-trail-map-web.pdf`, checked on 2026-10-07: shifted colours,
+  the same strokes and names); not used.
 
 ## Rebuild
 
@@ -65,7 +70,8 @@ one trail").
 (13:22-14:13 UTC), and the last full chain ran at 14:10. Work files are in
 `$WINTER_PARK_WORK`, and `D` is `src/data/resorts/winter-park`.
 
-1. curl → `winterpark.pdf`, then the SHA-256 check.
+1. curl → `winterpark_2026-27.pdf` and `winterpark_2025-26.pdf`, the SHA-256
+   checks, then `align.py` → `winterpark.pdf`.
 2. The page inside the map's frame (`--clip 40,165,1360,1150`, without the
    logo band, the legend panel and the sponsor strip) at 3.2 px/pt →
    `wp_source.png` (4224x3152). Rendered only if missing, older than the PDF,
@@ -80,39 +86,40 @@ one trail").
    description (`_source`) and the unnamed connectors (`_unnamed`, from
    `decisions.py`) and writes `D/linePolylines.json`.
 4. `tools/trailmap/pdf_labels.py --glyph 316=- --glyph '63=‘'` →
-   `wp_labels.json`: every text piece (631), with the name font decoded.
-5. `symbols.py` → `wp_syms.json`: 38 circles, 42 squares, 31
+   `wp_labels.json`: every text piece, with the name font decoded.
+5. `symbols.py` → `wp_syms.json`: 38 circles, 43 squares, 31
    advanced-intermediate symbols, 53 diamonds and 14 EX.
-6. `names.py` → `wp_names.json`: 195 name labels (173 names), each with its
+6. `names.py` → `wp_names.json`: 196 name labels (174 names), each with its
    colour and symbol.
 7. `automatch.py` → `wp_assign.json`: the first-pass auto-match. Only the
    crops' tags use it. `checks/collinear.py` reports how the decisions compare
    with the pieces that run on from a label's own text line. Both steps only
    report.
-8. `reading.py` writes `tiles/result_winterpark.json` (the reading: 194
-   labels, 172 names, 228 named pieces) and `wp_gaps.json` (128 label-gap
-   stretches on 106 trails, and 58 markers).
+8. `reading.py` writes `tiles/result_winterpark.json` (the reading: 195
+   labels, 173 names, 228 named pieces) and `wp_gaps.json` (128 label-gap
+   stretches on 106 trails, and 59 markers).
 9. `tools/trailmap/seed_roster.py --areas 'winter-park=Winter Park
    Resort=12060'` → `D/trails.ts` and `labels.json`, with its header swapped
-   for `header.txt`. That gives 172 trails: 28 green, 42 blue, 76 black, 26
+   for `header.txt`. That gives 173 trails: 28 green, 43 blue, 76 black, 26
    double-black. Three are glades and nine are parks.
 10. `tools/trailmap/render_tiles.py` → `tiles/` (the tile index gives
     `aggregate_readings.py` the image size; the tiles themselves are not used).
 11. `tools/trailmap/aggregate_readings.py` → `D/trailProposals.json` and
     `review_data.json`.
 12. `traces.py` → `trace_gaps.json`: a trace for each trail with a stretch,
-    and an empty trace for each of the 58 markers.
+    and an empty trace for each of the 59 markers.
 13. `tools/trailmap/traces_to_reviews.py --replace-claude` →
-    `D/trailReviews.json` (164 Claude reviews: 106 confirmed with stretches,
-    58 no-line).
+    `D/trailReviews.json` (165 Claude reviews: 106 confirmed with stretches,
+    59 no-line).
 14. `npm run -s trails:apply -- --resort winter-park` → `D/trailPaths.json`:
-    106 verified, 8 proposed (pieces only, no stretch), 58 label markers.
+    106 verified, 8 proposed (pieces only, no stretch), 59 label markers.
 
 ## Files
 
 | file | role |
 |---|---|
 | `regen.sh` | the whole pipeline above |
+| `align.py` | the 2026-27 page on the 2025-26 frame, with its sharper painting |
 | `decisions.py` | every piece's name as printed (`CHECKED`, 228 pieces) or why it has none (`UNNAMED`, 4 connectors), settled on the crops; was the scratch `wp_checked.py` |
 | `header.txt` | the comment at the top of `trails.ts` (the session's edit of 14:13) |
 | `symbols.py` | difficulty symbols from the PDF's fills; was `wp_syms.py` |
@@ -262,19 +269,23 @@ the name, pointing along it. That gives 128 stretches on 106 trails.
 - `traces.py` orders a trail's stretches so every jump between them is over
   400 px. Otherwise `trails:apply` would join them.
 
-**Markers.** 58 names have no drawn line: the nine Cirque runs and 49 printed
+**Markers.** 59 names have no drawn line: the nine Cirque runs and 50 printed
 names. Those are painted cuts with no line on them (Sleepy Hollow, Riflesight
 Notch, Branch Line, Tweedle Dee …), bowls, glades, chutes and the parks. They
 are markers at their labels.
 
-**Piece ids.** `decisions.py` keys every decision by piece id. A vector
-extraction is deterministic, so the ids hold for this exact file and these
-extraction flags, and only for them: the resort's own re-export already
-reorders four strokes. That is why `regen.sh` checks the SHA-256.
+**Decisions are points.** `decisions.py` keys every decision by a point on its
+piece (map px), which `tools/trailmap/piece_points.py` turns into this
+extraction's piece ids. Until 2026-27 they were piece ids, which a re-export
+that only reorders strokes breaks.
 
 ## Checks done
 
-All on 2026-10-01, before the commit (`checks/crops.sh` re-renders every one
+For 2026-27 (2026-12-30): every line, name and symbol compared with last
+season's in place, every overlay with last season's (none moved over 4 px), and
+Dilly Dally Alley and the Cirque on crops.
+
+On 2026-10-01, before the first commit (`checks/crops.sh` re-renders every one
 byte for byte, apart from the first-pass tiles):
 
 - **Every piece settled on crops**, with each piece drawn and tagged
@@ -320,14 +331,11 @@ byte for byte, apart from the first-pass tiles):
    - in `names.py`: `JOIN`, `NOT_TRAILS`;
    - in `reading.py`: `SKIP`, `PARKS`, `CIRQUE_NO_SYMBOL`, `EXTRA_SYM` and
      its symbol point, `KEY` (the Cirque key), `SMALL`/`KEEP`.
-3. **Decisions.** Redo them all: piece ids change with any change to the
-   file. With `FORCE=1` the regen still runs, but it names the new pieces by
-   the old ids, so start with `CHECKED` and `UNNAMED` empty (every name is
-   then a marker). Run `FORCE=1 regen.sh` for the work files, then look at
-   `checks/zoom.py` tiles over the whole map, `checks/drawing_order.py` and
-   `checks/collinear.py`. Settle every piece into `decisions.py`, then run the
-   whole regen. Consider recording the decisions as points this time (as Vail
-   and `pdf_resort.py` do), so they survive a re-export.
+3. **Decisions.** They are points on the map: fit the new page to the old one
+   (`align.py`, from the ends of the lines both share) and they hold wherever a
+   line stayed. `reading.py` stops on a point with no piece under it and lists
+   the pieces with no decision. Settle those on `checks/zoom.py` tiles, with
+   `checks/drawing_order.py` and `checks/collinear.py`.
 4. **Update the texts:** `header.txt` (its counts and rating notes), the
    `_source` text in `regen.sh` (step 3), this README and the playbook's
    bullet.

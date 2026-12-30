@@ -3,7 +3,7 @@
  "trails": {
   "big-couloir": {
    "polylines": [
-    7
+    6
    ],
    "confidence": "high",
    "mapName": "BIG COULOIR",
@@ -11,7 +11,7 @@
   },
   "blue-moon": {
    "polylines": [
-    36
+    35
    ],
    "confidence": "high",
    "mapName": "BLUE MOON",
@@ -19,7 +19,7 @@
   },
   "buffalo-jump": {
    "polylines": [
-    11
+    10
    ],
    "confidence": "high",
    "mapName": "BUFFALO JUMP",
@@ -27,7 +27,7 @@
   },
   "calamity-jane-upper": {
    "polylines": [
-    39
+    38
    ],
    "confidence": "high",
    "mapName": "CALAMITY JANE (UPPER)",
@@ -35,8 +35,8 @@
   },
   "cow-flats": {
    "polylines": [
-    40,
-    58
+    39,
+    56
    ],
    "confidence": "high",
    "mapName": "COW FLATS",
@@ -44,7 +44,7 @@
   },
   "crazy-horse": {
    "polylines": [
-    38
+    37
    ],
    "confidence": "high",
    "mapName": "CRAZY HORSE",
@@ -52,7 +52,7 @@
   },
   "crons": {
    "polylines": [
-    24
+    23
    ],
    "confidence": "high",
    "mapName": "CRON'S",
@@ -60,7 +60,7 @@
   },
   "dead-top": {
    "polylines": [
-    50
+    48
    ],
    "confidence": "high",
    "mapName": "DEAD TOP",
@@ -68,8 +68,8 @@
   },
   "duck-walk": {
    "polylines": [
-    43,
-    45
+    42,
+    44
    ],
    "confidence": "high",
    "mapName": "DUCK WALK",
@@ -77,23 +77,15 @@
   },
   "exit-chute": {
    "polylines": [
-    59
+    57
    ],
    "confidence": "high",
    "mapName": "EXIT CHUTE",
    "note": "along Exit Chute"
   },
-  "forbidden-forest": {
-   "polylines": [
-    46
-   ],
-   "confidence": "high",
-   "mapName": "FORBIDDEN FOREST",
-   "note": "along Forbidden Forest"
-  },
   "gullies-traverse": {
    "polylines": [
-    3
+    2
    ],
    "confidence": "high",
    "mapName": "GULLIES TRAVERSE",
@@ -101,7 +93,7 @@
   },
   "gun-mount": {
    "polylines": [
-    51
+    49
    ],
    "confidence": "high",
    "mapName": "GUN MOUNT",
@@ -109,7 +101,7 @@
   },
   "harbors-natural-halfpipe": {
    "polylines": [
-    4
+    3
    ],
    "confidence": "high",
    "mapName": "HARBOR'S NATURAL HALFPIPE",
@@ -117,7 +109,7 @@
   },
   "highway": {
    "polylines": [
-    13
+    12
    ],
    "confidence": "high",
    "mapName": "HIGHWAY",
@@ -125,7 +117,7 @@
   },
   "jay-walk": {
    "polylines": [
-    37
+    36
    ],
    "confidence": "high",
    "mapName": "JAY WALK",
@@ -133,7 +125,7 @@
   },
   "kastle-rock-a-z-chutes": {
    "polylines": [
-    15
+    14
    ],
    "confidence": "high",
    "mapName": "KASTLE ROCK (A-Z CHUTES)",
@@ -141,7 +133,7 @@
   },
   "lrt-traverse": {
    "polylines": [
-    0
+    34
    ],
    "confidence": "high",
    "mapName": "LRT TRAVERSE",
@@ -149,7 +141,7 @@
   },
   "lenin": {
    "polylines": [
-    17
+    16
    ],
    "confidence": "high",
    "mapName": "LENIN",
@@ -157,9 +149,9 @@
   },
   "liberty-bowl": {
    "polylines": [
-    29,
-    34,
-    56
+    28,
+    33,
+    54
    ],
    "confidence": "high",
    "mapName": "LIBERTY BOWL",
@@ -167,7 +159,7 @@
   },
   "little-tree": {
    "polylines": [
-    12
+    11
    ],
    "confidence": "high",
    "mapName": "LITTLE TREE",
@@ -175,7 +167,7 @@
   },
   "lobo": {
    "polylines": [
-    42
+    41
    ],
    "confidence": "high",
    "mapName": "LOBO",
@@ -183,7 +175,7 @@
   },
   "lobo-meadows": {
    "polylines": [
-    41
+    40
    ],
    "confidence": "high",
    "mapName": "LOBO MEADOWS",
@@ -191,7 +183,7 @@
   },
   "lower-pinnacles": {
    "polylines": [
-    9
+    8
    ],
    "confidence": "high",
    "mapName": "LOWER PINNACLES",
@@ -199,8 +191,8 @@
   },
   "marx": {
    "polylines": [
-    16,
-    26
+    15,
+    25
    ],
    "confidence": "high",
    "mapName": "MARX",
@@ -208,8 +200,8 @@
   },
   "morningstar": {
    "polylines": [
-    49,
-    57
+    47,
+    55
    ],
    "confidence": "high",
    "mapName": "MORNINGSTAR",
@@ -217,7 +209,7 @@
   },
   "mr-k": {
    "polylines": [
-    1
+    0
    ],
    "confidence": "high",
    "mapName": "MR. K",
@@ -225,7 +217,7 @@
   },
   "never-sweat": {
    "polylines": [
-    5
+    4
    ],
    "confidence": "high",
    "mapName": "NEVER SWEAT",
@@ -233,7 +225,7 @@
   },
   "otter-slide": {
    "polylines": [
-    25
+    24
    ],
    "confidence": "high",
    "mapName": "OTTER SLIDE",
@@ -241,7 +233,7 @@
   },
   "parachute-a-z-chutes": {
    "polylines": [
-    14
+    13
    ],
    "confidence": "high",
    "mapName": "PARACHUTE (A-Z CHUTES)",
@@ -249,7 +241,7 @@
   },
   "plain-jane-park": {
    "polylines": [
-    54
+    52
    ],
    "confidence": "high",
    "mapName": "PLAIN JANE PARK",
@@ -257,7 +249,7 @@
   },
   "rice-bowl": {
    "polylines": [
-    10
+    9
    ],
    "confidence": "high",
    "mapName": "RICE BOWL",
@@ -265,23 +257,15 @@
   },
   "ski-time": {
    "polylines": [
-    48
+    46
    ],
    "confidence": "high",
    "mapName": "SKI TIME",
    "note": "along Ski Time"
   },
-  "st-alphonse-trees": {
-   "polylines": [
-    35
-   ],
-   "confidence": "high",
-   "mapName": "ST. ALPHONSE TREES",
-   "note": "along St. Alphonse Trees"
-  },
   "steep-and-deep": {
    "polylines": [
-    32
+    31
    ],
    "confidence": "high",
    "mapName": "STEEP AND DEEP",
@@ -289,7 +273,7 @@
   },
   "stump-farm": {
    "polylines": [
-    33
+    32
    ],
    "confidence": "high",
    "mapName": "STUMP FARM",
@@ -297,20 +281,20 @@
   },
   "tango-trees": {
    "polylines": [
-    31
+    30
    ],
    "confidence": "high",
-   "mapName": "TANGO TREES",
-   "note": "along Tango Trees"
+   "mapName": "TAYLOR'S TREES",
+   "note": "along Taylor's Trees"
   },
   "the-gullies": {
    "polylines": [
+    17,
     18,
     19,
     20,
     21,
-    22,
-    23
+    22
    ],
    "confidence": "high",
    "mapName": "THE GULLIES",
@@ -318,7 +302,7 @@
   },
   "three-moons": {
    "polylines": [
-    28
+    27
    ],
    "confidence": "high",
    "mapName": "THREE MOONS",
@@ -326,7 +310,7 @@
   },
   "tohelluride": {
    "polylines": [
-    27
+    26
    ],
    "confidence": "high",
    "mapName": "TOHELLURIDE",
@@ -334,7 +318,7 @@
   },
   "turkey-traverse": {
    "polylines": [
-    8
+    7
    ],
    "confidence": "high",
    "mapName": "TURKEY TRAVERSE",
@@ -342,7 +326,7 @@
   },
   "upper-pinnacles": {
    "polylines": [
-    30
+    29
    ],
    "confidence": "high",
    "mapName": "UPPER PINNACLES",
@@ -350,7 +334,7 @@
   },
   "white-wing": {
    "polylines": [
-    53
+    51
    ],
    "confidence": "high",
    "mapName": "WHITE WING",
@@ -358,8 +342,8 @@
   },
   "yeti-traverse": {
    "polylines": [
-    2,
-    55
+    1,
+    53
    ],
    "confidence": "high",
    "mapName": "YETI TRAVERSE",

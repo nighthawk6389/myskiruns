@@ -84,10 +84,10 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T11:13:20.000Z",
+   "at": "2026-12-30T12:16:55.000Z",
    "by": "claude",
    "labelAt": [
-    55.53,
+    55.51,
     41.45
    ]
   },
@@ -110,11 +110,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T11:13:20.000Z",
+   "at": "2026-12-30T12:16:55.000Z",
    "by": "claude",
    "labelAt": [
     25.95,
-    43.43
+    43.46
    ]
   },
   "lumber-yard": {

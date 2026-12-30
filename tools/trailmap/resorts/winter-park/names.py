@@ -20,7 +20,7 @@ COL = {(0.09, 0.54, 0.79): 'blue', (0.01, 0.02, 0.02): 'black', (0.09, 0.63, 0.2
 labs = []
 for o in sorted(L, key=lambda o: o['seq']):
     t = o['text'].replace('®', '').strip()
-    if not t:
+    if not t or tuple(o['color']) == (1, 1, 1):  # a white copy: the halo (2026-27 draws some names' as text)
         continue
     same = next((q for q in labs if q['text'] == t and math.dist(q['c'], o['c']) < 1.5), None)
     if same:

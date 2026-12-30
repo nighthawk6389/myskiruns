@@ -38,6 +38,11 @@ const reviews = existsSync(R.reviews) ? read(R.reviews).reviews : {};
 // A map whose PDF draws every run's line whole, on under its name and symbol ("whole": true in
 // linePolylines.json; pdf_resort.py's WHOLE_LINES), has no such gaps: only ends that touch join, and
 // the tops of two branches (Banff Sunshine's Headwall) stay apart, however close.
+// A trail drawn as separate sections closer than STRAIGHT_MAX with another run between them (Vail Village Catwalk) is
+// listed in linePolylines.json's "apart": its sections are never bridged straight across. One gap to leave open is in
+// "gaps": {"<trail id>": [[x, y], ...]}, the middle of the gap in percent of the image (Silk Road under Vail's Mongolia
+// lift, which the only lines drawn there, Bolshoi Ballroom's, would bridge). `--bridges` lists every gap bridged along
+// lines of another colour: look at each on a crop.
 const JOIN_NEAR = 40;
 const JOIN_FAR = 250;
 const JOIN_TOUCHING = 12;
@@ -210,7 +215,22 @@ const ROUTE_EXTRA = 80;
 const STRAIGHT_MAX = 180;
 const PART_MAX = 400;
 
-function connectParts(segs) {
+const listBridges = process.argv.includes('--bridges');
+function reportBridge(id, { p, q, d }, route) {
+  const own = new Set([...(proposals[id]?.polylines ?? []), ...(reviews[id]?.polylines ?? [])].map((i) => lines.polylines.find((l) => l.id === i)?.cls));
+  const mids = route.slice(1).map((b, i) => [(b[0] + route[i][0]) / 2, (b[1] + route[i][1]) / 2, Math.hypot(b[0] - route[i][0], b[1] - route[i][1])]);
+  const along = {};
+  for (const [x, y, len] of mids) {
+    const l = lines.polylines.find((o) => nearestOnSegment([x, y], o.points.map(([a, b]) => [(a * W) / 100, (b * H) / 100])).d < 2);
+    along[l ? l.cls : 'none'] = (along[l ? l.cls : 'none'] ?? 0) + len;
+  }
+  const other = Object.entries(along).filter(([cls]) => cls !== 'none' && !own.has(cls)).reduce((sum, [, len]) => sum + len, 0);
+  if (other > 25) console.log(`  bridge: ${id} (${[...own].join('/')}) ${p.map(Math.round)} -> ${q.map(Math.round)}, gap ${Math.round(d)} px, ${Math.round(other)} px along ${Object.keys(along).filter((c) => c !== 'none' && !own.has(c)).join('/')} lines`);
+}
+
+function connectParts(segs, straightMax, id) {
+  const open = (lines.gaps?.[id] ?? []).map(([x, y]) => [(x * W) / 100, (y * H) / 100]);
+  const isOpen = ({ p, q }) => open.some((g) => Math.hypot((p[0] + q[0]) / 2 - g[0], (p[1] + q[1]) / 2 - g[1]) <= JOIN_NEAR);
   const parent = segs.map((_, i) => i);
   const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
   const touching = (a, b) =>
@@ -231,8 +251,9 @@ function connectParts(segs) {
       }
     }
     if (!best) return segs;
-    const route = routeAlongLines(best.p, best.q, ROUTE_SLACK * best.d + ROUTE_EXTRA);
-    if (route || best.d <= STRAIGHT_MAX) {
+    const route = isOpen(best) ? null : routeAlongLines(best.p, best.q, ROUTE_SLACK * best.d + ROUTE_EXTRA);
+    if (route && listBridges) reportBridge(id, best, route);
+    if (route || (best.d <= straightMax && !isOpen(best))) {
       segs.push(route ?? [best.p, best.q]);
       parent.push(parent.length);
       parent[find(best.i)] = find(best.j);
@@ -244,10 +265,11 @@ function connectParts(segs) {
   }
 }
 
-function joinSegments(segments) {
+function joinSegments(segments, id) {
   let segs = segments.map((s) => s.map(([x, y]) => [(x * W) / 100, (y * H) / 100])).filter((s) => s.length > 1);
   segs = joinEnds(segs);
-  if (!lines.whole) segs = joinEnds(connectParts(bridgeJunctions(segs)));
+  const straightMax = lines.apart?.includes(id) ? JOIN_NEAR : STRAIGHT_MAX;
+  if (!lines.whole) segs = joinEnds(connectParts(bridgeJunctions(segs), straightMax, id));
   return segs.map((s) => s.map(([x, y]) => [+((100 * x) / W).toFixed(2), +((100 * y) / H).toFixed(2)]));
 }
 
@@ -346,7 +368,7 @@ for (const id of new Set([...Object.keys(proposals), ...Object.keys(reviews)])) 
   const segments = ids.filter((i) => pieces.has(i)).map((i) => pieces.get(i));
   for (const run of handRuns) segments.push(run.map(([x, y]) => [+(100 * x / W).toFixed(2), +(100 * y / H).toFixed(2)]));
   if (!segments.length) continue;
-  out[id] = { segments: joinSegments(segments), source };
+  out[id] = { segments: joinSegments(segments, id), source };
   counts[source]++;
 }
 

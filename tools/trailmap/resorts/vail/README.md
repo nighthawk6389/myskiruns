@@ -1,7 +1,9 @@
 # Vail's trail data pipeline
 
-Vail's 2025-26 map has no vector PDF: it is three paintings on Vail Resorts'
-image CDN (Front Side, Back Bowls, Blue Sky Basin). So the lines are detected
+Vail's 2026-27 map has no vector PDF: it is three paintings on Vail Resorts'
+image CDN (Front Side, Back Bowls, Blue Sky Basin), last season's re-exported
+in slightly different frames. `align.py` puts each back on the 2025-26 image's
+grid, which every reading and decision here is a point on. The lines are detected
 from the rasters, and every piece's name was settled on zoomed crops. This
 folder holds those readings and decisions, and the script that turns them into
 the app's data. It is also the template for the next raster-only resort.
@@ -22,7 +24,8 @@ committed files byte for byte. It keeps any person's reviews in
 | file | what it holds |
 |---|---|
 | `names.py` | what the map prints: every detected symbol keyed by its centre (name, kind as checked), labels with no symbol (`EXTRA`: bowls, parks, second labels), display spellings |
-| `decisions.py` | each piece's name or why it isn't a trail, cuts, traced stretches: all as points, with the crop that settled each |
+| `decisions.py` | each piece's name or why it isn't a trail, cuts, traced stretches, runs whose sections stay apart (`APART`): all as points, with the crop that settled each |
+| `align.py` | the 2026-27 images on the 2025-26 images' grid (`AFFINE`, from `tools/trailmap/editions_diff.py`) |
 | `build.py` | auto-matches symbols to pieces, applies the decisions, spreads names along continuations |
 | `reading.py` | readings + named pieces → inputs for `seed_roster.py`, `aggregate_readings.py`, `traces_to_reviews.py` |
 | `add.py` | records decisions in `decisions.py` (by current piece id or by point) |
@@ -90,7 +93,7 @@ in `trailReviews.json`. Change the readings or decisions and re-run.
 ## Doing another raster-only resort
 
 Copy this folder and change, in order:
-1. `common.py`: the panels and their sizes. `regen.sh`: the image URLs (find
+1. `common.py`: the panels and their sizes (no `align.py` for a first edition). `regen.sh`: the image URLs (find
    the scene7 names in the resort's trail-map page) and the per-panel
    `raster_lines.py` / `raster_symbols.py` arguments. Tune those with
    `--debug mask.png` until legends, logos and text are out and the dashes
@@ -104,3 +107,11 @@ Copy this folder and change, in order:
    `add.py` until `build.py` reports 0 undecided.
 4. `reading.py`, `header.txt`, `regen.sh`. Register the resort in
    `src/resorts.ts`: its `load` returns one `maps` entry per panel.
+
+## A new season's map
+
+If the new images are the same paintings: fit each to last season's
+(`tools/trailmap/editions_diff.py`), put the affines in `align.py`, the URLs and
+SHA-256s in `regen.sh`, and look at every place the two differ. The detector
+splits a few pieces elsewhere on a re-export: `build.py` lists the undecided ones
+(2026-27: 10 new decisions, 12 stretches traced, a row of sky pieces gone).

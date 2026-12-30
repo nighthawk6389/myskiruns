@@ -78,16 +78,15 @@ the already-assigned path (that is circular).
   on it), and Jackson Hole and Snowbird (no vector PDF: their `names.py`
   is the map read on crops, as Whitefish's); Heavenly's PDF is an older
   export of its map's artwork, registered on the current image, and Deer
-  Valley's an earlier one registered on the later flattened image, and Beaver Creek's 2023 export on this season's
-  CDN image, and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
+  Valley's an earlier one registered on the later flattened image, and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
   names) on its CDN image, and Stratton's 2020-21 export on its flattened 2025-26 PDF, and Gore's 2022-23 one on its,
-  and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Sun Valley's
+  and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Sun Valley's
   2023-24 exports on this season's two images (their least-difficult-way-down dots the cat tracks' lines); Steamboat
   has no PDF: its interactive map's SVG is the vector layer, and so are Snowshoe's (an image only), Solitude's (a flattened PDF) and Loon's (an image that draws no lines); Mammoth's PDF draws
   no trail lines: its interactive maps' SVGs give them; Aspen Mountain's and
   Buttermilk's are drawn like Snowmass's); Whiteface's,
-  Winter Park's, Breckenridge's, Copper Mountain's and Keystone's by their own
-  scripts; Okemo's, Sugarbush's and Jay Peak's from their archived readings.
+  Winter Park's (its 2026-27 PDF laid on the 2025-26 one's frame, whose painting it keeps), Breckenridge's,
+  Copper Mountain's and Keystone's by their own scripts; Okemo's, Sugarbush's and Jay Peak's from their archived readings.
   Change those, not the generated files. Build with `pip install "pymupdf<2"`: 2.3 moves the
   stretches along names. A new resort gets such a folder too,
   and `tools/trailmap/regen_all.sh` must show no change to the others after a
@@ -97,7 +96,7 @@ the already-assigned path (that is circular).
   resort's folder, `tools/`, or as a record `tools/archive/` with its index),
   never only into the session's scratch folder: the container is reclaimed.
 - Record naming decisions about raster-detected pieces as points on the map,
-  not piece ids: ids change whenever the detector is re-tuned.
+  not piece ids: ids change whenever the detector is re-tuned (`tools/trailmap/piece_points.py`).
 - Trips sync between devices by merging (`src/trips/log.ts`), never by
   overwriting a copy: merging must stay order-independent (commutative,
   associative, idempotent) and removals stay as markers (`unmarked`,
