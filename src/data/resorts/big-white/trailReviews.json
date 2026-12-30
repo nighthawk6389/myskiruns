@@ -1,0 +1,56 @@
+{
+ "reviews": {
+  "sun-rype-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T17:34:00.000Z",
+   "by": "claude",
+   "labelAt": [
+    39.47,
+    8.14
+   ]
+  },
+  "easter-chutes": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T17:34:00.000Z",
+   "by": "claude",
+   "labelAt": [
+    69.25,
+    24.38
+   ]
+  },
+  "enchanted-forest": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T17:34:00.000Z",
+   "by": "claude",
+   "labelAt": [
+    57.76,
+    27.7
+   ]
+  },
+  "telus-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T17:34:00.000Z",
+   "by": "claude",
+   "labelAt": [
+    74.27,
+    43.38
+   ]
+  }
+ }
+}

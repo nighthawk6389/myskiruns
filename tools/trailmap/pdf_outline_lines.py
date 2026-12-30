@@ -18,6 +18,8 @@ dashes drawn one fill each, in no order, are joined end to end by where they lie
 letters are outlines of that colour too); any other line shorter than --min-length is a stray mark. A piece lying
 along a longer piece of its colour (within 0.5 pt) is a copy and is dropped. Pieces are in drawing order, in
 percent of the --clip area (the same format as extract_pdf_vectors.py, so pdf_resort.py reads them alike).
+With --seq A,B only what is drawn from step A to before B is read (Big White's lines, drawn before its names); its
+--caps and --rings read a line that curls back on itself and one that closes a loop.
 With --glyphs and --letters, the fills read as letters of the names are left out first (an I or a hyphen in a run's
 colour is as thin as its line: Mt. Bachelor's names).
 """
@@ -112,7 +114,21 @@ def length(pts):
     return sum(math.dist(a, b) for a, b in zip(pts, pts[1:]))
 
 
-def centre(items):
+def caps(o):
+    """Where a line's outline turns back at its two ends: the halfway split whose two sides, walked in step, stay
+    closest together (a line that curls back has its farthest-apart points somewhere along it)."""
+    q = np.array(resample(o + o[:1], 2 * max(8, len(o) // 2) + 1)[:-1])
+    h = len(q) // 2
+    ks = np.unique(np.linspace(0, h, 65).astype(int))
+
+    def apart(i):
+        return float(np.hypot(*(q[(i + ks) % (2 * h)] - q[(i - ks) % (2 * h)]).T).mean())
+    coarse = min(range(0, h, max(1, h // 1000)), key=apart)
+    i = min(range(coarse - h // 500 - 2, coarse + h // 500 + 3), key=apart) % h
+    return tuple(sorted(min(range(len(o)), key=lambda k: math.dist(o[k], q[m])) for m in (i, i + h)))
+
+
+def centre(items, by_caps=False):
     """An outline's centre line and its median width (pt)."""
     o = dense(outline(items), 0.25)
     if len(o) > 1 and math.dist(o[0], o[-1]) < 1e-6:
@@ -121,12 +137,13 @@ def centre(items):
     if n < 4:
         return None, None
     step = max(1, n // 400)
-    i, j = max(((i, j) for i in range(0, n, step) for j in range(i + 1, n, step)),
-               key=lambda ij: math.dist(o[ij[0]], o[ij[1]]))
+    i, j = caps(o) if by_caps else max(((i, j) for i in range(0, n, step) for j in range(i + 1, n, step)),
+                                       key=lambda ij: math.dist(o[ij[0]], o[ij[1]]))
     a, b = o[i:j + 1], (o[j:] + o[:i + 1])[::-1]
     if len(a) < 2 or len(b) < 2:
         return None, None
-    pairs = [(p, min(b, key=lambda q: (p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2))
+    B = np.array(b)
+    pairs = [(p, b[int(((p[0] - B[:, 0]) ** 2 + (p[1] - B[:, 1]) ** 2).argmin())])
              for p in resample(a, max(8, int(length(a) / 0.5)))]
     ws = sorted(math.dist(p, q) for p, q in pairs)
     return [((p[0] + q[0]) / 2, (p[1] + q[1]) / 2) for p, q in pairs], ws[len(ws) // 2]
@@ -142,14 +159,22 @@ def thin(items):
     return 2 * area(o) / max(1e-9, length(o + o[:1]))
 
 
-def skeleton(items, z=16):
+def ring(sps, width):
+    """A fill's outlines are one line round a loop: its outer edge and its hole(s), together as thin as a line."""
+    os_ = sorted((outline(sp) for sp in sps), key=area, reverse=True)
+    return len(os_) > 1 and thin(sps[0]) > width and (
+        2 * (area(os_[0]) - sum(map(area, os_[1:]))) / sum(length(o + o[:1]) for o in os_) <= width)
+
+
+def skeleton(items, z=16, holes=()):
     """A branched outline's skeleton, drawn at z px per pt, spurs under 2.5 pt pruned, joined straight through its
     junctions (raster_lines.py): one centre line per branch, in pt."""
     o = outline(items, 16)
     x0, y0 = min(x for x, _ in o) - 1, min(y for _, y in o) - 1
     w, h = int((max(x for x, _ in o) - x0 + 1) * z) + 2, int((max(y for _, y in o) - y0 + 1) * z) + 2
     im = Image.new('L', (w, h), 0)
-    ImageDraw.Draw(im).polygon([((x - x0) * z, (y - y0) * z) for x, y in o], fill=255)
+    for p, v in [(o, 255), *((outline(h_, 16), 0) for h_ in holes)]:
+        ImageDraw.Draw(im).polygon([((x - x0) * z, (y - y0) * z) for x, y in p], fill=v)
     eds, nodes = RL.edges(RL.prune(RL.graph(skeletonize(np.ascontiguousarray(np.asarray(im) > 0))), int(2.5 * z)))
     return [[(x0 + c / z, y0 + r / z) for r, c in p] for p in RL.through_pieces(eds, nodes) if len(p) > 1]
 
@@ -293,20 +318,25 @@ def line_outlines(page, a, colours, excludes, clip):
     lines, dashes = [], {}
     letters, boxes = letter_fills(a)
     for d in page.get_drawings():
+        if a.seq and not any(lo <= d['seqno'] < hi for lo, hi in a.seq):
+            continue
         if d['seqno'] in letters or (boxes and under_letter(d['rect'], boxes)):
             continue
         f = d.get('fill') if d['type'] == 'f' else None
-        k = next((k for k, c in colours.items() if f and max(abs(x - y) for x, y in zip(f, c)) < 0.01), None)
+        k = next((k for k, c in colours if f and max(abs(x - y) for x, y in zip(f, c)) < 0.01), None)
         r = d['rect']
         if k is None or any(e[0] <= r.x0 and r.x1 <= e[2] and e[1] <= r.y0 and r.y1 <= e[3] for e in excludes):
             continue
         if not (clip[0] <= (r.x0 + r.x1) / 2 <= clip[2] and clip[1] <= (r.y0 + r.y1) / 2 <= clip[3]):
             continue
-        segs = []
-        for sp in subpaths(d):
+        segs, sps = [], subpaths(d)
+        if a.rings and ring(sps, a.max_width):
+            sps.sort(key=lambda sp: -area(outline(sp)))
+            segs, sps = [b for b in skeleton(sps[0], 6, sps[1:]) if length(b) >= 1.5], []
+        for sp in sps:
             if ''.join(it[0] for it in sp) == 'cllc':
                 continue  # an arrowhead (two curved sides, a notch at the back)
-            c, w = centre(sp)
+            c, w = centre(sp, a.caps)
             if c and w <= a.max_width and length(c) >= max(1.5, 2.5 * w):
                 if k not in a.dark and length(c) >= a.dash and area(outline(sp)) > 1.15 * length(c) * w:
                     segs += [b for b in skeleton(sp) if length(b) >= 1.5]  # more outline than one line has: branched
@@ -339,7 +369,7 @@ def main():
     ap.add_argument('--page', type=int, default=0)
     ap.add_argument('--clip', required=True, help='x0,y0,x1,y1 in PDF points: the map area')
     ap.add_argument('--scale', type=float, required=True, help='map px per PDF point')
-    ap.add_argument('--color', action='append', required=True, help='class=r,g,b (0-1)')
+    ap.add_argument('--color', action='append', required=True, help='class=r,g,b (0-1); a class may have several')
     ap.add_argument('--max-width', type=float, default=1.3, help='pt: wider outlines are symbols, boxes, areas')
     ap.add_argument('--min-length', type=float, default=3.0, help='pt: a shorter single outline is a stray mark')
     ap.add_argument('--dark', action='append', default=[],
@@ -356,15 +386,17 @@ def main():
     ap.add_argument('--link-gap', type=float, default=6.0, help='pt: the widest gap between two dashes of a line')
     ap.add_argument('--exclude', action='append', default=[],
                     help='x0,y0,x1,y1 pt: drop fills lying wholly inside (a legend, a panel)')
+    ap.add_argument('--seq', type=lambda v: tuple(map(int, v.split(','))), action='append',
+                    help='A,B: only what is drawn from step (seqno) A to before B (several: any of them)')
+    ap.add_argument('--caps', action='store_true', help="split an outline at its line's ends (caps()), not at its two "
+                    'farthest-apart points: for lines that curl back')
+    ap.add_argument('--rings', action='store_true', help='read a line round a loop, drawn as an outline with a hole')
     ap.add_argument('--glyphs', help="pdf_glyphs.py collect's glyphs.json: with --letters, its letters are no lines")
     ap.add_argument('--letters', help='the letters file the glyph shapes were read into')
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
     clip = [float(v) for v in a.clip.split(',')]
-    colours = {}
-    for c in a.color:
-        k, v = c.split('=')
-        colours[k] = tuple(float(x) for x in v.split(','))
+    colours = [(k, tuple(float(x) for x in v.split(','))) for k, v in (c.split('=') for c in a.color)]
     excludes = [[float(v) for v in e.split(',')] for e in a.exclude]
     page = pymupdf.open(a.pdf)[a.page]
     L = line_outlines(page, a, colours, excludes, clip)

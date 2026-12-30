@@ -283,6 +283,19 @@ python3 -I tools/trailmap/reports/killington_status.py work/killington/report/st
 179 rows (Pico's too). It lists the parts of a run by name (Cascade Headwall, Cascade, Cascade Runout; Upper, Middle
 and Lower Skyeburst), where the map prints the bare name by each part.
 
+## Big White
+
+`https://www.bigwhite.com/mountain-conditions/grooming-report` (plain curl) lists every run under its lift, groomed or
+not, each row with its rating's icon.
+
+```bash
+curl -sSL -A Mozilla/5.0 https://www.bigwhite.com/mountain-conditions/grooming-report -o work/big-white/report/page.html
+python3 -I tools/trailmap/reports/bigwhite_grooming.py work/big-white/report/page.html \
+  --out tools/trailmap/resorts/big-white/report.json --date 2026-12-30
+```
+
+118 rows under twelve lifts. Runs in upper and lower parts are listed once per part.
+
 ## Revelstoke
 
 `https://www.revelstokemountainresort.com/mountain/conditions/lifts-grooming/` (plain curl) has a table of runs per lift

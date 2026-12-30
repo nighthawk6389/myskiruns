@@ -723,6 +723,21 @@ const RESORT_ADS = {
     negatives: ['national park', 'dam', 'hiking', 'mountain bike', 'bike park', 'coaster', 'golf', 'summer',
       'snowmobile', 'sledding', 'heli', 'hotel', 'real estate', 'road conditions', 'jobs', 'weather'],
   },
+  'big-white': {
+    short: 'Big White',
+    path: 'Big-White',
+    area: 'Gem Lake, Cliff & Powder',
+    // bare "big white" is also a colour and a shark: the resort's full names and the map keywords only
+    names: ['big white ski resort', 'big white kelowna', 'big white bc'],
+    keywords: [
+      ['big white piste map', 'phrase'],
+      ['big white ski map', 'phrase'],
+      ['big white gem lake map', 'phrase'],
+    ],
+    // the shark and the paint, the tubing and the skating, the summer (bikes, hikes), lodging, the webcams
+    negatives: ['shark', 'paint', 'dress', 'shirt', 'tubing', 'skating', 'mountain bike', 'bike park', 'hiking',
+      'summer', 'webcam', 'hotel', 'condo', 'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
+  },
   'banff-sunshine': {
     short: 'Banff Sunshine',
     path: 'Banff-Sunshine',

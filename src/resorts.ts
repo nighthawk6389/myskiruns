@@ -227,6 +227,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'main', name: 'Full map', paths: () => import('./data/resorts/revelstoke/panels/main/trailPaths.json') },
     { id: 'north-bowl', name: 'North Bowl', paths: () => import('./data/resorts/revelstoke/panels/north-bowl/trailPaths.json') },
   ], ['Revelstoke Mountain Resort', 'RMR', 'Mount Mackenzie', 'Mt. Mackenzie', 'North Bowl', 'Greely Bowl', 'Selkirks', 'Canada', 'BC']),
+  oneMap('big-white', 'Big White', 'British Columbia', () => import('./data/resorts/big-white/trails'),
+    () => import('./data/resorts/big-white/trailPaths.json'), ['Big White Ski Resort', 'BWSR', 'Kelowna', 'Okanagan', 'Gem Lake', 'Happy Valley', 'Canada', 'BC']),
   panels('banff-sunshine', 'Banff Sunshine', 'Alberta', () => import('./data/resorts/banff-sunshine/trails'), [
     { id: 'goats-eye', name: "Goat's Eye", paths: () => import('./data/resorts/banff-sunshine/panels/goats-eye/trailPaths.json') },
     { id: 'lookout', name: 'Lookout', paths: () => import('./data/resorts/banff-sunshine/panels/lookout/trailPaths.json') },

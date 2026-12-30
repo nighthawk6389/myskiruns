@@ -1,0 +1,13 @@
+// Big White's 2026-27 alpine trail map (Rad Smith's painting; the PDF linked
+// from bigwhite.com's maps page). Every run is a line in its rating's colour,
+// read by its centre line (tools/trailmap/pdf_outline_lines.py), drawn whole
+// under its name, which is printed in outlined capitals (tools/trailmap/
+// pdf_glyphs.py, shapes read on contact sheets: letters.json). Names are the
+// map's: the grooming report (report.json) calls Trappers Trappers Trail,
+// Rocket Easy Out Easy Out and Speculation Lower Speculation, and lists some
+// runs in upper and lower parts, one trail each here but the two Distributors,
+// which the map prints apart. Difficulty is the printed symbol; what prints
+// none (glades, bowls, the park) has the report's rating. Glades and open
+// slopes have no drawn line: markers at the label. Areas are the lifts the
+// report lists the runs under, each with its top as the resort's Mountain
+// Stats page gives it. x/y/baseY/width are unused layout fields.

@@ -1,0 +1,883 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "t-bar-easy-out": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "T-BAR EASY OUT",
+   "note": "along T-Bar Easy Out"
+  },
+  "trappers": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "TRAPPERS",
+   "note": "along Trappers"
+  },
+  "whitefoot-trail": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "WHITEFOOT TRAIL",
+   "note": "along Whitefoot Trail"
+  },
+  "camels-back": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "CAMEL'S BACK",
+   "note": "along Camel's Back"
+  },
+  "cliff-ski-out": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "CLIFF SKI OUT",
+   "note": "along Cliff Ski Out"
+  },
+  "parachute-bowl": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "PARACHUTE BOWL",
+   "note": "along Parachute Bowl"
+  },
+  "pegasus": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "PEGASUS",
+   "note": "along Pegasus"
+  },
+  "rhonda-lake-return": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "RHONDA LAKE RETURN",
+   "note": "along Rhonda Lake Return"
+  },
+  "the-cliff": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "THE CLIFF",
+   "note": "along The Cliff"
+  },
+  "falcon-access": {
+   "polylines": [
+    94
+   ],
+   "confidence": "high",
+   "mapName": "FALCON ACCESS",
+   "note": "along Falcon Access"
+  },
+  "falcon-easy-out": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "FALCON EASY OUT",
+   "note": "along Falcon Easy Out"
+  },
+  "falcon-glades": {
+   "noLine": true,
+   "label": [
+    47.91,
+    15.36
+   ],
+   "confidence": "high"
+  },
+  "grizzly": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY",
+   "note": "along Grizzly"
+  },
+  "powder-bowl": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "POWDER BOWL",
+   "note": "along Powder Bowl"
+  },
+  "whitefoot": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "WHITEFOOT",
+   "note": "along Whitefoot"
+  },
+  "black-blue-glades": {
+   "noLine": true,
+   "label": [
+    36.88,
+    19.75
+   ],
+   "confidence": "high"
+  },
+  "black-bear": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAR",
+   "note": "along Black Bear"
+  },
+  "black-bear-glades": {
+   "noLine": true,
+   "label": [
+    31.91,
+    11.75
+   ],
+   "confidence": "high"
+  },
+  "black-beauty": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAUTY",
+   "note": "along Black Beauty"
+  },
+  "black-jack": {
+   "polylines": [
+    21,
+    100
+   ],
+   "confidence": "high",
+   "mapName": "BLACK JACK",
+   "note": "along Black Jack | checked on a crop"
+  },
+  "black-magic": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "BLACK MAGIC",
+   "note": "checked on a crop"
+  },
+  "black-out": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BLACK OUT",
+   "note": "along Black Out"
+  },
+  "black-thunder": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "BLACK THUNDER",
+   "note": "along Black Thunder"
+  },
+  "blackout-glades": {
+   "noLine": true,
+   "label": [
+    31.45,
+    45.39
+   ],
+   "confidence": "high"
+  },
+  "blue-moon": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "BLUE MOON",
+   "note": "along Blue Moon"
+  },
+  "blue-ribbon": {
+   "polylines": [
+    14,
+    99
+   ],
+   "confidence": "high",
+   "mapName": "BLUE RIBBON",
+   "note": "checked on a crop"
+  },
+  "blue-sapphire": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BLUE SAPPHIRE",
+   "note": "along Blue Sapphire"
+  },
+  "cann-cann": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "CANN CANN",
+   "note": "along Cann Cann"
+  },
+  "fourth-ace": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "FOURTH ACE",
+   "note": "along Fourth Ace"
+  },
+  "kalinas-rainbow": {
+   "polylines": [
+    15,
+    16
+   ],
+   "confidence": "high",
+   "mapName": "KALINA'S RAINBOW",
+   "note": "along Kalina's Rainbow"
+  },
+  "lightning-glades": {
+   "noLine": true,
+   "label": [
+    25.87,
+    20.96
+   ],
+   "confidence": "high"
+  },
+  "lower-gem": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GEM",
+   "note": "along Lower Gem"
+  },
+  "moonlight-run": {
+   "polylines": [
+    12,
+    13
+   ],
+   "confidence": "high",
+   "mapName": "MOONLIGHT RUN",
+   "note": "checked on a crop"
+  },
+  "mustang-sally": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "MUSTANG SALLY",
+   "note": "along Mustang Sally"
+  },
+  "ogo-slow": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "OGO SLOW",
+   "note": "along Ogo Slow"
+  },
+  "playground": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "PLAYGROUND",
+   "note": "along Playground"
+  },
+  "pot-of-gold": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "POT OF GOLD",
+   "note": "along Pot of Gold"
+  },
+  "ribbon-glades": {
+   "noLine": true,
+   "label": [
+    22.08,
+    15.29
+   ],
+   "confidence": "high"
+  },
+  "sapphire-glades": {
+   "noLine": true,
+   "label": [
+    31.12,
+    32.43
+   ],
+   "confidence": "high"
+  },
+  "showdown": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SHOWDOWN",
+   "note": "along Showdown"
+  },
+  "snowy": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SNOWY",
+   "note": "along Snowy"
+  },
+  "talon-glades": {
+   "noLine": true,
+   "label": [
+    25.16,
+    16.43
+   ],
+   "confidence": "high"
+  },
+  "talons-grip": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "TALON'S GRIP",
+   "note": "along Talon's Grip"
+  },
+  "thunder-glades": {
+   "noLine": true,
+   "label": [
+    31.91,
+    17.57
+   ],
+   "confidence": "high"
+  },
+  "upper-gem-lift-line": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GEM LIFT LINE",
+   "note": "along Upper Gem Lift Line"
+  },
+  "village-way": {
+   "polylines": [
+    20,
+    35
+   ],
+   "confidence": "high",
+   "mapName": "VILLAGE WAY",
+   "note": "along Village Way | checked on a crop"
+  },
+  "ally-oop": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "ALLY OOP",
+   "note": "along Ally Oop"
+  },
+  "bullet-alley": {
+   "polylines": [
+    96
+   ],
+   "confidence": "high",
+   "mapName": "BULLET ALLEY",
+   "note": "along Bullet Alley"
+  },
+  "easter-gully": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "EASTER GULLY",
+   "note": "along Easter Gully"
+  },
+  "easy-street": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "along Easy Street"
+  },
+  "freeway": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "FREEWAY",
+   "note": "along Freeway"
+  },
+  "highway-33": {
+   "polylines": [
+    50,
+    84
+   ],
+   "confidence": "high",
+   "mapName": "HIGHWAY 33",
+   "note": "checked on a crop | along Highway 33"
+  },
+  "international": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "INTERNATIONAL",
+   "note": "along International"
+  },
+  "kyles": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "KYLE'S",
+   "note": "along Kyle's"
+  },
+  "mervyns": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "MERVYN'S",
+   "note": "along Mervyn's"
+  },
+  "secret": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "SECRET",
+   "note": "along Secret"
+  },
+  "shortcut": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "SHORTCUT",
+   "note": "along Shortcut"
+  },
+  "spruce-trail": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "SPRUCE TRAIL",
+   "note": "along Spruce Trail"
+  },
+  "sun-run": {
+   "polylines": [
+    47,
+    95
+   ],
+   "confidence": "high",
+   "mapName": "SUN RUN",
+   "note": "along Sun Run | checked on a crop"
+  },
+  "sundance": {
+   "polylines": [
+    97
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "along Sundance"
+  },
+  "woodpecker": {
+   "polylines": [
+    106
+   ],
+   "confidence": "high",
+   "mapName": "WOODPECKER",
+   "note": "checked on a crop"
+  },
+  "corkscrew": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "CORKSCREW",
+   "note": "along Corkscrew"
+  },
+  "corkscrew-glades": {
+   "noLine": true,
+   "label": [
+    39.56,
+    31.39
+   ],
+   "confidence": "high"
+  },
+  "flagpole": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "FLAGPOLE",
+   "note": "along Flagpole"
+  },
+  "flagpole-glades": {
+   "noLine": true,
+   "label": [
+    43.86,
+    30.68
+   ],
+   "confidence": "high"
+  },
+  "meadowlark": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "MEADOWLARK",
+   "note": "checked on a crop"
+  },
+  "powder-easy-out": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "POWDER EASY OUT",
+   "note": "checked on a crop"
+  },
+  "powder-glades": {
+   "noLine": true,
+   "label": [
+    49.36,
+    43.96
+   ],
+   "confidence": "high"
+  },
+  "powder-gulch": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "POWDER GULCH",
+   "note": "along Powder Gulch"
+  },
+  "powder-keg": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "POWDER KEG",
+   "note": "along Powder Keg"
+  },
+  "shakey-knees": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SHAKEY KNEES",
+   "note": "along Shakey Knees"
+  },
+  "sleepy-hollow": {
+   "polylines": [
+    102
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPY HOLLOW",
+   "note": "checked on a crop"
+  },
+  "surprise": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "SURPRISE",
+   "note": "along Surprise"
+  },
+  "the-general": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "THE GENERAL",
+   "note": "along The General"
+  },
+  "born-to-run": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "BORN TO RUN",
+   "note": "along Born To Run"
+  },
+  "distributor": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "DISTRIBUTOR",
+   "note": "checked on a crop"
+  },
+  "dragons-tongue": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "DRAGON'S TONGUE",
+   "note": "along Dragon's Tongue"
+  },
+  "exhibition": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "along Exhibition"
+  },
+  "goats-kick": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "GOAT'S KICK",
+   "note": "along Goat's Kick"
+  },
+  "kangaroo": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "KANGAROO",
+   "note": "along Kangaroo"
+  },
+  "mogul-track": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "MOGUL TRACK",
+   "note": "along Mogul Track"
+  },
+  "never-never-glades": {
+   "noLine": true,
+   "label": [
+    43.95,
+    73.36
+   ],
+   "confidence": "high"
+  },
+  "paradise": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE",
+   "note": "along Paradise"
+  },
+  "paradise-glades": {
+   "noLine": true,
+   "label": [
+    56.67,
+    51.64
+   ],
+   "confidence": "high"
+  },
+  "perfection": {
+   "polylines": [
+    80,
+    105
+   ],
+   "confidence": "high",
+   "mapName": "PERFECTION",
+   "note": "checked on a crop"
+  },
+  "piece-of-cake": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "PIECE OF CAKE",
+   "note": "along Piece of Cake"
+  },
+  "red-hawk": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "RED HAWK",
+   "note": "along Red Hawk"
+  },
+  "ridge-connector": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE CONNECTOR",
+   "note": "along Ridge Connector"
+  },
+  "rocket-easy-out": {
+   "polylines": [
+    67,
+    91,
+    101
+   ],
+   "confidence": "high",
+   "mapName": "ROCKET EASY OUT",
+   "note": "checked on a crop"
+  },
+  "roller-coaster": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "ROLLER COASTER",
+   "note": "along Roller Coaster"
+  },
+  "serwas": {
+   "polylines": [
+    39,
+    71,
+    103
+   ],
+   "confidence": "high",
+   "mapName": "SERWA'S",
+   "note": "along Serwa's | checked on a crop"
+  },
+  "speculation": {
+   "polylines": [
+    104
+   ],
+   "confidence": "high",
+   "mapName": "SPECULATION",
+   "note": "checked on a crop"
+  },
+  "squirrel": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "SQUIRREL",
+   "note": "along Squirrel"
+  },
+  "upper-distributor": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DISTRIBUTOR",
+   "note": "checked on a crop"
+  },
+  "whitetail": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "WHITETAIL",
+   "note": "along Whitetail"
+  },
+  "bears-paw": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "BEAR'S PAW",
+   "note": "along Bear's Paw"
+  },
+  "cougar-alley": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "COUGAR ALLEY",
+   "note": "along Cougar Alley"
+  },
+  "gondola-way": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "GONDOLA WAY",
+   "note": "along Gondola Way"
+  },
+  "herberts-hollow": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "HERBERT'S HOLLOW",
+   "note": "along Herbert's Hollow"
+  },
+  "home-run": {
+   "polylines": [
+    93
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "checked on a crop"
+  },
+  "millies-mile": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "MILLIE'S MILE",
+   "note": "along Millie's Mile"
+  },
+  "ogopogo-trail": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "OGOPOGO TRAIL",
+   "note": "along Ogopogo Trail"
+  },
+  "whiskey-jack": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "WHISKEY JACK",
+   "note": "along Whiskey Jack"
+  },
+  "hummingbird": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "HUMMINGBIRD",
+   "note": "along Hummingbird"
+  },
+  "loose-moose-lodge": {
+   "polylines": [
+    108
+   ],
+   "confidence": "high",
+   "mapName": "LOOSE MOOSE LODGE",
+   "note": "along its printed name"
+  },
+  "whoop-dee-doo": {
+   "polylines": [
+    90,
+    107
+   ],
+   "confidence": "high",
+   "mapName": "WHOOP DEE DOO",
+   "note": "along Whoop Dee Doo | checked on a crop"
+  },
+  "woodcutter": {
+   "polylines": [
+    40,
+    88
+   ],
+   "confidence": "high",
+   "mapName": "WOODCUTTER",
+   "note": "continuation | along Woodcutter"
+  },
+  "happy-valley-way": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "HAPPY VALLEY WAY",
+   "note": "along Happy Valley Way"
+  }
+ }
+}
