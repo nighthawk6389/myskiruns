@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley and Mt. Hood Meadows keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows and Taos keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -370,6 +370,17 @@ script, which shows what a later page changes.
 node tools/trailmap/reports/fetch_page.cjs \
   https://www.skisilverstar.com/the-mountain/weather-conditions/lift-trail-status/ work/silverstar/status_net
 python3 -I tools/trailmap/resorts/silverstar/status_report.py work/silverstar/status_net/page.html --date 2026-12-30
+```
+
+## Taos Ski Valley
+
+The lifts page carries the season's trails in its script data (`"winter": {"total", "data"}`, after the lifts' own list of
+the same form): name, difficulty ("expert" is the black diamond, "extreme-terrain" two of them) and, for most, a shape in
+longitude and latitude, which the resort's own script can draw as a plan.
+
+```bash
+curl -sSfL -A 'Mozilla/5.0' -o work/taos/lifts.html https://www.skitaos.com/lifts
+python3 -I tools/trailmap/resorts/taos/report.py work/taos/lifts.html --date 2026-12-30 [--plan work/taos/plan.png]
 ```
 
 ## Panorama

@@ -1,0 +1,17 @@
+// Taos Ski Valley's 2026-27 trail map (skitaos.com's mountain page links it), one
+// web image of two paintings: the whole mountain, and the ridges above the lifts
+// (Kachina Peak, Highline Ridge, West Basin Ridge) seen larger. Every line was
+// read on zoomed crops (names.py) and routed along the drawn one. Dashed black
+// lines are the map's two diamonds, "extremely difficult". Names are as the map
+// prints them (its Ruby Gully is the resort's list's Rubezahl Gully, Zdarsky its
+// Fifth Chute Zdarsky, K1 to K3 its Kachina 1 to 3), spelled out by the list
+// where the map shortens them ("$ Slot", "Bob's", a second "Bambi" that is Bambi
+// Glade). The green line beside the Pioneers lift has no name on the map: the
+// list calls it Pioneer Beginner's Area. Ratings are the printed symbols: Upper
+// Patton is green on the map, intermediate on the list. A run with only its name
+// written down the slope is that stretch; Etch's, a diamond and a name, is a
+// marker. The ridge painting names Muse Bowl but ends before its line. The blue
+// traverse from White Feather across Lift 8 to Lower Stauffenberg has no name
+// anywhere. Areas are the hike or the lift a run is skied from; tops are
+// Kachina Peak's as printed (12,481 ft), the others' from OpenStreetMap's lines
+// on the USGS elevation model. x/y/baseY/width are unused layout fields.

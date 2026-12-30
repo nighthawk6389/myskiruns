@@ -8,7 +8,8 @@ either run's, which run does it follow? (Park City, Palisades Tahoe, Big Sky: do
     python3 tools/trailmap/osm_check.py topo sun-peaks "Munro Ridge" "Blazer"   # what each run starts from and meets
 
 fetch: piste:type=downhill ways and aerialways in the box (south,west,north,east) from an Overpass mirror (the main
-one resets connections from here; kumi.systems answers), saved to work/<id>/osm.json.
+one resets connections from here; kumi.systems answers) or, when none answers, from OpenStreetMap's own API (a
+resort's box is small enough), saved to work/<id>/osm.json.
 
 check: per piece, an affine map from OSM (metres) to map px is fitted by ICP on the named pieces around it (not the
 piece itself: `--radius` map px), the OSM runs are projected, and the share of the piece each run covers (within
@@ -66,7 +67,25 @@ def fetch(a):
         ways = [x for x in d.get('elements', []) if x['type'] == 'way']
         print(f'{len(ways)} ways ({sum(1 for x in ways if "piste:type" in x.get("tags", {}))} runs) from {url} -> {out}')
         return
-    raise SystemExit('no Overpass mirror answered')
+    from_api((s, w, n, e), out)
+
+
+def from_api(box, out):
+    """The same ways from OpenStreetMap's own API, when no mirror answers: a small box only, every object in it, its ways
+    as node ids, here given their places."""
+    s, w, n, e = box
+    url = f'https://api.openstreetmap.org/api/0.6/map.json?bbox={w},{s},{e},{n}'
+    r = subprocess.run(['curl', '-sS', '-m', '120', '-A', 'trailmap-check/1.0', url], capture_output=True, text=True)
+    try:
+        d = json.loads(r.stdout)
+    except Exception:
+        raise SystemExit(f'no Overpass mirror answered, nor {url}: {(r.stderr or r.stdout).strip()[:200]}')
+    at = {x['id']: {'lat': x['lat'], 'lon': x['lon']} for x in d['elements'] if x['type'] == 'node'}
+    ways = [{'type': 'way', 'id': x['id'], 'tags': x['tags'], 'geometry': [at[i] for i in x['nodes'] if i in at]}
+            for x in d['elements'] if x['type'] == 'way'
+            and (x.get('tags', {}).get('piste:type') == 'downhill' or 'aerialway' in x.get('tags', {}))]
+    json.dump({'elements': ways}, open(out, 'w'))
+    print(f'{len(ways)} ways ({sum(1 for x in ways if "piste:type" in x["tags"])} runs) from {url} -> {out}')
 
 
 def dense(pts, step):

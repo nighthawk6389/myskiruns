@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-nine resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-nine resorts settled, so the next ones come out alike:
+What the seventy resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -565,7 +565,7 @@ instead (`pdf_resort.py <id> add`, or its `decisions.py`), then `regen.sh`.
 - Vail Resorts' sites refuse curl: `fetch_pdf.cjs`, `find_source.cjs` and `reports/fetch_page.cjs` render them in
   headless Chromium through the agent proxy, which needs the proxy CA's pin (worked out automatically). Their image
   CDN (scene7) works with curl. OpenStreetMap's main Overpass server resets connections (`osm_check.py fetch` tries
-  mirrors); Common Crawl's index server is slow (`reports/cc_lookup.py` works around it).
+  mirrors, then OpenStreetMap's own API); Common Crawl's index server is slow (`reports/cc_lookup.py` works around it).
 
 # Part 2. Tools
 
@@ -775,6 +775,7 @@ give the same.
 | [Revelstoke](#revelstoke) | PDF strokes and text, each line drawn on whole under its name; an inset of the North Bowl, its painting sharper in last season's PDF; the resort's grooming report | Sun Peaks' settings, no `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends | `regen.sh` | an inset printed coarser than an older edition has it, runs named in parts |
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
+| [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
 | [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
@@ -2395,6 +2396,40 @@ Side, Back Side, North Face, High Lift, Ten Peaks, Learning Area) · `tools/trai
   Yellow Brick Road, Schofield Road, the Championships and High Nowhere fixed and read again); `compare.py` against the
   report (every rating agrees); hover 330/330, 13/13; the app check; a rebuild from an empty work folder, byte for
   byte.
+
+## Taos Ski Valley
+
+111 trails (101 + 10; 69 of them named on the ridges' painting too) · New Mexico · two panels: Whole mountain, Kachina
+Peak & Ridges · areas: the peak or ridge hiked to, or the lift a run is skied from · `tools/trailmap/resorts/taos/`.
+
+- **Source:** the 2026-27 map skitaos.com's mountain page links ("View Trail Map"; plain curl, 961 KB, skimap.org's map
+  48818): one JPEG of 2138x1463 px with two paintings in it, cut to their frames (`resort.BOX`: 1353x1015 and 1744x441
+  px) and saved at quality 93, as they are small. SHA-256 checked. The 2023 JPEG and the 2021 PDF are larger, but older:
+  this edition redrew Longhorn's top, Winkelried's loop and the learning area. The older painting laid under the new
+  print made no visible difference.
+- **Route (SilverStar's), on a copy enlarged three times:** the lines are 2 to 3 px wide, too thin for a route to keep to
+  their middle at the image's own size. The points are read on the image and scaled with it.
+- **Dashed lines** (every double diamond's, and two of Longhorn's three ways in): the dashes stand on a white halo between
+  black trees, so a cheap way runs beside them through the trees (Dadou's, West Basin Ridge's foot). They are held to
+  within 5 px of the copy of the points read on them (`DASHED`), and their points are read on the dashes themselves.
+- **Truth:** the resort's own trail list (`report.json`: 120 rows, no areas; `report.py`), most with a shape in longitude
+  and latitude. `report.py --plan` draws the shapes with south up, as the map looks: they settled whose the shared and
+  unnamed stretches are, with OpenStreetMap's runs (`osm_check.py topo`) and the 2020 and 2021 editions. `names.py` lists
+  each. One rating of 101 differs, as printed: Upper Patton, green on the map, intermediate there. Eighteen of its rows
+  are not on the map (Blitz Trees, Eagle Nest, She Gone, ...); nine runs are on the map alone (K4, K5, the two ridges,
+  Muse Bowl, Etch's, ...).
+- **Names:** the map's spelling where the list only spells otherwise (`ELSEWHERE`: K1 for Kachina 1, Zdarsky for Fifth Chute
+  Zdarsky, Ruby Gully for Rubezahl Gully, ...), the list's where the map shortens (Dollar Slot for "$ Slot", Bambi Glade for
+  a second "Bambi", Bob's Run). Pioneer Beginner's Area, the green line by the Pioneers lift, has no name printed.
+- **Kept apart** (`GAPS`): Spencer's Bowl's two ways in; the foot of Longhorn's dashed line and its arm from North American,
+  which the join across small gaps otherwise links (too short for `trail_gaps.py --joined`: seen on the tile only).
+- **No line:** Etch's is a marker at its diamond. The ridges' painting names Muse Bowl but ends before its line.
+- **Left without a name:** the blue traverse from White Feather across Lift 8 to Lower Stauffenberg.
+- **Heights:** Kachina Peak's as printed; each ridge's highest point and each lift's top on the elevation model
+  (`lift_tops.py`, NED 10 m).
+- **Rebuild:** `tools/trailmap/resorts/taos/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on 3x tiles of both maps (`overlay_tiles.py`); `check_lines.py`: off the ink only across the
+  dashes' gaps and under a lift; hover 535/535; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Mount Snow
 

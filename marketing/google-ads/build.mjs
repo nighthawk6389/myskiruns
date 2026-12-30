@@ -30,7 +30,7 @@ const SITE = 'https://www.myskiruns.app/';
 
 const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Quebec']);
 // states and provinces east to west, for lists in ads (others go last)
-const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'Quebec', 'West Virginia', 'Colorado', 'Wyoming',
+const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'Quebec', 'West Virginia', 'Colorado', 'New Mexico', 'Wyoming',
   'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'Alberta', 'British Columbia'];
 
 // budget: dollars a day. West gets the most: it has over twice East's resorts
@@ -605,6 +605,20 @@ const RESORT_ADS = {
     // the town's summer (the wildflowers, the mountain biking), its lodging and the airport
     negatives: ['wildflower', 'summer', 'mountain bike', 'bike park', 'hiking', 'golf', 'hotel', 'lodging', 'rental',
       'real estate', 'airport', 'jobs', 'wedding', 'webcam', 'nordic'],
+  },
+  taos: {
+    short: 'Taos',
+    path: 'Taos',
+    area: "Kachina Peak to Al's Run",
+    // bare "taos" is the town, its pueblo and its art: only with skiing or the ski valley
+    names: ['taos ski valley', 'taos ski resort', 'taos skiing'],
+    keywords: [
+      ['taos ski map', 'phrase'],
+      ['kachina peak trail map', 'phrase'],
+    ],
+    // the pueblo, the town and its galleries, the river, the summer and the lodging
+    negatives: ['pueblo', 'gallery', 'art', 'museum', 'rafting', 'rio grande', 'hot springs', 'earthship', 'summer', 'hiking',
+      'wheeler peak', 'mountain bike', 'hotel', 'lodging', 'real estate', 'airport', 'jobs', 'webcam'],
   },
   'mount-snow': {
     short: 'Mount Snow',
