@@ -1,0 +1,1133 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "fallout": {
+   "polylines": [
+    120
+   ],
+   "confidence": "high",
+   "mapName": "FALLOUT",
+   "note": "under the symbol of Fallout"
+  },
+  "lower-siberia-ridge": {
+   "polylines": [
+    1,
+    99
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SIBERIA RIDGE",
+   "note": "under the symbol of Lower Siberia Ridge | checked on a crop"
+  },
+  "mars": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MARS",
+   "note": "under the symbol of Mars"
+  },
+  "morning-glory": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "MORNING GLORY",
+   "note": "under the symbol of Morning Glory"
+  },
+  "shooting-star": {
+   "polylines": [
+    134
+   ],
+   "confidence": "high",
+   "mapName": "SHOOTING STAR",
+   "note": "under the symbol of Shooting Star"
+  },
+  "upper-siberia-ridge": {
+   "polylines": [
+    2,
+    3
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SIBERIA RIDGE",
+   "note": "under the symbol of Upper Siberia Ridge"
+  },
+  "100": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "100%",
+   "note": "under the symbol of 100%"
+  },
+  "black-cloud": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "BLACK CLOUD",
+   "note": "under the symbol of Black Cloud"
+  },
+  "deep-sea": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "DEEP SEA",
+   "note": "under the symbol of Deep Sea"
+  },
+  "falling-star": {
+   "polylines": [
+    12,
+    13,
+    14,
+    97,
+    133,
+    135
+   ],
+   "confidence": "high",
+   "mapName": "FALLING STAR",
+   "note": "under the symbol of Falling Star | continuation | checked on a crop"
+  },
+  "heartland": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "HEARTLAND",
+   "note": "under the symbol of Heartland"
+  },
+  "highline": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "HIGHLINE",
+   "note": "under the symbol of Highline"
+  },
+  "hot-chocolate": {
+   "polylines": [
+    136
+   ],
+   "confidence": "high",
+   "mapName": "HOT CHOCOLATE",
+   "note": "under the symbol of Hot Chocolate"
+  },
+  "liftline": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LIFTLINE",
+   "note": "under the symbol of Liftline"
+  },
+  "milky-way": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MILKY WAY",
+   "note": "under the symbol of Milky Way"
+  },
+  "mitchy-chutes": {
+   "polylines": [
+    164
+   ],
+   "confidence": "high",
+   "mapName": "MITCHY CHUTES",
+   "note": "under the symbol of Mitchy Chutes"
+  },
+  "puff": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "PUFF",
+   "note": "under the symbol of Puff"
+  },
+  "secret-stash": {
+   "polylines": [
+    125
+   ],
+   "confidence": "high",
+   "mapName": "SECRET STASH",
+   "note": "under the symbol of Secret Stash"
+  },
+  "silver-lining": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "SILVER LINING",
+   "note": "under the symbol of Silver Lining"
+  },
+  "summer-road": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "SUMMER ROAD",
+   "note": "under the symbol of Summer Road"
+  },
+  "surprize": {
+   "polylines": [
+    86,
+    87
+   ],
+   "confidence": "high",
+   "mapName": "SURPRIZE",
+   "note": "checked on a crop | under the symbol of Surprize"
+  },
+  "timber-trail": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "TIMBER TRAIL",
+   "note": "under the symbol of Timber Trail"
+  },
+  "123s": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "123'S",
+   "note": "under the symbol of 123's"
+  },
+  "alpha-centauri": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "ALPHA CENTAURI",
+   "note": "under the symbol of Alpha Centauri"
+  },
+  "anaconda-glades": {
+   "noLine": true,
+   "label": [
+    35.89,
+    45.41
+   ],
+   "confidence": "high"
+  },
+  "barracuda": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "BARRACUDA",
+   "note": "under the symbol of Barracuda"
+  },
+  "bear-connector": {
+   "polylines": [
+    121
+   ],
+   "confidence": "high",
+   "mapName": "BEAR CONNECTOR",
+   "note": "under the symbol of Bear Connector"
+  },
+  "bootleg-glades": {
+   "noLine": true,
+   "label": [
+    38.08,
+    52.5
+   ],
+   "confidence": "high"
+  },
+  "concussion": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "CONCUSSION",
+   "note": "under the symbol of Concussion"
+  },
+  "cornice-chute": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CORNICE CHUTE",
+   "note": "under the symbol of Cornice Chute"
+  },
+  "cougar-glades": {
+   "polylines": [
+    122
+   ],
+   "confidence": "high",
+   "mapName": "COUGAR GLADES",
+   "note": "under the symbol of Cougar Glades"
+  },
+  "currie-creek": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "CURRIE CREEK",
+   "note": "under the symbol of Currie Creek"
+  },
+  "currie-glades": {
+   "noLine": true,
+   "label": [
+    38.48,
+    35.2
+   ],
+   "confidence": "high"
+  },
+  "currie-powder": {
+   "polylines": [
+    81,
+    156
+   ],
+   "confidence": "high",
+   "mapName": "CURRIE POWDER",
+   "note": "under the symbol of Currie Powder"
+  },
+  "decline": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "DECLINE",
+   "note": "under the symbol of Decline"
+  },
+  "down-right": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "DOWN RIGHT",
+   "note": "under the symbol of Down Right"
+  },
+  "gilmar-trail": {
+   "polylines": [
+    78,
+    79
+   ],
+   "confidence": "high",
+   "mapName": "GILMAR TRAIL",
+   "note": "under the symbol of Gilmar Trail | continuation"
+  },
+  "gotta-go": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "GOTTA GO",
+   "note": "under the symbol of Gotta Go"
+  },
+  "lower-diamond-back": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DIAMOND BACK",
+   "note": "under the symbol of Lower Diamond Back"
+  },
+  "sky-dive": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SKY DIVE",
+   "note": "under the symbol of Sky Dive"
+  },
+  "stag-leap": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "STAG LEAP",
+   "note": "under the symbol of Stag Leap"
+  },
+  "toms-run": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "TOM'S RUN",
+   "note": "under the symbol of Tom's Run"
+  },
+  "trespass-trail": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "TRESPASS TRAIL",
+   "note": "under the symbol of Trespass Trail"
+  },
+  "upper-diamond-back": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DIAMOND BACK",
+   "note": "under the symbol of Upper Diamond Back"
+  },
+  "baby-bear": {
+   "polylines": [
+    147
+   ],
+   "confidence": "high",
+   "mapName": "BABY BEAR",
+   "note": "under the symbol of Baby Bear"
+  },
+  "bearly-there": {
+   "polylines": [
+    144
+   ],
+   "confidence": "high",
+   "mapName": "BEARLY THERE",
+   "note": "under the symbol of Bearly There"
+  },
+  "big-dipper-upper": {
+   "polylines": [
+    151
+   ],
+   "confidence": "high",
+   "mapName": "BIG DIPPER UPPER",
+   "note": "under the symbol of Big Dipper Upper"
+  },
+  "bozo": {
+   "polylines": [
+    154
+   ],
+   "confidence": "high",
+   "mapName": "BOZO",
+   "note": "under the symbol of Bozo"
+  },
+  "crusty": {
+   "polylines": [
+    153
+   ],
+   "confidence": "high",
+   "mapName": "CRUSTY",
+   "note": "under the symbol of Crusty"
+  },
+  "goldi-locks": {
+   "polylines": [
+    150
+   ],
+   "confidence": "high",
+   "mapName": "GOLDI LOCKS",
+   "note": "under the symbol of Goldi Locks"
+  },
+  "grampa-bear": {
+   "polylines": [
+    145,
+    167
+   ],
+   "confidence": "high",
+   "mapName": "GRAMPA BEAR",
+   "note": "under the symbol of Grampa Bear | checked on a crop"
+  },
+  "little-dipper": {
+   "polylines": [
+    142
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DIPPER",
+   "note": "under the symbol of Little Dipper"
+  },
+  "mama-bear": {
+   "polylines": [
+    146
+   ],
+   "confidence": "high",
+   "mapName": "MAMA BEAR",
+   "note": "under the symbol of Mama Bear"
+  },
+  "papa-bear": {
+   "polylines": [
+    143
+   ],
+   "confidence": "high",
+   "mapName": "PAPA BEAR",
+   "note": "under the symbol of Papa Bear"
+  },
+  "polar-circus": {
+   "polylines": [
+    159
+   ],
+   "confidence": "high",
+   "mapName": "POLAR CIRCUS",
+   "note": "under the symbol of Polar Circus"
+  },
+  "polar-coaster": {
+   "polylines": [
+    157,
+    158
+   ],
+   "confidence": "high",
+   "mapName": "POLAR COASTER",
+   "note": "under the symbol of Polar Coaster"
+  },
+  "polar-lift-line": {
+   "polylines": [
+    148
+   ],
+   "confidence": "high",
+   "mapName": "POLAR LIFT LINE",
+   "note": "under the symbol of Polar Lift Line"
+  },
+  "side-show-bob": {
+   "polylines": [
+    155
+   ],
+   "confidence": "high",
+   "mapName": "SIDE SHOW BOB",
+   "note": "under the symbol of Side Show Bob"
+  },
+  "spirit-bear": {
+   "polylines": [
+    149
+   ],
+   "confidence": "high",
+   "mapName": "SPIRIT BEAR",
+   "note": "under the symbol of Spirit Bear"
+  },
+  "trents": {
+   "polylines": [
+    152
+   ],
+   "confidence": "high",
+   "mapName": "TRENT'S",
+   "note": "under the symbol of Trent's"
+  },
+  "arrow": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "ARROW",
+   "note": "under the symbol of Arrow"
+  },
+  "ballet": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "BALLET",
+   "note": "under the circle of Ballet"
+  },
+  "bear": {
+   "polylines": [
+    165
+   ],
+   "confidence": "high",
+   "mapName": "BEAR",
+   "note": "under the symbol of Bear"
+  },
+  "bear-cub": {
+   "polylines": [
+    93
+   ],
+   "confidence": "high",
+   "mapName": "BEAR CUB",
+   "note": "under the symbol of Bear Cub"
+  },
+  "bear-ridge": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "BEAR RIDGE",
+   "note": "under the symbol of Bear Ridge"
+  },
+  "bear-right": {
+   "polylines": [
+    138
+   ],
+   "confidence": "high",
+   "mapName": "BEAR RIGHT",
+   "note": "under the symbol of Bear Right"
+  },
+  "boomerang": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "under the symbol of Boomerang"
+  },
+  "bow": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "BOW",
+   "note": "under the symbol of Bow"
+  },
+  "bucks-shot": {
+   "polylines": [
+    123
+   ],
+   "confidence": "high",
+   "mapName": "BUCK'S SHOT",
+   "note": "under the symbol of Buck's Shot"
+  },
+  "cascade": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "under the symbol of Cascade"
+  },
+  "cedar-trail": {
+   "polylines": [
+    48,
+    56
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR TRAIL",
+   "note": "under the symbol of Cedar Trail"
+  },
+  "china-might": {
+   "polylines": [
+    100
+   ],
+   "confidence": "high",
+   "mapName": "CHINA MIGHT",
+   "note": "under the symbol of China Might"
+  },
+  "china-wall": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "CHINA WALL",
+   "note": "under the symbol of China Wall"
+  },
+  "corner-pocket": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "CORNER POCKET",
+   "note": "under the symbol of Corner Pocket"
+  },
+  "dancer": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "DANCER",
+   "note": "under the symbol of Dancer"
+  },
+  "deep-space": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "DEEP SPACE",
+   "note": "under the symbol of Deep Space"
+  },
+  "easter-east": {
+   "polylines": [
+    126
+   ],
+   "confidence": "high",
+   "mapName": "EASTER EAST",
+   "note": "under the symbol of Easter East"
+  },
+  "freeway": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "FREEWAY",
+   "note": "under the symbol of Freeway"
+  },
+  "high-saddle": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "HIGH SADDLE",
+   "note": "under the circle of High Saddle"
+  },
+  "kangaroo": {
+   "polylines": [
+    54,
+    109
+   ],
+   "confidence": "high",
+   "mapName": "KANGAROO",
+   "note": "under the symbol of Kangaroo"
+  },
+  "lizard-traverse": {
+   "polylines": [
+    95
+   ],
+   "confidence": "high",
+   "mapName": "LIZARD TRAVERSE",
+   "note": "under the symbol of Lizard Traverse"
+  },
+  "lone-fir": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "LONE FIR",
+   "note": "under the symbol of Lone Fir"
+  },
+  "lower-bear": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BEAR",
+   "note": "under the symbol of Lower Bear"
+  },
+  "lower-boomerang-ridge": {
+   "polylines": [
+    141
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BOOMERANG RIDGE",
+   "note": "checked on a crop"
+  },
+  "lower-kodiak": {
+   "polylines": [
+    47,
+    77
+   ],
+   "confidence": "high",
+   "mapName": "LOWER KODIAK",
+   "note": "under the symbol of Lower Kodiak | checked on a crop"
+  },
+  "lower-lindas-run": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LINDA'S RUN",
+   "note": "under the symbol of Lower Linda's Run"
+  },
+  "lower-north-ridge": {
+   "polylines": [
+    59,
+    116
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NORTH RIDGE",
+   "note": "under the symbol of Lower North Ridge"
+  },
+  "saddle": {
+   "polylines": [
+    90
+   ],
+   "confidence": "high",
+   "mapName": "SADDLE",
+   "note": "under the symbol of Saddle"
+  },
+  "sun-up": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "SUN UP",
+   "note": "under the symbol of Sun Up"
+  },
+  "tower-6-trail": {
+   "polylines": [
+    101
+   ],
+   "confidence": "high",
+   "mapName": "TOWER 6 TRAIL",
+   "note": "under the symbol of Tower 6 Trail"
+  },
+  "upper-boomerang-ridge": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BOOMERANG RIDGE",
+   "note": "under the symbol of Upper Boomerang Ridge"
+  },
+  "upper-kodiak": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "UPPER KODIAK",
+   "note": "under the symbol of Upper Kodiak"
+  },
+  "upper-lindas-run": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "UPPER LINDA'S RUN",
+   "note": "under the symbol of Upper Linda's Run"
+  },
+  "upper-north-ridge": {
+   "polylines": [
+    55,
+    110
+   ],
+   "confidence": "high",
+   "mapName": "UPPER NORTH RIDGE",
+   "note": "under the symbol of Upper North Ridge"
+  },
+  "view-trail": {
+   "polylines": [
+    57,
+    107
+   ],
+   "confidence": "high",
+   "mapName": "VIEW TRAIL",
+   "note": "under the symbol of View Trail"
+  },
+  "wallaby": {
+   "polylines": [
+    58,
+    108
+   ],
+   "confidence": "high",
+   "mapName": "WALLABY",
+   "note": "under the symbol of Wallaby"
+  },
+  "weasel": {
+   "polylines": [
+    82,
+    166
+   ],
+   "confidence": "high",
+   "mapName": "WEASEL",
+   "note": "under the circle of Weasel"
+  },
+  "window-chute-1": {
+   "polylines": [
+    127
+   ],
+   "confidence": "high",
+   "mapName": "WINDOW CHUTE #1",
+   "note": "under the symbol of Window Chute #1"
+  },
+  "window-chute-2": {
+   "polylines": [
+    128
+   ],
+   "confidence": "high",
+   "mapName": "WINDOW CHUTE #2",
+   "note": "under the symbol of Window Chute #2"
+  },
+  "alpine-way": {
+   "polylines": [
+    139
+   ],
+   "confidence": "high",
+   "mapName": "ALPINE WAY",
+   "note": "under the symbol of Alpine Way"
+  },
+  "blueberry": {
+   "polylines": [
+    106
+   ],
+   "confidence": "high",
+   "mapName": "BLUEBERRY",
+   "note": "under the symbol of Blueberry"
+  },
+  "cedar-glades": {
+   "polylines": [
+    130
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR GLADES",
+   "note": "under the symbol of Cedar Glades"
+  },
+  "cedar-high-traverse": {
+   "polylines": [
+    124,
+    132
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR HIGH TRAVERSE",
+   "note": "under the symbol of Cedar High Traverse | checked on a crop"
+  },
+  "cruiser": {
+   "polylines": [
+    49,
+    131
+   ],
+   "confidence": "high",
+   "mapName": "CRUISER",
+   "note": "under the symbol of Cruiser"
+  },
+  "emilys": {
+   "polylines": [
+    102
+   ],
+   "confidence": "high",
+   "mapName": "EMILY'S",
+   "note": "under the symbol of Emily's"
+  },
+  "k-c-chutes": {
+   "polylines": [
+    112,
+    113
+   ],
+   "confidence": "high",
+   "mapName": "K.C. CHUTES",
+   "note": "checked on a crop"
+  },
+  "king-fir": {
+   "polylines": [
+    114
+   ],
+   "confidence": "high",
+   "mapName": "KING FIR",
+   "note": "under the symbol of King Fir"
+  },
+  "lower-cedar-centre": {
+   "polylines": [
+    103
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CEDAR CENTRE",
+   "note": "under the symbol of Lower Cedar Centre"
+  },
+  "north-road": {
+   "polylines": [
+    117,
+    140
+   ],
+   "confidence": "high",
+   "mapName": "NORTH ROAD",
+   "note": "continuation | under the symbol of North Road"
+  },
+  "queen-fir": {
+   "polylines": [
+    163
+   ],
+   "confidence": "high",
+   "mapName": "QUEEN FIR",
+   "note": "under the symbol of Queen Fir"
+  },
+  "red-tree": {
+   "polylines": [
+    111
+   ],
+   "confidence": "high",
+   "mapName": "RED TREE",
+   "note": "under the symbol of Red Tree"
+  },
+  "red-tree-road": {
+   "polylines": [
+    118
+   ],
+   "confidence": "high",
+   "mapName": "RED TREE ROAD",
+   "note": "under the symbol of Red Tree Road"
+  },
+  "snake-glades": {
+   "polylines": [
+    161
+   ],
+   "confidence": "high",
+   "mapName": "SNAKE GLADES",
+   "note": "checked on a crop"
+  },
+  "snake-main": {
+   "polylines": [
+    160
+   ],
+   "confidence": "high",
+   "mapName": "SNAKE MAIN",
+   "note": "under the symbol of Snake Main"
+  },
+  "spruce-lee": {
+   "polylines": [
+    137
+   ],
+   "confidence": "high",
+   "mapName": "SPRUCE LEE",
+   "note": "under the symbol of Spruce Lee"
+  },
+  "steep-deep": {
+   "polylines": [
+    162
+   ],
+   "confidence": "high",
+   "mapName": "STEEP & DEEP",
+   "note": "under the symbol of Steep & Deep"
+  },
+  "trillium": {
+   "polylines": [
+    105
+   ],
+   "confidence": "high",
+   "mapName": "TRILLIUM",
+   "note": "under the symbol of Trillium"
+  },
+  "tuck-out": {
+   "polylines": [
+    129
+   ],
+   "confidence": "high",
+   "mapName": "TUCK OUT",
+   "note": "under the symbol of Tuck Out"
+  },
+  "upper-cedar-centre": {
+   "polylines": [
+    104
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CEDAR CENTRE",
+   "note": "under the symbol of Upper Cedar Centre"
+  },
+  "wallys-follies": {
+   "polylines": [
+    115
+   ],
+   "confidence": "high",
+   "mapName": "WALLY'S FOLLIES",
+   "note": "under the symbol of Wally's Follies"
+  },
+  "bambi": {
+   "polylines": [
+    27,
+    28
+   ],
+   "confidence": "high",
+   "mapName": "BAMBI",
+   "note": "continuation | under the symbol of Bambi"
+  },
+  "deer": {
+   "polylines": [
+    21,
+    22
+   ],
+   "confidence": "high",
+   "mapName": "DEER",
+   "note": "checked on a crop | under the symbol of Deer"
+  },
+  "deer-trail": {
+   "polylines": [
+    26,
+    96
+   ],
+   "confidence": "high",
+   "mapName": "DEER TRAIL",
+   "note": "under the symbol of Deer Trail | checked on a crop"
+  },
+  "dipsy": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "DIPSY",
+   "note": "under the symbol of Dipsy"
+  },
+  "downhill": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "DOWNHILL",
+   "note": "under the symbol of Downhill"
+  },
+  "elk": {
+   "polylines": [
+    36,
+    71
+   ],
+   "confidence": "high",
+   "mapName": "ELK",
+   "note": "under the symbol of Elk"
+  },
+  "giggly-gully": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "GIGGLY GULLY",
+   "note": "under the symbol of Giggly Gully"
+  },
+  "holiday": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "HOLIDAY",
+   "note": "under the symbol of Holiday"
+  },
+  "holo-hike": {
+   "polylines": [
+    72,
+    73,
+    74
+   ],
+   "confidence": "high",
+   "mapName": "HOLO HIKE",
+   "note": "checked on a crop | under the symbol of Holo Hike"
+  },
+  "incline": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "INCLINE",
+   "note": "under the symbol of Incline"
+  },
+  "incline-trail": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "INCLINE TRAIL",
+   "note": "under the symbol of Incline Trail"
+  },
+  "lizard": {
+   "polylines": [
+    31,
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LIZARD",
+   "note": "under the symbol of Lizard | under the circle of Lizard"
+  },
+  "lower-ballet": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BALLET",
+   "note": "under the symbol of Lower Ballet"
+  },
+  "meadow": {
+   "polylines": [
+    23,
+    24
+   ],
+   "confidence": "high",
+   "mapName": "MEADOW",
+   "note": "under the symbol of Meadow"
+  },
+  "orange-trail": {
+   "polylines": [
+    94
+   ],
+   "confidence": "high",
+   "mapName": "ORANGE TRAIL",
+   "note": "under the symbol of Orange Trail"
+  },
+  "power-trip": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "POWER TRIP",
+   "note": "under the symbol of Power Trip"
+  },
+  "silver-fox": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "SILVER FOX",
+   "note": "under the symbol of Silver Fox"
+  }
+ }
+}

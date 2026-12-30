@@ -233,6 +233,11 @@ export const RESORTS: ResortEntry[] = [
     { id: 'main', name: 'Full map', paths: () => import('./data/resorts/kicking-horse/panels/main/trailPaths.json') },
     { id: 'ridges', name: 'Ridges & Chutes', paths: () => import('./data/resorts/kicking-horse/panels/ridges/trailPaths.json') },
   ], ['Kicking Horse Mountain Resort', 'KHMR', 'Golden', 'CPR Ridge', 'Super Bowl', 'Feuz Bowl', 'Purcells', 'Canada', 'BC']),
+  panels('fernie', 'Fernie', 'British Columbia', () => import('./data/resorts/fernie/trails'), [
+    { id: 'main', name: 'Full map', paths: () => import('./data/resorts/fernie/panels/main/trailPaths.json') },
+    { id: 'cedar-bowl', name: 'Cedar Bowl', paths: () => import('./data/resorts/fernie/panels/cedar-bowl/trailPaths.json') },
+    { id: 'polar-peak', name: 'Polar Peak', paths: () => import('./data/resorts/fernie/panels/polar-peak/trailPaths.json') },
+  ], ['Fernie Alpine Resort', 'FAR', 'Lizard Range', 'Lizard Bowl', 'Currie Bowl', 'Timber Bowl', 'Siberia Bowl', 'Griz', 'Kootenays', 'Canada', 'BC']),
   panels('banff-sunshine', 'Banff Sunshine', 'Alberta', () => import('./data/resorts/banff-sunshine/trails'), [
     { id: 'goats-eye', name: "Goat's Eye", paths: () => import('./data/resorts/banff-sunshine/panels/goats-eye/trailPaths.json') },
     { id: 'lookout', name: 'Lookout', paths: () => import('./data/resorts/banff-sunshine/panels/lookout/trailPaths.json') },

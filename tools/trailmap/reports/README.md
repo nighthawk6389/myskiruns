@@ -283,19 +283,23 @@ python3 -I tools/trailmap/reports/killington_status.py work/killington/report/st
 179 rows (Pico's too). It lists the parts of a run by name (Cascade Headwall, Cascade, Cascade Runout; Upper, Middle
 and Lower Skyeburst), where the map prints the bare name by each part.
 
-## Kicking Horse
+## Kicking Horse and Fernie
 
 `https://kickinghorseresort.com/conditions/grooming-report` fills its tables by script from `refresh/refresh.php`
-(plain curl), which holds every run by bowl with its number on the map and its rating's symbol, groomed or not. The
-resorts of the same company (Fernie, Kimberley, Nakiska) may have the same page.
+(plain curl), which holds every run by bowl with its number on the map and its rating's symbol, groomed or not. Fernie,
+of the same company, has the same page with its bowls marked up another way; Kimberley and Nakiska may too.
 
 ```bash
 curl -sSL -A Mozilla/5.0 https://kickinghorseresort.com/refresh/refresh.php -o work/kicking-horse/report/refresh.html
-python3 -I tools/trailmap/reports/kickinghorse_grooming.py work/kicking-horse/report/refresh.html \
+python3 -I tools/trailmap/reports/rcr_grooming.py kicking-horse work/kicking-horse/report/refresh.html \
   --out tools/trailmap/resorts/kicking-horse/report.json --date 2026-12-30
+curl -sSL -A Mozilla/5.0 https://skifernie.com/refresh/refresh.php -o work/fernie/report/refresh.html
+python3 -I tools/trailmap/reports/rcr_grooming.py fernie work/fernie/report/refresh.html \
+  --out tools/trailmap/resorts/fernie/report.json --date 2026-12-30
 ```
 
-128 rows under four areas; Super Bowl's runs are not in it. Rows carry a fourth value, the run's number.
+Kicking Horse: 128 rows under four areas; Super Bowl's runs are not in it. Fernie: 84 rows under its bowls, the runs it
+grooms and some it doesn't. Rows carry a fourth value, the run's number.
 
 ## Big White
 

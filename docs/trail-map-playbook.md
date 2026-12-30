@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's fifty-eight resorts got their overlays, written so the next resort (or the next season of one of
+How the app's fifty-nine resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the fifty-eight resorts settled, so the next ones come out alike:
+What the fifty-nine resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -671,6 +671,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/carry_review.py`, `review_diff.py` | A person's review of last season's map laid on a new edition's lines, and sheets of the reviewed line under the new overlay for each trail that differs (Killington) |
 | `tools/trailmap/trail_gaps.py` | Gaps between the parts of each trail's overlay, longest first: names and bridges to trace, stray pieces; `--joined`: the stretches of an overlay on none of the trail's own pieces, where a gap was joined |
 | `tools/trailmap/ink_check.py` | Lines from one export laid on another's image: the pieces that lie on none of its ink of their colour, and (`--extra`) its line ink on no piece |
+| `tools/trailmap/line_ink_diff.py` | The same question put to two editions, before any piece: the line ink a new image has and last season's PDF hasn't, and the reverse, each drawn side by side |
 | `tools/trailmap/region_audit.py` | Every overlay tagged with its name over zoomed regions: the whole map at a glance |
 | `tools/trailmap/symbol_audit.py` | Every named symbol against its trail's overlay: off it (`--mode off`), at its end (`ends`), every diamond on one sheet (`diamonds`) |
 | `tools/trailmap/pdf_overlaps.py` | Overlays lying along another trail's line (a line drawn on under another, two runs on one stroke) |
@@ -764,6 +765,7 @@ give the same.
 | [Revelstoke](#revelstoke) | PDF strokes and text, each line drawn on whole under its name; an inset of the North Bowl, its painting sharper in last season's PDF; the resort's grooming report | Sun Peaks' settings, no `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends | `regen.sh` | an inset printed coarser than an older edition has it, runs named in parts |
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
+| [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
@@ -2867,7 +2869,7 @@ areas: the map's five bowls and the report's Lower Mountain · `tools/trailmap/r
   position alone, the other placings' chutes come in too (T1 North's window holds Whitewall's numbers, and 117 to 120
   lie unseen over the mountain's legend).
 - **Truth:** the resort's grooming report (`report.json`: 128 rows by bowl with numbers;
-  `tools/trailmap/reports/kickinghorse_grooming.py`); it leaves out Super Bowl. Its spellings are used (Crowfoot, Gold
+  `tools/trailmap/reports/rcr_grooming.py`); it leaves out Super Bowl. Its spellings are used (Crowfoot, Gold
   Rush, Silver Lining). Six ratings differ, as printed here: Glory (map double black, report black), and Knee Deep,
   Sluiceway, Show Off, Grizzly Paw Lower and Kicking Horse Lower (map black, report blue). Its 130 and 131, Granter's
   Glade and Samsquanch, are lower-mountain runs, not the map's 130 and 131.
@@ -2890,6 +2892,46 @@ areas: the map's five bowls and the report's Lower Mountain · `tools/trailmap/r
 - **Checked:** every overlay on crops (`overlay_audit.py`, 72 and 81 cells); every symbol on its own overlay
   (`symbol_audit.py`); every line on its ink (`ink_check.py`; Milly Goat Traverse's tinted stretch is grey); hover
   439 of 439; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Fernie
+
+153 trails · British Columbia · three panels: the full map and its two insets, Cedar Bowl and Polar Peak · areas: the
+map's six bowls and the report's Lower Mountain · `tools/trailmap/resorts/fernie/`.
+
+- **Source:** the 2026-27 map on skifernie.com's resort-map page is one image at 200 dpi (3793 x 3198, plain curl);
+  the resort has no PDF of it. The 2025-26 PDF (skimap.org 41906) is the same artwork by Peter Powers with its vectors.
+  Both SHA-256s are checked. One scale and offset put the PDF on the image within a pixel all over, insets too (phase
+  correlation on eighteen windows; `register_pages.py`: 0.4 px median).
+- **Route:** the PDF has every stroke turned into a filled outline, about 1.1 pt wide, whole under its symbols:
+  `pdf_outline_lines.py` with `--caps --rings`, only the runs' drawing steps (`SEQ`). Two blues: Shooting Star and Hot
+  Chocolate are drawn in a slightly different one, and were missing until it was given. A piece ends where its inset's
+  frame hides it (`to_window`).
+- **Names:** no run is named on the map: the number stands in its symbol and the key names it by bowl. The 179 numbers
+  were read on both editions side by side (`symbols.json`), so `GROUPED` names each line.
+- **Insets:** a panel each, at twice the image's scale; the full map keeps its small copies, with overlays too. Polar
+  Peak is rendered from the PDF (this season's is the same drawing, but its numbers are illegible in the image).
+- **This season's changes:** Ballet (58) went from green to blue; Black Cloud's branch from the lifts is no longer
+  drawn (found by `ink_check.py`; the piece is in `UNNAMED`); two symbols moved in the Cedar Bowl inset; Barely Legal
+  is Bearly There. `line_ink_diff.py` finds no line that only the new map has.
+- **Truth:** the resort's grooming report (`report.json`: 84 rows with numbers; `tools/trailmap/reports/rcr_grooming.py`):
+  every row's number and name is the key's. Six ratings differ, as printed here: Ballet and Lower Diamond Back (map
+  blue; report green, black), Lizard (green; blue), Polar Coaster and Polar Circus (double black; blue), and Lower
+  Boomerang Ridge, the report's "Lower Boom" (blue; green). Its Mighty Moose has no number on the map: left out.
+- **Two ratings:** Siberia Ridge, Diamond Back, Kodiak, Boomerang Ridge, Linda's Run, North Ridge and Cedar Centre have
+  two ratings in the key: Upper and Lower (`KEY_IN`). Boomerang Ridge's blue line has no number of its own (`EXTRA`).
+  The report also halves Heartland, Highline, Cruiser and Pillow Talk, printed in one rating: one run each here.
+- **Decisions** (`panels/*/decisions.py`): where unnumbered ends join, OpenStreetMap's network decides
+  (`osm_check.py topo`): Weasel from the lift to its number, then Lizard Traverse; Lower Bear from Holo Hike down; Holo
+  Hike's green end; Falling Star past the Lost Boys Cafe; Grampa Bear on down to Currie Powder.
+- **No name:** the traverse under Polar Peak from Grampa Bear, and the one from Currie Powder to Alpha Centauri, have no
+  number, and no name in OpenStreetMap: no overlay. Nor have the pale Kids Tree Trails.
+- **No line:** 21, 23 and 24 (glades), 4, 12, 13, 49, 57, 62, 76, 83, 97 and 107 have a number on their slope and no
+  line: markers. The six runs of Currie Headwall's gated terrain (129 to 134) are only listed in a box on the Polar
+  Peak inset: markers at their names there.
+- **Heights:** printed on the map, by the lifts' tops and Polar Peak.
+- **Rebuild:** `tools/trailmap/resorts/fernie/regen.sh`.
+- **Checked:** every overlay on crops (`overlay_audit.py`, 153, 28 and 23 cells); every line on its ink
+  (`ink_check.py`); hover 558 of 558; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

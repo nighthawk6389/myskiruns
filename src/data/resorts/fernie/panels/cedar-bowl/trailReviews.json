@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "cedar-ridge": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Number 76 stands on its slope with no line: marker at the number",
+   "at": "2026-12-30T18:04:08.000Z",
+   "by": "claude",
+   "labelAt": [
+    19.14,
+    43.64
+   ]
+  },
+  "gorbie-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Number 83 stands on its slope with no line: marker at the number",
+   "at": "2026-12-30T18:04:08.000Z",
+   "by": "claude",
+   "labelAt": [
+    67.45,
+    63.85
+   ]
+  }
+ }
+}

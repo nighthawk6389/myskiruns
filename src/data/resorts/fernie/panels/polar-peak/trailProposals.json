@@ -1,0 +1,143 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "currie-powder": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "CURRIE POWDER",
+   "note": "under the symbol of Currie Powder"
+  },
+  "baby-bear": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BABY BEAR",
+   "note": "under the symbol of Baby Bear"
+  },
+  "bearly-there": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "BEARLY THERE",
+   "note": "under the symbol of Bearly There"
+  },
+  "big-dipper-upper": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "BIG DIPPER UPPER",
+   "note": "under the symbol of Big Dipper Upper"
+  },
+  "bozo": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BOZO",
+   "note": "under the symbol of Bozo"
+  },
+  "crusty": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "CRUSTY",
+   "note": "under the symbol of Crusty"
+  },
+  "goldi-locks": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "GOLDI LOCKS",
+   "note": "under the symbol of Goldi Locks"
+  },
+  "grampa-bear": {
+   "polylines": [
+    3,
+    18
+   ],
+   "confidence": "high",
+   "mapName": "GRAMPA BEAR",
+   "note": "under the symbol of Grampa Bear | checked on a crop"
+  },
+  "little-dipper": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DIPPER",
+   "note": "under the symbol of Little Dipper"
+  },
+  "mama-bear": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "MAMA BEAR",
+   "note": "under the symbol of Mama Bear"
+  },
+  "papa-bear": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "PAPA BEAR",
+   "note": "under the symbol of Papa Bear"
+  },
+  "polar-circus": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "POLAR CIRCUS",
+   "note": "under the symbol of Polar Circus"
+  },
+  "polar-coaster": {
+   "polylines": [
+    15,
+    16
+   ],
+   "confidence": "high",
+   "mapName": "POLAR COASTER",
+   "note": "under the symbol of Polar Coaster"
+  },
+  "polar-lift-line": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "POLAR LIFT LINE",
+   "note": "under the symbol of Polar Lift Line"
+  },
+  "side-show-bob": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SIDE SHOW BOB",
+   "note": "under the symbol of Side Show Bob"
+  },
+  "spirit-bear": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SPIRIT BEAR",
+   "note": "under the symbol of Spirit Bear"
+  },
+  "trents": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "TRENT'S",
+   "note": "under the symbol of Trent's"
+  }
+ }
+}

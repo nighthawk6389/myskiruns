@@ -754,6 +754,21 @@ const RESORT_ADS = {
       'mountain bike', 'bike park', 'via ferrata', 'hiking', 'summer', 'webcam', 'hotel', 'lodge', 'condo',
       'real estate', 'jobs', 'road conditions', 'weather'],
   },
+  fernie: {
+    short: 'Fernie',
+    path: 'Fernie',
+    area: 'Currie, Cedar & Polar Peak',
+    // bare "fernie" is mostly the town (and its brewery): the map keywords only
+    names: ['fernie', 'fernie alpine resort'],
+    keywords: [
+      ['fernie piste map', 'phrase'],
+      ['fernie polar peak map', 'phrase'],
+    ],
+    // the town, the summer (bikes, hiking, the river), the cat-skiing, the cross-country trails, lodging
+    negatives: ['brewery', 'brewing', 'mountain bike', 'bike park', 'hiking', 'fishing', 'golf', 'summer', 'nordic',
+      'cross country', 'cat skiing', 'snowmobile', 'hotel', 'lodge', 'condo', 'real estate', 'jobs', 'road conditions',
+      'weather', 'webcam'],
+  },
   'banff-sunshine': {
     short: 'Banff Sunshine',
     path: 'Banff-Sunshine',

@@ -1,0 +1,216 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "kangaroo": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "KANGAROO",
+   "note": "under the symbol of Kangaroo"
+  },
+  "lower-north-ridge": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NORTH RIDGE",
+   "note": "under the symbol of Lower North Ridge"
+  },
+  "upper-north-ridge": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "UPPER NORTH RIDGE",
+   "note": "under the symbol of Upper North Ridge"
+  },
+  "view-trail": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "VIEW TRAIL",
+   "note": "under the symbol of View Trail"
+  },
+  "wallaby": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "WALLABY",
+   "note": "under the symbol of Wallaby"
+  },
+  "alpine-way": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "ALPINE WAY",
+   "note": "under the symbol of Alpine Way"
+  },
+  "blueberry": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BLUEBERRY",
+   "note": "under the symbol of Blueberry"
+  },
+  "cedar-glades": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR GLADES",
+   "note": "under the symbol of Cedar Glades"
+  },
+  "cedar-high-traverse": {
+   "polylines": [
+    17,
+    21
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR HIGH TRAVERSE",
+   "note": "under the symbol of Cedar High Traverse | checked on a crop"
+  },
+  "cruiser": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "CRUISER",
+   "note": "under the symbol of Cruiser"
+  },
+  "emilys": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "EMILY'S",
+   "note": "under the symbol of Emily's"
+  },
+  "k-c-chutes": {
+   "polylines": [
+    10,
+    11
+   ],
+   "confidence": "high",
+   "mapName": "K.C. CHUTES",
+   "note": "checked on a crop"
+  },
+  "king-fir": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "KING FIR",
+   "note": "under the symbol of King Fir"
+  },
+  "lower-cedar-centre": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CEDAR CENTRE",
+   "note": "under the symbol of Lower Cedar Centre"
+  },
+  "north-road": {
+   "polylines": [
+    15,
+    24
+   ],
+   "confidence": "high",
+   "mapName": "NORTH ROAD",
+   "note": "continuation | under the symbol of North Road"
+  },
+  "queen-fir": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "QUEEN FIR",
+   "note": "under the symbol of Queen Fir"
+  },
+  "red-tree": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "RED TREE",
+   "note": "under the symbol of Red Tree"
+  },
+  "red-tree-road": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "RED TREE ROAD",
+   "note": "under the symbol of Red Tree Road"
+  },
+  "snake-glades": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SNAKE GLADES",
+   "note": "checked on a crop"
+  },
+  "snake-main": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "SNAKE MAIN",
+   "note": "under the symbol of Snake Main"
+  },
+  "spruce-lee": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SPRUCE LEE",
+   "note": "under the symbol of Spruce Lee"
+  },
+  "steep-deep": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "STEEP & DEEP",
+   "note": "under the symbol of Steep & Deep"
+  },
+  "trillium": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "TRILLIUM",
+   "note": "under the symbol of Trillium"
+  },
+  "tuck-out": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "TUCK OUT",
+   "note": "under the symbol of Tuck Out"
+  },
+  "upper-cedar-centre": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CEDAR CENTRE",
+   "note": "under the symbol of Upper Cedar Centre"
+  },
+  "wallys-follies": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "WALLY'S FOLLIES",
+   "note": "under the symbol of Wally's Follies"
+  }
+ }
+}

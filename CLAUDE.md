@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Ski-run tracker for fifty-eight resorts (React 19 + TS + Vite). The hard part is
+Ski-run tracker for fifty-nine resorts (React 19 + TS + Vite). The hard part is
 putting a clickable, correctly *named* overlay on each trail of each resort's
 map (`public/maps/<id>.jpg`, or `<id>-<panel>.jpg` for a map in several panels
 such as Vail's). Read `docs/trail-map-playbook.md` before labeling another
@@ -81,7 +81,7 @@ the already-assigned path (that is circular).
   is the map read on crops); Deer
   Valley's PDF is the web map's, registered on the print (one flattened image), and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
   names) on its CDN image, and Stratton's 2020-21 export on its 2026-27 PDF (its lines and names outlined), and Gore's 2022-23 one on its,
-  and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Sun Valley's
+  and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Fernie's 2025-26 PDF on its 2026-27 image (three panels: the map and two insets, every run a number in its key), and Sun Valley's
   2023-24 exports on this season's two images (their least-difficult-way-down dots the cat tracks' lines); Steamboat
   has no PDF: its interactive map's SVG is the vector layer, and so are Snowshoe's (an image only), Solitude's (a flattened PDF) and Loon's (an image that draws no lines); Mammoth's PDF draws
   no trail lines: its interactive maps' SVGs give them; Aspen Mountain's and

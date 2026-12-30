@@ -1,0 +1,82 @@
+{
+ "reviews": {
+  "hot-spot": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "On the Polar Peak inset only in its box of Currie Headwall's gated terrain, whose arrow points at the headwall: marker at its name in the box",
+   "at": "2026-12-30T18:04:08.000Z",
+   "by": "claude",
+   "labelAt": [
+    2.57,
+    44.62
+   ]
+  },
+  "nice-dish": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "On the Polar Peak inset only in its box of Currie Headwall's gated terrain, whose arrow points at the headwall: marker at its name in the box",
+   "at": "2026-12-30T18:04:08.000Z",
+   "by": "claude",
+   "labelAt": [
+    2.57,
+    49.02
+   ]
+  },
+  "wimp-chutes": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "On the Polar Peak inset only in its box of Currie Headwall's gated terrain, whose arrow points at the headwall: marker at its name in the box",
+   "at": "2026-12-30T18:04:08.000Z",
+   "by": "claude",
+   "labelAt": [
+    2.57,
+    53.18
+   ]
+  },
+  "wilsons-roll": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "On the Polar Peak inset only in its box of Currie Headwall's gated terrain, whose arrow points at the headwall: marker at its name in the box",
+   "at": "2026-12-30T18:04:08.000Z",
+   "by": "claude",
+   "labelAt": [
+    2.57,
+    57.69
+   ]
+  },
+  "fly-line": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "On the Polar Peak inset only in its box of Currie Headwall's gated terrain, whose arrow points at the headwall: marker at its name in the box",
+   "at": "2026-12-30T18:04:08.000Z",
+   "by": "claude",
+   "labelAt": [
+    2.57,
+    62.2
+   ]
+  },
+  "up-right": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "On the Polar Peak inset only in its box of Currie Headwall's gated terrain, whose arrow points at the headwall: marker at its name in the box",
+   "at": "2026-12-30T18:04:08.000Z",
+   "by": "claude",
+   "labelAt": [
+    2.57,
+    66.47
+   ]
+  }
+ }
+}

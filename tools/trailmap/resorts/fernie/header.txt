@@ -1,0 +1,13 @@
+// Fernie's 2026-27 trail map (skifernie.com's resort-map page), a panel
+// each for the full map and for its two insets, Cedar Bowl and Polar Peak.
+// Runs are drawn with a number in their symbol and named in the map's key;
+// Bearly There is spelled as this season's key has it. Ratings are the
+// printed symbols; a run the map or its key prints in two ratings is two
+// runs, Upper and Lower (Siberia Ridge, Diamond Back, Kodiak, Boomerang
+// Ridge, Linda's Run, North Ridge, Cedar Centre). A number with no line of
+// its own has a marker, and so have the six runs of Currie Headwall's gated
+// terrain (129 to 134), which the Polar Peak inset only lists in a box. A
+// run drawn on more than one panel is one trail here. Not on the map:
+// Mighty Moose (the report's beginner carpet), and the Kids Tree Trails have
+// no name of their own. Areas are the map's bowls and the report's Lower
+// Mountain, each with its top. x/y/baseY/width are unused layout fields.
