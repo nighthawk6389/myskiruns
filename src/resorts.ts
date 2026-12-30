@@ -221,6 +221,12 @@ export const RESORTS: ResortEntry[] = [
   ], ['Powder Mountain Resort', 'PowMow', 'Powder Haven', 'Lightning Ridge', 'James Peak', 'Hidden Lake', 'Eden', 'Ogden Valley']),
   oneMap('snowshoe', 'Snowshoe', 'West Virginia', () => import('./data/resorts/snowshoe/trails'), () => import('./data/resorts/snowshoe/trailPaths.json'),
     ['Snowshoe Mountain', 'Silver Creek', 'Western Territory', 'Cupp Run', 'Pocahontas County']),
+  panels('mount-bohemia', 'Mount Bohemia', 'Michigan', () => import('./data/resorts/mount-bohemia/trails'), [
+    { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/mount-bohemia/panels/front/trailPaths.json') },
+    { id: 'back', name: 'Back Side', paths: () => import('./data/resorts/mount-bohemia/panels/back/trailPaths.json') },
+    { id: 'little-boho', name: 'Little Boho', paths: () => import('./data/resorts/mount-bohemia/panels/little-boho/trailPaths.json') },
+    { id: 'voodoo', name: 'Voodoo Mountain', paths: () => import('./data/resorts/mount-bohemia/panels/voodoo/trailPaths.json') },
+  ], ['Mt. Bohemia', 'Boho', 'Haunted Valley', 'Middle Earth', 'Bear Den', 'Pirates Cove', 'Voodoo Mountain', 'Lac La Belle', 'Keweenaw', 'Upper Peninsula', 'Midwest', 'MI']),
   oneMap('mt-hood-meadows', 'Mt. Hood Meadows', 'Oregon', () => import('./data/resorts/mt-hood-meadows/trails'), () => import('./data/resorts/mt-hood-meadows/trailPaths.json'),
     ['Mount Hood Meadows', 'Mt. Hood', 'Heather Canyon', 'Hood River Meadows', 'Portland']),
   panels('stevens-pass', 'Stevens Pass', 'Washington', () => import('./data/resorts/stevens-pass/trails'), [

@@ -1,0 +1,53 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bashful": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BASHFUL",
+   "note": "its group"
+  },
+  "doc": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "DOC",
+   "note": "its group"
+  },
+  "grumpy": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GRUMPY",
+   "note": "its group"
+  },
+  "happy": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "HAPPY",
+   "note": "its group"
+  },
+  "sleepy": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPY",
+   "note": "its group"
+  },
+  "snow-white": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SNOW WHITE",
+   "note": "its group"
+  }
+ }
+}

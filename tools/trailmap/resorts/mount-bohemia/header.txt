@@ -1,0 +1,10 @@
+// Mount Bohemia (Michigan), from its four 2026-27 trail maps (mtbohemia.com): the
+// front of the mountain, its Back Side, Little Boho, and Voodoo Mountain, the
+// resort's snowcat hill. The runs are painted slopes with no line drawn: each one's
+// line is the middle of its slope, read on zoomed crops (names.py). Names are as the
+// maps print them, two misprints put right (Asteroid, Sleepy Possum). Ratings are
+// the printed symbols: a square intermediate, a diamond advanced, two or three
+// diamonds expert; there is no beginner terrain. The Plank, Taconite and Little
+// Boho's runs have no symbol: OpenStreetMap's ratings. Areas are the sections of the
+// resort's own run list, all skied from the one summit, and Voodoo's two peaks.
+// x/y/baseY/width are unused layout fields.

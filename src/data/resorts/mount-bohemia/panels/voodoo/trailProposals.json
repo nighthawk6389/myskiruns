@@ -1,0 +1,221 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "amulet": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "AMULET",
+   "note": "its group"
+  },
+  "charms": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "CHARMS",
+   "note": "its group"
+  },
+  "damballah": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "DAMBALLAH",
+   "note": "its group"
+  },
+  "haitian-creole": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "HAITIAN CREOLE",
+   "note": "its group"
+  },
+  "hexed": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "HEXED",
+   "note": "its group"
+  },
+  "magic": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MAGIC",
+   "note": "its group"
+  },
+  "mystical-cat": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "MYSTICAL CAT",
+   "note": "its group"
+  },
+  "needles": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "NEEDLES",
+   "note": "its group"
+  },
+  "pin": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "PIN",
+   "note": "its group"
+  },
+  "potion": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "POTION",
+   "note": "its group"
+  },
+  "spell-bound": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "SPELL BOUND",
+   "note": "its group"
+  },
+  "spirit-walker": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "SPIRIT WALKER",
+   "note": "its group"
+  },
+  "sugar-cane": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "SUGAR CANE",
+   "note": "its group"
+  },
+  "witch-doctor": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "WITCH DOCTOR",
+   "note": "its group"
+  },
+  "zombie": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "ZOMBIE",
+   "note": "its group"
+  },
+  "bayou": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "BAYOU",
+   "note": "its group"
+  },
+  "bourbon-street": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "BOURBON STREET",
+   "note": "its group"
+  },
+  "dixie": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "DIXIE",
+   "note": "its group"
+  },
+  "flambeaux": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "FLAMBEAUX",
+   "note": "its group"
+  },
+  "gris-gris": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "GRIS GRIS",
+   "note": "its group"
+  },
+  "jambalaya": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "JAMBALAYA",
+   "note": "its group"
+  },
+  "labyrinth": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LABYRINTH",
+   "note": "its group"
+  },
+  "mambo": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "MAMBO",
+   "note": "its group"
+  },
+  "mardi-gras": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "MARDI GRAS",
+   "note": "its group"
+  },
+  "ritual": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "RITUAL",
+   "note": "its group"
+  },
+  "skeleton-key": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SKELETON KEY",
+   "note": "its group"
+  },
+  "vieux-carre": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "VIEUX CARRE",
+   "note": "its group"
+  }
+ }
+}

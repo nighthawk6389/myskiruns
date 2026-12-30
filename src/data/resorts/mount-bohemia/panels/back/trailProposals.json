@@ -1,0 +1,293 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bad-seed": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BAD SEED",
+   "note": "its group"
+  },
+  "black-cat": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "BLACK CAT",
+   "note": "its group"
+  },
+  "bony-skeleton": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BONY SKELETON",
+   "note": "its group"
+  },
+  "cursing-werewolf": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "CURSING WEREWOLF",
+   "note": "its group"
+  },
+  "ghost-trail": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GHOST TRAIL",
+   "note": "its group"
+  },
+  "ghostly-godiva": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "GHOSTLY GODIVA",
+   "note": "its group"
+  },
+  "phantom": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "PHANTOM",
+   "note": "its group"
+  },
+  "raging-goblin": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "RAGING GOBLIN",
+   "note": "its group"
+  },
+  "the-gremlin": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "THE GREMLIN",
+   "note": "its group"
+  },
+  "thirsty-vampire": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "THIRSTY VAMPIRE",
+   "note": "its group"
+  },
+  "cobweb": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "COBWEB",
+   "note": "its group"
+  },
+  "crypt": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "CRYPT",
+   "note": "its group"
+  },
+  "ghoul": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "GHOUL",
+   "note": "its group"
+  },
+  "goblin": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "GOBLIN",
+   "note": "its group"
+  },
+  "grim-reaper": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "GRIM REAPER",
+   "note": "its group"
+  },
+  "hades": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "HADES",
+   "note": "its group"
+  },
+  "long-traverse": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LONG TRAVERSE",
+   "note": "its group"
+  },
+  "screaming-banshee": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "SCREAMING BANSHEE",
+   "note": "its group"
+  },
+  "tombstone": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "TOMBSTONE",
+   "note": "its group"
+  },
+  "uphill-climb": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "UPHILL CLIMB",
+   "note": "its group"
+  },
+  "witchs-brew": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "WITCH'S BREW",
+   "note": "its group"
+  },
+  "crocodile": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "CROCODILE",
+   "note": "its group"
+  },
+  "dingo": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "DINGO",
+   "note": "its group"
+  },
+  "down-under": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "DOWN UNDER",
+   "note": "its group"
+  },
+  "dundee": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "DUNDEE",
+   "note": "its group"
+  },
+  "goldrush": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "GOLDRUSH",
+   "note": "its group"
+  },
+  "kangaroo": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "KANGAROO",
+   "note": "its group"
+  },
+  "tasmania": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "TASMANIA",
+   "note": "its group"
+  },
+  "black-beard": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEARD",
+   "note": "its group"
+  },
+  "captain-hook": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "CAPTAIN HOOK",
+   "note": "its group"
+  },
+  "macaw": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "MACAW",
+   "note": "its group"
+  },
+  "parrot": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "PARROT",
+   "note": "its group"
+  },
+  "peter-pan": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "PETER PAN",
+   "note": "its group"
+  },
+  "pica-pau": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "PICA PAU",
+   "note": "its group"
+  },
+  "the-plank": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "THE PLANK",
+   "note": "its group"
+  },
+  "toucan": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "TOUCAN",
+   "note": "its group"
+  }
+ }
+}

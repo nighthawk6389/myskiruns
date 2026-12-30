@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-one resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-two resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-one resorts settled, so the next ones come out alike:
+What the seventy-two resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -777,6 +777,7 @@ give the same.
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
 | [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
 | [Red Mountain](#red-mountain) | a PDF of three flattened paintings that show the same mountain from the front, the south and the north; a third of the runs on more than one | SilverStar's reading and routing; a run has its line on every painting that draws it, and a marker on one that only names it | `prepare.py` (`XREF`), `MARK_ON_EACH`, `MARK_DRAWN`, `check_lines.py` (`KINK`) | a map whose insets show the main map's runs again |
+| [Mount Bohemia](#mount-bohemia) | four JPEGs (6200 px wide) of white slopes between trees, no line drawn, each run's name printed over the snow | points read down the middle of every slope on grid crops, joined straight and smoothed; no tracer, as the names hide what it would follow | `names.py` (`READING`), `prepare.py`, `check_lines.py` (`OFF`, `KINK`) | a map of painted slopes without lines whose names cover them |
 | [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
@@ -2696,6 +2697,39 @@ Solitude Canyon, Evergreen Peak, Eagle Ridge, Moonbeam Area) · `tools/trailmap/
   again); `compare.py` against the report; hover 172/172; the app check; a rebuild from an empty work folder, byte
   for byte. The ads build: West Virginia joins the East campaign, and the campaigns' negative "snowshoe" (which
   blocked the resort's own keywords) is the sport's other words now.
+
+## Mount Bohemia
+
+178 trails (111 on the front, 36 on the back, 6 on Little Boho, 27 on Voodoo; Ghost Trail and Dingo on two) · Michigan ·
+four panels: Front Side, Back Side, Little Boho, Voodoo Mountain · areas: the sections of the resort's own run list, and
+Voodoo's two peaks · `tools/trailmap/resorts/mount-bohemia/`.
+
+- **Source:** the resort's four 2026-27 JPEGs (mtbohemia.com, `2026-<name>.jpg`), SHA-256 checked. The front and Voodoo
+  are 6200 px wide and scaled to 0.8. A fifth, Middle Earth on its own, names nothing the front doesn't and is left out.
+- **Lines:** a run is a white slope between trees, with its symbols and name printed down it and no line. `names.py` has
+  points down the middle of each slope, read on grid crops; `prepare.py` joins them straight and smooths them
+  (`slope_trace.py`, `straight=True`). `check_lines.py` lists every stretch off the snow (`OFF`: names, titles and deep
+  shade among them, so look at each), sharp bends (`KINK`), runs without a line and ratings that differ from the print.
+- **Names:** as printed, but Asteroid for "Asteriod" and Sleepy Possum for "Possium". "Milkyway", "Grizzly Bears", "To
+  Grand Mothers" and "Apex Chute" (the resort's list: Apes Chute) stay.
+- **Ratings:** the symbols; three diamonds are the app's double black. EXTREME BACK COUNRTY's lower runs take the area's
+  three. Without a symbol: The Plank and Taconite (OpenStreetMap: advanced, so black) and Little Boho's six (expert).
+  Polar Bear and The Beast print one diamond above and two below: black.
+- **Truth:** the resort's run list (`/current-conditions/`, 2026-12-27) gives names by section and no ratings. Twelve runs
+  are on the maps and not on it (Parrot, Toucan, Grim Reaper, Screaming Banshee, Ghoul, Uphill Climb, Gobi Bear, Gummy
+  Bear, Forbidden Cliffs, Milkyway, Celestial Path, Bull Moose), nor is any of Voodoo's. OpenStreetMap (`osm_check.py`)
+  agrees with every rating but Polar Bear's and The Beast's, which it has both ways; Voodoo's runs have no names there.
+- **Whose a stretch is:** `names.py` lists each decision (Ghost Trail along the front's skyline and down the back, Uphill
+  Climb, the backcountry's lower runs from the area's title down, second arms).
+- **Kept apart** (`GAPS`): Polar Bear's two halves, either side of Brown Bear. **Marker:** Dingo on the front, which only
+  names it.
+- **Not runs:** two pairs of diamonds with no name, the unnamed links, Voodoo's yellow slopes (New Run Expansions) and
+  blue ones (a touring area).
+- **Heights:** the summit's 1,465 ft for every section skied from it; Little Boho's and Voodoo's where their runs start in
+  OpenStreetMap, on the USGS elevation model (`lift_tops.py`'s `ground()`).
+- **Rebuild:** `tools/trailmap/resorts/mount-bohemia/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on tiles of the four maps (`overlay_tiles.py`), and every stretch `OFF` lists on closer crops;
+  hover 538/538; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Loon
 

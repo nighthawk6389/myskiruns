@@ -1,0 +1,891 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "blasting-cap": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BLASTING CAP",
+   "note": "its group"
+  },
+  "claim-jumper": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "CLAIM JUMPER",
+   "note": "its group"
+  },
+  "copper-plunge": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "COPPER PLUNGE",
+   "note": "its group"
+  },
+  "copper-vein": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "COPPER VEIN",
+   "note": "its group"
+  },
+  "mine-shaft": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "MINE SHAFT",
+   "note": "its group"
+  },
+  "miners-hollow": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "MINERS HOLLOW",
+   "note": "its group"
+  },
+  "pick-axe": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "PICK AXE",
+   "note": "its group"
+  },
+  "powder-keg": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "POWDER KEG",
+   "note": "its group"
+  },
+  "prospector": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR",
+   "note": "its group"
+  },
+  "tnt": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "TNT",
+   "note": "its group"
+  },
+  "widow-maker": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "WIDOW MAKER",
+   "note": "its group"
+  },
+  "bohemia-bluffs": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BOHEMIA BLUFFS",
+   "note": "its group"
+  },
+  "cave-in": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "CAVE IN",
+   "note": "its group"
+  },
+  "hematite": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "HEMATITE",
+   "note": "its group"
+  },
+  "miners-junction": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "MINER'S JUNCTION",
+   "note": "its group"
+  },
+  "taconite": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "TACONITE",
+   "note": "its group"
+  },
+  "dynamite-blast": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "DYNAMITE BLAST",
+   "note": "its group"
+  },
+  "tommyknockers-plunge": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "TOMMYKNOCKER'S PLUNGE",
+   "note": "its group"
+  },
+  "black-bart": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BART",
+   "note": "its group"
+  },
+  "jesse-james": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "JESSE JAMES",
+   "note": "its group"
+  },
+  "medicine-man": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "MEDICINE MAN",
+   "note": "its group"
+  },
+  "wild-bill": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "WILD BILL",
+   "note": "its group"
+  },
+  "apex-chute": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "APEX CHUTE",
+   "note": "its group"
+  },
+  "brown-beagle": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "BROWN BEAGLE",
+   "note": "its group"
+  },
+  "bull-moose": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "BULL MOOSE",
+   "note": "its group"
+  },
+  "bumbling-bee": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "BUMBLING BEE",
+   "note": "its group"
+  },
+  "dark-forest": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "DARK FOREST",
+   "note": "its group"
+  },
+  "enchanted-forest": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "ENCHANTED FOREST",
+   "note": "its group"
+  },
+  "flying-squirrel": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "FLYING SQUIRREL",
+   "note": "its group"
+  },
+  "horseshoe-chute": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "HORSESHOE CHUTE",
+   "note": "its group"
+  },
+  "howling-coyote": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "HOWLING COYOTE",
+   "note": "its group"
+  },
+  "hungry-vulture": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "HUNGRY VULTURE",
+   "note": "its group"
+  },
+  "lonesome-wolf": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "LONESOME WOLF",
+   "note": "its group"
+  },
+  "rabbit-hole": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "RABBIT HOLE",
+   "note": "its group"
+  },
+  "shivering-timber": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SHIVERING TIMBER",
+   "note": "its group"
+  },
+  "sleepy-hollow": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPY HOLLOW",
+   "note": "its group"
+  },
+  "sleepy-possum": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPY POSSUM",
+   "note": "its group"
+  },
+  "slide-path": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "SLIDE PATH",
+   "note": "its group"
+  },
+  "sly-fox": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SLY FOX",
+   "note": "its group"
+  },
+  "wandering-grizzly": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "WANDERING GRIZZLY",
+   "note": "its group"
+  },
+  "whacky-jackrabbit": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "WHACKY JACKRABBIT",
+   "note": "its group"
+  },
+  "woodpeckers-hollow": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "WOODPECKERS HOLLOW",
+   "note": "its group"
+  },
+  "baby-bear": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "BABY BEAR",
+   "note": "its group"
+  },
+  "big-bad-wolf": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "BIG BAD WOLF",
+   "note": "its group"
+  },
+  "black-bear": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAR",
+   "note": "its group"
+  },
+  "brother-bear": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "BROTHER BEAR",
+   "note": "its group"
+  },
+  "brown-bear": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "BROWN BEAR",
+   "note": "its group"
+  },
+  "forbidden-cliffs": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "FORBIDDEN CLIFFS",
+   "note": "its group"
+  },
+  "gobi-bear": {
+   "polylines": [
+    52,
+    53
+   ],
+   "confidence": "high",
+   "mapName": "GOBI BEAR",
+   "note": "its group"
+  },
+  "goldilocks": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "GOLDILOCKS",
+   "note": "its group"
+  },
+  "grizzly-bears": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY BEARS",
+   "note": "its group"
+  },
+  "grumpy-bear": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "GRUMPY BEAR",
+   "note": "its group"
+  },
+  "gummy-bear": {
+   "polylines": [
+    108
+   ],
+   "confidence": "high",
+   "mapName": "GUMMY BEAR",
+   "note": "its group"
+  },
+  "ice-fall": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "ICE FALL",
+   "note": "its group"
+  },
+  "kodiak-bear": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "KODIAK BEAR",
+   "note": "its group"
+  },
+  "mama-bear": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "MAMA BEAR",
+   "note": "its group"
+  },
+  "panda-bear": {
+   "polylines": [
+    64,
+    65
+   ],
+   "confidence": "high",
+   "mapName": "PANDA BEAR",
+   "note": "its group"
+  },
+  "papa-bear": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "PAPA BEAR",
+   "note": "its group"
+  },
+  "polar-bear": {
+   "polylines": [
+    50,
+    51
+   ],
+   "confidence": "high",
+   "mapName": "POLAR BEAR",
+   "note": "its group"
+  },
+  "rumbling-bear": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "RUMBLING BEAR",
+   "note": "its group"
+  },
+  "sister-bear": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "SISTER BEAR",
+   "note": "its group"
+  },
+  "sleeping-bear": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPING BEAR",
+   "note": "its group"
+  },
+  "teddy-bear": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "TEDDY BEAR",
+   "note": "its group"
+  },
+  "the-beast": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "THE BEAST",
+   "note": "its group"
+  },
+  "three-little-bears": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "THREE LITTLE BEARS",
+   "note": "its group"
+  },
+  "tiny-bear": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "TINY BEAR",
+   "note": "its group"
+  },
+  "to-grand-mothers": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "TO GRAND MOTHERS",
+   "note": "its group"
+  },
+  "asteroid": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "ASTEROID",
+   "note": "its group"
+  },
+  "big-dipper": {
+   "polylines": [
+    114
+   ],
+   "confidence": "high",
+   "mapName": "BIG DIPPER",
+   "note": "its group"
+  },
+  "black-hole": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "BLACK HOLE",
+   "note": "its group"
+  },
+  "blazing-sun": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "BLAZING SUN",
+   "note": "its group"
+  },
+  "comet": {
+   "polylines": [
+    115
+   ],
+   "confidence": "high",
+   "mapName": "COMET",
+   "note": "its group"
+  },
+  "fireball": {
+   "polylines": [
+    109
+   ],
+   "confidence": "high",
+   "mapName": "FIREBALL",
+   "note": "its group"
+  },
+  "jupiter": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "JUPITER",
+   "note": "its group"
+  },
+  "little-dipper": {
+   "polylines": [
+    113
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DIPPER",
+   "note": "its group"
+  },
+  "mars": {
+   "polylines": [
+    76,
+    77
+   ],
+   "confidence": "high",
+   "mapName": "MARS",
+   "note": "its group"
+  },
+  "martian": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "MARTIAN",
+   "note": "its group"
+  },
+  "mercury": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "MERCURY",
+   "note": "its group"
+  },
+  "meteor": {
+   "polylines": [
+    110
+   ],
+   "confidence": "high",
+   "mapName": "METEOR",
+   "note": "its group"
+  },
+  "milkyway": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "MILKYWAY",
+   "note": "its group"
+  },
+  "neptune": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "NEPTUNE",
+   "note": "its group"
+  },
+  "orion": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "ORION",
+   "note": "its group"
+  },
+  "pluto": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "PLUTO",
+   "note": "its group"
+  },
+  "red-giant": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "RED GIANT",
+   "note": "its group"
+  },
+  "saturn": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "SATURN",
+   "note": "its group"
+  },
+  "shooting-star": {
+   "polylines": [
+    107
+   ],
+   "confidence": "high",
+   "mapName": "SHOOTING STAR",
+   "note": "its group"
+  },
+  "spaceman": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "SPACEMAN",
+   "note": "its group"
+  },
+  "sunspot": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "SUNSPOT",
+   "note": "its group"
+  },
+  "uranus": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "URANUS",
+   "note": "its group"
+  },
+  "vega": {
+   "polylines": [
+    111
+   ],
+   "confidence": "high",
+   "mapName": "VEGA",
+   "note": "its group"
+  },
+  "venus": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "VENUS",
+   "note": "its group"
+  },
+  "white-dwarf": {
+   "polylines": [
+    112
+   ],
+   "confidence": "high",
+   "mapName": "WHITE DWARF",
+   "note": "its group"
+  },
+  "12-dwarfs": {
+   "polylines": [
+    103
+   ],
+   "confidence": "high",
+   "mapName": "12 DWARFS",
+   "note": "its group"
+  },
+  "frodo": {
+   "polylines": [
+    104
+   ],
+   "confidence": "high",
+   "mapName": "FRODO",
+   "note": "its group"
+  },
+  "gandalf": {
+   "polylines": [
+    101
+   ],
+   "confidence": "high",
+   "mapName": "GANDALF",
+   "note": "its group"
+  },
+  "gollum": {
+   "polylines": [
+    105,
+    106
+   ],
+   "confidence": "high",
+   "mapName": "GOLLUM",
+   "note": "its group"
+  },
+  "helms-deep": {
+   "polylines": [
+    102
+   ],
+   "confidence": "high",
+   "mapName": "HELM'S DEEP",
+   "note": "its group"
+  },
+  "mordor": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "MORDOR",
+   "note": "its group"
+  },
+  "moria": {
+   "polylines": [
+    97
+   ],
+   "confidence": "high",
+   "mapName": "MORIA",
+   "note": "its group"
+  },
+  "rivendell": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "RIVENDELL",
+   "note": "its group"
+  },
+  "rohan": {
+   "polylines": [
+    95,
+    96
+   ],
+   "confidence": "high",
+   "mapName": "ROHAN",
+   "note": "its group"
+  },
+  "shire": {
+   "polylines": [
+    100
+   ],
+   "confidence": "high",
+   "mapName": "SHIRE",
+   "note": "its group"
+  },
+  "talion": {
+   "polylines": [
+    99
+   ],
+   "confidence": "high",
+   "mapName": "TALION",
+   "note": "its group"
+  },
+  "bamboo-grove": {
+   "polylines": [
+    93
+   ],
+   "confidence": "high",
+   "mapName": "BAMBOO GROVE",
+   "note": "its group"
+  },
+  "celestial-path": {
+   "polylines": [
+    94
+   ],
+   "confidence": "high",
+   "mapName": "CELESTIAL PATH",
+   "note": "its group"
+  },
+  "dragons-run": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "DRAGON'S RUN",
+   "note": "its group"
+  },
+  "lotus-blossom": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "LOTUS BLOSSOM",
+   "note": "its group"
+  },
+  "monkey-king": {
+   "polylines": [
+    90
+   ],
+   "confidence": "high",
+   "mapName": "MONKEY KING",
+   "note": "its group"
+  },
+  "silk-road": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "SILK ROAD",
+   "note": "its group"
+  },
+  "ghost-trail": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "GHOST TRAIL",
+   "note": "its group"
+  }
+ }
+}
