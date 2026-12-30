@@ -5,9 +5,9 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Sixty-one resorts so far, 8,196 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
-Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Sunday River, Sugarloaf,
-Snowshoe, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat,
+Sixty-two resorts so far, 8,300 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Sunday River,
+Sugarloaf, Snowshoe, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Big Sky, Whitefish Mountain, Jackson Hole, Grand Targhee, Schweitzer, Sun Valley, Palisades Tahoe,
 Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows, Crystal Mountain, Stevens
@@ -94,6 +94,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Hunter Mountain | New York | 70 (66 + 4) | 1 | PDF strokes and text over a vector painting | `tools/trailmap/resorts/hunter/regen.sh` |
 | Wildcat Mountain | New Hampshire | 48 (47 + 1) | 1 | an older export's strokes and text on this season's image | `tools/trailmap/resorts/wildcat/regen.sh` |
 | Loon Mountain | New Hampshire | 75 (73 + 2) | 1 | an image that draws no lines; its interactive map's SVG as the vector layer, its lines kept as they are | `tools/trailmap/resorts/loon/regen.sh` |
+| Bretton Woods | New Hampshire | 104 (101 + 3) | 2 | a PDF that is one flattened image, and its Rosebrook Glades inset; every name read on crops, every line routed along the painted one | `tools/trailmap/resorts/bretton-woods/regen.sh` |
 | Sunday River | Maine | 137 (116 + 21) | 1 | PDF strokes, outlined names, insets | `tools/trailmap/resorts/sunday-river/regen.sh` |
 | Sugarloaf | Maine | 175 (127 + 48) | 1 | this season's flattened PDF; last season's strokes, outlined names, numbered key circles, a raster inset | `tools/trailmap/resorts/sugarloaf/regen.sh` |
 | Snowshoe | West Virginia | 64 (54 + 10) | 1 | an image only; its interactive map's SVG as the vector layer (Steamboat's way), the Western Territory inset registered apart | `tools/trailmap/resorts/snowshoe/regen.sh` |
@@ -411,7 +412,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 22,554 of 22,559 points (2026-12-30, all 61 resorts). The five misses are points where
+3. The hover check passes 22,872 of 22,877 points (2026-12-30, all 62 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

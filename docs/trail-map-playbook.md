@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-one resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-two resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-one resorts settled, so the next ones come out alike:
+What the sixty-two resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -609,7 +609,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/split_pieces.py` | Cuts a piece at a point where it runs into a differently named trail |
 | `tools/trailmap/snap_trace.py` | A few rough points read off a grid crop snapped onto the painted line: a stretch the extraction missed |
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
-| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird) |
+| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods) |
 | `tools/trailmap/slope_trace.py` | The counterpart for a run painted as a slope with no line: the middle of the white cut between a few points, as a module (`Slopes(image).trace(points)`) or alone with `--show` (Gore). Give it the painting without its overprint: names and lift lines are obstacles to it |
 | `tools/trailmap/show_slopes.py` | Check crops of a resort's `slopes.py`: its points and traced lines on the bare painting, or on the map (`--map`), with a grid to read new points off (Gore, Kirkwood) |
 | `tools/trailmap/osm_overlay.py` | OpenStreetMap's named runs laid over a map: tied at the lifts' ends (`resort.LIFT_ENDS`) by a thin-plate spline, for which painted cut is whose and where one run becomes the next. Good to a cut's width near a lift, worse far from one (Kirkwood) |
@@ -762,6 +762,7 @@ give the same.
 | [Solitude](#solitude) | its PDF one flattened image; the interactive map's SVG; the runs print no symbol | Steamboat's `prepare.py` without the routing (the SVG's lines lie on the print's), `GROUPED`, the rating from the line's colour (`COLOR_SYMBOL`) | `regen.sh` | an Alterra map whose PDF is flattened |
 | [Snowshoe](#snowshoe) | an image only; the interactive map's SVG, drawing the inset elsewhere | Steamboat's `prepare.py`, two registrations, `GROUPED`; the parks, glades and stubbed runs read on crops | `regen.sh` | an Alterra map whose inset the interactive map places apart |
 | [Loon](#loon) | an image that draws no lines (each run a cut through the trees); the interactive map's SVG | Solitude's `prepare.py`, the lines as they are, `GROUPED`; the report's ratings checked against the print | `regen.sh` | an Alterra map whose print has no trail lines |
+| [Bretton Woods](#bretton-woods) | a PDF whose map is one flattened image, sharp, its lines in exact inks; an inset of glades printed under it | the map read on crops (`names.py`), lines routed down the middle of the inked ones (`prepare.py`), straight through the glades' letters | `regen.sh` | a flattened PDF with clean lines, glades marked by letters with a key |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
@@ -2643,6 +2644,34 @@ Solitude Canyon, Evergreen Peak, Eagle Ridge, Moonbeam Area) · `tools/trailmap/
 - **Checked:** every overlay on crops (`overlay_audit.py`, 13 sheets, every cell read; Hannah's Bypass read again);
   `compare.py` against the report (ratings all agree); hover 221/221; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Bretton Woods
+
+104 trails · New Hampshire · two panels (the map, and its Rosebrook Glades inset) · areas: Mount Rosebrook, West
+Mountain, Zephyr Area (the trail report's, their glades with them) and Mount Stickney ·
+`tools/trailmap/resorts/bretton-woods/`.
+
+- **Source:** the 2026-27 alpine map PDF the resort's maps page links (plain curl), the same file as skimap.org's map
+  49287. One page: the map is one flattened image (4.392 px per point) with lines and names baked in, the inset another
+  under it at the same scale. No older edition in the archive has the runs as vectors. SHA-256 checked.
+- **Route (recipe G, step 5):** every name, its rating and its run's line read on grid crops of the page at the image's
+  own resolution (`names.py`). `prepare.py` routes each line with `route_trace.py`, on masks of its own: pixels within
+  48 of the ink (blue, green, black are exact), opened, specks dropped, and a cost that falls towards the line's middle.
+  A name printed in a gap of its line is joined straight along its letters; round a glade's symbol the cost is flat, or
+  the route goes round the white letters.
+- **Glades by letters:** 40 glades are letters or numbers in a symbol on their line, named in the map's key (RA to RT on
+  Mount Rosebrook, WA to WI, ZA to ZG, 1 to 5 on Mount Stickney). Two diamonds are double black.
+- **Two names on one line:** the map changes the name with no mark (Bigger Ben, Big Ben, Ben; Crawford Ridge, Short
+  Cut; Zealand into Bode's Run). OpenStreetMap has every run here: `osm_check.py topo` says which runs meet where.
+- **Truth:** the trail report (`status_report.py`, `report.json`): all 103 ratings are the printed ones.
+- **Markers** (3): Jump Turn (letters with no line), Park Street (the terrain park's orange pill, on the map alone),
+  Snowplay Zone.
+- **Not runs:** the blue dashes of Mt. Road and the Mount Stickney loop (Nordic access only), the orange canopy tour,
+  the yellow slow zones. Two short links have no name on the map or in OpenStreetMap: from Fabyan's Express to Ben, and
+  from Granny's Grit to Herb's Secret.
+- **Rebuild:** `tools/trailmap/resorts/bretton-woods/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on crops (`overlay_audit.py`, 108 cells); every inked line left without an overlay looked
+  at (only those above); hover 318 of 318; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Stevens Pass
 

@@ -1,0 +1,17 @@
+// Bretton Woods' trail map: the 2026-27 alpine PDF (brettonwoods.com's maps
+// page), one flattened James Niehues painting with the lines and names baked in,
+// and the Rosebrook Glades inset printed under it at the same scale. Two panels.
+// Every name and its line was read on zoomed crops (names.py), the lines routed
+// along the painted ones. The glades are printed as letters in a diamond on
+// their line (RB, WC, ZD, ...), numbers on Mount Stickney; the map's key gives
+// their names. Names are spelled as the resort's trail report spells them
+// (report.json, 2026-12-30): the map prints Stickney Escape, Aggassiz, Range
+// View and Peboamauk Falls. A run's rating is its line's colour, a glade's its
+// letters' symbol (two diamonds double black); all 103 agree with the report.
+// Park Street, the terrain park, is on the map alone. Where two names share one
+// line, OpenStreetMap has where the one ends (names.py). Four trails run on both
+// panels. Not runs: the dashed Mt. Road and Mount Stickney loop (Nordic access
+// only), the orange canopy tour, and two short links with no name.
+// Areas are the report's, its glades with their mountain; elevations: Mount
+// Rosebrook's summit as printed (3,100 ft), the others' highest lift top on the
+// USGS elevation model. x/y/baseY/width are unused layout fields.

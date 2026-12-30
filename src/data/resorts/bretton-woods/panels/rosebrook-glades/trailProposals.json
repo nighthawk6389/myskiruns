@@ -1,0 +1,125 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "dark-star": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "DARK STAR",
+   "note": "its group"
+  },
+  "deception-bowl": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "DECEPTION BOWL",
+   "note": "its group"
+  },
+  "enchanted-bear": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "ENCHANTED BEAR",
+   "note": "its group"
+  },
+  "hemlock": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "HEMLOCK",
+   "note": "its group"
+  },
+  "inferno": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "INFERNO",
+   "note": "its group"
+  },
+  "lazy-man": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LAZY MAN",
+   "note": "its group"
+  },
+  "minahans-ridge": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MINAHAN'S RIDGE",
+   "note": "its group"
+  },
+  "mr-moose": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "MR. MOOSE",
+   "note": "its group"
+  },
+  "mt-road-traverse": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MT. ROAD TRAVERSE",
+   "note": "its group"
+  },
+  "over-the-falls": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "OVER THE FALLS",
+   "note": "its group"
+  },
+  "rozs": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ROZ'S",
+   "note": "its group"
+  },
+  "sierras-crest": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SIERRA'S CREST",
+   "note": "its group"
+  },
+  "sly-fox": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SLY FOX",
+   "note": "its group"
+  },
+  "snowmakers-gully": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SNOWMAKER'S GULLY",
+   "note": "its group"
+  },
+  "two-miles-home": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "TWO MILES HOME",
+   "note": "its group"
+  }
+ }
+}

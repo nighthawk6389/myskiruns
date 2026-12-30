@@ -1,0 +1,736 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "almost-home": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "ALMOST HOME",
+   "note": "its group"
+  },
+  "ben": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BEN",
+   "note": "its group"
+  },
+  "big-ben": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "BIG BEN",
+   "note": "its group"
+  },
+  "bigger-ben": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "BIGGER BEN",
+   "note": "its group"
+  },
+  "black-fly": {
+   "polylines": [
+    90
+   ],
+   "confidence": "high",
+   "mapName": "BLACK FLY",
+   "note": "its group"
+  },
+  "black-forest": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "BLACK FOREST",
+   "note": "its group"
+  },
+  "bodes-run": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BODE'S RUN",
+   "note": "its group"
+  },
+  "brettons-wood": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "BRETTON'S WOOD",
+   "note": "its group"
+  },
+  "cascade": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "its group"
+  },
+  "condo-cutback": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "CONDO CUTBACK",
+   "note": "its group"
+  },
+  "darbys-drop": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "DARBY'S DROP",
+   "note": "its group"
+  },
+  "daves-drop": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "DAVE'S DROP",
+   "note": "its group"
+  },
+  "deception-bowl": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "DECEPTION BOWL",
+   "note": "its group"
+  },
+  "diamond-ridge": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "DIAMOND RIDGE",
+   "note": "its group"
+  },
+  "downn-under": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "DOWN'N UNDER",
+   "note": "its group"
+  },
+  "downspout": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "DOWNSPOUT",
+   "note": "its group"
+  },
+  "fabyans-express": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "FABYAN'S EXPRESS",
+   "note": "its group"
+  },
+  "fast-fall": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "FAST FALL",
+   "note": "its group"
+  },
+  "high-ridge": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "HIGH RIDGE",
+   "note": "its group"
+  },
+  "jump-turn": {
+   "noLine": true,
+   "label": [
+    55.56,
+    22.87
+   ],
+   "confidence": "high"
+  },
+  "lower-in-between": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LOWER IN BETWEEN",
+   "note": "its group"
+  },
+  "lower-perimeter": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PERIMETER",
+   "note": "its group"
+  },
+  "mcintires-ride": {
+   "polylines": [
+    11,
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MCINTIRE'S RIDE",
+   "note": "its group"
+  },
+  "mom-said-no": {
+   "polylines": [
+    18,
+    19
+   ],
+   "confidence": "high",
+   "mapName": "MOM SAID NO",
+   "note": "its group"
+  },
+  "mt-road-traverse": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "MT. ROAD TRAVERSE",
+   "note": "its group"
+  },
+  "nathans-smile": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "NATHAN'S SMILE",
+   "note": "its group"
+  },
+  "no-regrets": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "NO REGRETS",
+   "note": "its group"
+  },
+  "old-man": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "OLD MAN",
+   "note": "its group"
+  },
+  "outer-bounds": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "OUTER BOUNDS",
+   "note": "its group"
+  },
+  "panorama": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "PANORAMA",
+   "note": "its group"
+  },
+  "rosebrook-lane": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "ROSEBROOK LANE",
+   "note": "its group"
+  },
+  "rosebrook-meadow": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "ROSEBROOK MEADOW",
+   "note": "its group"
+  },
+  "sawyers-swoop": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "SAWYER'S SWOOP",
+   "note": "its group"
+  },
+  "shenanigans": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "SHENANIGANS",
+   "note": "its group"
+  },
+  "sly-fox": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "SLY FOX",
+   "note": "its group"
+  },
+  "snake": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "SNAKE",
+   "note": "its group"
+  },
+  "stickneys-escape": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "STICKNEY'S ESCAPE",
+   "note": "its group"
+  },
+  "stinger": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "STINGER",
+   "note": "its group"
+  },
+  "telegraph-traverse": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "TELEGRAPH TRAVERSE",
+   "note": "its group"
+  },
+  "two-miles-home": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "TWO MILES HOME",
+   "note": "its group"
+  },
+  "upper-express": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "UPPER EXPRESS",
+   "note": "its group"
+  },
+  "upper-in-between": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "UPPER IN BETWEEN",
+   "note": "its group"
+  },
+  "upper-perimeter": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "UPPER PERIMETER",
+   "note": "its group"
+  },
+  "upper-swoop": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SWOOP",
+   "note": "its group"
+  },
+  "water-tank": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "WATER TANK",
+   "note": "its group"
+  },
+  "willeys-slide": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "WILLEY'S SLIDE",
+   "note": "its group"
+  },
+  "zealand": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "ZEALAND",
+   "note": "its group"
+  },
+  "abels-traverse": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "ABEL'S TRAVERSE",
+   "note": "its group"
+  },
+  "alpine-gardens": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "ALPINE GARDENS",
+   "note": "its group"
+  },
+  "among-the-clouds": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "AMONG THE CLOUDS",
+   "note": "its group"
+  },
+  "avalon": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "AVALON",
+   "note": "its group"
+  },
+  "boundary-line-glade": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "BOUNDARY LINE GLADE",
+   "note": "its group"
+  },
+  "cliffs-cliff": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "CLIFF'S CLIFF",
+   "note": "its group"
+  },
+  "crawford-ridge": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "CRAWFORD RIDGE",
+   "note": "its group"
+  },
+  "jacobs-ladder": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "JACOB'S LADDER",
+   "note": "its group"
+  },
+  "john-graves-glades": {
+   "polylines": [
+    60,
+    61
+   ],
+   "confidence": "high",
+   "mapName": "JOHN GRAVE'S GLADES",
+   "note": "its group"
+  },
+  "josephs-run": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "JOSEPH'S RUN",
+   "note": "its group"
+  },
+  "little-tuckerman": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE TUCKERMAN",
+   "note": "its group"
+  },
+  "lizzie-bourne-glade": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "LIZZIE BOURNE GLADE",
+   "note": "its group"
+  },
+  "maple-woods": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "MAPLE WOODS",
+   "note": "its group"
+  },
+  "oscar-barrons": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "OSCAR BARRON'S",
+   "note": "its group"
+  },
+  "presidential": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "PRESIDENTIAL",
+   "note": "its group"
+  },
+  "rags-run": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "RAG'S RUN",
+   "note": "its group"
+  },
+  "starr-king": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "STARR KING",
+   "note": "its group"
+  },
+  "think-pink": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "THINK PINK",
+   "note": "its group"
+  },
+  "waumbek": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "WAUMBEK",
+   "note": "its group"
+  },
+  "wild-west": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "WILD WEST",
+   "note": "its group"
+  },
+  "agassiz": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "AGASSIZ",
+   "note": "its group"
+  },
+  "archies-alley": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "ARCHIE'S ALLEY",
+   "note": "its group"
+  },
+  "blowdown-alley": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "BLOWDOWN ALLEY",
+   "note": "its group"
+  },
+  "carroll": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "CARROLL",
+   "note": "its group"
+  },
+  "cherry-mountain-slide": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "CHERRY MOUNTAIN SLIDE",
+   "note": "its group"
+  },
+  "coos-caper": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "COOS CAPER",
+   "note": "its group"
+  },
+  "crawfords-blaze": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "CRAWFORD'S BLAZE",
+   "note": "its group"
+  },
+  "crawfords-cutoff": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "CRAWFORD'S CUTOFF",
+   "note": "its group"
+  },
+  "glade-west": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "GLADE WEST",
+   "note": "its group"
+  },
+  "go-west": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "GO WEST",
+   "note": "its group"
+  },
+  "grannys-grit": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "GRANNY'S GRIT",
+   "note": "its group"
+  },
+  "herbs-secret": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "HERB'S SECRET",
+   "note": "its group"
+  },
+  "millennium-maze": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "MILLENNIUM MAZE",
+   "note": "its group"
+  },
+  "peboamauk-fall": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "PEBOAMAUK FALL",
+   "note": "its group"
+  },
+  "peppersass": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "PEPPERSASS",
+   "note": "its group"
+  },
+  "rangeview": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "RANGEVIEW",
+   "note": "its group"
+  },
+  "short-cut": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "SHORT CUT",
+   "note": "its group"
+  },
+  "stillwater": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "STILLWATER",
+   "note": "its group"
+  },
+  "triple-traverse": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE TRAVERSE",
+   "note": "its group"
+  },
+  "mount-stickney-glade-1": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "MOUNT STICKNEY GLADE #1",
+   "note": "its group"
+  },
+  "mount-stickney-glade-2": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "MOUNT STICKNEY GLADE #2",
+   "note": "its group"
+  },
+  "mount-stickney-glade-3": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "MOUNT STICKNEY GLADE #3",
+   "note": "its group"
+  },
+  "mount-stickney-glade-4": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MOUNT STICKNEY GLADE #4",
+   "note": "its group"
+  },
+  "mount-stickney-glade-5": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "MOUNT STICKNEY GLADE #5",
+   "note": "its group"
+  }
+ }
+}

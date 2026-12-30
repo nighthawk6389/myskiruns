@@ -704,6 +704,21 @@ const RESORT_ADS = {
     negatives: ['bird', 'birds', 'call', 'dollar', 'coin', 'lake', 'summer', 'zip line', 'zipline', 'bike park',
       'mountain bike', 'hiking', 'lodging', 'condo', 'hotel', 'jobs', 'wedding'],
   },
+  'bretton-woods': {
+    short: 'Bretton Woods',
+    path: 'Bretton-Woods',
+    area: 'Rosebrook to West Mountain',
+    // bare "bretton woods" is mostly the 1944 conference and the monetary system: only with skiing or a map
+    names: ['bretton woods ski resort', 'bretton woods ski', 'bretton woods nh'],
+    keywords: [
+      ['bretton woods trail map', 'exact'],
+      ['bretton woods ski map', 'exact'],
+    ],
+    // the conference and the money, the grand hotel, the cog railway, the Nordic center, the summer
+    negatives: ['conference', 'agreement', 'system', 'institutions', 'imf', 'world bank', 'gold standard', 'dollar',
+      '1944', 'economics', 'hotel', 'spa', 'wedding', 'golf', 'cog railway', 'nordic', 'cross country', 'canopy tour',
+      'zipline', 'summer', 'hiking', 'jobs', 'webcam', 'weather'],
+  },
   'sun-valley': {
     short: 'Sun Valley',
     path: 'Sun-Valley',

@@ -283,6 +283,13 @@ python3 -I tools/trailmap/reports/killington_status.py work/killington/report/st
 179 rows (Pico's too). It lists the parts of a run by name (Cascade Headwall, Cascade, Cascade Runout; Upper, Middle
 and Lower Skyeburst), where the map prints the bare name by each part.
 
+## Bretton Woods
+
+brettonwoods.com's `snow-trail-report` page is served whole to plain curl: every trail and glade under its heading
+(Mount Rosebrook, West Mountain, Zephyr Area, their glades, the Stickney System) with a rating icon.
+`resorts/bretton-woods/status_report.py` reads it into `report.json` (2026-12-30: 103 rows) and stops at the Nordic
+trails that follow. It has no Park Street, the terrain park the map's key names.
+
 ## Kirkwood
 
 A Vail Resorts site: kirkwood.com's `terrain-and-lift-status` page works as above: `report.json` is its trail

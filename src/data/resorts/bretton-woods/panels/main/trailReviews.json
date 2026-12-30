@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "park-street": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "The terrain park, an orange pill (named in the map's key) with no line of its own: marker at the pill",
+   "at": "2026-12-30T18:53:50.000Z",
+   "by": "claude",
+   "labelAt": [
+    55.44,
+    41.78
+   ]
+  },
+  "snowplay-zone": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "The learning area by the base lodge, with no line drawn: marker at its smiley",
+   "at": "2026-12-30T18:53:50.000Z",
+   "by": "claude",
+   "labelAt": [
+    56.89,
+    71.11
+   ]
+  }
+ }
+}
