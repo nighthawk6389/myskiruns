@@ -13,7 +13,7 @@ import { TripSummary } from './components/TripSummary/TripSummary';
 import { ResortPicker } from './components/ResortPicker/ResortPicker';
 import { RecapView } from './components/RecapView/RecapView';
 import { decodeRecap } from './recap/link';
-import { track } from './analytics';
+import { ANALYTICS_ON, track } from './analytics';
 import { reportMark } from './marks';
 import styles from './App.module.css';
 
@@ -86,7 +86,7 @@ function App() {
           />
         </LoadError>
       </Suspense>
-      <Analytics />
+      {ANALYTICS_ON && <Analytics />}
     </>
   );
 }

@@ -9,10 +9,10 @@ import { inject, track as vercelTrack } from '@vercel/analytics';
 
 declare const __ANALYTICS__: boolean;
 
-const ON = typeof __ANALYTICS__ !== 'undefined' && __ANALYTICS__;
+export const ANALYTICS_ON = typeof __ANALYTICS__ !== 'undefined' && __ANALYTICS__;
 
 export function startAnalytics() {
-  if (!ON) return;
+  if (!ANALYTICS_ON) return;
   inject({
     mode: 'production',
     beforeSend: (event) => {
@@ -36,7 +36,7 @@ export type EventName =
   | 'Recap: track your own';
 
 export function track(name: EventName, properties?: Record<string, string | number | boolean>) {
-  if (!ON) return;
+  if (!ANALYTICS_ON) return;
   try {
     vercelTrack(name, properties);
   } catch {
