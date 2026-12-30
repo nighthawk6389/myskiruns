@@ -1,4 +1,5 @@
 import { Component, Suspense, use, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { RESORTS, loadResort, resortEntry, type Resort } from './resorts';
 import { useTrips } from './hooks/useTrips';
 import { useTrailFilter } from './hooks/useTrailFilter';
@@ -72,18 +73,21 @@ function App() {
   };
   const picker = <Picker value={resortId} onChange={chooseResort} busy={resortId !== shownId} />;
   return (
-    <Suspense fallback={<Splash picker={picker}>Loading {resortEntry(shownId).name}…</Splash>}>
-      <LoadError key={shownId} resortId={shownId} picker={picker}>
-        <LoadedResort
-          id={shownId}
-          picker={picker}
-          recapPayload={recapPayload}
-          onLeaveRecap={() => chooseResort(shownId)}
-          focus={focus?.resortId === shownId ? focus : null}
-          titled={titled}
-        />
-      </LoadError>
-    </Suspense>
+    <>
+      <Suspense fallback={<Splash picker={picker}>Loading {resortEntry(shownId).name}…</Splash>}>
+        <LoadError key={shownId} resortId={shownId} picker={picker}>
+          <LoadedResort
+            id={shownId}
+            picker={picker}
+            recapPayload={recapPayload}
+            onLeaveRecap={() => chooseResort(shownId)}
+            focus={focus?.resortId === shownId ? focus : null}
+            titled={titled}
+          />
+        </LoadError>
+      </Suspense>
+      <Analytics />
+    </>
   );
 }
 
