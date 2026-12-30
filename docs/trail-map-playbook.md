@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-two resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-three resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-two resorts settled, so the next ones come out alike:
+What the sixty-three resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -609,7 +609,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/split_pieces.py` | Cuts a piece at a point where it runs into a differently named trail |
 | `tools/trailmap/snap_trace.py` | A few rough points read off a grid crop snapped onto the painted line: a stretch the extraction missed |
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
-| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods) |
+| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods, Powder Mountain) |
 | `tools/trailmap/slope_trace.py` | The counterpart for a run painted as a slope with no line: the middle of the white cut between a few points, as a module (`Slopes(image).trace(points)`) or alone with `--show` (Gore). Give it the painting without its overprint: names and lift lines are obstacles to it |
 | `tools/trailmap/show_slopes.py` | Check crops of a resort's `slopes.py`: its points and traced lines on the bare painting, or on the map (`--map`), with a grid to read new points off (Gore, Kirkwood) |
 | `tools/trailmap/osm_overlay.py` | OpenStreetMap's named runs laid over a map: tied at the lifts' ends (`resort.LIFT_ENDS`) by a thin-plate spline, for which painted cut is whose and where one run becomes the next. Good to a cut's width near a lift, worse far from one (Kirkwood) |
@@ -763,6 +763,7 @@ give the same.
 | [Snowshoe](#snowshoe) | an image only; the interactive map's SVG, drawing the inset elsewhere | Steamboat's `prepare.py`, two registrations, `GROUPED`; the parks, glades and stubbed runs read on crops | `regen.sh` | an Alterra map whose inset the interactive map places apart |
 | [Loon](#loon) | an image that draws no lines (each run a cut through the trees); the interactive map's SVG | Solitude's `prepare.py`, the lines as they are, `GROUPED`; the report's ratings checked against the print | `regen.sh` | an Alterra map whose print has no trail lines |
 | [Bretton Woods](#bretton-woods) | a PDF whose map is one flattened image, sharp, its lines in exact inks; an inset of glades printed under it | the map read on crops (`names.py`), lines routed down the middle of the inked ones (`prepare.py`), straight through the glades' letters | `regen.sh` | a flattened PDF with clean lines, glades marked by letters with a key |
+| [Powder Mountain](#powder-mountain) | a PDF of two flattened images (the mountain from two sides), its lines in exact inks, most of them dashed, the names printed over them | Bretton Woods' way, with a cost that rises away from the ink instead of closed gaps | `regen.sh` | a flattened PDF with dashed lines beside each other |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
@@ -2672,6 +2673,44 @@ Mountain, Zephyr Area (the trail report's, their glades with them) and Mount Sti
 - **Rebuild:** `tools/trailmap/resorts/bretton-woods/regen.sh` (`IMAGES=1` for the images).
 - **Checked:** every overlay on crops (`overlay_audit.py`, 108 cells); every inked line left without an overlay looked
   at (only those above); hover 318 of 318; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Powder Mountain
+
+151 trails · Utah · two panels (the Upper Map and the Lower Map, as the maps call each other) · areas: the trail report's
+headings (Hidden Lake, Timberline, Sundown, Sunrise, Paradise, Lightning Ridge, Cobabe Canyon, James Peak, DMI, Powder
+Country, Woody's World) · `tools/trailmap/resorts/powder-mountain/`.
+
+- **Source:** the 2026-27 PDF the resort's trail map page links (plain curl), the same file as skimap.org's map 50808. One
+  page with two flattened images, lines and names baked in: the upper map (8983 x 4014 px) and the lower one (6535 x
+  2908 px: Lightning Ridge, DMI, Powder Country and Woody's World from the other side). SHA-256 checked. Each image is
+  cropped to its part with runs (`SHEETS`).
+- **Tried:** last season's "Powder Haven" PDF (skimap.org's map 42540) has vector runs and live names, and
+  `register_pages.py` lays it on both images (median residual 0.16 and 0.11 px at 0.4 scale), but it maps the members'
+  side: its strokes lie on 0 to 3% of the upper map's ink and 72% of the black on the lower map's Powder Country.
+- **Route (Bretton Woods', recipe G, step 5):** every name, its rating and its run's line read on grid crops of the two
+  images (`names.py`: 146 names on the upper map, 55 on the lower). `prepare.py` routes the lines with `route_trace.py`.
+  What differs: most lines are dashed, and run beside others of the same colour. Closing the gaps between dashes joined
+  neighbours, and a flat cost off the ink let a route hop to the next line; so the cost off the ink rises with the way
+  from it, and a gap of 10 px is cheaper than a parallel line at 14. Lifts and signs (thick and large) are taken out of
+  the mask, black is taken narrower than blue and green (the areas' names are dark grey), spurs are cut and the route
+  smoothed. The names are printed over their line: a name's points are moved to the middle of its letters.
+- **Truth:** the trail report (`status_report.py`, `report.json`, 151 names). All ratings but two are the printed ones:
+  Catcher Road (printed blue, reported green), Chuck's Hideout (printed blue, reported black); the print stands. The
+  report splits runs the map prints twice in two colours: Sunrise and Lower Sunrise, Upper and Lower Burntwood, Upper and
+  Lower Sanctuary. It also names two short lines the map doesn't: Sidewinder Connector, East 40 to Sunrise Lift Connector.
+- **On the map alone** (11): Angus, Eden to Paradise, Grizzly Run, Lay of the Land, Ojeebus, Short Snort, the park's four
+  lines, and a black line along the ridge printed Lightning Ridge like the blue run: Lightning Ridge (Traverse), a
+  bracket of ours. **In the report alone** (11, left out): Boardercross, Bootleg, Cloud Kicker, Colt 45, Hidden Lake,
+  Hooch, Lefty's Left, Moonshine Bowl, Short Fuse, Spring Creek, Sun Catcher (Lefty's Canyon's have no line on either map).
+- **Markers** (2): North Slope (a name and a square in the trees), the Hidden Lake Terrain Park's sign.
+- **Not runs:** the double dotted uptracks, the arrowed Uptrack Exiting Lefty's Canyon and the arrowed runouts beside the
+  road (lower map), the yellow dashes and gates of the adventure terrain, the private lifts. One blue line has no name:
+  from the top of Eden to Paradise to the top of Lay of the Land.
+- **Rebuild:** `tools/trailmap/resorts/powder-mountain/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** both maps whole, every overlay in its own colour, on 30 tiles at 1.5 times the app's image;
+  `check_lines.py` (stretches off their ink, inked lines without an overlay, sharp turns), every one looked at: the
+  stretches pass under a lift, a sign or an area's name, the lines left are those above; hover 599 of 599; the app check; a
+  rebuild from an empty work folder, byte for byte.
 
 ## Stevens Pass
 

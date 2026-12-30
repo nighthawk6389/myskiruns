@@ -5,13 +5,14 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Sixty-two resorts so far, 8,300 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Sixty-three resorts so far, 8,451 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Sunday River,
 Sugarloaf, Snowshoe, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
-Brighton, Solitude, Big Sky, Whitefish Mountain, Jackson Hole, Grand Targhee, Schweitzer, Sun Valley, Palisades Tahoe,
-Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows, Crystal Mountain, Stevens
-Pass, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, Kicking Horse, Fernie, Banff Sunshine and Mont-Tremblant.
+Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Jackson Hole, Grand Targhee, Schweitzer, Sun Valley,
+Palisades Tahoe, Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows,
+Crystal Mountain, Stevens Pass, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, Kicking Horse, Fernie, Banff
+Sunshine and Mont-Tremblant.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
 drawn line, with the right name, on maps that were never made to be machine-read. How it is done, resort by
@@ -118,6 +119,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Snowbird | Utah | 181 (156 + 25) | 1 | one image (its PDF the same image): the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/snowbird/regen.sh` |
 | Brighton | Utah | 91 (81 + 10) | 1 | PDF strokes, outlined names in a font of its own; long strokes each carrying a run and the next, cut where the next starts | `tools/trailmap/resorts/brighton/regen.sh` |
 | Solitude | Utah | 87 (61 + 26) | 1 | its PDF one flattened image; its interactive map's SVG as the vector layer (Steamboat's way), the runs rated by their colour | `tools/trailmap/resorts/solitude/regen.sh` |
+| Powder Mountain | Utah | 151 (149 + 2) | 2 | a PDF of two flattened images, the upper map and the lower; every name read on crops, every line, most of them dashed, routed along the painted one | `tools/trailmap/resorts/powder-mountain/regen.sh` |
 | Big Sky | Montana | 322 (286 + 36) | 3 | three PDFs of strokes and text | `tools/trailmap/resorts/big-sky/regen.sh` |
 | Whitefish Mountain | Montana | 116 (80 + 36) | 3 | a PDF per side (skimap.org): strokes, and names as text, some as outlines read on crops | `tools/trailmap/resorts/whitefish/regen.sh` |
 | Jackson Hole | Wyoming | 141 (109 + 32) | 1 | one image, no PDF, thin lines blending into the snow: the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/jackson-hole/regen.sh` |
@@ -412,7 +414,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 22,872 of 22,877 points (2026-12-30, all 62 resorts). The five misses are points where
+3. The hover check passes 23,471 of 23,476 points (2026-12-30, all 63 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

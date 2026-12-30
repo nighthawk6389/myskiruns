@@ -1,0 +1,18 @@
+// Powder Mountain's trail map: the 2026-27 PDF (powdermountain.com's trail map
+// page), two flattened paintings with the lines and names baked in: the upper map
+// and the lower one, which shows Lightning Ridge, DMI, Powder Country and Woody's
+// World from the other side. Two panels. Every name and its line was read on
+// zoomed crops (names.py), the lines routed along the painted ones (solid ones
+// groomed, dashed ones not). Names are spelled as the resort's trail report
+// spells them (report.json, 2026-12-30); a name printed twice on one line in two
+// colours is the report's two runs (Sunrise and Lower Sunrise). A run's rating is
+// its line's colour and symbol (two diamonds double black); all agree with the
+// report but Catcher Road, printed blue (the report: green), and Chuck's Hideout,
+// printed blue (black). The map alone has Angus, Eden to Paradise, Grizzly Run,
+// Lay of the Land, Ojeebus, Short Snort, the terrain park's four lines (printed
+// with no rating, blue here) and a black line named Lightning Ridge like the blue
+// run: Lightning Ridge (Traverse) here. The report alone has eleven more, left out
+// (resort.py). Not runs: the dotted and arrowed uptracks, the arrowed runouts
+// beside the road, the adventure terrain's yellow edge, the private lifts, and one
+// blue link with no name. Areas are the report's; elevations as printed, or the
+// lift's top on the USGS elevation model. x/y/baseY/width are unused layout fields.

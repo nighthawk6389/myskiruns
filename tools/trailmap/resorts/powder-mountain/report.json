@@ -1,0 +1,875 @@
+{
+"_source": "powdermountain.com/conditions (its page, 2026-12-30): name, heading, rating",
+"trails": [
+[
+"Big Kash",
+"Lightning Ridge",
+"blue"
+],
+[
+"Doglandia",
+"Lightning Ridge",
+"blue"
+],
+[
+"Lightning Ridge",
+"Lightning Ridge",
+"blue"
+],
+[
+"T.O.M.",
+"Lightning Ridge",
+"blue"
+],
+[
+"Weber Return",
+"Lightning Ridge",
+"blue"
+],
+[
+"Boot Hill",
+"Lightning Ridge",
+"black"
+],
+[
+"Cache Bowl",
+"Lightning Ridge",
+"black"
+],
+[
+"Coup d'etat",
+"Lightning Ridge",
+"black"
+],
+[
+"Hair Raiser",
+"Lightning Ridge",
+"black"
+],
+[
+"Hannah's Hideout",
+"Lightning Ridge",
+"black"
+],
+[
+"Last Resort",
+"Lightning Ridge",
+"black"
+],
+[
+"Lone Tree",
+"Lightning Ridge",
+"black"
+],
+[
+"Lumber Yard",
+"Lightning Ridge",
+"black"
+],
+[
+"Motherlode",
+"Lightning Ridge",
+"black"
+],
+[
+"Weber Bowl",
+"Lightning Ridge",
+"black"
+],
+[
+"Big Middle",
+"Lightning Ridge",
+"double-black"
+],
+[
+"Hook Chute",
+"Lightning Ridge",
+"double-black"
+],
+[
+"Waterfall",
+"Lightning Ridge",
+"double-black"
+],
+[
+"Gateway",
+"Paradise Express",
+"green"
+],
+[
+"Meadow's Express",
+"Paradise Express",
+"green"
+],
+[
+"Rendezvous",
+"Paradise Express",
+"green"
+],
+[
+"Sun Catcher",
+"Paradise Express",
+"green"
+],
+[
+"Eureka",
+"Paradise Express",
+"black"
+],
+[
+"Gold Digger",
+"Paradise Express",
+"black"
+],
+[
+"Huck's",
+"Paradise Express",
+"black"
+],
+[
+"Lake View 1",
+"Paradise Express",
+"black"
+],
+[
+"Lake View 2",
+"Paradise Express",
+"black"
+],
+[
+"Lake View 3",
+"Paradise Express",
+"black"
+],
+[
+"Lake View 4",
+"Paradise Express",
+"black"
+],
+[
+"Lower Snowchaser",
+"Paradise Express",
+"black"
+],
+[
+"Medicine Man",
+"Paradise Express",
+"black"
+],
+[
+"Miller Time",
+"Paradise Express",
+"black"
+],
+[
+"Paradise",
+"Paradise Express",
+"black"
+],
+[
+"Powder Chamber 1",
+"Paradise Express",
+"black"
+],
+[
+"Powder Chamber 2",
+"Paradise Express",
+"black"
+],
+[
+"Powder Chamber 3",
+"Paradise Express",
+"black"
+],
+[
+"Powder Horn",
+"Paradise Express",
+"black"
+],
+[
+"Saddle Chute",
+"Paradise Express",
+"black"
+],
+[
+"Silver Bowl",
+"Paradise Express",
+"black"
+],
+[
+"Snowchaser",
+"Paradise Express",
+"black"
+],
+[
+"Straight Shot",
+"Paradise Express",
+"black"
+],
+[
+"Sun Slope",
+"Paradise Express",
+"black"
+],
+[
+"Amy's 3 Mile",
+"Hidden Lake Express",
+"green"
+],
+[
+"Catcher Road",
+"Hidden Lake Express",
+"green"
+],
+[
+"East 40",
+"Hidden Lake Express",
+"green"
+],
+[
+"East 40 to Sunrise Lift Connector",
+"Hidden Lake Express",
+"green"
+],
+[
+"Lower Burntwood",
+"Hidden Lake Express",
+"green"
+],
+[
+"Boardercross",
+"Hidden Lake Express",
+"blue"
+],
+[
+"Dilly Dally Alley",
+"Hidden Lake Express",
+"blue"
+],
+[
+"Hidden Lake",
+"Hidden Lake Express",
+"blue"
+],
+[
+"Upper Burntwood",
+"Hidden Lake Express",
+"blue"
+],
+[
+"White Pine",
+"Hidden Lake Express",
+"blue"
+],
+[
+"Breakaway",
+"Hidden Lake Express",
+"black"
+],
+[
+"Cornice",
+"Hidden Lake Express",
+"black"
+],
+[
+"Mainline",
+"Hidden Lake Express",
+"black"
+],
+[
+"Whiskey Springs",
+"Hidden Lake Express",
+"black"
+],
+[
+"Hidden Lake Terrain Park",
+"Hidden Lake Express",
+""
+],
+[
+"Confidence",
+"Sundown Express",
+"green"
+],
+[
+"Dead Horse",
+"Sundown Express",
+"green"
+],
+[
+"Slow Poke",
+"Sundown Express",
+"green"
+],
+[
+"Ambush",
+"Sundown Express",
+"blue"
+],
+[
+"Kwickdraw",
+"Sundown Express",
+"blue"
+],
+[
+"Shotgun",
+"Sundown Express",
+"blue"
+],
+[
+"Winchester",
+"Sundown Express",
+"blue"
+],
+[
+"Showdown",
+"Sundown Express",
+"black"
+],
+[
+"Drifter",
+"Timberline",
+"green"
+],
+[
+"Lodge Trail",
+"Timberline",
+"green"
+],
+[
+"Powder Keg",
+"Timberline",
+"blue"
+],
+[
+"Sidewinder",
+"Timberline",
+"blue"
+],
+[
+"Sidewinder Connector",
+"Timberline",
+"blue"
+],
+[
+"Bob's Knob",
+"Timberline",
+"black"
+],
+[
+"Booger Ridge",
+"Timberline",
+"black"
+],
+[
+"Dynamite",
+"Timberline",
+"black"
+],
+[
+"Exterminator",
+"Timberline",
+"black"
+],
+[
+"Hidden Valley",
+"Timberline",
+"black"
+],
+[
+"Runaway",
+"Timberline",
+"black"
+],
+[
+"Short Fuse",
+"Timberline",
+"black"
+],
+[
+"Sun Slope",
+"Timberline",
+"black"
+],
+[
+"Cat Walk",
+"Sunrise",
+"green"
+],
+[
+"Mushroom Valley",
+"Sunrise",
+"green"
+],
+[
+"Picnic",
+"Sunrise",
+"green"
+],
+[
+"Sunrise",
+"Sunrise",
+"green"
+],
+[
+"Clair's Run",
+"Sunrise",
+"blue"
+],
+[
+"Dr. C",
+"Sunrise",
+"blue"
+],
+[
+"Hey Maybe Not",
+"Sunrise",
+"blue"
+],
+[
+"Lower Sunrise",
+"Sunrise",
+"blue"
+],
+[
+"North Slope",
+"Sunrise",
+"blue"
+],
+[
+"BTF",
+"DMI",
+"black"
+],
+[
+"Bill's Bowl",
+"DMI",
+"black"
+],
+[
+"Bootleg",
+"DMI",
+"black"
+],
+[
+"Double Negative",
+"DMI",
+"black"
+],
+[
+"Duracell",
+"DMI",
+"black"
+],
+[
+"Energizer",
+"DMI",
+"black"
+],
+[
+"Friend Zone",
+"DMI",
+"black"
+],
+[
+"Hooch",
+"DMI",
+"black"
+],
+[
+"Julie's Gyration",
+"DMI",
+"black"
+],
+[
+"Moonshine Bowl",
+"DMI",
+"black"
+],
+[
+"OOF",
+"DMI",
+"black"
+],
+[
+"Once in a Lifetime",
+"DMI",
+"black"
+],
+[
+"Pure Beauty",
+"DMI",
+"black"
+],
+[
+"Sunset Bowl",
+"DMI",
+"black"
+],
+[
+"The Apron",
+"DMI",
+"black"
+],
+[
+"The Funnel",
+"DMI",
+"black"
+],
+[
+"Wolf Canyon",
+"DMI",
+"black"
+],
+[
+"Big Shot",
+"DMI",
+"double-black"
+],
+[
+"Grinder",
+"DMI",
+"double-black"
+],
+[
+"Hollow Shot",
+"DMI",
+"double-black"
+],
+[
+"Little Shot",
+"DMI",
+"double-black"
+],
+[
+"Cut Run",
+"Woody's World",
+"black"
+],
+[
+"Faceshot",
+"Woody's World",
+"black"
+],
+[
+"Moose Hollow",
+"Woody's World",
+"black"
+],
+[
+"Powder Hog",
+"Woody's World",
+"black"
+],
+[
+"Pumphouse",
+"Woody's World",
+"black"
+],
+[
+"Southface",
+"Woody's World",
+"black"
+],
+[
+"Woody's World",
+"Woody's World",
+"black"
+],
+[
+"Baldy Face",
+"Powder Country",
+"black"
+],
+[
+"DaKine",
+"Powder Country",
+"black"
+],
+[
+"Dead Horse Point",
+"Powder Country",
+"black"
+],
+[
+"Eden View",
+"Powder Country",
+"black"
+],
+[
+"Freeride",
+"Powder Country",
+"black"
+],
+[
+"Sounder Ridge",
+"Powder Country",
+"black"
+],
+[
+"Cat Walk",
+"Cobabe Canyon",
+"green"
+],
+[
+"Cobabe Canyon",
+"Cobabe Canyon",
+"green"
+],
+[
+"Bluebell",
+"Cobabe Canyon",
+"blue"
+],
+[
+"East Yo",
+"Cobabe Canyon",
+"blue"
+],
+[
+"Lower Sanctuary",
+"Cobabe Canyon",
+"blue"
+],
+[
+"Magic Bus",
+"Cobabe Canyon",
+"blue"
+],
+[
+"On Your Mark",
+"Cobabe Canyon",
+"blue"
+],
+[
+"Rod's Run",
+"Cobabe Canyon",
+"blue"
+],
+[
+"Side Kick",
+"Cobabe Canyon",
+"blue"
+],
+[
+"Thimbleberry",
+"Cobabe Canyon",
+"blue"
+],
+[
+"Yang",
+"Cobabe Canyon",
+"blue"
+],
+[
+"Yin",
+"Cobabe Canyon",
+"blue"
+],
+[
+"Black Hawk",
+"Cobabe Canyon",
+"black"
+],
+[
+"Chuck's Hideout",
+"Cobabe Canyon",
+"black"
+],
+[
+"Dom",
+"Cobabe Canyon",
+"black"
+],
+[
+"Fletcher's Bowl",
+"Cobabe Canyon",
+"black"
+],
+[
+"Larry's Leap",
+"Cobabe Canyon",
+"black"
+],
+[
+"Omar's Ear",
+"Cobabe Canyon",
+"black"
+],
+[
+"Pay Dirt",
+"Cobabe Canyon",
+"black"
+],
+[
+"Proving Grounds",
+"Cobabe Canyon",
+"black"
+],
+[
+"Totem",
+"Cobabe Canyon",
+"black"
+],
+[
+"Upper Sanctuary",
+"Cobabe Canyon",
+"black"
+],
+[
+"Candy Land",
+"James Peak",
+"black"
+],
+[
+"Carpe Diem",
+"James Peak",
+"black"
+],
+[
+"James Face",
+"James Peak",
+"black"
+],
+[
+"K2",
+"James Peak",
+"black"
+],
+[
+"Shug's",
+"James Peak",
+"black"
+],
+[
+"Y Chute",
+"James Peak",
+"double-black"
+],
+[
+"BTF",
+"DMI",
+"black"
+],
+[
+"Bill's Bowl",
+"DMI",
+"black"
+],
+[
+"Bootleg",
+"DMI",
+"black"
+],
+[
+"Double Negative",
+"DMI",
+"black"
+],
+[
+"Duracell",
+"DMI",
+"black"
+],
+[
+"Energizer",
+"DMI",
+"black"
+],
+[
+"Friend Zone",
+"DMI",
+"black"
+],
+[
+"Hooch",
+"DMI",
+"black"
+],
+[
+"Julie's Gyration",
+"DMI",
+"black"
+],
+[
+"Moonshine Bowl",
+"DMI",
+"black"
+],
+[
+"OOF",
+"DMI",
+"black"
+],
+[
+"Once in a Lifetime",
+"DMI",
+"black"
+],
+[
+"Pure Beauty",
+"DMI",
+"black"
+],
+[
+"Sunset Bowl",
+"DMI",
+"black"
+],
+[
+"The Apron",
+"DMI",
+"black"
+],
+[
+"The Funnel",
+"DMI",
+"black"
+],
+[
+"Wolf Canyon",
+"DMI",
+"black"
+],
+[
+"Big Shot",
+"DMI",
+"double-black"
+],
+[
+"Grinder",
+"DMI",
+"double-black"
+],
+[
+"Hollow Shot",
+"DMI",
+"double-black"
+],
+[
+"Little Shot",
+"DMI",
+"double-black"
+],
+[
+"Cloud Kicker",
+"Lefty's Canyon",
+"blue"
+],
+[
+"Colt 45",
+"Lefty's Canyon",
+"blue"
+],
+[
+"Spring Creek",
+"Lefty's Canyon",
+"blue"
+],
+[
+"Lefty's Left",
+"Lefty's Canyon",
+""
+]
+]
+}

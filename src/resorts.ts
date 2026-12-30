@@ -205,6 +205,10 @@ export const RESORTS: ResortEntry[] = [
     ['Brighton Resort', 'Big Cottonwood Canyon', 'Milly', 'Great Western', 'Salt Lake City']),
   oneMap('solitude', 'Solitude', 'Utah', () => import('./data/resorts/solitude/trails'), () => import('./data/resorts/solitude/trailPaths.json'),
     ['Solitude Mountain Resort', 'Big Cottonwood Canyon', 'Honeycomb Canyon', 'Eagle Ridge', 'Salt Lake City']),
+  panels('powder-mountain', 'Powder Mountain', 'Utah', () => import('./data/resorts/powder-mountain/trails'), [
+    { id: 'upper', name: 'Upper Map', paths: () => import('./data/resorts/powder-mountain/panels/upper/trailPaths.json') },
+    { id: 'lower', name: 'Lower Map', paths: () => import('./data/resorts/powder-mountain/panels/lower/trailPaths.json') },
+  ], ['Powder Mountain Resort', 'PowMow', 'Powder Haven', 'Lightning Ridge', 'James Peak', 'Hidden Lake', 'Eden', 'Ogden Valley']),
   oneMap('snowshoe', 'Snowshoe', 'West Virginia', () => import('./data/resorts/snowshoe/trails'), () => import('./data/resorts/snowshoe/trailPaths.json'),
     ['Snowshoe Mountain', 'Silver Creek', 'Western Territory', 'Cupp Run', 'Pocahontas County']),
   oneMap('mt-hood-meadows', 'Mt. Hood Meadows', 'Oregon', () => import('./data/resorts/mt-hood-meadows/trails'), () => import('./data/resorts/mt-hood-meadows/trailPaths.json'),

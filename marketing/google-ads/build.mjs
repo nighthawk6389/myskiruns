@@ -654,6 +654,22 @@ const RESORT_ADS = {
     negatives: ['quotes', 'book', 'song', 'lyrics', 'poem', 'meditation', 'nordic', 'snowshoe', 'summer', 'mountain bike',
       'hiking', 'lodging', 'inn', 'condo', 'real estate', 'jobs', 'wedding', 'brighton'],
   },
+  'powder-mountain': {
+    short: 'Powder Mtn',
+    path: 'Powder-Mtn',
+    area: 'Lightning Ridge to DMI',
+    // bare "powder mountain" is also a cat-skiing outfit by Whistler and a lot of property news: only with Utah, skiing or a map
+    names: ['powder mountain utah', 'powder mountain ski resort', 'powder mountain resort utah'],
+    keywords: [
+      ['powder mountain trail map', 'exact'],
+      ['powder mountain ski map', 'exact'],
+      ['powmow trail map', 'exact'],
+    ],
+    // the private homes and the resort's owner, the cat skiing by Whistler, the summer
+    negatives: ['powder haven', 'homes', 'real estate', 'membership', 'reed hastings', 'art', 'catskiing', 'cat skiing',
+      'whistler', 'bc', 'summer', 'hiking', 'mountain bike', 'lodging', 'jobs', 'wedding',
+      'webcam', 'weather'],
+  },
   snowshoe: {
     short: 'Snowshoe',
     path: 'Snowshoe',

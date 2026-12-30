@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "hidden-lake-terrain-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "The terrain park's sign, over its four lines (Skills Park, Jump Line, Rail Garden, Pinball Alley): marker at the sign",
+   "at": "2026-12-30T19:14:20.000Z",
+   "by": "claude",
+   "labelAt": [
+    39.27,
+    35.74
+   ]
+  },
+  "north-slope": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name and blue square in the trees between Sunrise and Sanctuary, with no line drawn: marker at the square",
+   "at": "2026-12-30T19:14:20.000Z",
+   "by": "claude",
+   "labelAt": [
+    28.02,
+    41.66
+   ]
+  }
+ }
+}

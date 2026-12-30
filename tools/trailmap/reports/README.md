@@ -290,6 +290,13 @@ brettonwoods.com's `snow-trail-report` page is served whole to plain curl: every
 `resorts/bretton-woods/status_report.py` reads it into `report.json` (2026-12-30: 103 rows) and stops at the Nordic
 trails that follow. It has no Park Street, the terrain park the map's key names.
 
+## Powder Mountain
+
+powdermountain.com's `conditions` page is served whole to plain curl: every trail under its lift, the park or the
+adventure terrain, a run under two headings listed twice, its rating an icon (green and blue styled spans, the diamonds
+SVGs of two widths). `resorts/powder-mountain/status_report.py` reads it into `report.json` (2026-12-30: 174 rows, 151
+names; the terrain park has no rating). Eleven of its names are on neither map, eleven of the maps' not in it.
+
 ## Kirkwood
 
 A Vail Resorts site: kirkwood.com's `terrain-and-lift-status` page works as above: `report.json` is its trail
