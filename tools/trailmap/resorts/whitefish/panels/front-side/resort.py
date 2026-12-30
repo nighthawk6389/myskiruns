@@ -1,5 +1,4 @@
-"""Whitefish Mountain Resort, the front-side panel: names.py's reading of it (labels and their runs' lines, snapped by
-../../prepare.py). Read by tools/trailmap/pdf_resort.py."""
+"""Whitefish Mountain Resort, the Front Side panel. Read by tools/trailmap/pdf_resort.py; ../../prepare.py extracts it."""
 import importlib.util
 import os
 
@@ -7,45 +6,48 @@ _here = os.path.dirname(os.path.abspath(__file__))
 _spec = importlib.util.spec_from_file_location('whitefish', os.path.join(_here, '../../resort.py'))
 TOP = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(TOP)
-_spec = importlib.util.spec_from_file_location('whitefish_names', os.path.join(_here, '../../names.py'))
-_names = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(_names)
-PANEL = 'front-side'
 
-CLIP = (0, 0, 1, 1)  # unused: no PDF; the labels are given in map px (EXTRA)
-SCALE = 1
-SOURCE = ('Whitefish Mountain Resort trail map (skiwhitefish.com, web JPEG), front-side: the lines read on crops and '
-          'snapped onto the painted ones, tools/trailmap/resorts/whitefish/prepare.py; percent of the map image')
-GROUPED = True  # every line piece carries its trail's name (names.py)
-SYMBOL_REACH = 0
-END_REACH = 0  # the pieces are named by names.py, not by where they end
-ALONG = 0
+CLIP = (0, 660, 4755, 3100)  # PDF points: the mountain, without the sky and the forest below
+SCALE = 0.9  # map px per PDF point
+SOURCE = ("Whitefish Mountain Resort's 2026-27 Front Side trail map PDF (skimap.org 49291): its 8.4 pt green, blue, black and "
+          'orange strokes, tools/trailmap/resorts/whitefish/prepare.py; percent of the map image')
+SYMBOL_PT = (30, 48)  # the symbols' sizes, pt
+SYMBOL_REACH = 80  # pt from a name's first or last letter (or its middle) to its symbol
+SYMBOL_CENTRE = True  # a name printed level, centred under its symbol (the bowls', faces' and chutes')
+END_REACH = 8
+MATCH_ENDS = False  # a run's line is drawn whole, on under its name and symbol
+WHOLE_LINES = True
+ALONG = 9  # pt
+ALONG_NEAREST = True
+ALONG_FIRST = True
+SYMBOL_ON_LINE = True
 
-is_name = TOP.is_name
 NAMES, AREA_OF, AS_PRINTED = TOP.NAMES, TOP.AREA_OF, TOP.AS_PRINTED
-area = TOP.area_of_panel(PANEL)
-COLOR_SYMBOL = TOP.COLOR_SYMBOL
-JOIN, TWO_LINE, SPLIT = TOP.JOIN, TOP.TWO_LINE, TOP.SPLIT
+is_name = TOP.is_name
+area = TOP.area_of_panel('front-side')
+JOIN, TWO_LINE = TOP.JOIN, TOP.TWO_LINE
+JOIN_GAP = 60  # pt
 NO_STRETCH = set()
 LABEL_LINE = set()
 DROP = []
-RENAME = dict(TOP.RENAME)
+RENAME = TOP.RENAME
 RENAME_AT = []
-# every name at its label, with its symbol (a park's: none), spelled as the report spells it (as pdf_resort.py spells
-# the pieces' names: by their letters)
-_spelled = {TOP.key(n): n for n in NAMES}
-
-
-def _name(n):
-    n = TOP.RENAME.get(n, n)
-    return _spelled.get(TOP.key(n), n)
-
-
-EXTRA = [(_name(n), x, y) if s == 'park' else (_name(n), x, y, s) for n, (x, y), s, *_ in _names.READING.get(PANEL, [])]
+# names drawn as outlines, read on crops: a point on each, map px; the two carpets', printed in red along the lifts,
+# are runs of the trail report (green there; no symbol printed)
+EXTRA = [('Interstate', 1518, 776), ('Middle Fork', 1398, 1442), ('Barndance', 1398, 1574), ('Under Easy', 1884, 1746),
+         ('Under Easy', 2126, 1710), ('Lower Inspiration', 2126, 1646), ('Ski Way', 843, 1373),
+         ('Depot Terrain Park', 800, 1403), ('Big Easy Carpet Area', 1450, 1770, 'circle'),
+         ('2 Easy Carpet Area', 1590, 1718, 'circle')]
 SYMBOL_FIX = []
-SYMBOL_OF = []
-DISPLAY = dict(TOP.DISPLAY)
-GLADES = TOP.GLADES
-PARKS = TOP.PARKS | {_name(n) for n, _at, s, *_ in _names.READING.get(PANEL, []) if s == 'park'}
+# the outlined names' symbols, and those nearer another name than their own
+SYMBOL_OF = [((1425, 774), 'Interstate'), ((1493, 1385), 'Middle Fork'), ((1303, 1519), 'Barndance'),
+             ((1967, 1714), 'Under Easy'), ((2210, 1686), 'Under Easy'), ((2217, 1597), 'Lower Inspiration'),
+             ((923, 1420), 'Ski Way'), ((407, 1247), 'Hope Slope'),
+             ((1460, 1223), 'Big Ravine'), ((1432, 1292), 'Headwall'), ((1363, 1150), 'Wood Lot'),
+             ((3348, 571), 'First Creek'), ((3378, 699), 'N.B.C.'), ((3124, 1081), 'Haskill Slide'),
+             ((3027, 1170), 'Movie Land')]
 RATING = TOP.RATING
+DEFAULT_SYMBOL = TOP.DEFAULT_SYMBOL
+DISPLAY = TOP.DISPLAY
+GLADES, PARKS = TOP.GLADES, TOP.PARKS
 NO_LINE = {}

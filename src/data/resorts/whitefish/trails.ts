@@ -1,16 +1,16 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Whitefish Mountain Resort's trail maps (skiwhitefish.com: web JPEGs only,
-// James Niehues's paintings): the 2025-26 Front Side, and the 2024-25 North
-// Side and Hellroaring Basin insets the trail-maps page still links. No PDF
-// and no interactive map: each name, its symbol and its run's line were read
-// on zoomed crops (names.py), and each line routed along the painted one
-// between the points read on it (route_trace.py). Names are spelled as the
-// trail report spells them (report.json: the snow report's runs by lift).
-// Runs printed as a name and a symbol with no line (the open faces, bowls and
-// chutes off the summit and Hellroaring Basin) are markers at their names.
-// Areas: the map's three sides; Chair 7's, Chair 11's and the Bigfoot
-// T-Bar's runs are the North Side's, Chair 8's Hellroaring Basin's.
+// Whitefish Mountain Resort's 2026-27 trail maps (skimap.org 49291 to 49293: a
+// PDF each for the Front Side, the North Side and Hellroaring Basin): James
+// Niehues's paintings under vectors. Each run is one stroke in its colour
+// (green, blue, black, orange for the terrain parks), drawn on under its name;
+// the names are live text, but for some outlined ones read on crops. Names are
+// spelled as the trail report spells them (report.json: the snow report's runs
+// by lift). Runs printed as a name and a symbol with no line (the open faces,
+// bowls and chutes) are markers at their names. The terrain parks have the
+// size of their features for a symbol: their ratings are the report's. Areas:
+// the map's three sides; Chair 7's, Chair 11's and the Bigfoot T-Bar's runs
+// are the North Side's, Chair 8's Hellroaring Basin's.
 // x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'front-side', name: 'Front Side', elevation: 6817, x: 0, y: 0, baseY: 0, width: 0 },
@@ -23,14 +23,16 @@ export const trails: Trail[] = [
   { id: '2-easy-carpet-area', name: '2 Easy Carpet Area', difficulty: 'green', peak: 'front-side' },
   { id: '2nd-street-park', name: '2nd Street Park', difficulty: 'blue', peak: 'front-side', isTerrainPark: true },
   { id: 'alpinglow-alley', name: 'Alpinglow Alley', difficulty: 'green', peak: 'front-side' },
+  { id: 'bad-medicine', name: 'Bad Medicine', difficulty: 'black', peak: 'front-side' },
   { id: 'bad-rock', name: 'Bad Rock', difficulty: 'blue', peak: 'front-side' },
   { id: 'barndance', name: 'Barndance', difficulty: 'green', peak: 'front-side' },
   { id: 'bench-runs', name: 'Bench Runs', difficulty: 'blue', peak: 'front-side' },
   { id: 'big-easy-carpet-area', name: 'Big Easy Carpet Area', difficulty: 'green', peak: 'front-side' },
   { id: 'big-face', name: 'Big Face', difficulty: 'black', peak: 'front-side' },
   { id: 'big-ravine', name: 'Big Ravine', difficulty: 'blue', peak: 'front-side' },
+  { id: 'big-twig', name: 'Big Twig', difficulty: 'black', peak: 'front-side' },
   { id: 'cals-country', name: "Cal's Country", difficulty: 'black', peak: 'front-side' },
-  { id: 'central-avenue', name: 'Central Avenue', difficulty: 'blue', peak: 'front-side' },
+  { id: 'central-avenue', name: 'Central Avenue', difficulty: 'blue', peak: 'front-side', isTerrainPark: true },
   { id: 'chappy-hour', name: 'Chappy Hour', difficulty: 'black', peak: 'front-side' },
   { id: 'chipmunk', name: 'Chipmunk', difficulty: 'green', peak: 'front-side' },
   { id: 'chute', name: 'Chute', difficulty: 'black', peak: 'front-side' },
@@ -88,6 +90,7 @@ export const trails: Trail[] = [
   { id: 'sandis', name: "Sandi's", difficulty: 'black', peak: 'front-side' },
   { id: 'schmidts-chute', name: "Schmidt's Chute", difficulty: 'black', peak: 'front-side' },
   { id: 'ski-way', name: 'Ski Way', difficulty: 'green', peak: 'front-side' },
+  { id: 'snow-making-ponds', name: 'Snow Making Ponds', difficulty: 'black', peak: 'front-side' },
   { id: 'swift-creek', name: 'Swift Creek', difficulty: 'blue', peak: 'front-side' },
   { id: 'three-stooges', name: 'Three Stooges', difficulty: 'black', peak: 'front-side' },
   { id: 'toni-matt', name: 'Toni Matt', difficulty: 'blue', peak: 'front-side' },
@@ -100,7 +103,7 @@ export const trails: Trail[] = [
   { id: 'black-bear', name: 'Black Bear', difficulty: 'black', peak: 'north-side' },
   { id: 'caribou', name: 'Caribou', difficulty: 'green', peak: 'north-side' },
   { id: 'georges-gorge', name: "George's Gorge", difficulty: 'blue', peak: 'north-side' },
-  { id: 'goat-haunt', name: 'Goat Haunt', difficulty: 'blue', peak: 'north-side' },
+  { id: 'goat-haunt', name: 'Goat Haunt', difficulty: 'blue', peak: 'north-side', isTerrainPark: true },
   { id: 'gray-wolf', name: 'Gray Wolf', difficulty: 'blue', peak: 'north-side' },
   { id: 'hidden-meadow', name: 'Hidden Meadow', difficulty: 'black', peak: 'north-side' },
   { id: 'hollywood', name: 'Hollywood', difficulty: 'black', peak: 'north-side' },

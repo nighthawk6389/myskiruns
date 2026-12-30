@@ -44,7 +44,7 @@ the already-assigned path (that is circular).
   detection: `raster_lines.py` (Vail) or `scripts/lib/lineDetector.mjs`
   (Killington, 97% F1); with only small web JPEGs, or lines too thin and faint
   for detection, the map read on crops and each line routed along the painted
-  one (`route_trace.py`, Whitefish, Jackson Hole, Snowbird); with
+  one (`route_trace.py`, Jackson Hole, Snowbird); with
   runs painted as slopes with no line, the stretch along each printed name
   (Heavenly, Schweitzer: its names from its interactive maps' groups), or
   the middle of each slope where the painting comes without its overprint (`slope_trace.py`, Gore). The
@@ -70,15 +70,15 @@ the already-assigned path (that is circular).
   readings and decisions: Vail's from `names.py` + `decisions.py`; Hunter's and
   every PDF resort after it from `resort.py` + `decisions.py` through
   `tools/trailmap/pdf_resort.py` (per panel in `panels/<panel>/` for Whistler
-  Blackcomb, Palisades Tahoe, Big Sky, Heavenly, Mammoth, Snowmass, Aspen Mountain, Whitefish (no PDF:
-  its `names.py` is the map read on crops), Schweitzer (no PDF: its interactive maps' groups and a
+  Blackcomb, Palisades Tahoe, Big Sky, Heavenly, Mammoth, Snowmass, Aspen Mountain, Whitefish (a PDF per side,
+  some names outlined), Schweitzer (no PDF: its interactive maps' groups and a
   `names.py` read on crops), Big Bear (no PDF: one print's own lines, the others' interactive-map
   lines, its `names.py` read on crops), Arapahoe Basin and Stevens Pass (one PDF of two paintings), Sun Peaks (one PDF and its inset), Banff Sunshine (a PDF per mountain, their runs numbered alike), Mont-Tremblant (one PDF of two paintings, its artwork placed twice), Telluride (a PDF
   and two inset images, their `names.py` read on crops) and Crested Butte (a PDF and its inset of numbered
   runs; its painting swapped for an older PDF's sharper copy), Crystal Mountain (a PDF and its Northway
   inset image, its `names.py` read on crops), Sun Valley (two images, each with an older export registered
   on it), and Jackson Hole and Snowbird (no vector PDF: their `names.py`
-  is the map read on crops, as Whitefish's); Deer
+  is the map read on crops); Deer
   Valley's PDF is the web map's, registered on the print (one flattened image), and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
   names) on its CDN image, and Stratton's 2020-21 export on its 2026-27 PDF (its lines and names outlined), and Gore's 2022-23 one on its,
   and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Sun Valley's

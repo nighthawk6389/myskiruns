@@ -61,8 +61,8 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
 
 | the source gives you | route | done this way | start from |
 |---|---|---|---|
-| trail lines as vector strokes, names as text | `extract_pdf_vectors.py` for the pieces, `pdf_labels.py` for the names; `pdf_resort.py` matches each name to the line it is printed along or at the end of; settle the rest on crops | Whiteface, Winter Park (text with no Unicode map), Breckenridge, Hunter Mountain, Big Sky (three PDFs, three panels), Crystal Mountain (rounded symbols; its Northway inset image a panel read on crops, Telluride's way), Mount Snow (recipe D: one older export's strokes, another's text; rated by the names' colours), Stratton (recipe D: an export five seasons older, its changes read on crops), Snowmass (two panels; rated by the colour of each name's pill, the expert runs' cased lines filled outlines, `pdf_outline_lines.py`), Aspen Mountain (the same kind, three panels), Buttermilk (one panel) and Snowbasin (symbols on the lines; four lines drawn as filled outlines, read along their middle), Sun Peaks (two panels; each run's line goes on whole under its name: named by the letters over it) | Hunter, Big Sky; Snowmass for a map rated by colour; Sun Peaks and Banff Sunshine for lines that run on under the names |
-| vector strokes, names as outlined glyphs | `extract_pdf_vectors.py`; `pdf_glyphs.py` decodes the names (each glyph shape read once on a contact sheet) | Keystone, Sunday River, Sugarloaf, Smugglers' Notch, Whistler Blackcomb (three panels), Park City, Palisades Tahoe (three PDFs, three panels), Alta (rounded symbols, `pdf_symbols.py --rounded --max-square`), Arapahoe Basin (one page of two paintings, two panels; most runs a name with no line: the stretch along it, `LABEL_LINE`), Telluride (names in the runs' colours, the EX double black; its hike-to terrain on two inset images read on crops, Whitefish's way), Brighton (a font of its own; long strokes each carrying a run and the next, cut where the next one's symbol or name starts), Mt. Hood Meadows (the painting vectors too; double diamonds one fill of two overlapping, `--overlapped-doubles`; the resort's trail list as an API, the lifts read on the map as areas), Stevens Pass (one page of two paintings, two panels; a symbol farther from its name on the larger-scale panel: `SYMBOL_REACH` per panel), Sun Valley (recipe D on two image-only panels; the least difficult way down's dots the cat tracks' lines, `WAY_DOWN_WIDTH`), Grand Targhee (each name in a gap of its line) | Sunday River, Park City; Alta or Arapahoe Basin for rounded symbols |
+| trail lines as vector strokes, names as text | `extract_pdf_vectors.py` for the pieces, `pdf_labels.py` for the names; `pdf_resort.py` matches each name to the line it is printed along or at the end of; settle the rest on crops | Whiteface, Winter Park (text with no Unicode map), Breckenridge, Hunter Mountain, Big Sky (three PDFs, three panels), Crystal Mountain (rounded symbols; its Northway inset image a panel read on crops, Telluride's way), Mount Snow (recipe D: one older export's strokes, another's text; rated by the names' colours), Stratton (recipe D: an export five seasons older, its changes read on crops), Snowmass (two panels; rated by the colour of each name's pill, the expert runs' cased lines filled outlines, `pdf_outline_lines.py`), Aspen Mountain (the same kind, three panels), Buttermilk (one panel) and Snowbasin (symbols on the lines; four lines drawn as filled outlines, read along their middle), Sun Peaks (two panels; each run's line goes on whole under its name: named by the letters over it), Whitefish Mountain (a PDF per side; some names outlined, read on crops) | Hunter, Big Sky; Snowmass for a map rated by colour; Sun Peaks and Banff Sunshine for lines that run on under the names |
+| vector strokes, names as outlined glyphs | `extract_pdf_vectors.py`; `pdf_glyphs.py` decodes the names (each glyph shape read once on a contact sheet) | Keystone, Sunday River, Sugarloaf, Smugglers' Notch, Whistler Blackcomb (three panels), Park City, Palisades Tahoe (three PDFs, three panels), Alta (rounded symbols, `pdf_symbols.py --rounded --max-square`), Arapahoe Basin (one page of two paintings, two panels; most runs a name with no line: the stretch along it, `LABEL_LINE`), Telluride (names in the runs' colours, the EX double black; its hike-to terrain on two inset images read on crops: recipe G, step 4), Brighton (a font of its own; long strokes each carrying a run and the next, cut where the next one's symbol or name starts), Mt. Hood Meadows (the painting vectors too; double diamonds one fill of two overlapping, `--overlapped-doubles`; the resort's trail list as an API, the lifts read on the map as areas), Stevens Pass (one page of two paintings, two panels; a symbol farther from its name on the larger-scale panel: `SYMBOL_REACH` per panel), Sun Valley (recipe D on two image-only panels; the least difficult way down's dots the cat tracks' lines, `WAY_DOWN_WIDTH`), Grand Targhee (each name in a gap of its line) | Sunday River, Park City; Alta or Arapahoe Basin for rounded symbols |
 | lines as filled outlines, names as outlined glyphs | rasterise the outlines and thin them to centre lines (Copper Mountain), or read each outline's centre line from its path (`pdf_outline_lines.py`, Heavenly's method); `pdf_glyphs.py` | Copper Mountain, Heavenly (its newest names as text), Mt. Bachelor, Northstar (white names haloed in the line's colour: the halo is the colour, and is dropped from the lines; one united outline for the runs that meet, cut at each junction), Crested Butte (dashed black runs a fill per dash, linked; the boundary's dots never chained; its extreme terrain and an inset of numbered runs markers) | Mt. Bachelor; Northstar for united outlines; Crested Butte for dashed lines |
 | vector strokes, names you can't extract | numbered tiles named by parallel AI readers (Part 4) | Stowe, Okemo, Sugarbush | Okemo, Sugarbush |
 | a painting with no lines, names as text | every run traced along its painted cut by trace readers (Part 4) | Jay Peak | Jay Peak |
@@ -71,7 +71,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
 | only raster images | `raster_lines.py` + `raster_symbols.py` (or `lineDetector.mjs`), pieces named on review tiles or by readers | Vail (three panels), Killington's 2025-26 map | Vail |
 | only images, runs painted as slopes with no line (names along them), and an interactive map whose SVG groups each run's letters and symbol | the groups' letters and symbols registered on the print (`register_pages.py --ref`), what they lack read on crops (`names.py`); each run's overlay the stretch along its printed name (`LABEL_LINE`), the few drawn lines routed on the print | Schweitzer (two panels) | Schweitzer; Heavenly for a map whose runs have no line |
 | only images, one print drawing each run's line and the others painting runs with no line, and an interactive map per panel whose groups hold each run's symbols and an older line (no letters) | each SVG registered on its print (`register_pages.py --ref`), the groups' symbols placed on it, a label at each; where the print draws lines, its own (colour masks, `raster_lines.py`'s clean and skeleton pieces; the black kept only near an interactive-map black line, the trees left out), named by the symbol at each run's top; where it draws none, the groups' lines as they are (Mammoth's), with the stretch along the printed name (`LABEL_LINE`) for a run in no group or with a stub of a line; what the groups lack read on crops (`names.py`) | Big Bear (three panels: Snow Summit drawn, Bear Mountain and Snow Valley painted) | Big Bear; Mammoth, Schweitzer |
-| only small web JPEGs, lines blurred into the painting or in casings; or one good image whose lines are too thin and faint for detection | the map read on zoomed crops: each name, its symbol, its run's line as waypoints (`names.py`), each line routed along the painted one (`route_trace.py`), the pieces named by the reading (`GROUPED`) | Whitefish Mountain (three panels), Jackson Hole (one PNG, rated by the names' colours), Snowbird (one JPEG, its PDF the same image) | Whitefish; Jackson Hole for a map rated by colour |
+| only small web JPEGs, lines blurred into the painting or in casings; or one good image whose lines are too thin and faint for detection | the map read on zoomed crops: each name, its symbol, its run's line as waypoints (`names.py`), each line routed along the painted one (`route_trace.py`), the pieces named by the reading (`GROUPED`) | Jackson Hole (one PNG, rated by the names' colours), Snowbird (one JPEG, its PDF the same image); Whitefish Mountain's until its 2026-27 PDFs | Snowbird; Jackson Hole for a map rated by colour |
 
 - **A low-resolution painting under good vectors:** `matte_pdf_layer.py` mattes the PDF's vector layer over a
   sharper copy of the painting (Breckenridge, from Vail Resorts' image CDN), a sharper image of the whole map
@@ -266,7 +266,7 @@ names really are paint:
 3. Name the pieces on review tiles (`grid_crop.py`) and record every decision as a point on the map (Vail's
    `decisions.py`, `add.py`), never a piece id: re-tuning the detector renumbers every piece. Stretches the
    detector breaks (dashes through slow zones, a name printed in the line) are traced with `snap_trace.py`.
-4. **When the only copy is a small web JPEG** (Whitefish: 1600 px wide, no PDF, no interactive map), the detector
+4. **When the only copy is a small web JPEG** (Whitefish's until 2026-27: 1600 px wide, no PDF, no interactive map), the detector
    finds part of the lines at best: the JPEG blurs thin lines into the painting, and lines drawn in a casing keep
    only a pixel of their colour. Read the map instead, on 2x zoomed grid crops of a 2x upscale: every name as
    printed with its label's middle, its symbol, and its run's line as a few waypoints (its start, its end, a point
@@ -607,7 +607,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/split_pieces.py` | Cuts a piece at a point where it runs into a differently named trail |
 | `tools/trailmap/snap_trace.py` | A few rough points read off a grid crop snapped onto the painted line: a stretch the extraction missed |
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
-| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Whitefish, Jackson Hole) |
+| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird) |
 | `tools/trailmap/slope_trace.py` | The counterpart for a run painted as a slope with no line: the middle of the white cut between a few points, as a module (`Slopes(image).trace(points)`) or alone with `--show` (Gore). Give it the painting without its overprint: names and lift lines are obstacles to it |
 | `scripts/lib/lineDetector.mjs`, `scripts/tracePolylines.mjs`, `scripts/evaluateLines.mjs` | Killington's colour-line detector, its vectorisation into pieces, and its ground-truth score (`npm run lines:eval`) |
 
@@ -736,7 +736,7 @@ give the same.
 | [Aspen Mountain](#aspen-mountain) | the same kind, three panels; no trail report | as Snowmass, names spelled as printed | `regen.sh` | a map of that kind with insets |
 | [Buttermilk](#buttermilk) | the same kind, one panel; the dotted way down | as Snowmass | `regen.sh` | a small map of that kind |
 | [Snowbasin](#snowbasin) | PDF strokes and text over a painting, symbols on the lines; a few lines as filled outlines | `pdf_resort.py`; the report from a Common Crawl capture of an HTML table | `regen.sh` | names printed along their lines, symbols on them |
-| [Whitefish Mountain](#whitefish-mountain) | three small web JPEGs, no PDF | the map read on crops (`names.py`), lines routed on the painting (`route_trace.py`) | `regen.sh` | a map only published as small images |
+| [Whitefish Mountain](#whitefish-mountain) | a PDF per side, strokes and text, some names outlined | `pdf_resort.py` per panel, `WHOLE_LINES`; the outlined names read on crops (`EXTRA`) with their symbols (`SYMBOL_OF`) | `regen.sh` | each run one stroke drawn on under its name; paintings of 85 to 320 MB on skimap.org |
 | [Jackson Hole](#jackson-hole) | one PNG, no PDF; thin lines faint in the snow, names in the run's colour | the map read on crops (`names.py`), lines routed on the painting, labels snapped to their letters | `regen.sh` | a good image whose lines detection can't follow |
 | [Alta](#alta) | PDF strokes, outlined black names, rounded symbols | `pdf_resort.py`, glyph sheets | `regen.sh` | strokes and glyph names, faces with no line |
 | [Snowbird](#snowbird) | one JPEG (its PDF the same image), two views in one; lines among blue-painted trees | the map read on crops (`names.py`), lines routed on the painting | `regen.sh` | a map whose PDF is only its image |
@@ -1748,37 +1748,45 @@ runs, John Paul), each with the elevation printed where its lifts top out · `to
 
 ## Whitefish Mountain
 
-113 trails (76 + 37) · Montana · three panels: the Front Side, the North Side and Hellroaring Basin (the map's three
+116 trails (80 + 36) · Montana · three panels: the Front Side, the North Side and Hellroaring Basin (the map's three
 sides, the areas too) · `tools/trailmap/resorts/whitefish/`.
 
-- **Source:** skiwhitefish.com's trail-maps page shows three JPEGs (plain curl), James Niehues's paintings: the
-  2025-26 Front Side (1600x913) and the 2024-25 North Side and Hellroaring Basin insets (1219x900, still the ones
-  linked). No PDF anywhere: not on the site (its media API is closed), not on skimap.org (the same JPEGs, the
-  2024-25 front side larger, 2400 px, but redrawn since), not in Common Crawl. Lines are thin (2 to 3 px at 2x),
-  green, blue and black; the "easiest route down" a green or blue line in a yellow casing, the night-skiing runs
-  in a purple one; names are text printed along the run's line, the symbol at its start; the open faces, bowls and
-  chutes are a name and a symbol with no line.
-- **Route:** `raster_lines.py --palette whitefish` (looser masks, for the JPEG) finds part of the plain lines and
-  none of the cased ones, so the map is read instead (recipe G, step 4): `names.py`, per panel, every name with its
-  label's middle and symbol and its run's line as waypoints, read on 2x zoomed grid crops of a 2x Lanczos upscale;
-  `prepare.py` routes each line along the painted one (`route_trace.py`); `pdf_resort.py` with the names as
-  `EXTRA` and the pieces named by the reading (`GROUPED`).
-- **Rebuild:** `tools/trailmap/resorts/whitefish/regen.sh` (15 s); it checks the three JPEGs' SHA-256.
-- **Truth:** the trail report (`report.json`: the snow report page's runs by lift, plain curl, fetched 2026-10-10,
-  every run listed out of season; `snow_report.py`). Names as the report spells them: the carpets as its
-  2 Easy Carpet Area and Big Easy Carpet Area, the parks 2nd Street Park and Depot Terrain Park, BENCH RUN its
-  Bench Runs. Every rating agrees (Minnow Park, printed with no symbol, green by the report: `RATING`). Not printed:
-  Easy Out and three park features (Central Avenue Park, Lower Central Avenue, Goat Haunt SB Course). Mully's Moguls
-  is printed and not on the report. Areas: the map's sides, Chair 7's, Chair 11's and the Bigfoot T-Bar's runs the
-  North Side's, Chair 8's Hellroaring Basin's.
-- **Decisions:** none to record: each piece is a line of the reading. Three Stooges, three short lines from Russ's
-  Street, is its middle one, through its diamond (`trails:apply` would join the three along Russ's Street). Runs on
-  two panels (Russ's Street, Toni Matt, Big Ravine, Swift Creek, 1000 Turns) have a line on each. Markers: the open
-  faces, bowls and chutes with no line (31 on the Front Side, Stumptown, 5 in Hellroaring Basin).
-- **Checked:** every overlay on crops (`overlay_audit.py`, 14, 4 and 3 sheets, every cell read; the ones that
-  showed a route on a neighbouring line, Central Avenue, Hope Slope, Ski Way, Under Easy, Middle Fork and Toni
-  Matt's top, given waypoints where they strayed and read again, and seven markers moved onto their labels);
-  `compare.py` against the report; hover 175/175, 61/61, 44/44.
+- **Source:** the 2026-27 maps as PDFs on skimap.org (49291 to 49293, plain curl): one page per side, James Niehues's
+  paintings at 2.4 px/pt and finer under vectors (323, 84 and 113 MB). skiwhitefish.com's trail-maps page shows them
+  only as small JPEGs, which is what this resort was read from until this edition (recipe G, step 4: a `names.py` of
+  waypoints, in git until commit `7206171`). Each run is one stroke of its map's one width (8.4, 18.7 and 7.9 pt) in
+  its colour, green, blue or black, **drawn on whole under its name and symbol**; the terrain parks are orange, the
+  easiest route down has a yellow casing and the night-skiing runs a purple one, strokes of their own. Names are
+  live Arial Black in the run's colour over white and black copies; most of Hellroaring Basin's and nine on the Front
+  Side are outlines. The open faces, bowls and chutes are a name and a symbol with no line.
+- **Route:** `prepare.py`: the strokes by colour and width (`extract_pdf_vectors.py`; cut at the page's edge, a
+  stretch drawn twice kept once), the coloured copy of each name (`pdf_labels.py`), the symbols by shape and colour
+  (the black diamonds are filled lines, the facilities' upright black squares rectangles). `pdf_resort.py` with
+  `WHOLE_LINES` and `ALONG_FIRST` names the pieces; `JOIN` puts the names on two lines together; the outlined names
+  are `EXTRA`, a point on each read on a crop, and `SYMBOL_OF` ties their symbols, and those nearer another name, to
+  them.
+- **Rebuild:** `tools/trailmap/resorts/whitefish/regen.sh` (20 s once the 520 MB of PDFs are there); it checks their
+  SHA-256.
+- **Truth:** the trail report (`report.json`: the snow report page's runs by lift, plain curl, fetched 2026-12-30;
+  `snow_report.py`: in season a groomed run's row has a second icon beside its rating). Names as the report spells
+  them: the carpets as its 2 Easy Carpet Area and Big Easy Carpet Area, the parks 2nd Street Park and Depot Terrain
+  Park, Bench Run its Bench Runs. **Every printed rating is the report's**; the parks, whose symbol is a pill with
+  their features' size, take the report's (`DEFAULT_SYMBOL`). Not printed: Easy Out and three park features (Central
+  Avenue Park, Lower Central Avenue, Goat Haunt SB Course: the orange upper half of Goat Haunt). Printed and not on the
+  report: Mully's Moguls and Snow Making Ponds (a name and a diamond, missed in the JPEG's reading). Areas: the map's
+  sides, Chair 7's, Chair 11's and the Bigfoot T-Bar's runs the North Side's, Chair 8's Hellroaring Basin's.
+- **Decisions:** Home Again's lower loop at the park is three runs: Ski Way, Minnow Park (the stretch under the XS
+  pill, to Hope Slope's top) and Alpinglow Alley round its circle; Central Avenue starts with the green stub in its
+  casing; Expressway goes on across Inspiration in green, down to the base (OpenStreetMap has all of these). Lower
+  Inspiration ends where Under Easy's upper part joins; Glory Hole's run-out to Hell Fire is blue. Three Stooges is all
+  three of its short lines. Not named: a cat track from Lower Inspiration to Expressway, the way from Russ's Street to
+  Chair 5, Gray Wolf's cut-across to Caribou and two links between Goat Haunt and Big Creek. Runs on two panels
+  (Russ's Street, Toni Matt, Big Ravine, Swift Creek, 1000 Turns, One Grand Parade) have a line on each, and Good
+  Medicine a marker (`MARK_ON_EACH`).
+- **Changed from last season:** Bad Medicine and Big Twig are new, both black; nothing is gone, every id kept.
+- **Checked:** every piece on crops with its name, the finished overlays on the Front Side's again; every symbol on
+  its run's overlay (`symbol_audit.py`); `compare.py` against the report; a rebuild from an empty folder byte for
+  byte; hover 189/189, 61/61, 45/45.
 
 ## Jackson Hole
 
@@ -2163,7 +2171,7 @@ Revelation Lift and its hike-to terrain) · `tools/trailmap/resorts/telluride/`.
   `SYMBOL_REACH` 10 pt (a double diamond's middle is up to 9 pt from its name; the second of two circles or squares,
   about 11 pt, is left over and harmless); names on two lines joined, ENCHANTED and FOREST (printed apart along one
   line) one name, and names printed more than once told apart by place (`RENAME_AT`: the blue BAIL OUT is Lower Bail
-  Out; the two MEADOWS either side of the chondola North and South). The insets are Whitefish's recipe: each image upscaled 2x, every name
+  Out; the two MEADOWS either side of the chondola North and South). The insets are recipe G's step 4: each image upscaled 2x, every name
   with its symbol and each chute's line as waypoints read on crops (`names.py`), routed along the painted line
   (`route_trace.py`), one piece per line (`GROUPED`); the numbered Gold Hill chutes and the bowls' faces markers.
 - **Rebuild:** `tools/trailmap/resorts/telluride/regen.sh` (11 s); it checks the three sources' SHA-256s.

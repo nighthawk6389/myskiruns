@@ -7,7 +7,7 @@ WebP, James Niehues's painting), with no PDF and no interactive map. Each run is
 green, blue or black, solid or dashed, its name printed in a gap of it in the same colour (no symbols: the name's
 colour is the rating). The names are solid and the colour masks find their letters; the lines blend into the snow and
 the masks find only stretches of them (raster_lines.py traced them into 136 pieces, a third of the runs), so they are
-read instead, as Whitefish's are: names.py holds each name's label and its run's line as points read on crops.
+read instead, as Whitefish's were until its PDFs: names.py holds each name's label and its run's line as points read on crops.
 
 - Image: the WebP at 3000 px wide, the scale names.py was read at (resort.CLIP is the whole image, 1 px per unit).
 - Pieces: routes.json's lines, checked on the 2025-26 image's crops and moved onto this one (the same artwork:

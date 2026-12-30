@@ -748,7 +748,8 @@ Whistler Blackcomb's checks: its GIS (ArcGIS run layer) against the map's meetin
 
 Whitefish's crops for reading its map and checking the routed lines (`thin_crops.py`, `snowbasin/thin_crops.py` with
 the work folder as an argument: a panel's `pieces_cut.json`, else the detector's `lines.json`, drawn thin over the map
-with ids, names and a grid). What the crops showed is in `resorts/whitefish/names.py`.
+with ids, names and a grid). What the crops showed was in `resorts/whitefish/names.py`, in git until the
+2026-27 PDFs replaced the JPEGs (commit `7206171` has it).
 
 | file | what it did |
 |---|---|

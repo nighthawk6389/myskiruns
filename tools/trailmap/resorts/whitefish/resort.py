@@ -1,8 +1,9 @@
-"""Whitefish Mountain Resort's trail maps (skiwhitefish.com, its trail-maps page: web JPEGs only, James Niehues's
-paintings): the 2025-26 front side, and the 2024-25 North Side and Hellroaring Basin insets it still links. No PDF and
-no interactive map: names.py is the map read on zoomed crops (each name, its label, its symbol, its run's line as
-rough points), prepare.py snaps the lines onto the painted ones. Read by tools/trailmap/pdf_resort.py, panel by
-panel (panels/<panel>/resort.py and decisions.py, which take NAMES, AREA_OF and the rest from here)."""
+"""Whitefish Mountain Resort's 2026-27 trail maps (skimap.org 49291 to 49293: a one-page PDF each for the Front Side,
+the North Side and Hellroaring Basin): James Niehues's paintings under vectors. Each run is one stroke in its colour,
+drawn on under its name (live text in the same colour; some names on Hellroaring Basin's map and a few on the Front
+Side's are outlines) and its symbol; the easiest routes down have a yellow casing, the night skiing's runs a purple one,
+the terrain parks are orange. Read by tools/trailmap/pdf_resort.py, panel by panel (panels/<panel>/resort.py and
+decisions.py, which take NAMES, AREA_OF and the rest from here); prepare.py extracts them."""
 import json
 import os
 import re
@@ -21,31 +22,37 @@ AS_PRINTED = True  # names are shown as the report spells them, the others as pr
 AREA_OF = {n: _SIDE.get(lift, 'front-side') for n, lift, _r in REPORT}
 
 
-def key(name):
-    """A name with case, spaces and punctuation left out (pdf_resort.py's spelling_key)."""
-    return re.sub(r'[^a-z0-9]', '', name.lower())
-
-
 def area_of_panel(panel):
     def area(c):
         return panel
     return area
 
 
-def is_name(label):
-    return True
+def key(name):
+    """A name with case, spaces and punctuation left out (pdf_resort.py's spelling_key)."""
+    return re.sub(r'[^a-z0-9]', '', name.lower())
 
 
-# the rating is the symbol printed by the name (names.py)
-COLOR_SYMBOL = {}
-JOIN = []
-TWO_LINE = set()
-SPLIT = {}
-# as the report names them (NAMES spells the rest by their letters): the carpets' and parks' areas, BENCH RUN
-RENAME = {'2 Easy Carpet': '2 Easy Carpet Area', 'Big Easy Carpet': 'Big Easy Carpet Area',
-          '2nd Street': '2nd Street Park', 'The Depot': 'Depot Terrain Park', 'Bench Run': 'Bench Runs'}
-# Minnow Park, printed with no symbol (by its XS pill): green, as the report rates it
-RATING = {'Minnow Park': 'circle'}
+# names printed on two lines (Snow Making Ponds on three)
+JOIN = [('Snow', 'Making', 'Ponds'), ('Elephants', 'Graveyard'), ('Upper', 'Langley'), ('Don’s', 'Descent'),
+        ('Evan’s', 'Heaven'), ('Trapper’s', 'Trail'), ('Over', 'The Hill Gang'), ('Good', 'Medicine'),
+        ('Bad', 'Medicine'), ('Powder', 'Bowl'), ('Little', 'Bavaria'), ('Huckleberry', 'Patch'),
+        ('Ptarmigan', 'Bowl'), ('Alpinglow', 'Alley'), ('Minnow', 'Park'), ('One Grand', 'Parade'),
+        ('Gray’s Golf', 'Course')]
+TWO_LINE = {' '.join(p) for p in JOIN}
+# as the report names them (NAMES spells the rest by their letters)
+RENAME = {'2nd Street': '2nd Street Park', 'The Depot': 'Depot Terrain Park', 'Bench Run': 'Bench Runs',
+          'Mully’s Moguls': "Mully's Moguls"}  # (the last is not on the report)
+_KEYS = {key(n) for n in [*NAMES, *RENAME, *(p for parts in JOIN for p in parts)]}
+# the terrain parks have a pill (XS, M, ML, SML: their features' sizes) for a symbol: the report's ratings
+DEFAULT_SYMBOL = {'Minnow Park': 'circle', '2nd Street Park': 'square', 'Central Avenue': 'square',
+                  'Depot Terrain Park': 'square'}
+RATING = {}
 DISPLAY = {}
+MARK_ON_EACH = True  # Good Medicine's name is on two maps
 GLADES = set()
-PARKS = set()
+PARKS = {'2nd Street Park', 'Central Avenue', 'Depot Terrain Park', 'Minnow Park'}  # orange names and pills
+
+
+def is_name(label):
+    return key(label['text']) in _KEYS

@@ -1,8 +1,8 @@
 #!/bin/bash
-# Whitefish Mountain Resort: rebuild the app data (src/data/resorts/whitefish/) from the resort's trail-map JPEGs, the
-# map's reading (names.py: every name, its symbol and its run's line as points read on crops), the trail report
-# (report.json) and the panels' decisions. Run from anywhere; working files go to $WHITEFISH_WORK (default
-# work/whitefish, git-ignored).
+# Whitefish Mountain Resort: rebuild the app data (src/data/resorts/whitefish/) from the resort's 2026-27 trail map
+# PDFs, one per side (their vectors give the lines, most names and the symbols), the trail report (report.json) and the
+# panels' settings and decisions (panels/<panel>/). Run from anywhere; working files go to $WHITEFISH_WORK (default
+# work/whitefish, git-ignored: the PDFs are 520 MB).
 #
 #   tools/trailmap/resorts/whitefish/regen.sh            # data only
 #   IMAGES=1 tools/trailmap/resorts/whitefish/regen.sh   # also rewrite public/maps/whitefish-<panel>.jpg
@@ -16,29 +16,29 @@ T=tools/trailmap
 export WHITEFISH_WORK=${WHITEFISH_WORK:-$PWD/work/whitefish}; W=$WHITEFISH_WORK
 mkdir -p "$W"
 
-# 1. the sources (plain curl): the JPEGs skiwhitefish.com's trail-maps page shows (no PDF is published)
-U=https://skiwhitefish.com/wp-content/uploads
-for f in 2025/11/W2526_FrontSide_Web.jpg 2024/11/W2425_NorthSide.jpg 2024/11/W2425_OtherSides.jpg; do
-  [ -f "$W/$(basename $f)" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/$(basename $f)" "$U/$f"
-done
+# 1. the sources (plain curl): the PDFs on skimap.org (the resort's own page shows them as small JPEGs)
+get() { [ -f "$W/$1.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/$1.pdf" "https://skimap.org/skimaps/view/$2"; }
+get front-side 49291
+get north-side 49292
+get hellroaring 49293
 
-# the files this data was built from: another file (a new edition) stops the rebuild until its reading is checked
+# the files this data was built from: another file (a new edition) stops the rebuild until its decisions are checked
 # (docs/trail-map-playbook.md, "A new season's map"); FORCE=1 runs on it anyway
 check() {
   local s; s=$(sha256sum "$1" | cut -d' ' -f1); [ "$s" = "$2" ] && return 0
-  echo "$1: SHA-256 $s, not $2 (the file this data was built from). A new edition needs its reading" \
+  echo "$1: SHA-256 $s, not $2 (the file this data was built from). A new edition needs its decisions" \
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/W2526_FrontSide_Web.jpg" 2023e084c6c82b89513090c0ec84548ada7382caf934b8ce13cebb3834e1babb  # 384155 bytes
-check "$W/W2425_NorthSide.jpg" c6c0881bc5f56256a157f8c3d687add68d21b92ec63ffb26f8adb1b6c675f9ca  # 557607 bytes
-check "$W/W2425_OtherSides.jpg" d44f499dfb12c740403fbf3234c140a9e7f6f503c70d2d741ea1da0b275b3f4d  # 492194 bytes
+check "$W/front-side.pdf" df245acba71703940dab4a4852263201c83f59f479afe6797870571737bce575  # 322538010 bytes
+check "$W/north-side.pdf" a9b30c9995515f650b7ed7cb877288acaa813cca84b98b89e4d95905bdbc39d1  # 84204912 bytes
+check "$W/hellroaring.pdf" f81cc2ecee5e146ade40d0ea77ef0751e4f16bdc83b78ec59f251cd906feb433  # 113008519 bytes
 
-# 2. each panel's map image (the JPEG at 2x) and its line pieces (names.py's lines routed on the painted ones)
+# 2. per panel: the map image, the line pieces, the names and the symbols (prepare.py)
 python3 $T/resorts/whitefish/prepare.py | sed "s#$W/##"
 if [ -n "$IMAGES" ]; then
   for p in front-side north-side hellroaring; do
-    python3 -c "from PIL import Image; Image.open('$W/$p/map.png').convert('RGB').save('public/maps/whitefish-$p.jpg', quality=82, optimize=True, progressive=True)"
+    python3 -c "from PIL import Image; Image.open('$W/$p/map.png').convert('RGB').save('public/maps/whitefish-$p.jpg', quality=78, optimize=True, progressive=True)"
   done
 fi
 

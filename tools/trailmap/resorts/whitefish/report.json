@@ -1,8 +1,48 @@
 {
- "_source": "Whitefish Mountain Resort's trail report: the run lists of https://skiwhitefish.com/snowreport/ as fetched on 2026-10-10 (every run listed, closed for the season), by lift",
+ "_source": "Whitefish Mountain Resort's trail report: the run lists of https://skiwhitefish.com/snowreport/ as fetched on 2026-12-30, by lift",
  "trails": [
   [
    "1000 Turns",
+   "Chair 1 - Big Mountain Express",
+   "Black"
+  ],
+  [
+   "Bench Runs",
+   "Chair 1 - Big Mountain Express",
+   "Blue"
+  ],
+  [
+   "Big Ravine",
+   "Chair 1 - Big Mountain Express",
+   "Blue"
+  ],
+  [
+   "Easy Out",
+   "Chair 1 - Big Mountain Express",
+   "Green"
+  ],
+  [
+   "Inspiration",
+   "Chair 1 - Big Mountain Express",
+   "Blue"
+  ],
+  [
+   "Over the Hill Gang",
+   "Chair 1 - Big Mountain Express",
+   "Blue"
+  ],
+  [
+   "Russ's Street",
+   "Chair 1 - Big Mountain Express",
+   "Blue"
+  ],
+  [
+   "Toni Matt",
+   "Chair 1 - Big Mountain Express",
+   "Blue"
+  ],
+  [
+   "Bad Medicine",
    "Chair 1 - Big Mountain Express",
    "Black"
   ],
@@ -12,19 +52,14 @@
    "Blue"
   ],
   [
-   "Bench Runs",
-   "Chair 1 - Big Mountain Express",
-   "Blue"
-  ],
-  [
    "Big Face",
    "Chair 1 - Big Mountain Express",
    "Black"
   ],
   [
-   "Big Ravine",
+   "Big Twig",
    "Chair 1 - Big Mountain Express",
-   "Blue"
+   "Black"
   ],
   [
    "Cal's Country",
@@ -45,11 +80,6 @@
    "Corkscrew",
    "Chair 1 - Big Mountain Express",
    "Blue"
-  ],
-  [
-   "Easy Out",
-   "Chair 1 - Big Mountain Express",
-   "Green"
   ],
   [
    "Elephant's Graveyard",
@@ -92,11 +122,6 @@
    "Black"
   ],
   [
-   "Inspiration",
-   "Chair 1 - Big Mountain Express",
-   "Blue"
-  ],
-  [
    "Larch",
    "Chair 1 - Big Mountain Express",
    "Black"
@@ -127,11 +152,6 @@
    "Black"
   ],
   [
-   "Over the Hill Gang",
-   "Chair 1 - Big Mountain Express",
-   "Blue"
-  ],
-  [
    "Powder Bowl",
    "Chair 1 - Big Mountain Express",
    "Black"
@@ -142,19 +162,9 @@
    "Black"
   ],
   [
-   "Russ's Street",
-   "Chair 1 - Big Mountain Express",
-   "Blue"
-  ],
-  [
    "Schmidt's Chute",
    "Chair 1 - Big Mountain Express",
    "Black"
-  ],
-  [
-   "Toni Matt",
-   "Chair 1 - Big Mountain Express",
-   "Blue"
   ],
   [
    "Upper Langley",
@@ -167,17 +177,7 @@
    "Blue"
   ],
   [
-   "Heaven",
-   "Chair 2 - Swift Creek Express",
-   "Blue"
-  ],
-  [
    "Hellroaring",
-   "Chair 2 - Swift Creek Express",
-   "Blue"
-  ],
-  [
-   "Hibernation",
    "Chair 2 - Swift Creek Express",
    "Blue"
   ],
@@ -207,29 +207,29 @@
    "Blue"
   ],
   [
-   "Sandi's",
-   "Chair 2 - Swift Creek Express",
-   "Black"
-  ],
-  [
    "Swift Creek",
    "Chair 2 - Swift Creek Express",
    "Blue"
   ],
   [
-   "Wood Lot",
+   "Heaven",
+   "Chair 2 - Swift Creek Express",
+   "Blue"
+  ],
+  [
+   "Hibernation",
+   "Chair 2 - Swift Creek Express",
+   "Blue"
+  ],
+  [
+   "Sandi's",
    "Chair 2 - Swift Creek Express",
    "Black"
   ],
   [
-   "Alpinglow Alley",
-   "Chair 3 - Tenderfoot",
-   "Green"
-  ],
-  [
-   "Central Avenue",
-   "Chair 3 - Tenderfoot",
-   "Blue"
+   "Wood Lot",
+   "Chair 2 - Swift Creek Express",
+   "Black"
   ],
   [
    "Hailey's",
@@ -247,14 +247,19 @@
    "Green"
   ],
   [
-   "Expressway",
-   "Chair 4 - Snow Ghost Express",
+   "Alpinglow Alley",
+   "Chair 3 - Tenderfoot",
+   "Green"
+  ],
+  [
+   "Central Avenue",
+   "Chair 3 - Tenderfoot",
    "Blue"
   ],
   [
-   "Friends of Langley",
+   "Expressway",
    "Chair 4 - Snow Ghost Express",
-   "Black"
+   "Blue"
   ],
   [
    "Hogan's",
@@ -265,6 +270,11 @@
    "Hogan's East",
    "Chair 4 - Snow Ghost Express",
    "Blue"
+  ],
+  [
+   "Friends of Langley",
+   "Chair 4 - Snow Ghost Express",
+   "Black"
   ],
   [
    "Langley",
@@ -280,6 +290,11 @@
    "Three Stooges",
    "Chair 4 - Snow Ghost Express",
    "Black"
+  ],
+  [
+   "Moe Mentum",
+   "Chair 5 - East Rim",
+   "Blue"
   ],
   [
    "Don's Descent",
@@ -312,11 +327,6 @@
    "Black"
   ],
   [
-   "Moe Mentum",
-   "Chair 5 - East Rim",
-   "Blue"
-  ],
-  [
    "Moose",
    "Chair 5 - East Rim",
    "Blue"
@@ -347,6 +357,31 @@
    "Green"
   ],
   [
+   "Caribou",
+   "Chair 7 - Big Creek Express",
+   "Green"
+  ],
+  [
+   "Goat Haunt",
+   "Chair 7 - Big Creek Express",
+   "Blue"
+  ],
+  [
+   "Gray Wolf",
+   "Chair 7 - Big Creek Express",
+   "Blue"
+  ],
+  [
+   "Silvertip",
+   "Chair 7 - Big Creek Express",
+   "Blue"
+  ],
+  [
+   "Whitetail",
+   "Chair 7 - Big Creek Express",
+   "Blue"
+  ],
+  [
    "Big Horn",
    "Chair 7 - Big Creek Express",
    "DoubleBlack"
@@ -357,22 +392,7 @@
    "Black"
   ],
   [
-   "Caribou",
-   "Chair 7 - Big Creek Express",
-   "Green"
-  ],
-  [
    "George's Gorge",
-   "Chair 7 - Big Creek Express",
-   "Blue"
-  ],
-  [
-   "Goat Haunt",
-   "Chair 7 - Big Creek Express",
-   "Blue"
-  ],
-  [
-   "Gray Wolf",
    "Chair 7 - Big Creek Express",
    "Blue"
   ],
@@ -392,13 +412,13 @@
    "Black"
   ],
   [
-   "Silvertip",
-   "Chair 7 - Big Creek Express",
+   "Hell Fire",
+   "Chair 8 - Hellroaring",
    "Blue"
   ],
   [
-   "Whitetail",
-   "Chair 7 - Big Creek Express",
+   "Lacy Lane",
+   "Chair 8 - Hellroaring",
    "Blue"
   ],
   [
@@ -420,16 +440,6 @@
    "Gray's Golf Course",
    "Chair 8 - Hellroaring",
    "Black"
-  ],
-  [
-   "Hell Fire",
-   "Chair 8 - Hellroaring",
-   "Blue"
-  ],
-  [
-   "Lacy Lane",
-   "Chair 8 - Hellroaring",
-   "Blue"
   ],
   [
    "Pat's Ride",
@@ -487,11 +497,6 @@
    "Blue"
   ],
   [
-   "Hidden Meadow",
-   "Chair 11 - Flower Point",
-   "Black"
-  ],
-  [
    "Inside Road",
    "Chair 11 - Flower Point",
    "Blue"
@@ -502,17 +507,22 @@
    "Black"
   ],
   [
-   "One Grand Parade",
-   "Chair 11 - Flower Point",
-   "Blue"
-  ],
-  [
    "Outside Road",
    "Chair 11 - Flower Point",
    "Black"
   ],
   [
    "Ridge Run",
+   "Chair 11 - Flower Point",
+   "Blue"
+  ],
+  [
+   "Hidden Meadow",
+   "Chair 11 - Flower Point",
+   "Black"
+  ],
+  [
+   "One Grand Parade",
    "Chair 11 - Flower Point",
    "Blue"
   ],
@@ -527,11 +537,6 @@
    "Blue"
   ],
   [
-   "Stumptown",
-   "Bigfoot T-Bar 2",
-   "Black"
-  ],
-  [
    "Trapper's Trail",
    "Bigfoot T-Bar 2",
    "Blue"
@@ -542,6 +547,11 @@
    "Blue"
   ],
   [
+   "Stumptown",
+   "Bigfoot T-Bar 2",
+   "Black"
+  ],
+  [
    "Big Easy Carpet Area",
    "Big Easy Carpet",
    "Green"
@@ -549,6 +559,21 @@
   [
    "2 Easy Carpet Area",
    "2 Easy Carpet",
+   "Green"
+  ],
+  [
+   "Depot Terrain Park",
+   "Terrain Parks",
+   "Blue"
+  ],
+  [
+   "Lower Central Avenue",
+   "Terrain Parks",
+   "Blue"
+  ],
+  [
+   "Minnow Park",
+   "Terrain Parks",
    "Green"
   ],
   [
@@ -562,24 +587,9 @@
    "Black"
   ],
   [
-   "Depot Terrain Park",
-   "Terrain Parks",
-   "Blue"
-  ],
-  [
    "Goat Haunt SB Course",
    "Terrain Parks",
    "Blue"
-  ],
-  [
-   "Lower Central Avenue",
-   "Terrain Parks",
-   "Blue"
-  ],
-  [
-   "Minnow Park",
-   "Terrain Parks",
-   "Green"
   ]
  ]
 }

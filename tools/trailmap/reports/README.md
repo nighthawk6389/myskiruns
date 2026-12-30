@@ -187,7 +187,7 @@ python3 -I tools/trailmap/resorts/snowbasin/mountain_report.py work/snowbasin/cc
 
 `https://skiwhitefish.com/snowreport/` (plain curl) lists every run under its lift, each with its difficulty icon
 (an inline SVG: a circle, a square, one diamond or two) and status, out of season too (all closed).
-`resorts/whitefish/snow_report.py` reads it into `report.json` (fetched 2026-10-10).
+`resorts/whitefish/snow_report.py` reads it into `report.json` (fetched 2026-12-30; in season a groomed run has a second icon beside its rating).
 
 ## Alta
 

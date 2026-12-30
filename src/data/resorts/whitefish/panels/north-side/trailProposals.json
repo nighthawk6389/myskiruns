@@ -3,36 +3,36 @@
  "trails": {
   "russs-street": {
    "polylines": [
-    0,
-    1
+    12,
+    24
    ],
    "confidence": "high",
    "mapName": "RUSS'S STREET",
-   "note": "its group"
+   "note": "along Russ's Street | checked on a crop"
   },
   "big-creek": {
    "polylines": [
-    14
+    15
    ],
    "confidence": "high",
    "mapName": "BIG CREEK",
-   "note": "its group"
+   "note": "along Big Creek"
   },
   "big-horn": {
    "polylines": [
-    6
+    5
    ],
    "confidence": "high",
    "mapName": "BIG HORN",
-   "note": "its group"
+   "note": "along Big Horn"
   },
   "black-bear": {
    "polylines": [
-    3
+    4
    ],
    "confidence": "high",
    "mapName": "BLACK BEAR",
-   "note": "its group"
+   "note": "along Black Bear"
   },
   "caribou": {
    "polylines": [
@@ -40,127 +40,128 @@
    ],
    "confidence": "high",
    "mapName": "CARIBOU",
-   "note": "its group"
+   "note": "along Caribou"
   },
   "georges-gorge": {
-   "polylines": [
-    12
-   ],
-   "confidence": "high",
-   "mapName": "GEORGE'S GORGE",
-   "note": "its group"
-  },
-  "goat-haunt": {
    "polylines": [
     9
    ],
    "confidence": "high",
-   "mapName": "GOAT HAUNT",
-   "note": "its group"
+   "mapName": "GEORGE'S GORGE",
+   "note": "along George's Gorge"
   },
-  "gray-wolf": {
-   "polylines": [
-    7
-   ],
-   "confidence": "high",
-   "mapName": "GRAY WOLF",
-   "note": "its group"
-  },
-  "hidden-meadow": {
-   "polylines": [
-    20
-   ],
-   "confidence": "high",
-   "mapName": "HIDDEN MEADOW",
-   "note": "its group"
-  },
-  "hollywood": {
-   "polylines": [
-    4
-   ],
-   "confidence": "high",
-   "mapName": "HOLLYWOOD",
-   "note": "its group"
-  },
-  "inside-road": {
-   "polylines": [
-    15
-   ],
-   "confidence": "high",
-   "mapName": "INSIDE ROAD",
-   "note": "its group"
-  },
-  "kodiak": {
-   "polylines": [
-    5
-   ],
-   "confidence": "high",
-   "mapName": "KODIAK",
-   "note": "its group"
-  },
-  "marmot": {
-   "polylines": [
-    2
-   ],
-   "confidence": "high",
-   "mapName": "MARMOT",
-   "note": "its group"
-  },
-  "north-fork": {
-   "polylines": [
-    19
-   ],
-   "confidence": "high",
-   "mapName": "NORTH FORK",
-   "note": "its group"
-  },
-  "one-grand-parade": {
-   "polylines": [
-    16
-   ],
-   "confidence": "high",
-   "mapName": "ONE GRAND PARADE",
-   "note": "its group"
-  },
-  "outside-road": {
-   "polylines": [
-    18
-   ],
-   "confidence": "high",
-   "mapName": "OUTSIDE ROAD",
-   "note": "its group"
-  },
-  "ridge-run": {
-   "polylines": [
-    17
-   ],
-   "confidence": "high",
-   "mapName": "RIDGE RUN",
-   "note": "its group"
-  },
-  "silvertip": {
+  "goat-haunt": {
    "polylines": [
     11
    ],
    "confidence": "high",
-   "mapName": "SILVERTIP",
-   "note": "its group"
+   "mapName": "GOAT HAUNT",
+   "note": "along Goat Haunt"
   },
-  "whiskey-spring": {
+  "gray-wolf": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "GRAY WOLF",
+   "note": "along Gray Wolf"
+  },
+  "hidden-meadow": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "HIDDEN MEADOW",
+   "note": "along Hidden Meadow"
+  },
+  "hollywood": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "HOLLYWOOD",
+   "note": "along Hollywood"
+  },
+  "inside-road": {
+   "polylines": [
+    16,
+    17
+   ],
+   "confidence": "high",
+   "mapName": "INSIDE ROAD",
+   "note": "along Inside Road | continuation"
+  },
+  "kodiak": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "KODIAK",
+   "note": "along Kodiak"
+  },
+  "marmot": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "MARMOT",
+   "note": "along Marmot"
+  },
+  "north-fork": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "NORTH FORK",
+   "note": "along North Fork"
+  },
+  "one-grand-parade": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "ONE GRAND PARADE",
+   "note": "checked on a crop"
+  },
+  "outside-road": {
    "polylines": [
     13
    ],
    "confidence": "high",
+   "mapName": "OUTSIDE ROAD",
+   "note": "along Outside Road"
+  },
+  "ridge-run": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE RUN",
+   "note": "along Ridge Run"
+  },
+  "silvertip": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SILVERTIP",
+   "note": "along Silvertip"
+  },
+  "whiskey-spring": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
    "mapName": "WHISKEY SPRING",
-   "note": "its group"
+   "note": "along Whiskey Spring"
   },
   "whitetail": {
    "polylines": [
-    10
+    0
    ],
    "confidence": "high",
    "mapName": "WHITETAIL",
-   "note": "its group"
+   "note": "along Whitetail"
   }
  }
 }

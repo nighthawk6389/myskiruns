@@ -28,11 +28,11 @@ def icon(svg):
 def rows(page):
     out = []
     for sec in re.split(r'<div class="wmr-lift-section">', page)[1:]:
-        lift = re.search(r'wmr-accordion-header"><span>(.*?)</span>', sec)
+        lift = re.search(r'wmr-accordion-header"[^>]*><span>(.*?)</span>', sec)
         lift = html.unescape(lift.group(1)).strip() if lift else None
         for r in re.findall(r'<div class="wmr-run-row">(.*?)</div></div>', sec, re.S):
             name = re.search(r'wmr-col-name"><p[^>]*>(.*?)</p>', r)
-            kind = icon(r)
+            kind = icon(r.split('wmr-col-name')[0])  # (in season a groomed run's row has a second icon)
             if name and kind:
                 out.append([html.unescape(name.group(1)).strip(), lift, RATING[kind]])
     return out

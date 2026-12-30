@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T03:10:18.000Z",
+   "at": "2026-12-30T14:53:41.000Z",
    "by": "claude",
    "labelAt": [
-    45.61,
-    32.33
+    40.86,
+    27.24
    ]
   },
   "picture-chutes": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T03:10:18.000Z",
+   "at": "2026-12-30T14:53:41.000Z",
    "by": "claude",
    "labelAt": [
-    44.91,
-    43.06
+    40.33,
+    38.49
    ]
   },
   "the-back-9": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T03:10:18.000Z",
+   "at": "2026-12-30T14:53:41.000Z",
    "by": "claude",
    "labelAt": [
-    25.88,
-    44.94
+    26.45,
+    40.78
    ]
   },
   "teepee": {
@@ -45,11 +45,24 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T03:10:18.000Z",
+   "at": "2026-12-30T14:53:41.000Z",
    "by": "claude",
    "labelAt": [
-    64.85,
-    49.0
+    55.12,
+    44.95
+   ]
+  },
+  "good-medicine": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T14:55:05.000Z",
+   "by": "claude",
+   "labelAt": [
+    73.67,
+    46.66
    ]
   },
   "grays-golf-course": {
@@ -58,11 +71,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T03:10:18.000Z",
+   "at": "2026-12-30T14:53:41.000Z",
    "by": "claude",
    "labelAt": [
-    39.29,
-    50.83
+    36.4,
+    47.12
    ]
   }
  }

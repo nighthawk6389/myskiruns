@@ -3,35 +3,35 @@
  "trails": {
   "1000-turns": {
    "polylines": [
-    9
-   ],
-   "confidence": "high",
-   "mapName": "1000 TURNS",
-   "note": "its group"
-  },
-  "big-ravine": {
-   "polylines": [
     2
    ],
    "confidence": "high",
+   "mapName": "1000 TURNS",
+   "note": "checked on a crop"
+  },
+  "big-ravine": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
    "mapName": "BIG RAVINE",
-   "note": "its group"
+   "note": "checked on a crop"
   },
   "swift-creek": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SWIFT CREEK",
+   "note": "along Swift Creek"
+  },
+  "toni-matt": {
    "polylines": [
     4
    ],
    "confidence": "high",
-   "mapName": "SWIFT CREEK",
-   "note": "its group"
-  },
-  "toni-matt": {
-   "polylines": [
-    1
-   ],
-   "confidence": "high",
    "mapName": "TONI MATT",
-   "note": "its group"
+   "note": "checked on a crop"
   },
   "chets-stache": {
    "polylines": [
@@ -39,7 +39,7 @@
    ],
    "confidence": "high",
    "mapName": "CHET'S STACHE",
-   "note": "its group"
+   "note": "along Chet's Stache"
   },
   "connies-coulee": {
    "polylines": [
@@ -47,63 +47,64 @@
    ],
    "confidence": "high",
    "mapName": "CONNIE'S COULEE",
-   "note": "its group"
+   "note": "checked on a crop"
   },
   "glory-hole": {
    "polylines": [
-    5
+    0,
+    13
    ],
    "confidence": "high",
    "mapName": "GLORY HOLE",
-   "note": "its group"
+   "note": "checked on a crop"
   },
   "hell-fire": {
    "polylines": [
-    0
+    1
    ],
    "confidence": "high",
    "mapName": "HELL FIRE",
-   "note": "its group"
+   "note": "checked on a crop"
   },
   "lacy-lane": {
    "polylines": [
-    3
+    9
    ],
    "confidence": "high",
    "mapName": "LACY LANE",
-   "note": "its group"
+   "note": "along Lacy Lane"
   },
   "pats-ride": {
-   "polylines": [
-    11
-   ],
-   "confidence": "high",
-   "mapName": "PAT'S RIDE",
-   "note": "its group"
-  },
-  "radjack": {
-   "polylines": [
-    12
-   ],
-   "confidence": "high",
-   "mapName": "RADJACK",
-   "note": "its group"
-  },
-  "short-but-sweet": {
    "polylines": [
     10
    ],
    "confidence": "high",
-   "mapName": "SHORT BUT SWEET",
-   "note": "its group"
+   "mapName": "PAT'S RIDE",
+   "note": "along Pat's Ride"
   },
-  "wing-and-a-prayer": {
+  "radjack": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "RADJACK",
+   "note": "along RadJack"
+  },
+  "short-but-sweet": {
    "polylines": [
     8
    ],
    "confidence": "high",
+   "mapName": "SHORT BUT SWEET",
+   "note": "along Short but Sweet"
+  },
+  "wing-and-a-prayer": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
    "mapName": "WING AND A PRAYER",
-   "note": "its group"
+   "note": "along Wing and a Prayer"
   }
  }
 }
