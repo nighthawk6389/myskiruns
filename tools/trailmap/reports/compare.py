@@ -1,6 +1,7 @@
 """A resort's trail list (trails.ts) against its trail report (report.json): which runs only one of them lists,
 which ratings differ, and which names are spelled otherwise (the same letters and digits, other spacing, case or
-punctuation). Read every difference on a crop of the map before acting on it: the map decides what's on it, the
+punctuation). A report whose ratings are other words or numbers compares nothing: the count beside "ratings that
+differ" says so. Read every difference on a crop of the map before acting on it: the map decides what's on it, the
 report decides spellings (docs/trail-map-playbook.md, Part 1, "Conventions for the judgment calls").
 
     python3 tools/trailmap/reports/compare.py --resort keystone
@@ -13,8 +14,10 @@ app's: Green, Blue (DoubleBlue and BlueBlack too: advanced intermediate), Black,
 green, blue, black, double-black; TerrainPark is left out of the rating check (the app rates parks by the map). Names match on
 their letters and digits, upper-cased, with "The" dropped (Black Forest = The Black Forest). A run the report splits into
 parts ("Lily (Upper)", "Lily (Lower)") stands for the map's one run of that name (or its "Lower Lily").
+Where the resort's resort.py has an ELSEWHERE ({the map's name: the report's}), a run is looked up under the report's.
 """
 import argparse
+import importlib.util
 import json
 import os
 import re
@@ -33,6 +36,17 @@ def key(n):
     n = n.upper().replace('’', "'")
     n = re.sub(r'\bTHE\b', '', n)
     return re.sub(r'[^A-Z0-9]', '', n)
+
+
+def elsewhere(folder):
+    """The names the report spells otherwise, from the resort's resort.py (ELSEWHERE), if it has them."""
+    path = os.path.join(folder, 'resort.py')
+    if not os.path.exists(path) or not re.search(r'^ELSEWHERE\b', open(path).read(), re.M):
+        return {}
+    spec = importlib.util.spec_from_file_location('resort_config', path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.ELSEWHERE
 
 
 def main():
@@ -59,7 +73,8 @@ def main():
     for k, ps in parts.items():
         if k not in rk:
             rk[k] = (' / '.join(p[0] for p in ps), ps[0][1], ps[0][2] if len({p[2] for p in ps}) == 1 else None)
-    tk = {key(n): (tid, n, d) for tid, (n, d, _) in trails.items()}
+    other = elsewhere(f['tools'])
+    tk = {key(other.get(n, n)): (tid, n, d) for tid, (n, d, _) in trails.items()}
     only_app = sorted(v for k, v in tk.items() if k not in rk)
     # the parts standing for a run in trails.ts, and the rows trails.ts lists under their own names (a run whose
     # parts the map prints apart)
@@ -73,7 +88,8 @@ def main():
     print(f'\nonly in the report ({len(only_rep)}):')
     for n, area, r in only_rep:
         print(f'  {n} ({area}, {r or "park or other"})')
-    print('\nratings that differ:')
+    known = sum(1 for k in tk if k in rk and rk[k][2])
+    print(f'\nratings that differ (of the {known} runs whose rating there is one this script knows):')
     for k, (tid, n, d) in sorted(tk.items()):
         if k in rk and rk[k][2] and rk[k][2] != d:
             print(f'  {n}: trails.ts {d}, report {rk[k][2]} ({rk[k][1]})')

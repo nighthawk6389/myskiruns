@@ -1,0 +1,16 @@
+// Panorama's trail map (the 2024-25 edition, the one its map page still
+// shows): one PDF page of two paintings, the whole mountain and, above it,
+// the Taynton Bowl from its other side, a panel each. Runs are strokes in
+// their colours, drawn on whole under their own names. Names as printed,
+// with Upper and Lower where one is printed in two colours: Schober's Dream
+// (its last pitch below Village Way is drawn black again), Showoff, Powder
+// Trail and Millennium are two runs each on the resort's report too.
+// Ratings are the printed symbols (the Horseshoe Terrain Park's the
+// report's, green: the map gives it an orange sign and band). The resort's
+// report rates three runs otherwise: Detour and Schober's Glade blue, black
+// here, and Cauldron double black, black here. On the report and not on the
+// map: Sidebocks, black lower halves of Heaven Can Wait and Little Dipper,
+// and the Jib, Stringer and Powder Trail parks. Areas are the parts of the
+// mountain the report lists its runs under, each with its top's height;
+// Cliff Glades is on the map alone.
+// x/y/baseY/width are unused layout fields.

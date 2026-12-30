@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-seven resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-eight resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-seven resorts settled, so the next ones come out alike:
+What the sixty-eight resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -543,7 +543,7 @@ instead (`pdf_resort.py <id> add`, or its `decisions.py`), then `regen.sh`.
   until 2026-12-30, and the hover check hid it, a point there showing one name or the other by chance. Run the
   script with `--bridges` (it lists every gap bridged more than 25 px along lines of another colour) and look at each
   on a crop; a gap the map leaves open goes in `linePolylines.json`'s `gaps` (from `GAPS` in `decisions.py`: a name and
-  a point in the gap's middle; Vail, Deer Valley),
+  a point in the gap's middle; Vail, Deer Valley, the two top arms of a run on Panorama), and no join crosses it,
   sections apart along the whole trail in `apart`. In all the resorts one is listed, and it is right: Beaver Creek's
   Thresher Glade.
 - **Never delete `trailReviews.json` to rebuild** (the first scratch scripts did, which would lose a person's
@@ -774,6 +774,7 @@ give the same.
 | [Revelstoke](#revelstoke) | PDF strokes and text, each line drawn on whole under its name; an inset of the North Bowl, its painting sharper in last season's PDF; the resort's grooming report | Sun Peaks' settings, no `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends | `regen.sh` | an inset printed coarser than an older edition has it, runs named in parts |
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
+| [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
@@ -3057,6 +3058,43 @@ Creek), Alder Point · areas: the trail report's sectors (Comet, Attridge, Silve
   its ink but short ones where a lift, a sign or another line covers it, each looked at on a crop; hover 461/461; the app
   check; a rebuild from an empty work folder, byte for byte.
 
+## Panorama
+
+140 trails (131 + 9; 24 runs drawn on both) · British Columbia · two panels: Full map, Taynton Bowl · areas: the parts of
+the mountain the daily snow report lists its runs under · `tools/trailmap/resorts/panorama/`.
+
+- **Source:** skimap.org's map 29614, the September 2024 PDF (plain curl, 6.9 MB). The resort's map page still shows the
+  2024-25 edition in December 2026, on issuu, with no file to download. SHA-256 checked. One page of two paintings: the
+  whole mountain, and above it the Taynton Bowl from its other side. The logos, the legend and the boxes over the main
+  painting are painted over with the painting under them (`COVER`).
+- **Route:** strokes 1.16 pt wide (the bowl's 1.24) in the trail colours, drawn on whole under the names (Revelstoke's
+  settings), names as live text, symbols small fills. A black fill of four sides is a diamond only when its sides are
+  alike: the three "access" arrows are not. The dots on yellow are the "signature tours", beside the runs' own lines:
+  left out.
+- **Truth:** the daily snow report (`report.json`: 145 runs, `status_report.py`; `compare.py` looks a run up under the
+  report's spelling with `ELSEWHERE`). Three ratings differ, as printed here: Cauldron (map black, report double black),
+  Detour and Schober's Glade (map black, report blue). On the report and not on the map: Sidebocks, black lower halves
+  of Heaven Can Wait and Little Dipper, the Jib, Stringer and Powder Trail parks. Cliff Glades is on the map alone.
+- **Two panels, one list:** the bowl's panel names the runs that end on the ridge, so it settles the ridge on the full map:
+  Outback Ridge from the summit to the Goldie Plateau's far end, Ridgeback from there; and that the unnamed arm above
+  Devil's Drop is Donny B's top. The nine runs down the hidden side are on the bowl's panel alone.
+- **Decisions** (`panels/*/decisions.py`): OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends. A second
+  arm or way round that comes back into the same run is that run's (Get Out!, Sidewinder Glades, Tree Time, Cliff Glades,
+  Loose Moose, McIntosh Way, Ktunaxa); links between two named runs stay unnamed, as there, and so do two lines with a
+  symbol and no name. The Horseshoe Terrain Park has an orange band and sign and no line: it is traced down the band.
+- **A run's two tops** end near each other and near the other arm, and the joining step bridged them by a stub that is on
+  no line: `GAPS` keeps them open. (Until this resort an end was still extended onto a line across such a gap.)
+- **A dropped name frees its symbol:** Schober's Glade's marker at its name's middle lay on Upper Canadian Way's line, so
+  the name is placed by hand lower down (`DROP`, `EXTRA`). Its diamond then rated Upper Canadian Way black, until
+  `SYMBOL_OF` gave it back. Run `compare.py` again after every such change, not once.
+- **No line:** Grice Paddy, Schober's Glade and Secret Forest are markers at their names.
+- **Heights:** the Goldie Plateau and the summit as printed; the others' are the tops of their lifts (`lift_tops.py
+  --dataset srtm30m`).
+- **Rebuild:** `tools/trailmap/resorts/panorama/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on 2.4x tiles of both maps (`overlay_tiles.py`); every symbol on its own overlay
+  (`symbol_audit.py`) but four, printed between their run's two lines (Alive Glades, Bell's Landing, Heli High, Star
+  Fire); hover 387/387 and 99/99; the app check; a rebuild from an empty work folder, byte for byte.
+
 ## Kicking Horse
 
 149 trails · British Columbia · two panels: the mountain ("Full map") and its ridge photographs ("Ridges & Chutes") ·
@@ -3555,7 +3593,7 @@ npm run trails:apply
 `trails:apply` also joins each trail's pieces into continuous lines: ends
 closer than 40 source px always join; ends up to 250 px apart join when both
 pieces point at each other (the gap an inline label leaves); an end that stops
-just short of another piece, pointing at it (within 60°: not sideways onto a line running beside it), is extended to touch it; remaining gaps up to
+just short of another piece, pointing at it (within 60°: not sideways onto a line running beside it), is extended to touch it (none of these across a gap in `gaps`); remaining gaps up to
 400 px are bridged along the map's detected line network (a route no longer
 than 1.6× the gap + 80 px), or straight if under 180 px. On Killington this
 took 382 pieces to 142 lines, with only 2 trails left in separate parts.

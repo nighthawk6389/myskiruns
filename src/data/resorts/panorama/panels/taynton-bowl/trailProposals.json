@@ -1,0 +1,273 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "b-1st": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "B-1ST",
+   "note": "along B-1st"
+  },
+  "c-spine": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "C-SPINE",
+   "note": "along C-Spine"
+  },
+  "cauldron": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "CAULDRON",
+   "note": "along Cauldron"
+  },
+  "devils-drop": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "DEVIL'S DROP",
+   "note": "checked on a crop"
+  },
+  "donny-bs": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "DONNY B'S",
+   "note": "along Donny B's"
+  },
+  "evasion-traverse": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "EVASION TRAVERSE",
+   "note": "along Evasion Traverse"
+  },
+  "funnel": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "FUNNEL",
+   "note": "along Funnel"
+  },
+  "get-out": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "GET OUT!",
+   "note": "along Get Out!"
+  },
+  "heli-face": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "HELI FACE",
+   "note": "along Heli Face"
+  },
+  "heli-high": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "HELI HIGH",
+   "note": "along Heli High"
+  },
+  "jekyll-hyde": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "JEKYLL & HYDE",
+   "note": "along Jekyll & Hyde"
+  },
+  "kinbasket": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "KINBASKET",
+   "note": "along Kinbasket"
+  },
+  "ktunaxa": {
+   "polylines": [
+    12,
+    13
+   ],
+   "confidence": "high",
+   "mapName": "KTUNAXA",
+   "note": "along Ktunaxa | checked on a crop"
+  },
+  "landing-strip": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LANDING STRIP",
+   "note": "along Landing Strip"
+  },
+  "never-never-land": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "NEVER NEVER LAND",
+   "note": "along Never Never Land"
+  },
+  "outback-ridge": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK RIDGE",
+   "note": "along Outback Ridge"
+  },
+  "paranormal": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "PARANORMAL",
+   "note": "along Paranormal"
+  },
+  "ridgeback": {
+   "polylines": [
+    8,
+    9
+   ],
+   "confidence": "high",
+   "mapName": "RIDGEBACK",
+   "note": "along Ridgeback"
+  },
+  "sidewinder-glades": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER GLADES",
+   "note": "along Sidewinder Glades"
+  },
+  "spectre": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SPECTRE",
+   "note": "along Spectre"
+  },
+  "star-fire": {
+   "polylines": [
+    4,
+    5
+   ],
+   "confidence": "high",
+   "mapName": "STAR FIRE",
+   "note": "checked on a crop"
+  },
+  "star-fire-cliffs": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "STAR FIRE CLIFFS",
+   "note": "checked on a crop"
+  },
+  "stash": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "STASH",
+   "note": "along Stash"
+  },
+  "stinger": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "STINGER",
+   "note": "along Stinger"
+  },
+  "stumbocks": {
+   "polylines": [
+    31,
+    32
+   ],
+   "confidence": "high",
+   "mapName": "STUMBOCK'S",
+   "note": "along Stumbock's | checked on a crop"
+  },
+  "taynton-trail": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "TAYNTON TRAIL",
+   "note": "along Taynton Trail"
+  },
+  "the-monster": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "THE MONSTER",
+   "note": "along The Monster"
+  },
+  "turnpike-1": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "TURNPIKE 1",
+   "note": "along Turnpike 1"
+  },
+  "white-room": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "WHITE ROOM",
+   "note": "along White Room"
+  },
+  "whitetail": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "WHITETAIL",
+   "note": "along Whitetail"
+  },
+  "wild-thing": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "WILD THING",
+   "note": "along Wild Thing"
+  },
+  "yeti": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "YETI",
+   "note": "along Yeti"
+  },
+  "view-of-1000-peaks": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "VIEW OF 1000 PEAKS",
+   "note": "along View of 1000 Peaks"
+  }
+ }
+}

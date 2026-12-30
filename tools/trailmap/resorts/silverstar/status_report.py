@@ -27,13 +27,13 @@ for m in re.finditer(r'>\s*([^<>]+?) - (?:Alpine Trails|Beginner Area)\s*<|>\s*(
         continue  # a lift
     icon = re.search(r'difficulty-level-([a-z-]+)', m[4])
     name = html.unescape(re.sub(r'<[^>]+>', '', m[3])).strip()
-    rows.append([name, icon[1] if icon else '', area])
+    rows.append([name, area, {'black-': 'double-black'}.get(icon[1], icon[1]) if icon else ''])
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'report.json')
 have = json.load(open(out))['trails'] if os.path.exists(out) else []
-print(len(rows), 'trails;', len(have), 'in report.json; icons', sorted({r[1] for r in rows}))
+print(len(rows), 'trails;', len(have), 'in report.json; icons', sorted({r[2] for r in rows}))
 print('  only on the page, or other there:', [r for r in rows if r not in have] if have else 'all')
 print('  only in report.json, or other there:', [r for r in have if r not in rows])
 if a.date:
     with open(out, 'w') as f:
-        f.write('{"_source": ' + json.dumps(f"the resort's lift and trail status page (name, rating's icon, sector), {a.date}")
+        f.write('{"_source": ' + json.dumps(f"the resort's lift and trail status page (name, sector, rating's icon), {a.date}")
                 + ',\n "trails": [\n' + ',\n'.join('  ' + json.dumps(r, ensure_ascii=False) for r in rows) + '\n]}\n')

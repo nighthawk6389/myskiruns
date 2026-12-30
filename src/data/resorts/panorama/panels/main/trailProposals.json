@@ -1,0 +1,1051 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "c-spine": {
+   "polylines": [
+    141
+   ],
+   "confidence": "high",
+   "mapName": "C-SPINE",
+   "note": "along C-Spine"
+  },
+  "devils-drop": {
+   "polylines": [
+    144
+   ],
+   "confidence": "high",
+   "mapName": "DEVIL'S DROP",
+   "note": "checked on a crop"
+  },
+  "donny-bs": {
+   "polylines": [
+    148,
+    151
+   ],
+   "confidence": "high",
+   "mapName": "DONNY B'S",
+   "note": "checked on a crop"
+  },
+  "evasion-traverse": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "EVASION TRAVERSE",
+   "note": "along Evasion Traverse"
+  },
+  "get-out": {
+   "polylines": [
+    24,
+    28
+   ],
+   "confidence": "high",
+   "mapName": "GET OUT!",
+   "note": "along Get Out! | checked on a crop"
+  },
+  "jekyll-hyde": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "JEKYLL & HYDE",
+   "note": "along Jekyll & Hyde"
+  },
+  "kinbasket": {
+   "polylines": [
+    146
+   ],
+   "confidence": "high",
+   "mapName": "KINBASKET",
+   "note": "along Kinbasket"
+  },
+  "ktunaxa": {
+   "polylines": [
+    143
+   ],
+   "confidence": "high",
+   "mapName": "KTUNAXA",
+   "note": "along Ktunaxa"
+  },
+  "never-never-land": {
+   "polylines": [
+    140,
+    142
+   ],
+   "confidence": "high",
+   "mapName": "NEVER NEVER LAND",
+   "note": "along Never Never Land | under the symbol of Never Never Land"
+  },
+  "outback-ridge": {
+   "polylines": [
+    149,
+    150
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK RIDGE",
+   "note": "checked on a crop"
+  },
+  "paranormal": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "PARANORMAL",
+   "note": "along Paranormal"
+  },
+  "ridgeback": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "RIDGEBACK",
+   "note": "checked on a crop"
+  },
+  "sidewinder-glades": {
+   "polylines": [
+    6,
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER GLADES",
+   "note": "along Sidewinder Glades | checked on a crop"
+  },
+  "spectre": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SPECTRE",
+   "note": "along Spectre"
+  },
+  "stash": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "STASH",
+   "note": "along Stash"
+  },
+  "stinger": {
+   "polylines": [
+    145
+   ],
+   "confidence": "high",
+   "mapName": "STINGER",
+   "note": "along Stinger"
+  },
+  "stumbocks": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "STUMBOCK'S",
+   "note": "along Stumbock's"
+  },
+  "taynton-trail": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "TAYNTON TRAIL",
+   "note": "along Taynton Trail"
+  },
+  "the-monster": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "THE MONSTER",
+   "note": "along The Monster"
+  },
+  "turnpike-1": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "TURNPIKE 1",
+   "note": "along Turnpike 1"
+  },
+  "whitetail": {
+   "polylines": [
+    147
+   ],
+   "confidence": "high",
+   "mapName": "WHITETAIL",
+   "note": "along Whitetail"
+  },
+  "wild-thing": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "WILD THING",
+   "note": "along Wild Thing"
+  },
+  "yeti": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "YETI",
+   "note": "along Yeti"
+  },
+  "getmedown": {
+   "polylines": [
+    113
+   ],
+   "confidence": "high",
+   "mapName": "GETMEDOWN",
+   "note": "along GetMeDown"
+  },
+  "hlh": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "HLH",
+   "note": "along HLH"
+  },
+  "hideaway": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "HIDEAWAY",
+   "note": "under the symbol of Hideaway"
+  },
+  "lower-schobers-dream": {
+   "polylines": [
+    49,
+    90
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SCHOBER'S DREAM",
+   "note": "checked on a crop | along Lower Schober's Dream"
+  },
+  "outer-limits": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "OUTER LIMITS",
+   "note": "along Outer Limits"
+  },
+  "picture-perfect": {
+   "polylines": [
+    94,
+    95
+   ],
+   "confidence": "high",
+   "mapName": "PICTURE PERFECT",
+   "note": "along Picture Perfect | checked on a crop"
+  },
+  "roys-run": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "ROY'S RUN",
+   "note": "along Roy's Run"
+  },
+  "schobers-glade": {
+   "noLine": true,
+   "label": [
+    81.86,
+    39.86
+   ],
+   "confidence": "high"
+  },
+  "tight-spots": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "TIGHT SPOTS",
+   "note": "along Tight Spots"
+  },
+  "top-of-the-world": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "TOP OF THE WORLD",
+   "note": "along Top of the World"
+  },
+  "tree-time": {
+   "polylines": [
+    39,
+    40,
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TREE TIME",
+   "note": "along Tree Time | checked on a crop"
+  },
+  "upper-schobers-dream": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SCHOBER'S DREAM",
+   "note": "along Upper Schober's Dream"
+  },
+  "view-of-1000-peaks": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "VIEW OF 1000 PEAKS",
+   "note": "along View of 1000 Peaks"
+  },
+  "cafe": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "CAFE",
+   "note": "along Cafe"
+  },
+  "champagne-surf": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "CHAMPAGNE SURF",
+   "note": "along Champagne Surf"
+  },
+  "dunes": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "DUNES",
+   "note": "along Dunes"
+  },
+  "elmo": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "ELMO",
+   "note": "along Elmo"
+  },
+  "fat-chance": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "FAT CHANCE",
+   "note": "along Fat Chance"
+  },
+  "first-chance": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "FIRST CHANCE",
+   "note": "along First Chance"
+  },
+  "gun-barrel": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "GUN BARREL",
+   "note": "along Gun Barrel"
+  },
+  "laresser-lane": {
+   "polylines": [
+    109
+   ],
+   "confidence": "high",
+   "mapName": "LARESSER LANE",
+   "note": "along Laresser Lane"
+  },
+  "last-chance": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "along Last Chance"
+  },
+  "latte": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LATTE",
+   "note": "along Latte"
+  },
+  "messerlis-mile": {
+   "polylines": [
+    101
+   ],
+   "confidence": "high",
+   "mapName": "MESSERLI'S MILE",
+   "note": "along Messerli's Mile"
+  },
+  "mocha": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "MOCHA",
+   "note": "along Mocha"
+  },
+  "orca": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "ORCA",
+   "note": "along Orca"
+  },
+  "pi": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "PI",
+   "note": "along Pi"
+  },
+  "surf": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "SURF",
+   "note": "along Surf"
+  },
+  "toadstool": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "TOADSTOOL",
+   "note": "along Toadstool"
+  },
+  "tombstone": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "TOMBSTONE",
+   "note": "along Tombstone"
+  },
+  "trigger": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "TRIGGER",
+   "note": "along Trigger"
+  },
+  "zone-2": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "ZONE 2",
+   "note": "along Zone 2"
+  },
+  "chute": {
+   "polylines": [
+    117
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "along Chute"
+  },
+  "cows-face": {
+   "polylines": [
+    116
+   ],
+   "confidence": "high",
+   "mapName": "COW'S FACE",
+   "note": "along Cow's Face"
+  },
+  "downhill": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "DOWNHILL",
+   "note": "along Downhill"
+  },
+  "elkhorn": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "ELKHORN",
+   "note": "along Elkhorn"
+  },
+  "liftline": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "LIFTLINE",
+   "note": "along Liftline"
+  },
+  "lower-canadian-way": {
+   "polylines": [
+    105
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CANADIAN WAY",
+   "note": "along Lower Canadian Way"
+  },
+  "millennium-black": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "MILLENNIUM BLACK",
+   "note": "along Millennium Black"
+  },
+  "millennium-blue": {
+   "polylines": [
+    99
+   ],
+   "confidence": "high",
+   "mapName": "MILLENNIUM BLUE",
+   "note": "along Millennium Blue"
+  },
+  "pods": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "POD'S",
+   "note": "along Pod's"
+  },
+  "roller-coaster": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "ROLLER COASTER",
+   "note": "along Roller Coaster"
+  },
+  "silky": {
+   "polylines": [
+    127
+   ],
+   "confidence": "high",
+   "mapName": "SILKY",
+   "note": "along Silky"
+  },
+  "skyline": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "SKYLINE",
+   "note": "along Skyline"
+  },
+  "skyway": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "SKYWAY",
+   "note": "along Skyway"
+  },
+  "tacky": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "TACKY",
+   "note": "along Tacky"
+  },
+  "upper-canadian-way": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CANADIAN WAY",
+   "note": "along Upper Canadian Way"
+  },
+  "world-cup-way": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "WORLD CUP WAY",
+   "note": "along World Cup Way"
+  },
+  "alive-glades": {
+   "polylines": [
+    121
+   ],
+   "confidence": "high",
+   "mapName": "ALIVE GLADES",
+   "note": "checked on a crop"
+  },
+  "c-f-i": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "C.F.I.",
+   "note": "along C.F.I."
+  },
+  "draino": {
+   "polylines": [
+    114
+   ],
+   "confidence": "high",
+   "mapName": "DRAINO",
+   "note": "along Draino"
+  },
+  "lower-bowl": {
+   "polylines": [
+    106
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BOWL",
+   "note": "along Lower Bowl"
+  },
+  "lower-village-way": {
+   "polylines": [
+    104
+   ],
+   "confidence": "high",
+   "mapName": "LOWER VILLAGE WAY",
+   "note": "along Lower Village Way"
+  },
+  "markers-mark": {
+   "polylines": [
+    103
+   ],
+   "confidence": "high",
+   "mapName": "MARKER'S MARK",
+   "note": "along Marker's Mark"
+  },
+  "marshall": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "MARSHALL",
+   "note": "along Marshall"
+  },
+  "solarium": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "SOLARIUM",
+   "note": "along Solarium"
+  },
+  "stump-farm": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "STUMP FARM",
+   "note": "along Stump Farm"
+  },
+  "sun-bowl-trail": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "SUN BOWL TRAIL",
+   "note": "along Sun Bowl Trail"
+  },
+  "suns-out": {
+   "polylines": [
+    123
+   ],
+   "confidence": "high",
+   "mapName": "SUN'S OUT",
+   "note": "checked on a crop"
+  },
+  "sunburst": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "SUNBURST",
+   "note": "along Sunburst"
+  },
+  "sundog": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "SUNDOG",
+   "note": "along Sundog"
+  },
+  "sunna": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "SUNNA",
+   "note": "along Sunna"
+  },
+  "sunseeker": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "SUNSEEKER",
+   "note": "along Sunseeker"
+  },
+  "sunset": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "along Sunset"
+  },
+  "sunshine": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "SUNSHINE",
+   "note": "along Sunshine"
+  },
+  "upper-village-way": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "UPPER VILLAGE WAY",
+   "note": "along Upper Village Way"
+  },
+  "bells-landing": {
+   "polylines": [
+    119,
+    120
+   ],
+   "confidence": "high",
+   "mapName": "BELL'S LANDING",
+   "note": "checked on a crop"
+  },
+  "decks-cross": {
+   "polylines": [
+    115
+   ],
+   "confidence": "high",
+   "mapName": "DECK'S CROSS",
+   "note": "along Deck's Cross"
+  },
+  "delesalle": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "DELESALLE",
+   "note": "along Delesalle"
+  },
+  "madsons-mile": {
+   "polylines": [
+    102
+   ],
+   "confidence": "high",
+   "mapName": "MADSON'S MILE",
+   "note": "along Madson's Mile"
+  },
+  "mcintosh-way": {
+   "polylines": [
+    54,
+    55,
+    56
+   ],
+   "confidence": "high",
+   "mapName": "MCINTOSH WAY",
+   "note": "along McIntosh Way | checked on a crop"
+  },
+  "ostrander-alley": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "OSTRANDER ALLEY",
+   "note": "along Ostrander Alley"
+  },
+  "strobl-strasse": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "STROBL STRASSE",
+   "note": "along Strobl Strasse"
+  },
+  "zehnder-way": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "ZEHNDER WAY",
+   "note": "along Zehnder Way"
+  },
+  "boomerang": {
+   "polylines": [
+    137
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "along Boomerang"
+  },
+  "chickens-choice": {
+   "polylines": [
+    118
+   ],
+   "confidence": "high",
+   "mapName": "CHICKEN'S CHOICE",
+   "note": "along Chicken's Choice"
+  },
+  "detour": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "DETOUR",
+   "note": "along Detour"
+  },
+  "fritzs": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "FRITZ'S",
+   "note": "along Fritz's"
+  },
+  "heaven-can-wait": {
+   "polylines": [
+    112
+   ],
+   "confidence": "high",
+   "mapName": "HEAVEN CAN WAIT",
+   "note": "along Heaven Can Wait"
+  },
+  "little-dipper": {
+   "polylines": [
+    110
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DIPPER",
+   "note": "along Little Dipper"
+  },
+  "out-rider": {
+   "polylines": [
+    129
+   ],
+   "confidence": "high",
+   "mapName": "OUT RIDER",
+   "note": "along Out Rider"
+  },
+  "sunbird": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "SUNBIRD",
+   "note": "along Sunbird"
+  },
+  "triple-traverse": {
+   "polylines": [
+    124
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE TRAVERSE",
+   "note": "along Triple Traverse"
+  },
+  "whiskey-jack": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "WHISKEY JACK",
+   "note": "along Whiskey Jack"
+  },
+  "cliff-glades": {
+   "polylines": [
+    18,
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CLIFF GLADES",
+   "note": "checked on a crop | along Cliff Glades"
+  },
+  "hay-fever": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "HAY FEVER",
+   "note": "along Hay Fever"
+  },
+  "horseshoe-terrain-park": {
+   "polylines": [
+    152
+   ],
+   "confidence": "high",
+   "mapName": "HORSESHOE TERRAIN PARK",
+   "note": "traced along the drawn line"
+  },
+  "loose-moose": {
+   "polylines": [
+    107,
+    108
+   ],
+   "confidence": "high",
+   "mapName": "LOOSE MOOSE",
+   "note": "along Loose Moose | checked on a crop"
+  },
+  "moose-trail": {
+   "polylines": [
+    130
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE TRAIL",
+   "note": "under the symbol of Moose Trail"
+  },
+  "old-timer": {
+   "polylines": [
+    97
+   ],
+   "confidence": "high",
+   "mapName": "OLD TIMER",
+   "note": "along Old Timer"
+  },
+  "powder-trail-blue": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "POWDER TRAIL BLUE",
+   "note": "along Powder Trail Blue"
+  },
+  "powder-trail-green": {
+   "polylines": [
+    93
+   ],
+   "confidence": "high",
+   "mapName": "POWDER TRAIL GREEN",
+   "note": "along Powder Trail Green"
+  },
+  "showoff-blue": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "SHOWOFF BLUE",
+   "note": "along Showoff Blue"
+  },
+  "showoff-green": {
+   "polylines": [
+    128
+   ],
+   "confidence": "high",
+   "mapName": "SHOWOFF GREEN",
+   "note": "along Showoff Green"
+  },
+  "beginner": {
+   "polylines": [
+    138
+   ],
+   "confidence": "high",
+   "mapName": "BEGINNER",
+   "note": "along Beginner"
+  },
+  "campbells-canyon": {
+   "polylines": [
+    136
+   ],
+   "confidence": "high",
+   "mapName": "CAMPBELL'S CANYON",
+   "note": "along Campbell's Canyon"
+  },
+  "canadian-discovery": {
+   "polylines": [
+    135
+   ],
+   "confidence": "high",
+   "mapName": "CANADIAN DISCOVERY",
+   "note": "along Canadian Discovery"
+  },
+  "highway-1": {
+   "polylines": [
+    133
+   ],
+   "confidence": "high",
+   "mapName": "HIGHWAY 1",
+   "note": "along Highway 1"
+  },
+  "stringer": {
+   "polylines": [
+    126
+   ],
+   "confidence": "high",
+   "mapName": "STRINGER",
+   "note": "along Stringer"
+  },
+  "trappers-lynx": {
+   "polylines": [
+    125
+   ],
+   "confidence": "high",
+   "mapName": "TRAPPER'S LYNX",
+   "note": "along Trapper's Lynx"
+  },
+  "trappers-ridge": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "TRAPPER'S RIDGE",
+   "note": "along Trapper's Ridge"
+  },
+  "2-toby": {
+   "polylines": [
+    122
+   ],
+   "confidence": "high",
+   "mapName": "2 TOBY",
+   "note": "along 2 Toby"
+  },
+  "eagle-glide": {
+   "polylines": [
+    134
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE GLIDE",
+   "note": "along Eagle Glide"
+  },
+  "hoggs-flats": {
+   "polylines": [
+    131
+   ],
+   "confidence": "high",
+   "mapName": "HOGGS FLATS",
+   "note": "along Hoggs Flats"
+  },
+  "new-timer": {
+   "polylines": [
+    111
+   ],
+   "confidence": "high",
+   "mapName": "NEW TIMER",
+   "note": "along New Timer"
+  },
+  "over-easy": {
+   "polylines": [
+    96
+   ],
+   "confidence": "high",
+   "mapName": "OVER EASY",
+   "note": "along Over Easy"
+  }
+ }
+}

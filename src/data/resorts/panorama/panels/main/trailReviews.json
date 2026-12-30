@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "grice-paddy": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T21:55:07.000Z",
+   "by": "claude",
+   "labelAt": [
+    66.95,
+    30.97
+   ]
+  },
+  "secret-forest": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T21:55:07.000Z",
+   "by": "claude",
+   "labelAt": [
+    59.17,
+    69.46
+   ]
+  }
+ }
+}

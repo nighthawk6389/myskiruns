@@ -113,7 +113,8 @@ function joinEnds(segs, id) {
 }
 
 // Y-junctions: extend a free end onto the nearest point of another piece
-function bridgeJunctions(segs) {
+function bridgeJunctions(segs, id) {
+  const isOpen = openGaps(id);
   for (const s of segs) {
     for (const atEnd of [false, true]) {
       const p = atEnd ? s.at(-1) : s[0];
@@ -127,7 +128,7 @@ function bridgeJunctions(segs) {
       // something else, a symbol or a line running beside it)
       const out = outward(s, atEnd);
       const at = hit.q && ((hit.q[0] - p[0]) * out[0] + (hit.q[1] - p[1]) * out[1]) / hit.d >= POINTS_AT;
-      if (hit.d > 1 && hit.d <= JOIN_NEAR && at) {
+      if (hit.d > 1 && hit.d <= JOIN_NEAR && at && !isOpen(p, hit.q)) {
         if (atEnd) s.push(hit.q);
         else s.unshift(hit.q);
       }
@@ -275,7 +276,7 @@ function joinSegments(segments, id) {
   let segs = segments.map((s) => s.map(([x, y]) => [(x * W) / 100, (y * H) / 100])).filter((s) => s.length > 1);
   segs = joinEnds(segs, id);
   const straightMax = lines.apart?.includes(id) ? JOIN_NEAR : STRAIGHT_MAX;
-  if (!lines.whole) segs = joinEnds(connectParts(bridgeJunctions(segs), straightMax, id), id);
+  if (!lines.whole) segs = joinEnds(connectParts(bridgeJunctions(segs, id), straightMax, id), id);
   return segs.map((s) => s.map(([x, y]) => [+((100 * x) / W).toFixed(2), +((100 * y) / H).toFixed(2)]));
 }
 

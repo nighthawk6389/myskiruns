@@ -363,13 +363,24 @@ python3 -I tools/trailmap/reports/bigwhite_grooming.py work/big-white/report/pag
 ## SilverStar
 
 The lift and trail status page fills its tables by script, a panel per sector and one for the terrain parks, a row per
-trail with its rating's icon (`black-` is the double diamond): saved from headless Chromium, read by the resort's own
+trail with its rating's icon (`black-` is the double diamond, `double-black` in `report.json`): saved from headless Chromium, read by the resort's own
 script, which shows what a later page changes.
 
 ```bash
 node tools/trailmap/reports/fetch_page.cjs \
   https://www.skisilverstar.com/the-mountain/weather-conditions/lift-trail-status/ work/silverstar/status_net
 python3 -I tools/trailmap/resorts/silverstar/status_report.py work/silverstar/status_net/page.html --date 2026-12-30
+```
+
+## Panorama
+
+The daily snow report's "Trails" table: a heading row per part of the mountain, a row per run, groomed or not, with its
+rating's icons (two diamonds are a double). In the page's own HTML, read by the resort's own script, which shows what a
+later page changes.
+
+```bash
+curl -sSL -A Mozilla/5.0 https://www.panoramaresort.com/panorama-today/daily-snow-report/ -o work/panorama/report.html
+python3 -I tools/trailmap/resorts/panorama/status_report.py work/panorama/report.html --date 2026-12-30
 ```
 
 ## Revelstoke

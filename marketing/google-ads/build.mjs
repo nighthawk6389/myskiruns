@@ -836,6 +836,23 @@ const RESORT_ADS = {
       'mountain bike', 'hiking', 'summer', 'tubing', 'skating', 'nordic', 'cross country', 'webcam', 'hotel', 'condo',
       'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
   },
+  panorama: {
+    short: 'Panorama',
+    path: 'Panorama',
+    area: 'Taynton Bowl & Sun Bowl',
+    // bare "panorama" is a photo, a TV programme and a software firm: only with skiing or the place
+    names: ['panorama ski resort', 'panorama mountain resort', 'panorama bc skiing'],
+    keywords: [
+      ['panorama ski trail map', 'exact'],
+      ['panorama ski map', 'phrase'],
+      ['panorama mountain trail map', 'phrase'],
+      ['taynton bowl map', 'phrase'],
+    ],
+    // photos, the TV programme, the software and the other Panoramas, the bike park and the summer, lodging, the webcams
+    negatives: ['photo', 'photography', 'camera', 'iphone', 'bbc', 'software', 'city', 'hills', 'bike park',
+      'mountain bike', 'golf', 'hot springs', 'hiking', 'summer', 'webcam', 'hotel', 'condo', 'real estate',
+      'homes for sale', 'jobs', 'road conditions', 'weather'],
+  },
   'kicking-horse': {
     short: 'Kicking Horse',
     path: 'Kicking-Horse',

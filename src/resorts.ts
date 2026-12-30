@@ -245,6 +245,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'back-side', name: 'Back Side', paths: () => import('./data/resorts/silverstar/panels/back-side/trailPaths.json') },
     { id: 'alder-point', name: 'Alder Point', paths: () => import('./data/resorts/silverstar/panels/alder-point/trailPaths.json') },
   ], ['SilverStar Mountain Resort', 'Silver Star', 'Vernon', 'Okanagan', 'Vance Creek', 'Putnam Creek', 'Silver Woods', 'Attridge', 'Comet', 'Canada', 'BC']),
+  panels('panorama', 'Panorama', 'British Columbia', () => import('./data/resorts/panorama/trails'), [
+    { id: 'main', name: 'Full map', paths: () => import('./data/resorts/panorama/panels/main/trailPaths.json') },
+    { id: 'taynton-bowl', name: 'Taynton Bowl', paths: () => import('./data/resorts/panorama/panels/taynton-bowl/trailPaths.json') },
+  ], ['Panorama Mountain Resort', 'Panorama Mountain Village', 'Invermere', 'Taynton Bowl', 'Goldie Plateau', 'Purcells', 'Columbia Valley', 'Canada', 'BC']),
   panels('kicking-horse', 'Kicking Horse', 'British Columbia', () => import('./data/resorts/kicking-horse/trails'), [
     { id: 'main', name: 'Full map', paths: () => import('./data/resorts/kicking-horse/panels/main/trailPaths.json') },
     { id: 'ridges', name: 'Ridges & Chutes', paths: () => import('./data/resorts/kicking-horse/panels/ridges/trailPaths.json') },

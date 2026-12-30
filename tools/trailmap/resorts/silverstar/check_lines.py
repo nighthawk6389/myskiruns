@@ -60,7 +60,7 @@ for rows in names.READING.values():
     for nm, r, _l in rows:
         if rated.setdefault(nm, r) != r:
             print('RATING differs between panels:', nm, r, rated[nm])
-row = {n: {'black-': 'expert'}.get(i, i) for n, i, _a in resort._ROWS}
+row = {n: {'double-black': 'expert'}.get(i, i) for n, _a, i in resort._ROWS}
 for n in sorted(row.keys() - {resort.ELSEWHERE.get(nm, nm) for nm in rated}):
     print('REPORT only there:', n, row[n])
 for nm, r in rated.items():

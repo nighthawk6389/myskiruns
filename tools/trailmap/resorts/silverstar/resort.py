@@ -17,7 +17,7 @@ IMAGE = {'front-side': (2848, 1801), 'back-side': (2790, 2035), 'alder-point': (
 BOX = {'front-side': (150, 100, 2480, 1801), 'back-side': (0, 130, 2790, 1950), 'alder-point': (0, 0, 885, 801)}  # px kept
 SCALE = 1
 
-# the resort's lift and trail status page (report.json: [name, rating's icon, sector]); where it spells a run otherwise
+# the resort's lift and trail status page (report.json: [name, sector, rating's icon]); where it spells a run otherwise
 # than the map, whose spelling the app has
 _ROWS = json.load(open(os.path.join(_here, 'report.json')))['trails']
 ELSEWHERE = {
@@ -33,7 +33,7 @@ ELSEWHERE = {
 AREAS = [('comet', 'Comet', 6283), ('attridge', 'Attridge', 6043), ('silver-woods', 'Silver Woods', 5331),
          ('putnam-creek', 'Putnam Creek', 5820), ('silver-queen', 'Silver Queen', 5417)]
 _ID = {name: aid for aid, name, _e in AREAS}
-_AREA = {n: _ID.get(a) for n, _i, a in _ROWS}
+_AREA = {n: _ID.get(a) for n, a, _i in _ROWS}
 _READ = [row for rows in _names.READING.values() for row in rows]
 _PARK_AREA = {'SilverStar Terrain Park': 'comet', 'Start Park': 'silver-queen', 'Bannister Park': 'silver-queen'}
 AREA_OF = {nm: _PARK_AREA.get(nm) or _AREA[ELSEWHERE.get(nm, nm)] for nm, _r, _l in _READ}
