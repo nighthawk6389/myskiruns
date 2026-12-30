@@ -51,10 +51,10 @@ checked against a March 2026 capture. Whistler Blackcomb's against its terrain f
 GIS layer of runs (ArcGIS, `Ski_Runs_GDB`: names, ratings and run lines; the scripts that read it are in
 `tools/archive/whistler-blackcomb/`).
 
-Northstar's `report.json` is the trail widget's feed (the page's second `FR.TerrainStatusFeed`, `feed_04`) in
-Common Crawl's capture of 2026-02-19 (CC-MAIN-2026-08, the page without `.aspx`; CC-MAIN-2025-47, -2025-51 and
--2026-04 have none): 103 rows, Lookout Bypass under both Northwest Territory and Lookout Mountain, the terrain parks
-as their own area (`resorts/northstar/README.md` has the commands).
+Northstar's `report.json` is the trail widget's feed (the page's second `FR.TerrainStatusFeed`) on the live page of
+2026-12-30: 105 rows, the terrain parks as their own area (`resorts/northstar/README.md` has the commands). Common
+Crawl's capture of 2026-02-19 (CC-MAIN-2026-08, the page without `.aspx`) had 103, Lower Chute among the parks and not
+yet Shortcut, Wagon Wheel KAZ and Lil Stash; no rating differs.
 
 Beaver Creek's `report.json` is the trail widget's feed (`feed_04`) in Common Crawl's capture of 2026-02-07
 (CC-MAIN-2026-08, `cc_lookup.py` on `com,beavercreek)/the-mountain/mountain-conditions/terrain-and-lift-status`; the
@@ -234,8 +234,8 @@ page; read it in headless Chromium, as above, out of the page text).
 ## Crested Butte
 
 skicb.com's status page is `/the-mountain/mountain-conditions/lift-and-terrain-status.aspx` (the other Vail Resorts
-sites' `terrain-and-lift-status` gives no capture here). `report.json` is its trail widget's feed (`feed_04`) in Common
-Crawl's capture of 2026-02-12 (CC-MAIN-2026-08; the November 2025 and February 2025 captures exist too):
+sites' `terrain-and-lift-status` answers 404 here). `report.json` is its trail widget's feed on the live page of
+2026-12-30: 168 rows, Common Crawl's capture of 2026-02-12 (below) and Bubba's Way Jib Park. Out of season:
 
 ```bash
 python3 -I tools/trailmap/reports/cc_lookup.py CC-MAIN-2026-08 \
@@ -247,7 +247,7 @@ python3 -I tools/trailmap/reports/feed_trails.py work/crested-butte/cc/feeds/fee
   --out tools/trailmap/resorts/crested-butte/report.json --source "..."
 ```
 
-167 rows in six areas (Front Side, Back Side, North Face, High Lift, Ten Peaks, Learning Area), the Teocalli Bowls'
+The rows are in six areas (Front Side, Back Side, North Face, High Lift, Ten Peaks, Learning Area), the Teocalli Bowls'
 numbered runs under High Lift.
 
 ## Mount Snow

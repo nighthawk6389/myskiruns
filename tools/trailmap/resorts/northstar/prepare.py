@@ -2,10 +2,12 @@
 
     python3 tools/trailmap/resorts/northstar/prepare.py      # regen.sh runs it
 
-The 2025-26 trail map (northstarcalifornia.com: 20251022_NS_winter-trail_map_001.pdf, Illustrator, Alex Tait's
-painting in 100 tiles at 150 dpi under the vector layer) is page 1; page 2 is the village directory.
+The 2026-27 trail map (northstarcalifornia.com: 20261218_NS_winter-trail_map_001.pdf, Illustrator, Alex Tait's
+painting in 103 tiles under the vector layer) is page 1; page 2 is the village directory. Its tiles are 72 dpi; the
+2025-26 PDF (20251022_NS_winter-trail_map_001.pdf; skimap.org's map 36907) has the same painting at 150.
 
-- Image: page 1 rendered at resort.SCALE.
+- Image: page 1 at resort.SCALE, its painting's tiles swapped for last season's sharper ones, but for the places where
+  they differ (the white boxes that moved, blended into them): this season's there (image()).
 - Lines: every trail line is a filled outline (the artwork's strokes outlined), in blue, black or green, each in
   two shades (tools/trailmap/pdf_outline_lines.py: centre lines). Names are printed on the line itself, each white letter
   haloed by an outline in the line's colour: those halos come out as short pieces lying on the letters, and are
@@ -26,12 +28,16 @@ Writes, in $NORTHSTAR_WORK (default work/northstar): map.png, pieces.json, glyph
 PDF points), symbols.json (map px).
 """
 import json
+import io
 import math
 import os
 import subprocess
 import sys
 
+import numpy as np
 import pymupdf
+from PIL import Image
+from scipy import ndimage
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
@@ -40,16 +46,19 @@ sys.path.insert(0, HERE)
 from resort import CLIP, SCALE  # noqa: E402
 
 W = os.path.abspath(os.environ.get('NORTHSTAR_WORK', os.path.join(REPO, 'work/northstar')))
-PDF = os.path.join(W, 'northstar_2025-26.pdf')
+PDF = os.path.join(W, 'northstar_2026-27.pdf')
+OLD = os.path.join(W, 'northstar_2025-26.pdf')  # its painting's tiles are twice as sharp
+OLD_DY = 0.483  # pt: the 2026-27 page has the artwork this much lower
 LETTERS = os.path.join(HERE, 'letters.json')
 BLUE, BLACK, GREEN = (0.23, 0.43, 0.56), (0.18, 0.18, 0.18), (0.5, 0.5, 0.33)
+INK = (0.0, 0.0, 0.0)  # some black names' halos (this season's); no line is drawn in it, but logos and text are
 # the halos' colours: the lines' (blue), and a second near-black and olive for the black and green names
 HALO = {'blue': [(0.23, 0.43, 0.56), (0.23, 0.44, 0.57)],
-        'black': [(0.17, 0.18, 0.18), (0.18, 0.18, 0.18), (0.14, 0.12, 0.13)],
+        'black': [(0.17, 0.18, 0.18), (0.18, 0.18, 0.18), (0.14, 0.12, 0.13), INK],
         'green': [(0.5, 0.51, 0.34), (0.5, 0.5, 0.33)],
         'park': [(0.97, 0.55, 0.2)]}  # the terrain parks' orange pills
 # pt: the legend, the Mid-Mountain inset, the Kids Adventure Zone box, the partners' bar
-EXCLUDE = [(1055, 160, 1305, 845), (835, 585, 1045, 845), (60, 40, 245, 115), (10, 760, 690, 845)]
+EXCLUDE = [(1055, 160, 1305, 845), (805, 583, 1049, 847), (55, 47, 245, 122), (10, 763, 690, 847)]
 NAME_FONTS = ('Frutiger-UltraBlack', 'Folio-ExtraBold')
 # pt: icons drawn in the trail colours (the village's badge, the cross-country centre's, the Northwest Territory sign)
 ICONS = [(5, 690, 100, 790), (70, 410, 115, 480), (270, 495, 300, 530)]
@@ -76,9 +85,49 @@ def inside(p, r):
 
 
 def image():
+    """The page at SCALE, each tile of its painting swapped, in place (so the PDF's own clips stay), for last
+    season's sharper one: the same tile there, else that part of the whole painting; where the two differ, blurred
+    (a white box moved, blended into the tiles), this season's own, enlarged."""
     out = os.path.join(W, 'map.png')
-    if not os.path.exists(out) or os.environ.get('IMAGES'):
-        pymupdf.open(PDF)[0].get_pixmap(matrix=pymupdf.Matrix(SCALE, SCALE), clip=pymupdf.Rect(*CLIP)).save(out)
+    if os.path.exists(out) and not os.environ.get('IMAGES'):
+        return
+    doc, old = pymupdf.open(PDF), pymupdf.open(OLD)
+    page = doc[0]
+    olds = [(px(i['bbox'], OLD_DY), tile(old, i['xref'])) for i in old[0].get_image_info(xrefs=True)]
+    whole, done = Image.new('RGB', px((0, 0, *page.rect.br))[2:]), np.zeros(px((0, 0, *page.rect.br))[:1:-1], bool)
+    for b, im in olds:
+        if min(*im.size, b[2] - b[0], b[3] - b[1]) > 20 and done[b[1]:b[3], b[0]:b[2]].mean() < .5:  # not one laid over others
+            whole.paste(im.resize((b[2] - b[0], b[3] - b[1]), Image.LANCZOS), b[:2])
+            done[b[1]:b[3], b[0]:b[2]] = True
+    swapped = seen = 0
+    for i in page.get_image_info(xrefs=True):
+        b = px(i['bbox'])
+        w, h = b[2] - b[0], b[3] - b[1]
+        if min(w, h) < 30:
+            continue
+        mine = np.asarray(tile(doc, i['xref']).resize((w, h), Image.LANCZOS), np.float32)
+        same = next((im for o, im in olds if max(abs(p - q) for p, q in zip(o, b)) <= 2), None)
+        last = np.asarray(same.resize((w, h), Image.LANCZOS) if same else whole.crop(b), np.float32)
+        diff = np.abs(ndimage.uniform_filter(mine, (15, 15, 1)) - ndimage.uniform_filter(last, (15, 15, 1))).max(axis=2)
+        moved = ndimage.binary_dilation(ndimage.binary_opening(diff > 14, iterations=4), iterations=12)
+        keep = ndimage.gaussian_filter(1 - moved.astype(np.float32), 2)[..., None]
+        blend = np.clip(last * keep + mine * (1 - keep), 0, 255).round().astype(np.uint8)
+        page.replace_image(i['xref'], pixmap=pymupdf.Pixmap(pymupdf.csRGB, w, h, blend.tobytes(), False))
+        swapped, seen = swapped + (1 - moved.mean()) * w * h, seen + w * h
+    page.get_pixmap(matrix=pymupdf.Matrix(SCALE, SCALE), clip=pymupdf.Rect(*CLIP)).save(out)
+    print(f'  map.png: {swapped / seen:.1%} of the painting is the sharper copy')
+
+
+def px(b, dy=0.0):
+    """A box of the page in the image's pixels (the page's own origin), dy pt lower."""
+    return tuple(round(v * SCALE) for v in (b[0], b[1] + dy, b[2], b[3] + dy))
+
+
+def tile(doc, xref):
+    p = pymupdf.Pixmap(doc, xref)
+    if p.colorspace.n != 3 or p.alpha:
+        p = pymupdf.Pixmap(pymupdf.csRGB, p)
+    return Image.open(io.BytesIO(p.tobytes('png'))).convert('RGB')
 
 
 def glyphs():
@@ -89,7 +138,7 @@ def glyphs():
 def lines():
     out = os.path.join(W, 'pieces.json')
     # each colour in both its shades (the lines and the halos use either), merged into one class below
-    cols = [a for k, cs in HALO.items() if k != 'park' for i, c in enumerate(cs)
+    cols = [a for k, cs in HALO.items() if k != 'park' for i, c in enumerate(cs) if c != INK
             for a in ('--color', f'{k}{i}={rgb(c)}')]
     print(' ', run('python3', f'{T}/pdf_outline_lines.py', PDF, '--clip', ','.join(map(str, CLIP)), '--scale',
                    str(SCALE), *cols, '--max-width', '2.5', '--min-length', '3', *ex(),

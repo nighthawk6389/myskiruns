@@ -1,42 +1,16 @@
 {
  "reviews": {
-  "eagle-chute": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
-   "by": "claude",
-   "labelAt": [
-    33.74,
-    16.0
-   ]
-  },
-  "bobcat-bowl": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
-   "by": "claude",
-   "labelAt": [
-    38.56,
-    24.59
-   ]
-  },
   "playground": {
    "status": "no-line",
    "polylines": [],
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
+   "at": "2026-12-30T15:23:21.000Z",
    "by": "claude",
    "labelAt": [
     24.55,
-    27.61
+    27.6
    ]
   },
   "forerunner": {
@@ -45,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
+   "at": "2026-12-30T15:23:21.000Z",
    "by": "claude",
    "labelAt": [
     23.9,
-    32.34
+    32.33
    ]
   },
   "pinball": {
@@ -58,24 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
+   "at": "2026-12-30T15:23:21.000Z",
    "by": "claude",
    "labelAt": [
     19.73,
-    33.6
-   ]
-  },
-  "bear-crawl": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
-   "by": "claude",
-   "labelAt": [
-    26.61,
-    33.6
+    33.63
    ]
   },
   "the-straits": {
@@ -84,11 +45,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
+   "at": "2026-12-30T15:23:21.000Z",
    "by": "claude",
    "labelAt": [
     17.83,
-    35.55
+    35.53
    ]
   },
   "moonshine": {
@@ -97,11 +58,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
+   "at": "2026-12-30T15:23:21.000Z",
    "by": "claude",
    "labelAt": [
     21.54,
-    35.55
+    35.53
    ]
   },
   "pipeline": {
@@ -110,24 +71,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
+   "at": "2026-12-30T15:23:21.000Z",
    "by": "claude",
    "labelAt": [
     19.41,
-    49.06
-   ]
-  },
-  "lynx-luge": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
-   "by": "claude",
-   "labelAt": [
-    7.51,
-    65.44
+    49.05
    ]
   },
   "carpet-bowl": {
@@ -136,11 +84,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-10T04:12:56.000Z",
+   "at": "2026-12-30T15:23:21.000Z",
    "by": "claude",
    "labelAt": [
-    74.22,
-    93.17
+    74.06,
+    93.97
    ]
   }
  }

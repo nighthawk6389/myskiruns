@@ -431,7 +431,9 @@ Each settles a question only together with a crop of the map: a decision says wh
 
 ## A new season's map
 
-1. Download the new edition (the URL pattern usually just changes its date) and compare it with the app's image:
+1. Download the new edition (the URL pattern usually just changes its date; Vail Resorts' sites moved this season to
+   `/-/aemasset/digital-experience-assets-library/{destination-resorts,regional-west-resorts,regional-east-resorts}/<resort>/mountain-operations/winter-2026-2027/<date>_<XX>_winter-trail_map_001.pdf`,
+   and a file can be there weeks before the page links it: `find_source.cjs dates`) and compare it with the app's image:
    `editions_diff.py --old public/maps/<x>.jpg --new <file> --paths <trailPaths.json>` registers the two and draws every
    place they differ side by side, with the trails it touches. Read every sheet. The place it finds can be small (a run
    added, a name moved), and a map with no difference is the same map: say so in `regen.sh` and stop.
@@ -459,7 +461,7 @@ Each settles a question only together with a crop of the map: a decision says wh
    What went wrong on the 2026-27 maps, to look for: a line colour that rounds to another key (0.896 before, 0.894 now), so
    a whole style is missed (Whistler's every black line and name: compare the counts of pieces, names and symbols with the last edition's first); a decision's point exactly on a junction, now nearest to the other line; a name's text object
    set backwards (`RENAME` it); a sponsor's logo in the lines' colours; one path drawn twice, solid and faded (compare
-   lines by distance, not by vertices); lines running on hidden past an inset's frame; signs faded where an area is closed, read as no names (`EXTRA`); names turned into outlines (take last season's text: Big Sky's South Face, Breckenridge); a name drawn once more in white as its halo (skip white: Winter Park); outlined letters taken for symbols; a new inset or sign giving extra pieces; a painting embedded at a lower resolution than last season's (put the old one back: Winter Park's `align.py`), or under another `--xref`; `map.png` left in the work folder from the old edition; two sections of one run bridged across woods by `trails:apply` (`lines.apart`: Vail).
+   lines by distance, not by vertices); lines running on hidden past an inset's frame; signs faded where an area is closed, read as no names (`EXTRA`); names turned into outlines (take last season's text: Big Sky's South Face, Breckenridge); a name drawn once more in white as its halo (skip white: Winter Park); outlined letters taken for symbols; a new inset or sign giving extra pieces; a painting embedded at a lower resolution than last season's (put the old one back: Winter Park's `align.py`, Northstar's tiles, Crested Butte), or under another `--xref`; `map.png` left in the work folder from the old edition; two sections of one run bridged across woods by `trails:apply` (`lines.apart`: Vail).
    - **A map a person has reviewed** (Killington): their review goes over with `carry_review.py`: `save` before the new data
      replaces the old (the overlays they confirmed, in px of the new image: `--matrix` from `editions_diff.py`), `names`
      for the pieces each reviewed trail lies along, `clear` and `apply` around `pdf_resort.py` in `regen.sh`. Look at every
@@ -1076,6 +1078,10 @@ and text** (`resort.py`, `decisions.py`, `header.txt`, `regen.sh`, all run by `p
 - **Source:**
   `https://www.huntermtn.com/-/aemasset/sitecore/hunter/maps/winter-2025-2026/20251122_HU_winter-trail_map_001.pdf`
   (`fetch_pdf.cjs` from the trail-map page). The painting is vectors too (246,000 drawings: rendering takes 30 s).
+  The 2026-27 PDF (`.../regional-east-resorts/hunter/mountain-operations/winter-2026-2027/20261228_HU_winter-trail_map_001.pdf`,
+  not yet linked by the page on 2026-12-30) is a flattened export at 78 dpi, its names in another font that run into each
+  other: compared with the app's map, every name, line and symbol (73 of 73 by colour) is the same, and only the tubing
+  area's sponsor logo is gone, so the data and the sharper image stay. Look again if the page links a better export.
 - **Route:** `extract_pdf_vectors.py` (0.38 pt strokes in the three colours, `--min-length 0.8`: ten real stubs
   between a symbol and the next trail are under 4 pt), `pdf_labels.py`, `pdf_symbols.py --rounded` (rounded
   corners; a double diamond is one outline), `pdf_resort.py hunter`.
@@ -1708,8 +1714,9 @@ the trail report's lift areas · `tools/trailmap/resorts/buttermilk/`.
 125 trails (119 + 6) · Utah · one map · areas: the trail report's lift areas (Strawberry, Needles with Porcupine's
 runs, John Paul), each with the elevation printed where its lifts top out · `tools/trailmap/resorts/snowbasin/`.
 
-- **Source:** the 2025-26 PDF that snowbasin.com's trail-maps page links ("for Ikon, reduced", plain curl; the page
-  shows a JPG of it; skimap.org's map 34864 is the same file): one InDesign page, James Niehues's painting at about
+- **Source:** the 2025-26 PDF that snowbasin.com's trail-maps page linked last season ("for Ikon, reduced"), from
+  skimap.org's copy (map 34864, the same file): in December 2026 the page has only a JPG of that map and the PDF's
+  address is gone; no 2026-27 map yet. One InDesign page, James Niehues's painting at about
   2 px/pt under vector lines. Lines: 2.25 pt strokes in black, blue and green, each drawn again at 1.13 pt over
   itself; the Olympic downhill courses are black lines in a yellow casing, the "easier way down" yellow dashes over
   a blue or green line, the area-access gates black Π icons stroked at the trails' width. Four blue lines are filled
@@ -1946,18 +1953,25 @@ areas too) · `tools/trailmap/resorts/schweitzer/`.
 
 ## Northstar
 
-99 trails (83 + 16) · California · one map · areas: the trail report's (Mt. Pluto, The Backside, Northwest Territory,
+101 trails (89 + 12) · California · one map · areas: the trail report's (Mt. Pluto, The Backside, Northwest Territory,
 Lookout Mountain, the Village; the terrain parks Mt. Pluto's) · `tools/trailmap/resorts/northstar/`.
 
-- **Source:** the 2025-26 PDF northstarcalifornia.com's trail-map page links (Vail Resorts: fetched from inside the
-  page, `fetch_pdf.cjs`; skimap.org's map 36907 is the same file), page 1 (page 2 is the village directory): Alex
-  Tait's painting in 100 tiles at 150 dpi under an Illustrator vector layer. Every trail line is a filled outline
+- **Source:** the 2026-27 PDF northstarcalifornia.com's trail-map page links (Vail Resorts: fetched from inside the
+  page, `fetch_pdf.cjs`), page 1 (page 2 is the village directory): Alex
+  Tait's painting in 103 tiles under an Illustrator vector layer. The tiles are 72 dpi; the 2025-26 PDF's (skimap.org's
+  map 36907 is the same file) are 150, so `prepare.py` swaps each for its sharper copy inside the PDF, which keeps the
+  page's own clips (pasting tiles by their boxes painted the off-piste zones as rectangles), but where the two differ,
+  blurred: the white boxes are blended into the tiles, and some moved. The page sits 0.483 pt lower (`CLIP`). Every trail line is a filled outline
   (the artwork's strokes outlined and united), blue, black or green, each colour in two shades; where runs meet, one
   outline holds several of them. Names are white capitals on the line itself, each letter haloed by a fill in the
   line's colour: outlined glyphs, and some as live text (Frutiger UltraBlack, Folio ExtraBold; a curved one's halo
   copy drawn one letter at a time); the lifts' names white on red bands. Symbols are fills on the line by the name.
-  The terrain parks are orange pills with white names and no line; the Kids Adventure Zone's four are numbered
-  smiley signs on blue squares, named only in their box; Carpet Bowl is printed only in the Mid-Mountain inset.
+  The terrain parks are orange pills with white names and no line; the Kids Adventure Zone's five are numbered
+  smiley signs on blue squares, each on its run's line, named only in their box; Carpet Bowl is printed only in the
+  Mid-Mountain inset (its green pills are carpets: lifts).
+- **2026-27, what changed:** Fun Forest (kids' sign 5) and its line are new; Sugar Pine Glade is printed once, higher
+  up; the inset is redrawn. All 93 runs that had one kept their line to the pixel. Some black names' halos are now pure
+  black (`INK`: a name's colour, never a line's), and one outline came apart where a cut had been (the cut went).
 - **Route:** `prepare.py`: the page at 3 px/pt; the centre lines of the outlines in both shades of each colour
   (`pdf_outline_lines.py`), less the halos (a piece under 25 pt lying on white letters' boxes), the slow zone's
   hatching, closed outlines under 80 pt and three icons drawn in the trail colours; the glyphs read once on contact
@@ -1965,13 +1979,16 @@ Lookout Mountain, the Village; the terrain parks Mt. Pluto's) · `tools/trailmap
   copy's; symbols from `pdf_symbols.py`, less the kids' signs' squares. The legend, the Mid-Mountain inset, the kids'
   box and the partners' bar are left out. `pdf_resort.py` with `ALONG_NEAREST`, `ALONG_FIRST`, `NO_STRETCH_BESIDE`;
   ten names printed in two parts joined (`JOIN`, `JOIN_GAP` 40 pt, AXE read as EX: renamed), the lifts' names dropped,
-  Cowboy Pass and Bearly their labels' stretch (`LABEL_LINE`), the kids' four and Carpet Bowl as `EXTRA` markers.
-- **Rebuild:** `tools/trailmap/resorts/northstar/regen.sh` (3 min: the outlines' centre lines are slow); it checks
-  the PDF's SHA-256.
-- **Truth:** the trail report (`report.json`): the terrain feed of the terrain-and-lift-status page as Common Crawl
-  captured it on 2026-02-19 (the reports README, "Northstar"), 103 rows. Every printed name is on it and every rating
-  agrees; not printed: Coyote Crossing, Drifter Connector, Lower Chute (a terrain-park run; the unnamed line with a
-  square below The Chute's foot may be it).
+  Cowboy Pass and Bearly their labels' stretch (`LABEL_LINE`), the kids' five, Lower Chute and Carpet Bowl `EXTRA` names.
+- **Rebuild:** `tools/trailmap/resorts/northstar/regen.sh` (2 min: the outlines' centre lines are slow); it checks
+  both PDFs' SHA-256s.
+- **Truth:** the trail report (`report.json`): the terrain feed of the terrain-and-lift-status page on 2026-12-30,
+  105 rows. Every printed name but Fun Forest is on it and every rating agrees; not printed: Coyote Crossing, Drifter
+  Connector, Lil Stash, Shortcut, Wagon Wheel KAZ. **Lines the map names without printing the name by them:** the kids'
+  signs sit on their runs' lines (until 2026-12-30 those were taken for unnamed links and the kids' runs were dots):
+  OpenStreetMap runs Bobcat Bowl from West Ridge's foot to Goldmine and Bear Crawl off The Chute exactly so
+  (`osm_check.py topo`), and it carries The Chute on across Skid Trail to Lumberjack, the piece the report calls Lower
+  Chute (blue, Mt. Pluto).
 - **Decisions** (every piece settled on crops; `tools/archive/northstar/colour_crops.py` draws each piece in its own
   colour, `sharp_turns.py` finds where a centre line turns back into another run's line, `on_points.py` the points
   either side of a cut, `overlaps.py` two named pieces along one line): 30 cuts where one outline carries several
@@ -1982,13 +1999,12 @@ Lookout Mountain, the Village; the terrain parks Mt. Pluto's) · `tools/trailmap
   down Christmas Tree's line); three trims where a run's outline goes on along another's to their common foot (Home
   Run's doubled stretch, Stump Alley onto Luggi's, Castle Peak onto Drifter's); lines no name is printed on that go
   on from a run given its name (Iron Horse from the summit and on to the Backside Express, Prosser's summit line,
-  Christmas Tree's two run-outs, Timber Line to its lift, Overland Trail's under its two-line name); 24 pieces no
-  trail: label leaders, missed letter halos and badges, and links with no name (from West Ridge's foot to Goldmine,
-  under the Lookout Link, below The Chute, past the kids' signs). Markers: the parks, the glades, the kids' four,
-  Carpet Bowl.
+  Christmas Tree's two run-outs, Timber Line to its lift, Overland Trail's under its two-line name); 16 pieces no
+  trail: label leaders, missed letter halos and badges, and links with no name (under the Lookout Link, from the
+  Gulch's circle to Home Run's top). Markers: the parks, the glades, Carpet Bowl.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 17 sheets, every cell read; Crosscut's, Upper Main
   Street's, West Ridge's, The Chute's and Schwarzstrasse's extra lines, and Christmas Tree's doubled stretch, fixed
-  and read again); `compare.py` against the report; hover 265/265.
+  and read again); the 2026-27 map's six new lines on crops; `compare.py` against the report; hover 279/279.
 
 ## Beaver Creek
 
@@ -2204,9 +2220,12 @@ Revelation Lift and its hike-to terrain) · `tools/trailmap/resorts/telluride/`.
 161 trails (91 + 70) · Colorado · two panels: Crested Butte (the whole map), Teocalli Bowls · areas: the report's (Front
 Side, Back Side, North Face, High Lift, Ten Peaks, Learning Area) · `tools/trailmap/resorts/crested-butte/`.
 
-- **Source:** the 2025-26 trail map PDF skicb.com's trail-maps page links (Vail Resorts: fetched from inside the page,
-  `fetch_pdf.cjs`; skimap.org's map 36782 is the same file), page 2 (page 1 is the base area): James Niehues's painting
-  embedded at only 72 dpi under an InDesign vector layer. The CDN has no copy of it (no dated `_CB_winter-trail_map`
+- **Source:** the 2026-27 trail map PDF on skicb.com's file server (`20261208_CB_winter-trail_map_001.pdf`, found with
+  `find_source.cjs dates`; on 2026-12-30 the trail-maps page still linked last season's), page 2, cut to its trim box
+  (`prepare.py`: `trim()`; the new page has 21 pt of bleed around it): the runs, names and symbols are the 2025-26
+  edition's (skimap.org's map 36782) to the last outline, and so are the overlays; what changed is an icon at the base,
+  the partners' band and three letters' outlines (read again). The map is page 2 (page 1 is the base area): James
+  Niehues's painting embedded at only 72 dpi under an InDesign vector layer. The CDN has no copy of it (no dated `_CB_winter-trail_map`
   name answers on scene7), but skimap.org's 2022-23 PDF (map 23099) embeds the same painting at 269 dpi and the
   Teocalli inset's at 300: identical to this season's but for the JPEG's noise (compared blurred, no difference over
   11 levels), so they are swapped in for this season's before the page is rendered (`matte_pdf_layer.py --replace`,
@@ -2223,7 +2242,7 @@ Side, Back Side, North Face, High Lift, Ten Peaks, Learning Area) · `tools/trai
   letter's box, within 0.15 pt) is no line either; `--undashed black`, so the boundary's and fences' dots are never
   chained into a line; `--linked black --link-gap 8.5`, which joins the black runs' dashes end to end where two ends
   face each other (the end directions over 5 pt: a rounded cap curls the last one); the strokes added (`--append`).
-  Glyphs read once on contact sheets (`letters.json`, 258 shapes; symbols up to 14 pt, `--max-size 14`, the diamonds
+  Glyphs read once on contact sheets (`letters.json`, 261 shapes; symbols up to 14 pt, `--max-size 14`, the diamonds
   being 11 tall; `--rect-squares`), words split at 1.6 pt; I and l are one shape (an l inside a word). `pdf_resort.py`
   with `SYMBOL_CENTRE` and `SYMBOL_REACH` 16 pt (the EX above a name's middle), `END_REACH` 11 pt (wide halos and EZ
   signs in the line's gap), 60 names printed in two or three parts joined (`JOIN`, `JOIN_GAP` 30 pt: ROLLER and COASTER
@@ -2232,15 +2251,14 @@ Side, Back Side, North Face, High Lift, Ten Peaks, Learning Area) · `tools/trai
   (the top of the High Lift and the cat road out are no runs), at the number with its double diamond (`numbers.json`;
   the panel's clip is its image, so its glades' markers land in percent of it).
 - **Rebuild:** `tools/trailmap/resorts/crested-butte/regen.sh` (1 min); it checks both PDFs' SHA-256s.
-- **Truth:** the trail report (`report.json`): the terrain feed of the lift-and-terrain-status page in Common Crawl's
-  capture of 2026-02-12 (CC-MAIN-2026-08; the page is `lift-and-terrain-status.aspx` here, not
-  `terrain-and-lift-status`), 167 rows, the three conveyors' beginner areas left out. Spellings are the report's
+- **Truth:** the trail report (`report.json`): the terrain feed of the lift-and-terrain-status page on 2026-12-30
+  (the page is `lift-and-terrain-status.aspx` here, not `terrain-and-lift-status`), 168 rows, the three conveyors' beginner areas left out. Spellings are the report's
   (Houston's Access for HOUSTON ACCESS, Fredo's North Face Cliffs for FREDO'S, Teo 2 for TEOCALLI 2 BOWL, Ally Loop for
   ALLEY LOOP, Spellbound Glade, Roosters Run, Upper Keystone and Lower North Star for the KEYSTONE and NORTH STAR printed
   above them). Every printed symbol agrees with the report; Avery, Eflin's Way, Lower North Star, Mach 1, Robel's,
   Easy Out, Banana High Entrance and Silver Queen Road print none and take its rating (`DEFAULT_SYMBOL`). Printed but
   not in it: Lower Crystal, Middle Championship (black: one run with Upper and Lower Championship). Not printed:
-  Breakfast Trail, Fallaway, Middle International, Short Cut, Upper Roller Coaster. Areas' elevations: no lift
+  Breakfast Trail, Bubba's Way Jib Park, Fallaway, Middle International, Short Cut, Upper Roller Coaster. Areas' elevations: no lift
   elevations are published, so each area's highest lift's top is OpenStreetMap's lift line on the USGS's 10 m
   elevation model (`tools/trailmap/lift_tops.py`, api.opentopodata.org); High Lift's the summit as printed (12,162 ft).
 - **Decisions** (`panels/main/decisions.py`, every piece settled on per-piece crops): squares printed on a run's line

@@ -1,4 +1,4 @@
-"""Crested Butte Mountain Resort's 2025-26 trail map: one page of the PDF (James Niehues's painting under a vector
+"""Crested Butte Mountain Resort's 2026-27 trail map: one page of the PDF (James Niehues's painting under a vector
 layer of outlined lines and names), with the Teocalli Bowls inset on its own panel. Read by
 tools/trailmap/pdf_resort.py, panel by panel (panels/<panel>/resort.py and decisions.py, which take NAMES, AREA_OF
 and the rest from here); prepare.py extracts them."""
@@ -9,8 +9,8 @@ import re
 # the map panels, in the order the app's panel switcher shows them (src/resorts.ts names them the same)
 PANELS = [('main', 'Crested Butte'), ('teocalli-bowls', 'Teocalli Bowls')]
 
-# the trail report (report.json: the terrain feed of skicb.com's lift-and-terrain-status page, as Common Crawl
-# captured it on 2026-02-12); the three beginner areas at the conveyors are no runs
+# the trail report (report.json: the terrain feed of skicb.com's lift-and-terrain-status page on
+# 2026-12-30); the three beginner areas at the conveyors are no runs
 REPORT = [t for t in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'report.json')))['trails']
           if not t[0].startswith('Beginner Area')]
 # the report's areas, each with the top of its highest lift (tools/trailmap/lift_tops.py: OpenStreetMap's lift

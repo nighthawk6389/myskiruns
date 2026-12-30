@@ -20,36 +20,36 @@ CHECKED = [
     ((2302, 923), 'Iron Horse'),  # its line out from under the Promised Land Express's band, to where Why Not leaves
     ((1100, 1042), 'Christmas Tree'),  # its run-out from CHRISTMAS to the Lumberjack circle
     ((1088, 1142), 'Christmas Tree'),  # and its line on from CHRISTMAS down to the Arrow Express's foot
+    # the Kids Adventure Zone's numbered signs, each on its run's line (the names are in the box, top left)
+    ((1346, 437), 'Eagle Chute'),  # sign 1: from The Flume to Crosscut's line
+    ((1425, 745), 'Bobcat Bowl'),  # sign 2: from West Ridge's foot to Goldmine's square (so it runs in OpenStreetMap)
+    ((1032, 968), 'Bear Crawl'),  # sign 3: off Lower Chute's line, its square below (OpenStreetMap: from The Chute)
+    ((353, 1677), 'Lynx Luge'),  # sign 4: from the Village Express's top to The Woods
+    ((781, 1628), 'Fun Forest'),  # sign 5: new in 2026-27, with its line
+    # The Chute's line on below Skid Trail, down to Lumberjack (one run in OpenStreetMap); no name printed: the
+    # report's Lower Chute (blue, Mt. Pluto), the only run of its area and rating the map has no name for there
+    ((1093, 760), 'Lower Chute'), ((1119, 854), 'Lower Chute'),
 ]
 UNNAMED = [
     # leader lines (from a label to its dot) drawn in the line colours
-    ((768, 1618), 'leader: Ski & Snowboard School'), ((630, 1557), 'leader: the Lodge at Big Springs'),
+    ((739, 1625), 'leader: Ski & Snowboard School'), ((630, 1557), 'leader: the Lodge at Big Springs'),
     ((562, 1417), 'leader: the cross-country centre'), ((998, 1597), 'leader: The Ritz-Carlton'),
-    ((534, 805), 'leader: the Teams Foundation Competition Arena'),
     # letters' halos and icons the extraction's filters missed
-    ((1350, 1542), 'halo of a letter of LOOKOUT BYPASS'), ((2680, 993), 'halo of a letter of DOWN UNDER'),
-    ((2706, 1043), 'halo of a letter of DOWN UNDER'), ((912, 508), 'halo of a letter of DUTCHMAN'),
+    ((1350, 1542), 'halo of a letter of LOOKOUT BYPASS'), ((2706, 1043), 'halo of a letter of DOWN UNDER'), ((912, 508), 'halo of a letter of DUTCHMAN'),
     ((1288, 483), 'halo of a letter of CROSSCUT'), ((2578, 920), 'halo of a letter of LOWER BURNOUT'),
     ((1104, 948), 'halo of a letter of LUMBERJACK'), ((1354, 244), 'the M of the Mt. Pluto lettering'),
-    ((228, 1259), 'the cross-country badge'), ((612, 507), 'the Terrain Parks badge'),
+    ((228, 1259), 'the cross-country badge'),
     # lines with no name printed on them
-    ((353, 1677), 'a link from the Village Express\'s top past Kids Adventure Zone 4 to The Woods: no name printed'),
-    ((1346, 437), 'a blue link from The Flume past Kids Adventure Zone 1 to Crosscut\'s line: no name printed'),
     ((1161, 1414), 'a traverse from the Gulch\'s circle under Lower Pioneer to Home Run\'s top and Lower Pioneer\'s '
                    'sign: no name printed'),
-    ((1119, 854), 'a link from the line below The Chute to Lumberjack: no name printed'),
     ((1029, 1855), 'a link from The Glades\' sign round to Timber Line\'s foot: no name printed'),
     ((1295, 1010), 'Northern Lights\' outline doubling Christmas Tree\'s line under CHRISTMAS'),
-    ((1425, 745), 'a link from West Ridge\'s foot past Upper Jibboom\'s square to Goldmine\'s: no name printed'),
-    ((1032, 968), 'the line on below Skid Trail from The Chute\'s foot, with a square of its own and no name printed '
-                  '(perhaps the report\'s Lower Chute)'),
     ((1754, 1072), 'a link from Schwarzstrasse\'s square west under the Lookout Link to The Face\'s: no name printed '
                    '(Schwarzstrasse goes on south)'),
 ]
 CUTS = [
-    # the summit of Mt. Pluto: Upper Grouse Alley up to it, The Plunge down from it, Spring Board up to West Ridge
-    # from The Plunge's foot (one outline: a V at each)
-    ((1665, 193), (1691, 179)), ((1467, 561), (1445, 578)),
+    ((1032, 968), (1088, 824)),  # Bear Crawl up to where it leaves Lower Chute's line
+    ((1665, 193), (1691, 179)),  # the summit of Mt. Pluto: Upper Grouse Alley up to it, The Plunge down from it
     ((1721, 180), (1693, 176)),  # Polaris up to the summit, Burnout down from it
     ((1675, 450), (1698, 436)),  # Axe Handle up to West Ridge, Stump Alley down from it
     # Cascades up to Luggi's foot, the stretch labelled Axe Handle up to where Axe Handle's own line joins, Lower

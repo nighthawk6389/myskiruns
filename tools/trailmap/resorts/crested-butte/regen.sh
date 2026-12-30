@@ -1,6 +1,6 @@
 #!/bin/bash
 # Crested Butte: rebuild the app data (src/data/resorts/crested-butte/: one trail list, and per map panel in
-# panels/<panel>/ its pieces, proposals, reviews and overlays) from the 2025-26 trail map PDF, the 2022-23 PDF's
+# panels/<panel>/ its pieces, proposals, reviews and overlays) from the 2026-27 trail map PDF, the 2022-23 PDF's
 # sharper copy of the same painting, the map's reading (resort.py, panels/<panel>/resort.py, letters.json,
 # teocalli_letters.json, report.json) and the naming decisions (panels/<panel>/decisions.py). Run from anywhere;
 # working files go to $CRESTED_BUTTE_WORK (default work/crested-butte, git-ignored).
@@ -17,15 +17,13 @@ T=tools/trailmap
 export CRESTED_BUTTE_WORK=${CRESTED_BUTTE_WORK:-$PWD/work/crested-butte}; W=$CRESTED_BUTTE_WORK
 mkdir -p "$W"
 
-# 1. the sources: this season's trail map PDF (skicb.com's trail-maps page; Vail Resorts' sites refuse curl, so it
-# is fetched from inside the page; skimap.org's map 36782 is the same file), and the 2022-23 PDF (skimap.org's map
-# 23099), whose painting is the same at 269 dpi
-if [ ! -f "$W/crested-butte_2025-26.pdf" ]; then
-  curl -sSfL -A 'Mozilla/5.0' -o "$W/crested-butte_2025-26.pdf" 'https://skimap.org/skimaps/view/36782' ||
-    PLAYWRIGHT_PATH=${PLAYWRIGHT_PATH:-$(npm root -g)/playwright} node $T/fetch_pdf.cjs 'https://www.skicb.com/the-mountain/about-the-mountain/trail-maps.aspx' \
-      'https://www.skicb.com/-/aemasset/sitecore/crested-butte/maps/winter-2025-2026/20251103_CB_winter-trail_map_001.pdf' \
-      "$W/crested-butte_2025-26.pdf"
-fi
+# 1. the sources: this season's trail map PDF (Vail Resorts' sites refuse curl, so it is fetched from inside skicb.com's
+# trail-maps page, which on 2026-12-30 still linked last season's), and the 2022-23 PDF (skimap.org's map 23099), whose
+# painting is the same at 269 dpi
+[ -f "$W/crested-butte_2026-27.pdf" ] ||
+  PLAYWRIGHT_PATH=${PLAYWRIGHT_PATH:-$(npm root -g)/playwright} node $T/fetch_pdf.cjs 'https://www.skicb.com/the-mountain/about-the-mountain/trail-maps.aspx' \
+    'https://www.skicb.com/-/aemasset/digital-experience-assets-library/regional-west-resorts/crested-butte/mountain-operations/winter-2026-2027/20261208_CB_winter-trail_map_001.pdf' \
+    "$W/crested-butte_2026-27.pdf"
 [ -f "$W/crested-butte_2022-23.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/crested-butte_2022-23.pdf" \
   'https://skimap.org/skimaps/view/23099'
 
@@ -37,7 +35,7 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/crested-butte_2025-26.pdf" 2abcca154d1286c27ce188108d3f5cfe0939cf41427c081f65c06b965ca4d2d6  # 12754648 bytes
+check "$W/crested-butte_2026-27.pdf" 620d004e7f926a0067e2731f26e3f4489c84f71ead4afcb8144b892970574207  # 12916434 bytes
 check "$W/crested-butte_2022-23.pdf" 707cd12b281b1d22de0a17d539549cb398d632a436acfc43efca7563156b353c  # 51542890 bytes
 
 # 2. per panel: the map image, the line pieces, the names and the symbols (prepare.py)

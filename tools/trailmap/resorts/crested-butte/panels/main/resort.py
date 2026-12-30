@@ -1,4 +1,4 @@
-"""Crested Butte, the main panel: the 2025-26 trail map PDF's second page (James Niehues's painting under filled
+"""Crested Butte, the main panel: the 2026-27 trail map PDF's second page (James Niehues's painting under filled
 outlines and outlined names in the runs' colours). Read by tools/trailmap/pdf_resort.py; ../../prepare.py extracts
 it."""
 import importlib.util
@@ -11,7 +11,7 @@ _spec.loader.exec_module(TOP)
 
 CLIP = (0, 0, 1436, 946)  # PDF points: the page left of the legend, above the partners' band
 SCALE = 3  # map px per PDF point
-SOURCE = ('Crested Butte 2025-26 trail map PDF (skicb.com), page 2: the centre lines of the blue, green and black '
+SOURCE = ('Crested Butte 2026-27 trail map PDF (skicb.com), page 2: the centre lines of the blue, green and black '
           'outlines, tools/trailmap/resorts/crested-butte/prepare.py; percent of the map image')
 SYMBOL_REACH = 16  # pt from a name's first or last character (or its middle) to its symbol
 SYMBOL_CENTRE = True  # the extreme terrain's EX printed above the middle of its name

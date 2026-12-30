@@ -12,7 +12,7 @@
     136,
     137,
     138,
-    249
+    245
    ],
    "confidence": "high",
    "mapName": "ASPEN PARK ROAD",
@@ -23,7 +23,7 @@
     2,
     3,
     61,
-    251
+    247
    ],
    "confidence": "high",
    "mapName": "BANANA EXIT",
@@ -41,7 +41,7 @@
    "polylines": [
     4,
     5,
-    268
+    264
    ],
    "confidence": "high",
    "mapName": "BUCKLEY",
@@ -51,7 +51,7 @@
    "polylines": [
     57,
     58,
-    242
+    238
    ],
    "confidence": "high",
    "mapName": "CRYSTAL",
@@ -59,7 +59,7 @@
   },
   "flatiron": {
    "polylines": [
-    234
+    230
    ],
    "confidence": "high",
    "mapName": "FLATIRON",
@@ -69,7 +69,7 @@
    "polylines": [
     42,
     43,
-    275
+    271
    ],
    "confidence": "high",
    "mapName": "HOUSTON",
@@ -87,7 +87,7 @@
   },
   "jokerville": {
    "polylines": [
-    240
+    236
    ],
    "confidence": "high",
    "mapName": "JOKERVILLE",
@@ -96,7 +96,7 @@
   "kubler": {
    "polylines": [
     44,
-    264
+    260
    ],
    "confidence": "high",
    "mapName": "KUBLER",
@@ -105,7 +105,7 @@
   "lower-championship": {
    "polylines": [
     179,
-    266
+    262
    ],
    "confidence": "high",
    "mapName": "LOWER CHAMPIONSHIP",
@@ -114,7 +114,7 @@
   "lower-crystal": {
    "polylines": [
     155,
-    247
+    243
    ],
    "confidence": "high",
    "mapName": "LOWER CRYSTAL",
@@ -124,8 +124,8 @@
    "polylines": [
     60,
     133,
-    220,
-    260
+    216,
+    256
    ],
    "confidence": "high",
    "mapName": "LOWER INTERNATIONAL",
@@ -135,7 +135,7 @@
    "polylines": [
     19,
     20,
-    271
+    267
    ],
    "confidence": "high",
    "mapName": "LOWER KEYSTONE",
@@ -143,7 +143,7 @@
   },
   "lower-smith-hill": {
    "polylines": [
-    280
+    276
    ],
    "confidence": "high",
    "mapName": "LOWER SMITH HILL",
@@ -152,7 +152,7 @@
   "lower-twister": {
    "polylines": [
     182,
-    229
+    225
    ],
    "confidence": "high",
    "mapName": "LOWER TWISTER",
@@ -179,7 +179,7 @@
     23,
     24,
     45,
-    267
+    263
    ],
    "confidence": "high",
    "mapName": "MINERAL POINT",
@@ -199,7 +199,7 @@
     18,
     21,
     46,
-    252
+    248
    ],
    "confidence": "high",
    "mapName": "PEANUT",
@@ -208,7 +208,7 @@
   "peoria": {
    "polylines": [
     150,
-    246
+    242
    ],
    "confidence": "high",
    "mapName": "PEORIA",
@@ -218,7 +218,7 @@
    "polylines": [
     40,
     41,
-    272
+    268
    ],
    "confidence": "high",
    "mapName": "POVERTY GULCH",
@@ -229,7 +229,7 @@
     49,
     51,
     52,
-    253
+    249
    ],
    "confidence": "high",
    "mapName": "ROLLERCOASTER",
@@ -238,7 +238,7 @@
   "silver-queen-road": {
    "polylines": [
     143,
-    235
+    231
    ],
    "confidence": "high",
    "mapName": "SILVER QUEEN ROAD",
@@ -247,8 +247,8 @@
   "sylvanite": {
    "polylines": [
     8,
-    217,
-    258
+    213,
+    254
    ],
    "confidence": "high",
    "mapName": "SYLVANITE",
@@ -256,8 +256,8 @@
   },
   "t-bar-road": {
    "polylines": [
-    219,
-    270
+    215,
+    266
    ],
    "confidence": "high",
    "mapName": "T-BAR ROAD",
@@ -276,7 +276,7 @@
    "polylines": [
     47,
     50,
-    255
+    251
    ],
    "confidence": "high",
    "mapName": "TULSA",
@@ -286,7 +286,7 @@
    "polylines": [
     55,
     56,
-    239
+    235
    ],
    "confidence": "high",
    "mapName": "TWISTER",
@@ -304,8 +304,8 @@
   "upper-international": {
    "polylines": [
     59,
-    218,
-    245
+    214,
+    241
    ],
    "confidence": "high",
    "mapName": "UPPER INTERNATIONAL",
@@ -314,7 +314,7 @@
   "upper-keystone": {
    "polylines": [
     149,
-    238
+    234
    ],
    "confidence": "high",
    "mapName": "UPPER KEYSTONE",
@@ -330,8 +330,8 @@
   },
   "upper-smith-hill": {
    "polylines": [
-    221,
-    262
+    217,
+    258
    ],
    "confidence": "high",
    "mapName": "UPPER SMITH HILL",
@@ -342,7 +342,7 @@
     131,
     132,
     168,
-    287
+    283
    ],
    "confidence": "high",
    "mapName": "WARMING HOUSE HILL",
@@ -353,7 +353,7 @@
     69,
     156,
     174,
-    233
+    229
    ],
    "confidence": "high",
    "mapName": "WINDY GAP",
@@ -363,7 +363,7 @@
    "polylines": [
     152,
     153,
-    254
+    250
    ],
    "confidence": "high",
    "mapName": "BEAR",
@@ -373,7 +373,7 @@
    "polylines": [
     94,
     95,
-    278
+    274
    ],
    "confidence": "high",
    "mapName": "BLACK EAGLE",
@@ -392,7 +392,7 @@
    "polylines": [
     79,
     83,
-    281
+    277
    ],
    "confidence": "high",
    "mapName": "BUSHWACKER",
@@ -400,7 +400,7 @@
   },
   "conundrum": {
    "polylines": [
-    294
+    290
    ],
    "confidence": "high",
    "mapName": "CONUNDRUM",
@@ -410,7 +410,7 @@
    "polylines": [
     89,
     127,
-    273
+    269
    ],
    "confidence": "high",
    "mapName": "DAISY",
@@ -429,7 +429,7 @@
    "polylines": [
     90,
     91,
-    282
+    278
    ],
    "confidence": "high",
    "mapName": "FLORESTA",
@@ -456,7 +456,7 @@
     80,
     81,
     82,
-    290
+    286
    ],
    "confidence": "high",
    "mapName": "GUS' WAY",
@@ -465,7 +465,7 @@
   "houstons-access": {
    "polylines": [
     176,
-    250
+    246
    ],
    "confidence": "high",
    "mapName": "HOUSTON'S ACCESS",
@@ -476,7 +476,7 @@
     159,
     160,
     163,
-    276
+    272
    ],
    "confidence": "high",
    "mapName": "LOWER CANAAN",
@@ -485,7 +485,7 @@
   "lower-forest-queen": {
    "polylines": [
     84,
-    256
+    252
    ],
    "confidence": "high",
    "mapName": "LOWER FOREST QUEEN",
@@ -495,7 +495,7 @@
    "polylines": [
     124,
     126,
-    300
+    296
    ],
    "confidence": "high",
    "mapName": "LOWER GALLOWICH",
@@ -506,7 +506,7 @@
     112,
     115,
     116,
-    259
+    255
    ],
    "confidence": "high",
    "mapName": "LOWER RUBY CHIEF",
@@ -515,7 +515,7 @@
   "lower-treasury": {
    "polylines": [
     93,
-    292
+    288
    ],
    "confidence": "high",
    "mapName": "LOWER TREASURY",
@@ -524,7 +524,7 @@
   "meander": {
    "polylines": [
     158,
-    274
+    270
    ],
    "confidence": "high",
    "mapName": "MEANDER",
@@ -543,7 +543,7 @@
   "paradise-access": {
    "polylines": [
     206,
-    279
+    275
    ],
    "confidence": "high",
    "mapName": "PARADISE ACCESS",
@@ -562,7 +562,7 @@
    "polylines": [
     96,
     97,
-    285
+    281
    ],
    "confidence": "high",
    "mapName": "RESURRECTION",
@@ -580,7 +580,7 @@
    "polylines": [
     78,
     157,
-    257
+    253
    ],
    "confidence": "high",
    "mapName": "RUBY ACCESS",
@@ -594,7 +594,7 @@
     68,
     145,
     148,
-    237
+    233
    ],
    "confidence": "high",
    "mapName": "RUBY ROAD",
@@ -603,7 +603,7 @@
   "ruby-steep": {
    "polylines": [
     177,
-    248
+    244
    ],
    "confidence": "high",
    "mapName": "RUBY STEEP",
@@ -629,7 +629,7 @@
   "upper-forest-queen": {
    "polylines": [
     118,
-    243
+    239
    ],
    "confidence": "high",
    "mapName": "UPPER FOREST QUEEN",
@@ -640,7 +640,7 @@
     86,
     88,
     164,
-    269
+    265
    ],
    "confidence": "high",
    "mapName": "UPPER GALLOWICH",
@@ -650,7 +650,7 @@
    "polylines": [
     70,
     117,
-    241
+    237
    ],
    "confidence": "high",
    "mapName": "UPPER RUBY CHIEF",
@@ -661,7 +661,7 @@
     85,
     87,
     92,
-    265
+    261
    ],
    "confidence": "high",
    "mapName": "UPPER TREASURY",
@@ -678,7 +678,7 @@
     120,
     121,
     161,
-    244
+    240
    ],
    "confidence": "high",
    "mapName": "YELLOW BRICK ROAD",
@@ -697,7 +697,7 @@
    "polylines": [
     108,
     109,
-    261
+    257
    ],
    "confidence": "high",
    "mapName": "PINBALL",
@@ -707,7 +707,7 @@
    "polylines": [
     104,
     105,
-    263
+    259
    ],
    "confidence": "high",
    "mapName": "RAMBO",
@@ -719,7 +719,7 @@
     141,
     142,
     144,
-    236
+    232
    ],
    "confidence": "high",
    "mapName": "SCHOFIELD ROAD",
@@ -745,7 +745,7 @@
    "polylines": [
     139,
     140,
-    232
+    228
    ],
    "confidence": "high",
    "mapName": "BANANA HIGH ENTRANCE",
@@ -762,9 +762,9 @@
   "cascade": {
    "polylines": [
     28,
-    222,
-    230,
-    296
+    218,
+    226,
+    292
    ],
    "confidence": "high",
    "mapName": "CASCADE",
@@ -773,8 +773,8 @@
   "columbine-hill": {
    "polylines": [
     25,
-    225,
-    289
+    221,
+    285
    ],
    "confidence": "high",
    "mapName": "COLUMBINE HILL",
@@ -783,8 +783,8 @@
   "deer-pass": {
    "polylines": [
     33,
-    231,
-    304
+    227,
+    300
    ],
    "confidence": "high",
    "mapName": "DEER PASS",
@@ -792,7 +792,7 @@
   },
   "elk-ave": {
    "polylines": [
-    224
+    220
    ],
    "confidence": "high",
    "mapName": "ELK AVE.",
@@ -802,7 +802,7 @@
    "polylines": [
     29,
     30,
-    302
+    298
    ],
    "confidence": "high",
    "mapName": "ELKO PARK",
@@ -814,7 +814,7 @@
     37,
     38,
     39,
-    295
+    291
    ],
    "confidence": "high",
    "mapName": "GUNSIGHT PASS",
@@ -823,9 +823,9 @@
   "homeowners": {
    "polylines": [
     26,
-    226,
-    227,
-    293
+    222,
+    223,
+    289
    ],
    "confidence": "high",
    "mapName": "HOMEOWNERS",
@@ -836,7 +836,7 @@
     48,
     201,
     205,
-    286
+    282
    ],
    "confidence": "high",
    "mapName": "LITTLE LIZZY",
@@ -846,7 +846,7 @@
    "polylines": [
     113,
     114,
-    297
+    293
    ],
    "confidence": "high",
    "mapName": "LITTLE QUEEN",
@@ -863,8 +863,8 @@
   "north-pass": {
    "polylines": [
     27,
-    228,
-    298
+    224,
+    294
    ],
    "confidence": "high",
    "mapName": "NORTH PASS",
@@ -874,7 +874,7 @@
    "polylines": [
     31,
     32,
-    301
+    297
    ],
    "confidence": "high",
    "mapName": "PANION'S RUN",
@@ -884,7 +884,7 @@
    "polylines": [
     34,
     35,
-    299
+    295
    ],
    "confidence": "high",
    "mapName": "PROSPECTOR",
@@ -895,7 +895,7 @@
     173,
     185,
     199,
-    288
+    284
    ],
    "confidence": "high",
    "mapName": "SPLAIN'S GULCH",
@@ -904,8 +904,8 @@
   "topsy": {
    "polylines": [
     186,
-    223,
-    291
+    219,
+    287
    ],
    "confidence": "high",
    "mapName": "TOPSY",
@@ -915,7 +915,7 @@
    "polylines": [
     110,
     111,
-    303
+    299
    ],
    "confidence": "high",
    "mapName": "TWIN BRIDGES",
@@ -925,7 +925,7 @@
    "polylines": [
     6,
     7,
-    283
+    279
    ],
    "confidence": "high",
    "mapName": "AUGUSTA",
@@ -935,7 +935,7 @@
    "polylines": [
     169,
     184,
-    284
+    280
    ],
    "confidence": "high",
    "mapName": "HIGH TIDE",
@@ -944,8 +944,8 @@
   "rustlers-gulch": {
    "polylines": [
     172,
-    216,
-    277
+    212,
+    273
    ],
    "confidence": "high",
    "mapName": "RUSTLER'S GULCH",

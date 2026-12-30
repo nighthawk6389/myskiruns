@@ -5,7 +5,7 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Fifty-five resorts so far, 7,499 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Fifty-five resorts so far, 7,501 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Sunday River, Sugarloaf, Snowshoe, Vail,
 Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat, Snowmass, Aspen
 Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird, Brighton,
@@ -124,7 +124,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Schweitzer | Idaho | 103 (96 + 7) | 2 | two images, no PDF, runs painted with no line: each run's overlay along its printed name, the names and symbols from the interactive maps, the cat tracks routed on their navy lines | `tools/trailmap/resorts/schweitzer/regen.sh` |
 | Sun Valley | Idaho | 133 (99 + 34) | 2 | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both artworks registered on them, the way down's dots the cat tracks' lines | `tools/trailmap/resorts/sun-valley/regen.sh` |
 | Palisades Tahoe | California | 247 (124 + 123) | 3 | three PDFs of strokes and outlined names | `tools/trailmap/resorts/palisades-tahoe/regen.sh` |
-| Northstar | California | 99 (83 + 16) | 1 | PDF lines as filled outlines, one for the runs that meet (cut at each junction), white names haloed in the line's colour | `tools/trailmap/resorts/northstar/regen.sh` |
+| Northstar | California | 101 (89 + 12) | 1 | PDF lines as filled outlines, one for the runs that meet (cut at each junction), white names haloed in the line's colour | `tools/trailmap/resorts/northstar/regen.sh` |
 | Heavenly | California (and Nevada) | 134 (79 + 55) | 2 | its 2026-27 map PDF, lines and names as filled outlines | `tools/trailmap/resorts/heavenly/regen.sh` |
 | Mammoth Mountain | California | 182 (175 + 7) | 2 | a PDF with names as text and no trail lines; its interactive maps' SVGs as the lines | `tools/trailmap/resorts/mammoth/regen.sh` |
 | Big Bear | California | 93 (91 + 2) | 3 | three images, no PDF (Snow Summit, Bear Mountain, Snow Valley): Snow Summit's print's own lines; the other two paint runs with no line, their interactive maps' lines and stretches along the printed names | `tools/trailmap/resorts/big-bear/regen.sh` |
@@ -405,7 +405,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 20,451 of 20,456 points (2026-12-30, all 55 resorts). The five misses are points where
+3. The hover check passes 20,465 of 20,470 points (2026-12-30, all 55 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

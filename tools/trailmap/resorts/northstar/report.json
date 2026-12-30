@@ -1,5 +1,5 @@
 {
- "_source": "Northstar's terrain feed (FR.TerrainStatusFeed, the trail widget's copy) on https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status as Common Crawl captured it on 2026-02-19 (CC-MAIN-2026-08; out of season the feed lists no trails)",
+ "_source": "Northstar's trail report: the trail widget's copy of the terrain feed (FR.TerrainStatusFeed) on https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx on 2026-12-30 (tools/trailmap/reports/README.md)",
  "trails": [
   [
    "Lookout Bypass",
@@ -143,6 +143,11 @@
   ],
   [
    "Lookout Road",
+   "Mt. Pluto",
+   "Blue"
+  ],
+  [
+   "Lower Chute",
    "Mt. Pluto",
    "Blue"
   ],
@@ -302,11 +307,6 @@
    "Blue"
   ],
   [
-   "Lookout Bypass",
-   "Northwest Territory",
-   "Blue"
-  ],
-  [
    "Lower Pioneer",
    "Northwest Territory",
    "Blue"
@@ -318,6 +318,11 @@
   ],
   [
    "Overland Trail",
+   "Northwest Territory",
+   "Blue"
+  ],
+  [
+   "Shortcut",
    "Northwest Territory",
    "Blue"
   ],
@@ -357,12 +362,17 @@
    "Blue"
   ],
   [
-   "Lower Chute",
-   "Terrain Parks",
+   "Wagon Wheel KAZ",
+   "Northwest Territory",
    "Blue"
   ],
   [
    "Forerunner",
+   "Terrain Parks",
+   "TerrainPark"
+  ],
+  [
+   "Lil Stash",
    "Terrain Parks",
    "TerrainPark"
   ],

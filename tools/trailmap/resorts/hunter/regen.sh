@@ -15,7 +15,9 @@ T=tools/trailmap
 export HUNTER_WORK=${HUNTER_WORK:-$PWD/work/hunter}; W=$HUNTER_WORK
 mkdir -p "$W"
 
-# 1. the PDF (huntermtn.com returns an error page to curl: fetch it from inside the page)
+# 1. the PDF (huntermtn.com returns an error page to curl: fetch it from inside the page). A 2026-27 one is on the site's
+#    file server (20261228_HU_winter-trail_map_001.pdf, not linked by the page on 2026-12-30), a flattened export at 78
+#    dpi: the same runs, lines and symbols (the playbook, "Hunter Mountain"), so this one stays the source
 [ -f "$W/hunter.pdf" ] || PLAYWRIGHT_PATH=${PLAYWRIGHT_PATH:-$(npm root -g)/playwright} node $T/fetch_pdf.cjs \
   https://www.huntermtn.com/the-mountain/about-the-mountain/trail-map.aspx \
   https://www.huntermtn.com/-/aemasset/sitecore/hunter/maps/winter-2025-2026/20251122_HU_winter-trail_map_001.pdf \

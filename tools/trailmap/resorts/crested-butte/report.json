@@ -1,5 +1,5 @@
 {
- "_source": "skicb.com's lift-and-terrain-status page, the trail widget's FR.TerrainStatusFeed (feed_04), as Common Crawl captured it on 2026-02-12 (CC-MAIN-2026-08); tools/trailmap/reports/README.md",
+ "_source": "skicb.com's lift-and-terrain-status page (/the-mountain/mountain-conditions/lift-and-terrain-status.aspx), the trail widget's FR.TerrainStatusFeed, on 2026-12-30; tools/trailmap/reports/README.md",
  "trails": [
   [
    "Bubba's Shortcut",
@@ -225,6 +225,11 @@
    "Tower 11 Chutes",
    "Back Side",
    "DoubleBlack"
+  ],
+  [
+   "Bubba's Way Jib Park",
+   "Back Side",
+   "TerrainPark"
   ],
   [
    "Aspen Park Road",

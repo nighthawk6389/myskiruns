@@ -2,8 +2,8 @@
 
     python3 tools/trailmap/resorts/crested-butte/prepare.py      # regen.sh runs it
 
-The 2025-26 trail map PDF (skicb.com's trail-maps page; skimap.org's map 36782 is the same file) has two pages: the
-trail map is the second (page 1). Its painting (James Niehues's) is embedded at only 72 dpi, under an InDesign vector
+The 2026-27 trail map PDF (skicb.com's file server) has two pages: the trail map is the second (page 1), trimmed here to
+its trim box (the 2025-26 edition's page; its runs, names and symbols are the same). Its painting (James Niehues's) is embedded at only 72 dpi, under an InDesign vector
 layer: every run's line a filled outline (the artwork's strokes outlined) in blue, green or black, a few left as 2 to
 2.5 pt strokes; names outlined glyphs in their run's colour (blue, green, a near-black) on white halos; symbols fills
 (squares drawn as rectangles; the extreme terrain's double diamonds with E and X in white); lifts red, their names a
@@ -43,10 +43,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
 T = os.path.join(REPO, 'tools/trailmap')
 ROOT = os.path.abspath(os.environ.get('CRESTED_BUTTE_WORK', os.path.join(REPO, 'work/crested-butte')))
-PDF = os.path.join(ROOT, 'crested-butte_2025-26.pdf')
+SOURCE = os.path.join(ROOT, 'crested-butte_2026-27.pdf')
+PDF = os.path.join(ROOT, 'trimmed.pdf')  # the source with its pages cut to their trim boxes
 OLD = os.path.join(ROOT, 'crested-butte_2022-23.pdf')
 PAGE = 1
-PAINTING, INSET = 6963, 6968  # this season's painting and inset image (xrefs)
+PAINTING, INSET = 6967, 6972  # this season's painting and inset image (xrefs)
 OLD_PAINTING, OLD_INSET = 3687, 3696  # the same images in the 2022-23 PDF
 LETTERS = os.path.join(HERE, 'letters.json')
 TEO_LETTERS = os.path.join(HERE, 'teocalli_letters.json')
@@ -82,6 +83,14 @@ def word(w):
         if w[0] == 'l':
             w = 'I' + w[1:]
     return w
+
+
+def trim():
+    """The source with 21 pt of bleed and crop marks cut off around its pages: PDF points as the resort.py's give them."""
+    doc = pymupdf.open(SOURCE)
+    for page in doc:
+        page.set_cropbox(page.trimbox)
+    doc.save(PDF)
 
 
 def paintings():
@@ -187,6 +196,7 @@ def main():
     R = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(R)
     os.makedirs(ROOT, exist_ok=True)
+    trim()
     sharp = paintings()
     main_panel(R, sharp)
     teocalli_panel(sharp)

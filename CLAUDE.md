@@ -75,7 +75,7 @@ the already-assigned path (that is circular).
   `names.py` read on crops), Big Bear (no PDF: one print's own lines, the others' interactive-map
   lines, its `names.py` read on crops), Arapahoe Basin and Stevens Pass (one PDF of two paintings), Sun Peaks (one PDF and its inset), Banff Sunshine (a PDF per mountain, their runs numbered alike), Mont-Tremblant (one PDF of two paintings, its artwork placed twice), Telluride (a PDF
   and two inset images, their `names.py` read on crops) and Crested Butte (a PDF and its inset of numbered
-  runs; its painting swapped for an older PDF's sharper copy), Crystal Mountain (a PDF and its Northway
+  runs; its painting swapped for an older PDF's sharper copy, as Northstar's is), Crystal Mountain (a PDF and its Northway
   inset image, its `names.py` read on crops), Sun Valley (two images, each with an older export registered
   on it), and Jackson Hole and Snowbird (no vector PDF: their `names.py`
   is the map read on crops); Deer

@@ -1,12 +1,13 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Northstar's 2025-26 trail map (northstarcalifornia.com: the resort's PDF,
-// page 1; Alex Tait's painting under a vector layer). The lines are the
+// Northstar's 2026-27 trail map (northstarcalifornia.com: the resort's PDF,
+// page 1; Alex Tait's painting, from the 2025-26 PDF where it is the same,
+// being sharper there, under a vector layer). The lines are the
 // PDF's own: every trail line is a filled outline in blue, black or green,
 // taken along its middle; the names are white capitals printed on their line,
 // each letter haloed in the line's colour, and the rating is the symbol on
 // the line by the name, else that colour. Names are spelled as the trail
-// report spells them (report.json: the terrain feed, February 2026). One
+// report spells them (report.json: the terrain feed, December 2026). One
 // outline often carries several runs: decisions.py cuts it where each starts
 // (the summits of Mt. Pluto and Lookout Mountain, the Grouse Alleys and The
 // Flume, Axe Handle and Stump Alley, the Ridges, Lookout Road and Drifter,
@@ -18,13 +19,15 @@ import type { Trail, PeakData } from '../../../types';
 // from a run carry its name (Iron Horse from the summit and on to the
 // Backside Express, Prosser's summit line, Christmas Tree's two run-outs,
 // Timber Line to its lift); the links between runs and the label leader
-// lines have no overlay, nor has the line below The Chute's foot, which has a
-// square of its own and no name (perhaps the report's Lower Chute). Cowboy
-// Pass and Bearly are their labels. The terrain parks (orange pills), the
-// glades, the Kids Adventure Zone's four (numbered signs, named in its box)
-// and Carpet Bowl (in the Mid-Mountain inset) are markers at their names;
-// Sidewinder has its run-out line. The report's Coyote Crossing, Drifter
-// Connector and Lower Chute are not printed. Areas: the report's.
+// lines have no overlay. The Kids Adventure Zone's five are named in its box
+// and numbered on the map, each sign on its run's line (OpenStreetMap runs
+// Bear Crawl and Bobcat Bowl there too); Fun Forest, new, is not in the
+// report. The Chute's line on below Skid Trail to Lumberjack, a run with no
+// name printed, is the report's Lower Chute. Cowboy Pass and Bearly are their
+// labels. The terrain parks (orange pills), the glades and Carpet Bowl (in
+// the Mid-Mountain inset) are markers at their names; Sidewinder has its
+// run-out line. The report's Coyote Crossing, Drifter Connector, Lil Stash,
+// Shortcut and Wagon Wheel KAZ are not printed. Areas: the report's.
 // x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'mt-pluto', name: 'Mt. Pluto', elevation: 8610, x: 0, y: 0, baseY: 0, width: 0 },
@@ -51,6 +54,7 @@ export const trails: Trail[] = [
   { id: 'jibboom', name: 'Jibboom', difficulty: 'black', peak: 'mt-pluto' },
   { id: 'loggers-loop', name: "Logger's Loop", difficulty: 'blue', peak: 'mt-pluto' },
   { id: 'lookout-road', name: 'Lookout Road', difficulty: 'blue', peak: 'mt-pluto' },
+  { id: 'lower-chute', name: 'Lower Chute', difficulty: 'blue', peak: 'mt-pluto' },
   { id: 'lower-grouse-alley', name: 'Lower Grouse Alley', difficulty: 'blue', peak: 'mt-pluto' },
   { id: 'lower-main-street', name: 'Lower Main Street', difficulty: 'green', peak: 'mt-pluto' },
   { id: 'luggis', name: "Luggi's", difficulty: 'blue', peak: 'mt-pluto' },
@@ -131,6 +135,7 @@ export const trails: Trail[] = [
   { id: 'bearly', name: 'Bearly', difficulty: 'green', peak: 'village' },
   { id: 'condo-run', name: 'Condo Run', difficulty: 'green', peak: 'village' },
   { id: 'coyote-fork', name: 'Coyote Fork', difficulty: 'blue', peak: 'village' },
+  { id: 'fun-forest', name: 'Fun Forest', difficulty: 'blue', peak: 'village' },
   { id: 'lynx-luge', name: 'Lynx Luge', difficulty: 'blue', peak: 'village' },
   { id: 'the-woods', name: 'The Woods', difficulty: 'blue', peak: 'village' },
   { id: 'village-run', name: 'Village Run', difficulty: 'green', peak: 'village' },

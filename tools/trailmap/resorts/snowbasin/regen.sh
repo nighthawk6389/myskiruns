@@ -15,10 +15,11 @@ T=tools/trailmap
 export SNOWBASIN_WORK=${SNOWBASIN_WORK:-$PWD/work/snowbasin}; W=$SNOWBASIN_WORK
 mkdir -p "$W"
 
-# 1. the source (plain curl): the winter trail map PDF snowbasin.com's trail-maps page links ("for Ikon, reduced";
-#    skimap.org's map 34864 is the same file)
+# 1. the source (plain curl): the winter trail map PDF snowbasin.com's trail-maps page linked last season ("for Ikon,
+#    reduced"), from skimap.org's copy (map 34864, the same file): the page has only a JPEG of that map in December 2026,
+#    and the PDF's address there is gone
 [ -f "$W/snowbasin_2025-26.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/snowbasin_2025-26.pdf" \
-  "https://www.snowbasin.com/getmedia/969afd05-b39b-4ecd-b123-6c0669d41d77/Winter-Trail-Map-2025-26-(22-5in-x-12in)-for-Ikon-reduced.pdf"
+  'https://skimap.org/skimaps/view/34864'
 
 # the file this data was built from: another file (a new edition) stops the rebuild until its decisions are checked
 # (docs/trail-map-playbook.md, "A new season's map"); FORCE=1 runs on it anyway

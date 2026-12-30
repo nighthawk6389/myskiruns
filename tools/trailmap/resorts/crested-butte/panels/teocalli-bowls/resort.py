@@ -19,7 +19,7 @@ _WORK = os.path.abspath(os.environ.get('CRESTED_BUTTE_WORK', os.path.join(_here,
 with Image.open(os.path.join(_WORK, PANEL, 'map.png')) as _im:
     CLIP = (0, 0) + _im.size
 SCALE = 1
-SOURCE = ('Crested Butte 2025-26 trail map PDF (skicb.com), the Teocalli Bowls inset: no lines, its numbered runs '
+SOURCE = ('Crested Butte 2026-27 trail map PDF (skicb.com), the Teocalli Bowls inset: no lines, its numbered runs '
           'as markers, tools/trailmap/resorts/crested-butte/prepare.py')
 SYMBOL_REACH = 0
 END_REACH = 0
