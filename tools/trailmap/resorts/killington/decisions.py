@@ -34,6 +34,8 @@ CUTS = [
 ]
 
 CHECKED = [((x, y), n) for x, y, n in REVIEWED] + [
+    # the park's blue line, from Stashway through two of its pills to its square, and on below its name
+    ((1583, 1010), 'The Stash'), ((1790, 900), 'The Stash'),
     # new on this map: runs printed with a name and symbol of their own
     ((2569, 341), 'Cascade Headwall'), ((2598, 455), 'Cascade Headwall'),
     ((2595, 354), 'Downdraft Headwall'), ((2680, 446), 'Downdraft Headwall'),
@@ -94,8 +96,6 @@ UNNAMED = [
     ((2572, 1020), 'a link from Ovation to Superstar'), ((2557, 989), 'a link from Ovation to Superstar'),
     ((3728, 1357), 'a green way from Timberline to Easy Street: a circle and a park, no name'),
     ((3754, 1459), 'a green way from Timberline to Easy Street: a circle and a park, no name'),
-    ((1583, 1010), "The Stash's blue line: the review marks The Stash as having no line"),
-    ((1790, 900), "The Stash's blue line: the review marks The Stash as having no line"),
 ]
 TRACED = [
     # through names set on two lines, in the gap of their line

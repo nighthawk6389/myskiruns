@@ -5,7 +5,7 @@
    "polylines": [
     120,
     162,
-    406
+    407
    ],
    "confidence": "high",
    "mapName": "EDGEMONT / WHIFFLETREE",
@@ -15,7 +15,7 @@
    "polylines": [
     163,
     164,
-    411
+    412
    ],
    "confidence": "high",
    "mapName": "FALL LINE",
@@ -25,7 +25,7 @@
    "polylines": [
     188,
     189,
-    387
+    388
    ],
    "confidence": "high",
    "mapName": "HIGHLANDER",
@@ -35,7 +35,7 @@
    "polylines": [
     215,
     216,
-    410
+    411
    ],
    "confidence": "high",
    "mapName": "HIGHRIDGE",
@@ -47,7 +47,7 @@
     192,
     193,
     293,
-    398
+    399
    ],
    "confidence": "high",
    "mapName": "IDLER",
@@ -58,7 +58,7 @@
     190,
     226,
     309,
-    388
+    389
    ],
    "confidence": "high",
    "mapName": "LEARN TO SKI & RIDE AREA",
@@ -72,9 +72,9 @@
     186,
     204,
     249,
-    419,
     420,
-    440
+    421,
+    441
    ],
    "confidence": "high",
    "mapName": "SNOWSHED CROSSOVER",
@@ -84,7 +84,7 @@
    "polylines": [
     194,
     195,
-    401
+    402
    ],
    "confidence": "high",
    "mapName": "SNOWSHED SLOPE",
@@ -94,7 +94,7 @@
    "polylines": [
     213,
     214,
-    409
+    410
    ],
    "confidence": "high",
    "mapName": "TRAIL CREEK",
@@ -105,7 +105,7 @@
     202,
     203,
     310,
-    397
+    398
    ],
    "confidence": "high",
    "mapName": "YODELER",
@@ -119,8 +119,8 @@
     295,
     296,
     346,
-    357,
-    421
+    358,
+    422
    ],
    "confidence": "high",
    "mapName": "BEAR CUB",
@@ -130,7 +130,7 @@
    "polylines": [
     209,
     210,
-    422
+    423
    ],
    "confidence": "high",
    "mapName": "BEAR VIEW",
@@ -140,7 +140,7 @@
    "polylines": [
     200,
     201,
-    408
+    409
    ],
    "confidence": "high",
    "mapName": "BEARLY",
@@ -150,7 +150,7 @@
    "polylines": [
     211,
     212,
-    383
+    384
    ],
    "confidence": "high",
    "mapName": "RENDEZVOUS",
@@ -161,7 +161,7 @@
     206,
     207,
     208,
-    400
+    401
    ],
    "confidence": "high",
    "mapName": "SUN DOG",
@@ -171,7 +171,7 @@
    "polylines": [
     205,
     248,
-    382
+    383
    ],
    "confidence": "high",
    "mapName": "SUNRISE TRAIL",
@@ -181,7 +181,7 @@
    "polylines": [
     9,
     157,
-    364
+    365
    ],
    "confidence": "high",
    "mapName": "ALPINE TRAINING VENUE",
@@ -195,7 +195,7 @@
     261,
     272,
     353,
-    380
+    381
    ],
    "confidence": "high",
    "mapName": "CAPER",
@@ -205,7 +205,7 @@
    "polylines": [
     183,
     184,
-    376
+    377
    ],
    "confidence": "high",
    "mapName": "EASY STREET",
@@ -215,7 +215,7 @@
    "polylines": [
     103,
     104,
-    372
+    373
    ],
    "confidence": "high",
    "mapName": "HEADER",
@@ -233,7 +233,7 @@
    "polylines": [
     278,
     279,
-    375
+    376
    ],
    "confidence": "high",
    "mapName": "TIMBERLINE",
@@ -255,7 +255,7 @@
     242,
     283,
     340,
-    368
+    369
    ],
    "confidence": "high",
    "mapName": "BUNNY BUSTER",
@@ -276,7 +276,7 @@
     267,
     268,
     337,
-    371
+    372
    ],
    "confidence": "high",
    "mapName": "CHUTE",
@@ -287,7 +287,7 @@
     11,
     253,
     254,
-    367
+    368
    ],
    "confidence": "high",
    "mapName": "CONCLUSION",
@@ -343,12 +343,12 @@
     301,
     318,
     338,
-    373,
-    394,
-    437,
-    441,
+    374,
+    395,
+    438,
     442,
-    443
+    443,
+    444
    ],
    "confidence": "high",
    "mapName": "GREAT NORTHERN",
@@ -358,7 +358,7 @@
    "polylines": [
     85,
     86,
-    358
+    359
    ],
    "confidence": "high",
    "mapName": "HIGHLINE",
@@ -389,8 +389,8 @@
     173,
     174,
     176,
-    366,
-    438
+    367,
+    439
    ],
    "confidence": "high",
    "mapName": "MOUSE RUN",
@@ -426,7 +426,7 @@
    "polylines": [
     39,
     84,
-    423
+    424
    ],
    "confidence": "high",
    "mapName": "RACER'S EDGE",
@@ -438,8 +438,8 @@
     38,
     151,
     152,
-    424,
-    425
+    425,
+    426
    ],
    "confidence": "high",
    "mapName": "ROYAL FLUSH",
@@ -476,8 +476,8 @@
     116,
     117,
     118,
-    369,
-    384
+    370,
+    385
    ],
    "confidence": "high",
    "mapName": "BITTERSWEET",
@@ -497,7 +497,7 @@
    "polylines": [
     218,
     219,
-    407
+    408
    ],
    "confidence": "high",
    "mapName": "CARPENTER'S RUN",
@@ -516,7 +516,7 @@
    "polylines": [
     35,
     168,
-    378
+    379
    ],
    "confidence": "high",
    "mapName": "CHUNNEL",
@@ -527,7 +527,7 @@
     110,
     111,
     166,
-    399
+    400
    ],
    "confidence": "high",
    "mapName": "CRUISE CONTROL",
@@ -537,7 +537,7 @@
    "polylines": [
     234,
     276,
-    390
+    391
    ],
    "confidence": "high",
    "mapName": "DREAM MAKER",
@@ -547,7 +547,7 @@
    "polylines": [
     60,
     61,
-    426
+    427
    ],
    "confidence": "high",
    "mapName": "DREAM MAKER HEADWALL",
@@ -569,8 +569,8 @@
     3,
     285,
     286,
-    412,
-    415
+    413,
+    416
    ],
    "confidence": "high",
    "mapName": "FIELD GOAL",
@@ -594,8 +594,8 @@
     231,
     281,
     344,
-    404,
-    416
+    405,
+    417
    ],
    "confidence": "high",
    "mapName": "GREAT EASTERN",
@@ -605,7 +605,7 @@
    "polylines": [
     7,
     307,
-    403
+    404
    ],
    "confidence": "high",
    "mapName": "GRIZZLY",
@@ -616,8 +616,8 @@
     32,
     33,
     119,
-    427,
-    428
+    428,
+    429
    ],
    "confidence": "high",
    "mapName": "HIGH ROAD",
@@ -629,7 +629,7 @@
     159,
     160,
     161,
-    405
+    406
    ],
    "confidence": "high",
    "mapName": "HOME STRETCH",
@@ -680,7 +680,7 @@
   "low-road": {
    "polylines": [
     142,
-    385
+    386
    ],
    "confidence": "high",
    "mapName": "LOW ROAD",
@@ -690,7 +690,7 @@
    "polylines": [
     177,
     178,
-    413
+    414
    ],
    "confidence": "high",
    "mapName": "LOWER HOME STRETCH",
@@ -700,7 +700,7 @@
    "polylines": [
     48,
     49,
-    386
+    387
    ],
    "confidence": "high",
    "mapName": "MIDDLE SKYEBURST",
@@ -713,8 +713,8 @@
     112,
     113,
     239,
-    362,
-    393
+    363,
+    394
    ],
    "confidence": "high",
    "mapName": "NEEDLE'S EYE",
@@ -733,7 +733,7 @@
     133,
     187,
     291,
-    429
+    430
    ],
    "confidence": "high",
    "mapName": "NORTHBROOK TRAIL",
@@ -751,8 +751,8 @@
    "polylines": [
     78,
     79,
-    418,
-    439
+    419,
+    440
    ],
    "confidence": "high",
    "mapName": "OLD SUPERSTAR",
@@ -764,7 +764,7 @@
     76,
     77,
     347,
-    361
+    362
    ],
    "confidence": "high",
    "mapName": "OVATION",
@@ -774,7 +774,7 @@
    "polylines": [
     64,
     65,
-    377
+    378
    ],
    "confidence": "high",
    "mapName": "PANIC BUTTON",
@@ -819,7 +819,7 @@
     264,
     305,
     306,
-    370
+    371
    ],
    "confidence": "high",
    "mapName": "SHORTY",
@@ -829,7 +829,7 @@
    "polylines": [
     62,
     63,
-    389
+    390
    ],
    "confidence": "high",
    "mapName": "SKYE PEAK LIFTLINE",
@@ -839,7 +839,7 @@
    "polylines": [
     243,
     247,
-    402
+    403
    ],
    "confidence": "high",
    "mapName": "SKYEBURST",
@@ -858,7 +858,7 @@
    "polylines": [
     30,
     71,
-    379
+    380
    ],
    "confidence": "high",
    "mapName": "SKYELARK",
@@ -902,7 +902,7 @@
     8,
     66,
     67,
-    391
+    392
    ],
    "confidence": "high",
    "mapName": "STITCH LINE",
@@ -912,7 +912,7 @@
    "polylines": [
     73,
     74,
-    356
+    357
    ],
    "confidence": "high",
    "mapName": "SUPERSTAR",
@@ -937,7 +937,7 @@
     124,
     165,
     235,
-    417
+    418
    ],
    "confidence": "high",
    "mapName": "THE NORTHWAY",
@@ -954,7 +954,7 @@
   "thimble": {
    "polylines": [
     36,
-    365
+    366
    ],
    "confidence": "high",
    "mapName": "THIMBLE",
@@ -964,7 +964,7 @@
    "polylines": [
     220,
     221,
-    414
+    415
    ],
    "confidence": "high",
    "mapName": "TOUCH DOWN",
@@ -974,7 +974,7 @@
    "polylines": [
     123,
     244,
-    363
+    364
    ],
    "confidence": "high",
    "mapName": "UPPER SKYEBURST",
@@ -985,7 +985,7 @@
     140,
     141,
     171,
-    355
+    356
    ],
    "confidence": "high",
    "mapName": "UPPER SKYELARK",
@@ -995,7 +995,7 @@
    "polylines": [
     88,
     89,
-    436
+    437
    ],
    "confidence": "high",
    "mapName": "VALLEY PLUNGE",
@@ -1005,7 +1005,7 @@
    "polylines": [
     70,
     304,
-    392
+    393
    ],
    "confidence": "high",
    "mapName": "VERTIGO",
@@ -1015,7 +1015,7 @@
    "polylines": [
     68,
     69,
-    430
+    431
    ],
    "confidence": "high",
    "mapName": "VERTIGO HEADWALL",
@@ -1076,7 +1076,7 @@
    "polylines": [
     26,
     27,
-    431
+    432
    ],
    "confidence": "high",
    "mapName": "CASCADE HEADWALL",
@@ -1086,7 +1086,7 @@
    "polylines": [
     44,
     303,
-    359
+    360
    ],
    "confidence": "high",
    "mapName": "CASCADE RUNOUT",
@@ -1117,7 +1117,7 @@
    "polylines": [
     24,
     25,
-    432
+    433
    ],
    "confidence": "high",
    "mapName": "DOWNDRAFT HEADWALL",
@@ -1166,7 +1166,7 @@
    "polylines": [
     14,
     29,
-    433
+    434
    ],
    "confidence": "high",
    "mapName": "HELTER SKELTER",
@@ -1177,7 +1177,7 @@
     28,
     100,
     102,
-    434
+    435
    ],
    "confidence": "high",
    "mapName": "HIGH TRAVERSE",
@@ -1197,7 +1197,7 @@
    "polylines": [
     147,
     148,
-    435
+    436
    ],
    "confidence": "high",
    "mapName": "LOWER RIDGE RUN",
@@ -1287,7 +1287,7 @@
     121,
     227,
     230,
-    360
+    361
    ],
    "confidence": "high",
    "mapName": "BEAR CLAW",
@@ -1313,7 +1313,7 @@
    "polylines": [
     54,
     289,
-    374
+    375
    ],
    "confidence": "high",
    "mapName": "DEVIL'S FIDDLE",
@@ -1330,7 +1330,7 @@
   "lower-wildfire": {
    "polylines": [
     57,
-    395
+    396
    ],
    "confidence": "high",
    "mapName": "LOWER WILDFIRE",
@@ -1350,7 +1350,7 @@
    "polylines": [
     55,
     56,
-    381
+    382
    ],
    "confidence": "high",
    "mapName": "OUTER LIMITS",
@@ -1380,10 +1380,20 @@
    "polylines": [
     50,
     288,
-    396
+    397
    ],
    "confidence": "high",
    "mapName": "SPACE WALK",
+   "note": "checked on a crop | along its printed name"
+  },
+  "the-stash": {
+   "polylines": [
+    265,
+    266,
+    355
+   ],
+   "confidence": "high",
+   "mapName": "THE STASH",
    "note": "checked on a crop | along its printed name"
   },
   "wildfire": {

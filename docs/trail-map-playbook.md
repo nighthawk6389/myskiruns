@@ -767,7 +767,7 @@ give the same.
 
 ## Killington
 
-139 trails (117 on lines, 22 markers) · Vermont · one map · areas: its seven peaks ·
+139 trails (118 on lines, 21 markers) · Vermont · one map · areas: its seven peaks ·
 `tools/trailmap/resorts/killington/`.
 
 - **Source:** the resort's 2026-27 map PDF, as skimap.org keeps it (map 46352): one painting with every run, name
@@ -792,11 +792,11 @@ give the same.
   confirmed. SKYELARK, EAST FALL, HOME STRETCH, SKYEBURST, RIDGE RUN and WILDFIRE are printed for each part, each
   starting at its own symbol: Upper, Middle and Lower trails, as the status page lists them. Great Bear, Catwalk and
   Northbrook Trail include the blue part the map draws without a name (also the status page's). Peaks follow the page's
-  lifts. OpenStreetMap (`osm_check.py topo`) settled the junctions. The Stash is marked as having no line, as reviewed,
-  though the map draws a blue one through the park with its symbol.
-- **To review again** (`"changed"` in `review.json`, with why): 19 trails whose line this edition prints otherwise.
+  lifts. OpenStreetMap (`osm_check.py topo`) settled the junctions. The Stash, which the review had marked as
+  having no line, has the blue one through the park since 2026-12-30 (the owner's call).
+- **To review again** (`"changed"` in `review.json`, with why): 20 trails whose line this edition prints otherwise.
 - **Checked:** every overlay on 1.9x crops against last season's reviewed lines (`review_diff.py`); every symbol; hover
-  373/373.
+  375/375.
 - **History:** everything tried before this worked, and why it failed, is in `docs/killington.md`.
 
 ## Stowe

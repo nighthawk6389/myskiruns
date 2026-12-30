@@ -77,7 +77,7 @@ RATING = {'Bear Trax': 'square', 'Great Northern': 'square', "Needle's Eye": 'sq
           "Lil' Stash": 'circle'}
 GLADES = [SPELL.get(r[1], r[1]) for r in LAST if 'glade' in r[4:] and r[1] != 'Spacewalk'] + [
     "Patsy's", 'Tin Man', 'Somewhere', 'Julio']  # by a red tree, no line
-NO_STRETCH = ['The Stash', 'Skyewalker', 'Spillway',  # printed beside their line (The Stash: the review marks no line)
+NO_STRETCH = [('The Stash', (1751, 979)), 'Skyewalker', 'Spillway',  # printed beside their line (The Stash: its lower name)
               ('Easy Street', (4347, 830)),  # its upper label
               'The Northway']  # on two lines: traced (decisions.py)
 WHOLE_LINES = True  # every name in a gap has its stretch: nothing left to join across the map

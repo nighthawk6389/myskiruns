@@ -81,7 +81,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 
 | resort | region | trails (lines + markers) | map | source and route | rebuild |
 |---|---|---|---|---|---|
-| Killington | Vermont | 139 (117 + 22) | 1 | PDF strokes, outlined names; a person's review of the 2025-26 map, carried over | `tools/trailmap/resorts/killington/regen.sh` ([history](docs/killington.md)) |
+| Killington | Vermont | 139 (118 + 21) | 1 | PDF strokes, outlined names; a person's review of the 2025-26 map, carried over | `tools/trailmap/resorts/killington/regen.sh` ([history](docs/killington.md)) |
 | Stowe | Vermont | 126 (114 + 12) | 1 | PDF strokes, outlined names; readers, a person's review | [`regen.sh`](tools/trailmap/resorts/stowe/regen.sh) |
 | Okemo | Vermont | 128 (124 + 4) | 1 | PDF strokes, outlined names; readers, trace pass, a person's review of 23 | `tools/trailmap/resorts/okemo/regen.sh` |
 | Sugarbush | Vermont | 138 (111 + 27) | 1 | PDF strokes, outlined labels; readers | `tools/trailmap/resorts/sugarbush/regen.sh` |
@@ -405,7 +405,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 20,465 of 20,470 points (2026-12-30, all 55 resorts). The five misses are points where
+3. The hover check passes 20,467 of 20,472 points (2026-12-30, all 55 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

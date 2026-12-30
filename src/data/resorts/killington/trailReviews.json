@@ -1,18 +1,6 @@
 {
  "_note": "Human review decisions, carried over from last season's map (tools/trailmap/carry_review.py). by: claude = proposed by Claude.",
  "reviews": {
-  "the-stash": {
-   "status": "no-line",
-   "polylines": [],
-   "drawn": [],
-   "mapDifficulty": null,
-   "note": "",
-   "at": "2026-09-27T01:44:33.445Z",
-   "labelAt": [
-    37.06,
-    35.87
-   ]
-  },
   "twister": {
    "status": "no-line",
    "polylines": [],
@@ -70,8 +58,8 @@
     295,
     296,
     346,
-    357,
-    421
+    358,
+    422
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -100,7 +88,7 @@
    "polylines": [
     209,
     210,
-    422
+    423
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -112,7 +100,7 @@
    "polylines": [
     200,
     201,
-    408
+    409
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -137,8 +125,8 @@
     116,
     117,
     118,
-    369,
-    384
+    370,
+    385
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -178,7 +166,7 @@
     242,
     283,
     340,
-    368
+    369
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -194,7 +182,7 @@
     261,
     272,
     353,
-    380
+    381
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -221,7 +209,7 @@
     267,
     268,
     337,
-    371
+    372
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -234,7 +222,7 @@
     110,
     111,
     166,
-    399
+    400
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -246,7 +234,7 @@
    "polylines": [
     54,
     289,
-    374
+    375
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -270,7 +258,7 @@
    "polylines": [
     60,
     61,
-    426
+    427
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -282,7 +270,7 @@
    "polylines": [
     234,
     276,
-    390
+    391
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -306,7 +294,7 @@
    "polylines": [
     183,
     184,
-    376
+    377
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -332,8 +320,8 @@
     3,
     285,
     286,
-    412,
-    415
+    413,
+    416
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -407,8 +395,8 @@
     231,
     281,
     344,
-    404,
-    416
+    405,
+    417
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -432,7 +420,7 @@
    "polylines": [
     103,
     104,
-    372
+    373
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -444,7 +432,7 @@
    "polylines": [
     188,
     189,
-    387
+    388
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -456,7 +444,7 @@
    "polylines": [
     85,
     86,
-    358
+    359
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -470,7 +458,7 @@
     192,
     193,
     293,
-    398
+    399
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -505,7 +493,7 @@
    "status": "confirmed",
    "polylines": [
     142,
-    385
+    386
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -530,8 +518,8 @@
     112,
     113,
     239,
-    362,
-    393
+    363,
+    394
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -543,7 +531,7 @@
    "polylines": [
     9,
     157,
-    364
+    365
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -555,7 +543,7 @@
    "polylines": [
     218,
     219,
-    407
+    408
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -579,7 +567,7 @@
    "polylines": [
     35,
     168,
-    378
+    379
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -603,7 +591,7 @@
    "polylines": [
     120,
     162,
-    406
+    407
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -628,7 +616,7 @@
    "polylines": [
     163,
     164,
-    411
+    412
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -640,7 +628,7 @@
    "polylines": [
     7,
     307,
-    403
+    404
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -653,7 +641,7 @@
     28,
     100,
     102,
-    434
+    435
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -665,7 +653,7 @@
    "polylines": [
     215,
     216,
-    410
+    411
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -712,7 +700,7 @@
     190,
     226,
     309,
-    388
+    389
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -792,7 +780,7 @@
    "polylines": [
     39,
     84,
-    423
+    424
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -872,7 +860,7 @@
     8,
     66,
     67,
-    391
+    392
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -884,7 +872,7 @@
    "polylines": [
     205,
     248,
-    382
+    383
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -919,7 +907,7 @@
    "status": "confirmed",
    "polylines": [
     36,
-    365
+    366
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -931,7 +919,7 @@
    "polylines": [
     213,
     214,
-    409
+    410
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -945,7 +933,7 @@
     124,
     165,
     235,
-    417
+    418
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -969,7 +957,7 @@
    "polylines": [
     55,
     56,
-    381
+    382
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -983,7 +971,7 @@
     76,
     77,
     347,
-    361
+    362
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -995,7 +983,7 @@
    "polylines": [
     64,
     65,
-    377
+    378
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1048,7 +1036,7 @@
    "polylines": [
     211,
     212,
-    383
+    384
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1086,8 +1074,8 @@
     38,
     151,
     152,
-    424,
-    425
+    425,
+    426
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1113,7 +1101,7 @@
     264,
     305,
     306,
-    370
+    371
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1136,7 +1124,7 @@
    "polylines": [
     62,
     63,
-    389
+    390
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1148,7 +1136,7 @@
    "polylines": [
     243,
     247,
-    402
+    403
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1160,7 +1148,7 @@
    "polylines": [
     194,
     195,
-    401
+    402
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1198,7 +1186,7 @@
    "polylines": [
     50,
     288,
-    396
+    397
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1536,7 +1524,7 @@
     206,
     207,
     208,
-    400
+    401
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1548,7 +1536,7 @@
    "polylines": [
     73,
     74,
-    356
+    357
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1575,7 +1563,7 @@
    "polylines": [
     278,
     279,
-    375
+    376
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1599,7 +1587,7 @@
    "polylines": [
     220,
     221,
-    414
+    415
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1636,7 +1624,7 @@
     140,
     141,
     171,
-    355
+    356
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1648,7 +1636,7 @@
    "polylines": [
     68,
     69,
-    430
+    431
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1672,7 +1660,7 @@
    "polylines": [
     88,
     89,
-    436
+    437
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1684,7 +1672,7 @@
    "polylines": [
     70,
     304,
-    392
+    393
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1697,7 +1685,7 @@
     202,
     203,
     310,
-    397
+    398
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1709,7 +1697,7 @@
    "polylines": [
     177,
     178,
-    413
+    414
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1720,7 +1708,7 @@
    "status": "confirmed",
    "polylines": [
     57,
-    395
+    396
    ],
    "drawn": [],
    "mapDifficulty": null,
@@ -1732,7 +1720,7 @@
    "polylines": [
     123,
     244,
-    363
+    364
    ],
    "drawn": [],
    "mapDifficulty": null,
