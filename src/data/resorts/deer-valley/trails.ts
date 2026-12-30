@@ -1,32 +1,32 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Deer Valley's 2025-26 trail map (with the East Village expansion). The
-// resort publishes it only as its interactive map; skimap.org keeps two
-// exports of the artwork: the vector PDF of 2025-10-16 (map 35124) and the
-// flattened image of 2025-11-04 (map 40099). The map image is the November
-// image; lines, names and symbols are the October PDF's, registered on it
-// (tools/trailmap/register_pages.py, median residual 0.09 px). Trail lines are
-// the PDF's 2.1 pt strokes; names are outlined glyphs (pdf_glyphs.py, shapes
-// read on contact sheets: letters.json), one (Northern Light) text. Each piece
-// is named by the name printed in its gap or at its end, or settled on a crop
+// Deer Valley's 2026-27 trail map (Rad Smith's painting; Hail Peak open for
+// the first time). The resort publishes it only as its interactive map;
+// skimap.org keeps two exports of the artwork: the web map as a vector PDF
+// (map 49250) and the print of 2026-11-05 (map 48005, one image in a PDF). The
+// map image is the print at half its size; lines, names and symbols are the
+// web export's, registered on it (tools/trailmap/register_pages.py, median
+// residual 0.08 px). Trail lines are its 2.1 pt strokes; names are outlined
+// glyphs (pdf_glyphs.py, shapes read on contact sheets: letters.json), but 18
+// it sets as text off their place, laid where the print has them. Each piece is
+// named by the name printed in its gap or at its end, or settled on a crop
 // (decisions.py), each checked against the resort's interactive map, which
 // draws these strokes again grouped by trail name (tools/trailmap/vicomap.py).
-// Where the editions differ the November image wins: Humbug (the PDF's Ham
-// Bug), Persistance (Persistence), Niagara (Niagra), Ruins of Pompeii (Pompei),
-// Gilt Edge's stub (traced). Names are spelled as the trail report spells them
-// (report.json: the mtnpowder feed's 2025-26 list): Mountain Daisy for Mtn.
-// Daisy, Lake Shore, Nondescript, To the Max; but Ruins of Pompeii and Miner's
-// Delight as the map prints them. The report's runs split into (Upper), (Mid)
-// and (Lower) are one trail each, as the map prints them; Lower Lily and Lower
-// Magnet are printed apart and are trails of their own. Difficulty is the
-// symbol printed with each name; advanced intermediate (two squares:
-// Perseverance, Tycoon, Wizard, Peeler, Free Will, Redemption, Orion,
-// Jordanelle, Big Stick's lower part) is blue; two diamonds are expert.
-// Names printed twice with two symbols take the report's rating: Bluebell,
-// Solid Muldoon, Solace (blue), Stein's Way (black). Silver Buck prints green
-// circles (the report: blue): the map's kept. 26 names have no drawn line
-// (bowls, chutes, glades, tree areas): markers at the label. Hail Peak's
-// terrain, "coming winter 26/27", isn't on this map. Areas are the report's
+// What only the print draws is traced along its ink: the lower ends of
+// Homeward Bound and Gemini, Exchange's line by its name, Gilt Edge's stub. Names are
+// spelled as the trail report spells them (report.json: the mtnpowder feed's
+// 2026-27 list): Mountain Daisy for Mtn. Daisy, Lake Shore, Nondescript, To the
+// Max; but Ruins of Pompeii and Miner's Delight as the map prints them. The
+// report's runs split into (Upper), (Mid) and (Lower) are one trail each, as
+// the map prints them; Lower Lily and Lower Magnet are printed apart and are
+// trails of their own. Pirate King was Viola until 2026-27 and keeps its id.
+// Difficulty is the symbol printed with each name; advanced intermediate (two
+// squares: Perseverance, Tycoon, Wizard, Peeler, Free Will, Redemption, Orion,
+// Jordanelle, Big Stick's lower part) is blue; two diamonds are expert. Names
+// printed twice with two symbols take the report's rating: Bluebell, Solid
+// Muldoon, Solace (blue), Stein's Way (black). Silver Buck prints green circles
+// (the report: blue): the map's kept. 26 names have no drawn line (bowls,
+// chutes, glades, tree areas): markers at the label. Areas are the report's
 // mountains. x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'bald-mountain', name: 'Bald Mountain', elevation: 9400, x: 0, y: 0, baseY: 0, width: 0 },
@@ -39,6 +39,7 @@ export const peaks: PeakData[] = [
   { id: 'keetley', name: 'Keetley Point', elevation: 7770, x: 0, y: 0, baseY: 0, width: 0 },
   { id: 'pioche', name: 'Pioche Point', elevation: 7244, x: 0, y: 0, baseY: 0, width: 0 },
   { id: 'little-baldy', name: 'Little Baldy Peak', elevation: 7950, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'hail-peak', name: 'Hail Peak', elevation: 7585, x: 0, y: 0, baseY: 0, width: 0 },
 ];
 
 export const trails: Trail[] = [
@@ -237,8 +238,8 @@ export const trails: Trail[] = [
   { id: 'niagara', name: 'Niagara', difficulty: 'blue', peak: 'pioche' },
   { id: 'olive-branch', name: 'Olive Branch', difficulty: 'green', peak: 'pioche' },
   { id: 'pioche-access', name: 'Pioche Access', difficulty: 'blue', peak: 'pioche' },
+  { id: 'viola', name: 'Pirate King', difficulty: 'green', peak: 'pioche' },
   { id: 'uno', name: 'Uno', difficulty: 'green', peak: 'pioche' },
-  { id: 'viola', name: 'Viola', difficulty: 'green', peak: 'pioche' },
   { id: 'cascade', name: 'Cascade', difficulty: 'black', peak: 'little-baldy' },
   { id: 'crescent', name: 'Crescent', difficulty: 'black', peak: 'little-baldy' },
   { id: 'deer-hollow', name: 'Deer Hollow', difficulty: 'green', peak: 'little-baldy' },
@@ -249,4 +250,10 @@ export const trails: Trail[] = [
   { id: 'jordanelle', name: 'Jordanelle', difficulty: 'blue', peak: 'little-baldy' },
   { id: 'mountaineer', name: 'Mountaineer', difficulty: 'blue', peak: 'little-baldy' },
   { id: 'silver-hill', name: 'Silver Hill', difficulty: 'blue', peak: 'little-baldy' },
+  { id: 'conflict', name: 'Conflict', difficulty: 'black', peak: 'hail-peak' },
+  { id: 'eclipse', name: 'Eclipse', difficulty: 'blue', peak: 'hail-peak' },
+  { id: 'euclid', name: 'Euclid', difficulty: 'blue', peak: 'hail-peak' },
+  { id: 'hill-yeah', name: 'Hill Yeah', difficulty: 'green', peak: 'hail-peak' },
+  { id: 'olympia', name: 'Olympia', difficulty: 'black', peak: 'hail-peak' },
+  { id: 'roaring-lion', name: 'Roaring Lion', difficulty: 'blue', peak: 'hail-peak' },
 ];

@@ -198,7 +198,7 @@ outside their clip (last season's names left in the file: drop them), names on l
    it the symbol printed by it (`SYMBOL_OF`).
 3. Then A's steps 5-7. Expect more pieces to settle on crops: centre lines fork at junctions.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly, Mount Snow, Stratton, Sun Valley, Gore; Deer Valley the other way round)
+### D. An older export registered on this season's map (Wildcat, Heavenly, Mount Snow, Stratton, Sun Valley, Gore; Deer Valley's web export on its print)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -209,9 +209,10 @@ When this season's PDF is flattened, outlined or missing but an older export of 
    prints anew (`EXTRA`, and `TRACED` for a moved label's stretch).
 3. Extract from the old export with recipe A, B or C, on the image's grid.
 
-The newer edition may be the flattened one and the older the vectors (Deer Valley: the October PDF's strokes and
-glyphs on the November image, `checks/editions.py` for every name, line and symbol that differs, the image's own
-additions traced). Read the names on the newer edition: it corrects the older one's (Ham Bug, now Humbug).
+The newer edition may be the flattened one and the vectors another export (Deer Valley: the web map's strokes and
+glyphs on the print, `ink_check.py` for the lines that lie on none of its ink and its ink on no line, the print's own
+additions traced). Read the names on the image the app shows: it is what a skier compares with (Deer Valley's print
+swaps three pairs of names its interactive map still has the old way round).
 
 Two older exports can each give what the other lacks (Mount Snow: the 2023-24 PDF's strokes for the lines, its
 names outlined; the 2024-25 uphill-access map's live text for the names, some of its lines clipped away): register
@@ -538,9 +539,10 @@ instead (`pdf_resort.py <id> add`, or its `decisions.py`), then `regen.sh`.
   Vail's Silk Road, printed in two parts on either side of the Mongolia lift, ran down Bolshoi Ballroom's black lines
   until 2026-12-30, and the hover check hid it, a point there showing one name or the other by chance. Run the
   script with `--bridges` (it lists every gap bridged more than 25 px along lines of another colour) and look at each
-  on a crop; a gap the map leaves open goes in `linePolylines.json`'s `gaps` (from `GAPS` in Vail's `decisions.py`),
-  sections apart along the whole trail in `apart`. In all the resorts four are listed, all right: Beaver Creek's
-  Thresher Glade, Deer Valley's Silver Buck, Killington's Home Stretch and Pipe Dream.
+  on a crop; a gap the map leaves open goes in `linePolylines.json`'s `gaps` (from `GAPS` in `decisions.py`: a name and
+  a point in the gap's middle; Vail, Deer Valley),
+  sections apart along the whole trail in `apart`. In all the resorts one is listed, and it is right: Beaver Creek's
+  Thresher Glade.
 - **Never delete `trailReviews.json` to rebuild** (the first scratch scripts did, which would lose a person's
   decisions): drop only Claude's reviews (ground rules).
 - **A review outlives its trail.** `trails:apply` draws every reviewed trail, even one no longer in `trails.ts`:
@@ -664,7 +666,8 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/carry_routes.py` | A read map's routed lines, already checked, moved onto a new edition's image as `routes.json`, instead of routing them again |
 | `tools/trailmap/map_pages.json` | Each resort's area on skimap.org (`skimap.org/skiareas/view/<id>`), to look for a new season's map |
 | `tools/trailmap/carry_review.py`, `review_diff.py` | A person's review of last season's map laid on a new edition's lines, and sheets of the reviewed line under the new overlay for each trail that differs (Killington) |
-| `tools/trailmap/trail_gaps.py` | Gaps between the parts of each trail's overlay, longest first: names and bridges to trace, stray pieces |
+| `tools/trailmap/trail_gaps.py` | Gaps between the parts of each trail's overlay, longest first: names and bridges to trace, stray pieces; `--joined`: the stretches of an overlay on none of the trail's own pieces, where a gap was joined |
+| `tools/trailmap/ink_check.py` | Lines from one export laid on another's image: the pieces that lie on none of its ink of their colour, and (`--extra`) its line ink on no piece |
 | `tools/trailmap/region_audit.py` | Every overlay tagged with its name over zoomed regions: the whole map at a glance |
 | `tools/trailmap/symbol_audit.py` | Every named symbol against its trail's overlay: off it (`--mode off`), at its end (`ends`), every diamond on one sheet (`diamonds`) |
 | `tools/trailmap/pdf_overlaps.py` | Overlays lying along another trail's line (a line drawn on under another, two runs on one stroke) |
@@ -724,7 +727,7 @@ give the same.
 | [Palisades Tahoe](#palisades-tahoe) | three PDFs | `pdf_resort.py` | `regen.sh` | several PDFs |
 | [Big Sky](#big-sky) | three PDFs of strokes and text | `pdf_resort.py`, report spellings | `regen.sh` | names spelled by the report |
 | [Heavenly](#heavenly) | current image + older PDF | registration, filled outlines | `regen.sh` | an image-only current map |
-| [Deer Valley](#deer-valley) | a flattened image + the earlier vector PDF; an interactive map | registration, glyph names, interactive-map check | `regen.sh` | an Alterra resort (resorts-interactive.com) |
+| [Deer Valley](#deer-valley) | the print as one image + the web map's vector PDF; an interactive map | registration, glyph names, ink check, interactive-map check | `regen.sh` | an Alterra resort (resorts-interactive.com) |
 | [Mt. Bachelor](#mt-bachelor) | lines and names as filled outlines | `pdf_outline_lines.py`, glyph names | `regen.sh` | lines as filled outlines |
 | [Steamboat](#steamboat) | an image; the interactive map's SVG | `vicomap.py`, lines routed onto the image's, `GROUPED` | `regen.sh` | an image-only map with an interactive map |
 | [Mammoth Mountain](#mammoth-mountain) | a PDF with no trail lines, names as text; two interactive maps' SVGs | `vicomap.py` lines registered on the painting, names spelled as the groups, `GROUPED` | `regen.sh` | a map with no lines but an interactive map |
@@ -1367,42 +1370,48 @@ California, Nevada, Top of Gondola · `tools/trailmap/resorts/heavenly/`.
 
 ## Deer Valley
 
-207 trails (181 + 26) · Utah · one map · areas the trail report's ten mountains · `tools/trailmap/resorts/deer-valley/`.
+213 trails (187 + 26) · Utah · one map · areas the trail report's eleven mountains · `tools/trailmap/resorts/deer-valley/`.
 
-- **Source:** the resort publishes the 2025-26 map (with the East Village expansion) only as its interactive map
+- **Source:** the resort publishes the 2026-27 map (Hail Peak open for the first time) only as its interactive map
   (resorts-interactive.com map 1815, behind `deervalley.com/explore-the-mountain/interactive-grooming-map`) and links
-  no PDF. skimap.org keeps two exports of the artwork: the vector PDF of 2025-10-16 (map 35124: 2.1 pt strokes,
-  outlined glyph names, over a 45 dpi painting) and the flattened export of 2025-11-04 (map 40099: one 5301x3997
-  image in a PDF, a sharp painting, the logo and legend moved). The map image is the November image's trail area;
-  the October page is registered on it (`register_pages.py`: 2982 inliers, median residual 0.09 px; `AFFINE` in
-  `resort.py`) and everything is read from it.
-- **Route:** `prepare.py` (the image's crop; the 2.1 pt green, blue and near-black strokes, the 1.68 and 2.15 pt ones
-  too, the legend box left out), `pdf_glyphs.py` (221 shapes read on five sheets, `letters.json`: capitals up to 19 pt,
+  no PDF. skimap.org keeps two exports of the artwork: the web map as a vector PDF (map 49250: 2.1 pt strokes,
+  outlined glyph names, over a coarse painting) and the print of 2026-11-05 (map 48005: one 10728x6930 image in a
+  PDF). The map image is the print at half its size; the web export is registered on it (`register_pages.py`: 2674
+  inliers, median residual 0.08 px; `AFFINE` in `resort.py`) and everything is read from it.
+- **Route:** `prepare.py` (the print halved; the 2.1 pt green, blue and near-black strokes, the 1.68 and 2.15 pt ones
+  too, the legend box left out), `pdf_glyphs.py` (shapes read on sheets, `letters.json`: capitals up to 19 pt,
   `--max-size 19`; glyphs joined within 13 pt, wide letters leave big gaps; diamonds drawn with four curves,
-  `--diamond-curves 4`; two diamonds 1.6 widths apart are expert), Northern Light's text letters, `pdf_resort.py`.
+  `--diamond-curves 4`; two diamonds 1.6 widths apart are expert), `pdf_resort.py`.
 - **Rebuild:** `tools/trailmap/resorts/deer-valley/regen.sh` (20 s).
 - **The map:** every name is near-black, printed in a gap of its line with its symbol a little apart (`END_REACH`
   12 pt); bowls', chutes' and glades' symbols sit under the middle of a two-line name (`SYMBOL_CENTRE`, `JOIN`, 24
   of them); l and I are one shape (inside a word, l). Names that are no trail (lifts from Sultan Express on, lodges,
-  peaks, the "COMING WINTER 26/27" notice on Hail Peak) are drawn after the names: `is_name` by drawing order.
-- **The two editions** (`checks/editions.py`: each label side by side, pieces and symbols against the image's ink,
-  the image's line ink on no piece): the November image renames Ham Bug Humbug and corrects Persistence, Niagra and
-  Pompei (Persistance, Niagara, Pompeii, `RENAME`), and adds Gilt Edge's stub (traced, `TRACED`). Magnet is drawn
-  twice at one spot, first misspelt (Magent: `DROP`).
+  peaks) are drawn after the names: `is_name` by drawing order. Magnet is drawn twice at one spot, first misspelt
+  (Magent: `DROP`).
+- **The two exports** differ, and the print wins. The web one sets the 18 names added or moved this season as text, in
+  a substitute font off their place: their places are read on the print (`TEXT_NAMES`), and Exchange's circle too
+  (`RATING`: with no symbol by its name a run takes its line's colour, and a blue line runs on under Exchange's green
+  one). It lacks the lower ends of Homeward Bound and Gemini, and one stub has slipped: `ink_check.py` finds a piece
+  off the print's ink, `ink_check.py --extra` the print's ink on no piece; both are traced along the ink (`TRACED`),
+  as are Gilt Edge's stub and Exchange's line by its name. Two strokes run on under Exchange's line (`TRIMS`).
 - **Truth:** the trail report (`report.json`, the mtnpowder feed, resort 49: `feed_trails.py` reads it, ratings by
   icon: BlueBlueSquare is advanced intermediate) and the **interactive map**: its SVG is this map's strokes again,
-  grouped by trail name (`vicomap.py`: registered on its painting, then fitted on the pieces, median 0.27 px). `vicomap.py
-  check` names the trail covering each piece; every difference was settled on a crop (the interactive map lacks a
-  few lines: Carbenite's lower part, Clipper's, McHenry's middle). Names take the report's spelling (Mountain Daisy,
-  Lake Shore, Nondescript) but Ruins of Pompeii and Miner's Delight; its runs split into upper, middle and lower
-  are one trail each as the map prints them, but Lower Lily and Lower Magnet, printed apart, are their own. Ratings
-  agree but Silver Buck's (green circles on the map, blue in the report: the map's kept); four names printed twice
-  with two symbols take the report's (`RATING`).
-- **Decisions:** 363 pieces named by the name at their end or along them, 82 settled on crops, 2 not trails (a link,
-  the line along the Empire Express), 5 cuts (Trump/Ontario, Champion/Know You Don't, Clipper/Golden Age, Lady of the
-  Lake/All Right, Carbenite/Persistance), 1 traced stretch.
-- **Checked:** every overlay on crops (`overlay_audit.py`), every symbol against its overlay (Rising Star's square 50
-  px off its overlay, printed under its two-line name; White Owl's and Mayflower Link's beside theirs); hover 569/569.
+  grouped by trail name (`vicomap.py`: registered on its painting, then fitted on the pieces). `vicomap.py check` names
+  the trail covering each piece; every difference was settled on a crop. It draws Hail Peak but keeps last season's
+  names where the print has new ones: Viola (Pirate King, whose id stays `viola`: `KEEP_ID`), Ophelia and Papa Joe,
+  Redemption and Free Will, and Dream and Green Monster near Park Peak, which the print swaps. Names take the report's
+  spelling (Mountain Daisy, Lake Shore, Nondescript) but Ruins of Pompeii and Miner's Delight; its runs split into
+  upper, middle and lower are one trail each as the map prints them, but Lower Lily and Lower Magnet, printed apart,
+  are their own. Ratings agree but Silver Buck's (green circles on the map, blue in the report: the map's kept); four
+  names printed twice with two symbols take the report's (`RATING`).
+- **Decisions:** 380 pieces named by the name at their end or along them, 90 settled on crops, 4 not trails (links with
+  no name, the line along the Empire Express), 8 cuts where one stroke carries two runs (the Webster/Pearl hairpin
+  settled by OpenStreetMap too: Webster starts from Pearl), 4 traced stretches. `GAPS`: Hill Yeah comes into Tug of
+  War's line and leaves it below, Dakota crosses Pearl's: the overlay stays open there.
+- **Checked:** every overlay on crops (`region_audit.py`), against last season's trail by trail (each big move is a run
+  the map redraws), every symbol against its overlay (off it only where it is printed under a two-line name, as Rising
+  Star's square, or beside its line, as Mayflower Link's), every stretch no piece carries (`trail_gaps.py --joined`),
+  the lines' ink both ways (`ink_check.py`); hover 587 of 587.
 
 ## Mt. Bachelor
 

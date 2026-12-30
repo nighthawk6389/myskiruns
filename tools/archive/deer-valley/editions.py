@@ -1,10 +1,10 @@
-"""Deer Valley: where the 2025-11-04 image (the map image) differs from the 2025-10-16 PDF it takes its lines, names
+"""Record (2025-26; since then tools/trailmap/ink_check.py does this for every resort). Deer Valley: where the 2025-11-04 image (the map image) differs from the 2025-10-16 PDF it takes its lines, names
 and symbols from (the playbook, Part 1, recipe D, step 2). Run after regen.sh (it reads work/deer-valley/).
 
-    python3 tools/trailmap/resorts/deer-valley/checks/editions.py labels [--sheets N]   # names, most changed first
-    python3 tools/trailmap/resorts/deer-valley/checks/editions.py lines                 # pieces off the image's ink
-    python3 tools/trailmap/resorts/deer-valley/checks/editions.py symbols               # symbols off the image's ink
-    python3 tools/trailmap/resorts/deer-valley/checks/editions.py extra                 # the image's lines on no piece
+    python3 tools/archive/deer-valley/editions.py labels [--sheets N]   # names, most changed first
+    python3 tools/archive/deer-valley/editions.py lines                 # pieces off the image's ink
+    python3 tools/archive/deer-valley/editions.py symbols               # symbols off the image's ink
+    python3 tools/archive/deer-valley/editions.py extra                 # the image's lines on no piece
 
 labels: per printed label, the share of its dark text pixels (the PDF page rendered on the image's grid, and the
 image) with no dark pixel of the other within 1 px; with --sheets, contact sheets of the N most changed (the image

@@ -174,8 +174,8 @@ its painted line). What they settled is in `resorts/crystal-mountain/names.py`.
 ## deer-valley
 
 Deer Valley's analyses: the October PDF rendered on the November image and diffed (`diff.py`, `clusters.py`,
-`pairs.py`), every label side by side in both editions and scored (`labdiff.py`, `labsheet.py`: now
-`resorts/deer-valley/checks/editions.py labels`), word-gap settings tried against the interactive map's names
+`pairs.py`), every label side by side in both editions and scored (`labdiff.py`, `labsheet.py`, then `editions.py`,
+the resort's check until its 2026-27 map; `tools/trailmap/ink_check.py` does its part for every resort now), word-gap settings tried against the interactive map's names
 (`spacing.py`), points along pieces for decisions (`pt.py`), crops joined side by side (`hstack.py`), and an edit
 that rewrote `vicomap.py check` with a KD-tree (`edit_check.py`).
 
@@ -186,6 +186,7 @@ that rewrote `vicomap.py check` with a KD-tree (`edit_check.py`).
 | `deer-valley/pairs.py` | pairs.py <out> x,y,w,h ...: each box of the November image beside the October render |
 | `deer-valley/labdiff.py` | Each printed label's share of dark text pixels with no match in the other edition, most changed first |
 | `deer-valley/labsheet.py` | Contact sheets of the labels (November above, October below), in a given order |
+| `deer-valley/editions.py` | Where the November image differs from the October PDF: labels, lines, symbols, line ink on no piece |
 | `deer-valley/spacing.py` | `pdf_glyphs.py labels` with several `--space` values, each scored by the names the interactive map spells the same but for spaces |
 | `deer-valley/pt.py` | pt.py id@fraction ...: the map px point that far along a piece (for decisions.py points) |
 | `deer-valley/hstack.py` | hstack.py <out> <png> ...: images side by side |

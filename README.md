@@ -5,7 +5,7 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Fifty-five resorts so far, 7,477 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Fifty-five resorts so far, 7,483 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Sunday River, Sugarloaf, Snowshoe, Vail,
 Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat, Snowmass, Aspen
 Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird, Brighton,
@@ -111,7 +111,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Telluride | Colorado | 138 (120 + 18) | 3 | PDF strokes and outlined names over a 100 dpi painting; the hike-to terrain on two inset images, read on crops | `tools/trailmap/resorts/telluride/regen.sh` |
 | Crested Butte | Colorado | 161 (91 + 70) | 2 | PDF lines as filled outlines, outlined names, over an older export's sharper copy of the painting; the Extremes and the Teocalli Bowls inset as markers | `tools/trailmap/resorts/crested-butte/regen.sh` |
 | Park City Mountain | Utah | 345 (252 + 93) | 1 | PDF strokes, outlined names, a redrawn inset | `tools/trailmap/resorts/park-city/regen.sh` |
-| Deer Valley | Utah | 207 (181 + 26) | 1 | an earlier export's strokes and outlined names on this season's flattened image; checked against the interactive map | `tools/trailmap/resorts/deer-valley/regen.sh` |
+| Deer Valley | Utah | 213 (187 + 26) | 1 | the 2026-27 web map's strokes and outlined names on the print of it; checked against the interactive map | `tools/trailmap/resorts/deer-valley/regen.sh` |
 | Snowbasin | Utah | 125 (119 + 6) | 1 | PDF strokes (a few as filled outlines) and text over a painting | `tools/trailmap/resorts/snowbasin/regen.sh` |
 | Alta | Utah | 116 (81 + 35) | 1 | PDF strokes, outlined names, rounded symbols; the faces and chutes printed with no line are markers | `tools/trailmap/resorts/alta/regen.sh` |
 | Snowbird | Utah | 181 (156 + 25) | 1 | one image (its PDF the same image): the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/snowbird/regen.sh` |
@@ -405,8 +405,8 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 20,377 of 20,384 points (2026-12-30, all 55 resorts). The seven misses are points where
-   two trails' overlays meet or share a stretch, where either name is right: Killington 2, Stowe 2, Beaver Creek 1,
+3. The hover check passes 20,408 of 20,413 points (2026-12-30, all 55 resorts). The five misses are points where
+   two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its
    SHA-256); every other resort's are points on the map.

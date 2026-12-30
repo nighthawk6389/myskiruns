@@ -75,7 +75,14 @@ function nearestOnSegment(p, s) {
   return best;
 }
 
-function joinEnds(segs) {
+// a gap linePolylines.json's "gaps" leaves open: its middle is recorded there
+function openGaps(id) {
+  const open = (lines.gaps?.[id] ?? []).map(([x, y]) => [(x * W) / 100, (y * H) / 100]);
+  return (p, q) => open.some((g) => Math.hypot((p[0] + q[0]) / 2 - g[0], (p[1] + q[1]) / 2 - g[1]) <= JOIN_NEAR);
+}
+
+function joinEnds(segs, id) {
+  const isOpen = openGaps(id);
   for (;;) {
     let best = null;
     for (let i = 0; i < segs.length; i++) {
@@ -85,7 +92,7 @@ function joinEnds(segs) {
             const p = ei ? segs[i].at(-1) : segs[i][0];
             const q = ej ? segs[j].at(-1) : segs[j][0];
             const d = Math.hypot(q[0] - p[0], q[1] - p[1]);
-            if (d > (lines.whole ? JOIN_TOUCHING : JOIN_FAR) || (best && d >= best.d)) continue;
+            if (d > (lines.whole ? JOIN_TOUCHING : JOIN_FAR) || (best && d >= best.d) || (d >= 1 && isOpen(p, q))) continue;
             if (d > JOIN_NEAR) {
               const c = [(q[0] - p[0]) / d, (q[1] - p[1]) / d];
               const di = outward(segs[i], ei);
@@ -229,8 +236,7 @@ function reportBridge(id, { p, q, d }, route) {
 }
 
 function connectParts(segs, straightMax, id) {
-  const open = (lines.gaps?.[id] ?? []).map(([x, y]) => [(x * W) / 100, (y * H) / 100]);
-  const isOpen = ({ p, q }) => open.some((g) => Math.hypot((p[0] + q[0]) / 2 - g[0], (p[1] + q[1]) / 2 - g[1]) <= JOIN_NEAR);
+  const isOpen = openGaps(id);
   const parent = segs.map((_, i) => i);
   const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
   const touching = (a, b) =>
@@ -251,9 +257,9 @@ function connectParts(segs, straightMax, id) {
       }
     }
     if (!best) return segs;
-    const route = isOpen(best) ? null : routeAlongLines(best.p, best.q, ROUTE_SLACK * best.d + ROUTE_EXTRA);
+    const route = isOpen(best.p, best.q) ? null : routeAlongLines(best.p, best.q, ROUTE_SLACK * best.d + ROUTE_EXTRA);
     if (route && listBridges) reportBridge(id, best, route);
-    if (route || (best.d <= straightMax && !isOpen(best))) {
+    if (route || (best.d <= straightMax && !isOpen(best.p, best.q))) {
       segs.push(route ?? [best.p, best.q]);
       parent.push(parent.length);
       parent[find(best.i)] = find(best.j);
@@ -267,9 +273,9 @@ function connectParts(segs, straightMax, id) {
 
 function joinSegments(segments, id) {
   let segs = segments.map((s) => s.map(([x, y]) => [(x * W) / 100, (y * H) / 100])).filter((s) => s.length > 1);
-  segs = joinEnds(segs);
+  segs = joinEnds(segs, id);
   const straightMax = lines.apart?.includes(id) ? JOIN_NEAR : STRAIGHT_MAX;
-  if (!lines.whole) segs = joinEnds(connectParts(bridgeJunctions(segs), straightMax, id));
+  if (!lines.whole) segs = joinEnds(connectParts(bridgeJunctions(segs), straightMax, id), id);
   return segs.map((s) => s.map(([x, y]) => [+((100 * x) / W).toFixed(2), +((100 * y) / H).toFixed(2)]));
 }
 

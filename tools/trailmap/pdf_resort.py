@@ -20,7 +20,7 @@ The resort's folder holds
                 WHOLE_LINES (every run's line is drawn whole: trails:apply joins only ends that touch), KEEP_ID (a run
                 the resort renamed keeps its id, and with it people's marks: {new name: id}); in a map in
                 panels' top resort.py, MARK_ON_EACH (a name with no line gets its marker on every panel printing it)
-  decisions.py  CHECKED / UNNAMED / CUTS / TRACED (and TRIMS), all keyed by points in map px (see its docstring)
+  decisions.py  CHECKED / UNNAMED / CUTS / TRACED (and TRIMS, GAPS), all keyed by points in map px (see its docstring)
   header.txt    the comment at the top of trails.ts
   regen.sh      the extraction, then this
 and reads, from work/<resort>/ (git-ignored; $<RESORT>_WORK overrides):
@@ -794,10 +794,16 @@ class Resort:
         json.dump({'labels': [{k: v for k, v in L.items() if v is not None} for L in labels], 'lines': lines},
                   open(self.work('tiles/result.json'), 'w'), indent=1)
         json.dump({'zoom': 1, 'imageSize': [self.W, self.H], 'tiles': []}, open(self.work('tiles/index.json'), 'w'))
+        # decisions.GAPS, [(name, (x, y))]: gaps trails:apply leaves open, by their middle (another run's line, or none,
+        # is drawn between the two parts)
+        gaps = collections.defaultdict(list)
+        for nm, q in getattr(self.D, 'GAPS', []):
+            gaps[tid(nm, R)].append([round(100 * q[0] / self.W, 2), round(100 * q[1] / self.H, 2)])
         doc = {'_source': R.SOURCE,
                '_unnamed': {str(k): v for k, v in sorted(self.unnamed.items())},
                '_traced': [str(k) for k in traced],
                **({'whole': True} if getattr(R, 'WHOLE_LINES', False) else {}),
+               **({'gaps': gaps} if gaps else {}),
                'polylines': [{k: p[k] for k in ('id', 'cls', 'lengthPx', 'points')} for p in P]}
         json.dump(doc, open(self.work('linePolylines.json'), 'w'))
         self.labels = labels

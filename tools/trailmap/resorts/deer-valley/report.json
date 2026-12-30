@@ -1,5 +1,5 @@
 {
- "_source": "Deer Valley's trail report: the mtnpowder feed (https://mtnpowder.com/feed/v3.json, resort 49, the token in https://v4.mtnfeed.com/resorts/deer-valley.json) as fetched on 2026-10-09, every trail closed for the season since 2026-09-21: the 2025-26 list",
+ "_source": "Deer Valley's trail report: the mtnpowder feed (https://mtnpowder.com/feed/v3.json, resort 49, the token in https://v4.mtnfeed.com/resorts/deer-valley.json) as fetched on 2026-12-30, the mountain open: the 2026-27 list",
  "trails": [
   [
    "Birdseye",
@@ -757,12 +757,12 @@
    "Blue"
   ],
   [
-   "Uno",
+   "Pirate King",
    "Pioche Point",
    "Green"
   ],
   [
-   "Viola",
+   "Uno",
    "Pioche Point",
    "Green"
   ],
@@ -1135,6 +1135,41 @@
    "Yes You Do",
    "Bald Eagle Mountain",
    "Black"
+  ],
+  [
+   "Conflict",
+   "Hail Peak",
+   "Black"
+  ],
+  [
+   "Eclipse",
+   "Hail Peak",
+   "Blue"
+  ],
+  [
+   "Euclid",
+   "Hail Peak",
+   "Blue"
+  ],
+  [
+   "Hill Yeah (Lower)",
+   "Hail Peak",
+   "Green"
+  ],
+  [
+   "Hill Yeah (Upper)",
+   "Hail Peak",
+   "Green"
+  ],
+  [
+   "Olympia",
+   "Hail Peak",
+   "Black"
+  ],
+  [
+   "Roaring Lion",
+   "Hail Peak",
+   "Blue"
   ]
  ]
 }
