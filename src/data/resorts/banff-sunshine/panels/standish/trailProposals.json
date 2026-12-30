@@ -1,0 +1,364 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "banff-ave": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "BANFF AVE.",
+   "note": "along Banff Ave."
+  },
+  "corral-cut-off": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "CORRAL CUT-OFF",
+   "note": "along Corral Cut-off"
+  },
+  "boutrys-bowl": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "BOUTRY'S BOWL",
+   "note": "along Boutry's Bowl"
+  },
+  "green-run": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "GREEN RUN",
+   "note": "checked on a crop"
+  },
+  "slush-cup": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "SLUSH CUP",
+   "note": "checked on a crop"
+  },
+  "world-cup-downhill": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "WORLD CUP DOWNHILL",
+   "note": "along World Cup Downhill"
+  },
+  "angel-gully": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "ANGEL GULLY",
+   "note": "along Angel Gully"
+  },
+  "big-bunkers": {
+   "polylines": [
+    25,
+    26,
+    52
+   ],
+   "confidence": "high",
+   "mapName": "BIG BUNKERS",
+   "note": "along Big Bunkers | checked on a crop"
+  },
+  "birdcage": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "BIRDCAGE",
+   "note": "along Birdcage"
+  },
+  "borderline": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "BORDERLINE",
+   "note": "along Borderline"
+  },
+  "bunkers": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "BUNKERS",
+   "note": "checked on a crop"
+  },
+  "creek-run": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "CREEK RUN",
+   "note": "checked on a crop"
+  },
+  "dirty-little-corner": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "DIRTY LITTLE CORNER",
+   "note": "along Dirty Little Corner"
+  },
+  "donkeys-tail": {
+   "polylines": [
+    30,
+    31
+   ],
+   "confidence": "high",
+   "mapName": "DONKEY'S TAIL",
+   "note": "along Donkey's Tail | checked on a crop"
+  },
+  "garbage-chutes": {
+   "polylines": [
+    16,
+    17
+   ],
+   "confidence": "high",
+   "mapName": "GARBAGE CHUTES",
+   "note": "under the symbol of Garbage Chutes | along Garbage Chutes"
+  },
+  "headwall": {
+   "polylines": [
+    14,
+    15
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALL",
+   "note": "checked on a crop | along Headwall"
+  },
+  "jerrys-run": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "JERRY'S RUN",
+   "note": "along Jerry's Run"
+  },
+  "laryx": {
+   "polylines": [
+    11,
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LARYX",
+   "note": "along Laryx | checked on a crop"
+  },
+  "little-bunkers": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE BUNKERS",
+   "note": "checked on a crop"
+  },
+  "meadow-park": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "MEADOW PARK",
+   "note": "along Meadow Park"
+  },
+  "old-t-bar": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "OLD T-BAR",
+   "note": "along Old T-Bar"
+  },
+  "paris-basin": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "PARIS BASIN",
+   "note": "checked on a crop"
+  },
+  "paris-one": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "PARIS ONE",
+   "note": "along Paris One"
+  },
+  "paris-two": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "PARIS TWO",
+   "note": "under the symbol of Paris Two"
+  },
+  "prune-pickers-pass": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "PRUNE PICKERS PASS",
+   "note": "checked on a crop"
+  },
+  "rock-isle-road": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "ROCK ISLE ROAD",
+   "note": "along Rock Isle Road"
+  },
+  "shaken-not-stirred": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "SHAKEN NOT STIRRED",
+   "note": "along Shaken Not Stirred"
+  },
+  "showboat": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "SHOWBOAT",
+   "note": "along Showboat"
+  },
+  "sidewall": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWALL",
+   "note": "along Sidewall"
+  },
+  "snowsnake": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SNOWSNAKE",
+   "note": "along Snowsnake"
+  },
+  "springhill": {
+   "polylines": [
+    2,
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SPRINGHILL",
+   "note": "checked on a crop"
+  },
+  "standish": {
+   "polylines": [
+    0,
+    1,
+    24
+   ],
+   "confidence": "high",
+   "mapName": "STANDISH",
+   "note": "checked on a crop | along Standish"
+  },
+  "standish-face": {
+   "polylines": [
+    21,
+    22,
+    23
+   ],
+   "confidence": "high",
+   "mapName": "STANDISH FACE",
+   "note": "along Standish Face | checked on a crop | under the symbol of Standish Face"
+  },
+  "star-trek": {
+   "polylines": [
+    35,
+    36
+   ],
+   "confidence": "high",
+   "mapName": "STAR TREK",
+   "note": "along Star Trek | checked on a crop"
+  },
+  "strawberry-face": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "STRAWBERRY FACE",
+   "note": "along Strawberry Face"
+  },
+  "strawberry-surprise": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "STRAWBERRY SURPRISE",
+   "note": "along Strawberry Surprise"
+  },
+  "the-dell-valley": {
+   "polylines": [
+    9,
+    10
+   ],
+   "confidence": "high",
+   "mapName": "THE DELL VALLEY",
+   "note": "along The Dell Valley | checked on a crop"
+  },
+  "the-waterfall": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "THE WATERFALL",
+   "note": "checked on a crop"
+  },
+  "tilton-trail": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "TILTON TRAIL",
+   "note": "along Tilton Trail"
+  },
+  "tin-can-alley": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "TIN CAN ALLEY",
+   "note": "along Tin Can Alley"
+  },
+  "tin-can-trees": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "TIN CAN TREES",
+   "note": "along Tin Can Trees"
+  },
+  "virgins": {
+   "polylines": [
+    28,
+    29
+   ],
+   "confidence": "high",
+   "mapName": "VIRGINS",
+   "note": "along Virgins | under the symbol of Virgins"
+  },
+  "wawa-bowl": {
+   "polylines": [
+    37,
+    44
+   ],
+   "confidence": "high",
+   "mapName": "WAWA BOWL",
+   "note": "checked on a crop | along Wawa Bowl"
+  }
+ }
+}

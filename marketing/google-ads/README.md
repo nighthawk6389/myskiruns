@@ -21,7 +21,7 @@ anything until you enable it.
 | campaign | ad groups | typical search | where the ad goes |
 |---|---|---|---|
 | **Trail Maps - East** | one per resort in Vermont, New York, New Hampshire, Maine and West Virginia | "stowe trail map" | that resort's map: `?resort=stowe` |
-| **Trail Maps - West** | one per resort everywhere else, from Colorado to British Columbia | "whistler piste map" | `?resort=whistler-blackcomb` |
+| **Trail Maps - West** | one per resort everywhere else, from Colorado to Alberta and British Columbia | "whistler piste map" | `?resort=whistler-blackcomb` |
 | **Ski Run Tracker** | Ski Run Tracker, Ski Trail Checklist, Ski Trip Log, Interactive Trail Maps, Brand | "app to track ski runs" | the home page |
 
 Most of the budget goes to **resort trail-map searches**, where the site has

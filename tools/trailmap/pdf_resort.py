@@ -16,7 +16,9 @@ The resort's folder holds
                 ALONG_NEAREST, SYMBOL_CENTRE, CUT_AT_SYMBOLS, SYMBOL_OFF_LINE, LOOSE_SYMBOLS, ON_CIRCLE, SYMBOL_OF,
                 DEFAULT_SYMBOL, RATING, COLOR_SYMBOL, AS_PRINTED, AREA_OF, SPLIT, GLADE_LINES, NO_STRETCH_BESIDE,
                 RENAME_AT, NOT_GLADES, NAMES, ALONG_FIRST, GROUPED (pieces and symbols that carry their trail's
-                name: an interactive map's groups, Steamboat)
+                name: an interactive map's groups, Steamboat; symbols numbered as in the map's key, Banff Sunshine),
+                WHOLE_LINES (every run's line is drawn whole: trails:apply joins only ends that touch); in a map in
+                panels' top resort.py, MARK_ON_EACH (a name with no line gets its marker on every panel printing it)
   decisions.py  CHECKED / UNNAMED / CUTS / TRACED (and TRIMS), all keyed by points in map px (see its docstring)
   header.txt    the comment at the top of trails.ts
   regen.sh      the extraction, then this
@@ -317,8 +319,8 @@ class Resort:
     def symbols(self, names):
         """Each symbol to the nearest name end within reach (one each). Returns the named symbols and the rest."""
         if os.path.exists(self.work('symbols.json')):  # pdf_symbols.py, in map px
-            syms = [{'t': s['type'], 'c': tuple(s['src']), 'r': s['sizePt'] * self.R.SCALE / 2}
-                    for s in self.load('symbols.json')]
+            syms = [{'t': s['type'], 'c': tuple(s['src']), 'r': s['sizePt'] * self.R.SCALE / 2,
+                     'group': s.get('group')} for s in self.load('symbols.json')]
         else:  # pdf_glyphs.py's symbols, in PDF points
             syms = [{'t': s['t'], 'c': self.px(s['c']), 'r': 1.5 * self.R.SCALE, 'group': s.get('group'),
                      'far': s.get('far')} for s in self.load('printed.json')['symbols']]
@@ -786,6 +788,7 @@ class Resort:
         doc = {'_source': R.SOURCE,
                '_unnamed': {str(k): v for k, v in sorted(self.unnamed.items())},
                '_traced': [str(k) for k in traced],
+               **({'whole': True} if getattr(R, 'WHOLE_LINES', False) else {}),
                'polylines': [{k: p[k] for k in ('id', 'cls', 'lengthPx', 'points')} for p in P]}
         json.dump(doc, open(self.work('linePolylines.json'), 'w'))
         self.labels = labels
@@ -878,8 +881,9 @@ def pipeline(r):
 def pipeline_panels(rid, top):
     """A resort drawn on several map panels (its resort.py's PANELS, each panel's resort.py and decisions.py in
     panels/<panel>/): each panel's reading, markers only for names no panel draws (on the first panel printing
-    them), one trail list from every panel's reading (AREAS and header.txt from the resort's folder), then per
-    panel its data in src/data/resorts/<resort>/panels/<panel>/ with only that panel's label positions."""
+    them, or with the resort.py's MARK_ON_EACH on every one), one trail list from every panel's reading (AREAS and
+    header.txt from the resort's folder), then per panel its data in src/data/resorts/<resort>/panels/<panel>/ with
+    only that panel's label positions."""
     rs = [Resort(f'{rid}/{p}') for p, _name in top.PANELS]
     for r in rs:
         print(f'== {r.panel}')
@@ -888,7 +892,8 @@ def pipeline_panels(rid, top):
     before = set()
     for r in rs:
         r.markers(drawn, before)
-        before |= {L['mapName'] for L in r.labels}
+        if not getattr(top, 'MARK_ON_EACH', False):
+            before |= {L['mapName'] for L in r.labels}
     root = work_root(rid)
     D = roster(rid, os.path.join(root, '*', 'tiles', 'result.json'), top.AREAS,
                os.path.join(HERE, 'resorts', rid, 'header.txt'), os.path.join(root, 'labels.json'))

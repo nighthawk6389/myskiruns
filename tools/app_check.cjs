@@ -38,7 +38,7 @@ if (head[1] === 'panels') {
   const block = rest.slice(0, rest.search(/\n {2}(?:oneMap|panels)\(|\n\];/));
   panels = [...block.matchAll(/\{ id: '([^']+)', name: (?:'([^']*)'|"([^"]*)")/g)].map((m) => ({ id: m[1], name: m[2] ?? m[3] }));
   const tail = /\],\s*\[([^\]]*)\]\)\s*,?\s*$/.exec(block);
-  if (tail) also = [...tail[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
+  if (tail) also = [...tail[1].matchAll(new RegExp(q, 'g'))].map((m) => unq(m[1], m[2]));
 }
 const queries = (arg('--search') ? arg('--search').split(',') : [name, name.split(/\s+/)[0], region, ...also])
   .map((s) => s.trim()).filter((s, i, a) => s && a.indexOf(s) === i);

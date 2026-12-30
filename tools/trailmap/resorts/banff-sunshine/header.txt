@@ -1,0 +1,17 @@
+// Banff Sunshine's three trail maps (skibanff.com's trail-maps page, one
+// PDF each: Goat's Eye, Lookout and Mount Standish), a panel each. Runs are
+// drawn as thin strokes in their colours, the easiest ways down thick and
+// dashed in white; each run's number stands on its line in its symbol, its
+// name beside it. A run near the edge of one map is on the next map too,
+// under the same number, and is one trail here. Names as printed (the maps'
+// Corral/Coral, T Bar/T-Bar spelled one way). Ratings are the printed
+// symbols. Ecstasy (24) is printed twice, black above and blue below: the
+// blue one is the resort's lifts & trails report's Bronze Ecstasy, the
+// black one its Gold and Silver Ecstasy. No symbol is printed for the three
+// terrain parks and The Wild West, a freeride zone like Delirium Dive: the
+// report's ratings. The two zones, the parks, Eagle Glades and Cayuse Creek
+// have no line on the maps: markers at their names. Left out: the
+// ways the maps neither name nor number, the arrow "To Goat's Eye", the
+// learning areas, and the two parks of the report the maps don't name
+// (Kid's Play's and Strawberry's). Areas are the report's mountains, each
+// with the top printed on the map. x/y/baseY/width are unused layout fields.

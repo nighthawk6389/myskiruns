@@ -23,7 +23,8 @@ const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const { width: W, height: H } = jpegSize(R.map);
 const MAX_DRAWN_STEP = 400; // source px
 
-const pieces = new Map(read(R.polylines).polylines.map((p) => [p.id, p.points]));
+const lines = read(R.polylines);
+const pieces = new Map(lines.polylines.map((p) => [p.id, p.points]));
 const proposals = existsSync(R.proposals) ? read(R.proposals).trails : {};
 const reviews = existsSync(R.reviews) ? read(R.reviews).reviews : {};
 
@@ -34,8 +35,12 @@ const reviews = existsSync(R.reviews) ? read(R.reviews).reviews : {};
 // a label printed along the line); an end that stops just short of the middle
 // of another piece, pointing at it, is extended to touch it (Y-junctions). Wider gaps are real
 // separate sections and stay apart. Distances are source px.
+// A map whose PDF draws every run's line whole, on under its name and symbol ("whole": true in
+// linePolylines.json; pdf_resort.py's WHOLE_LINES), has no such gaps: only ends that touch join, and
+// the tops of two branches (Banff Sunshine's Headwall) stay apart, however close.
 const JOIN_NEAR = 40;
 const JOIN_FAR = 250;
+const JOIN_TOUCHING = 12;
 const COLLINEAR = Math.cos((45 * Math.PI) / 180);
 const POINTS_AT = Math.cos((60 * Math.PI) / 180);
 
@@ -75,7 +80,7 @@ function joinEnds(segs) {
             const p = ei ? segs[i].at(-1) : segs[i][0];
             const q = ej ? segs[j].at(-1) : segs[j][0];
             const d = Math.hypot(q[0] - p[0], q[1] - p[1]);
-            if (d > JOIN_FAR || (best && d >= best.d)) continue;
+            if (d > (lines.whole ? JOIN_TOUCHING : JOIN_FAR) || (best && d >= best.d)) continue;
             if (d > JOIN_NEAR) {
               const c = [(q[0] - p[0]) / d, (q[1] - p[1]) / d];
               const di = outward(segs[i], ei);
@@ -241,8 +246,8 @@ function connectParts(segs) {
 
 function joinSegments(segments) {
   let segs = segments.map((s) => s.map(([x, y]) => [(x * W) / 100, (y * H) / 100])).filter((s) => s.length > 1);
-  segs = bridgeJunctions(joinEnds(segs));
-  segs = joinEnds(connectParts(segs));
+  segs = joinEnds(segs);
+  if (!lines.whole) segs = joinEnds(connectParts(bridgeJunctions(segs)));
   return segs.map((s) => s.map(([x, y]) => [+((100 * x) / W).toFixed(2), +((100 * y) / H).toFixed(2)]));
 }
 

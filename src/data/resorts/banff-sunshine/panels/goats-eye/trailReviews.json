@@ -1,0 +1,43 @@
+{
+ "reviews": {
+  "delirium-dive": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:27:18.000Z",
+   "by": "claude",
+   "labelAt": [
+    82.42,
+    34.76
+   ]
+  },
+  "the-wild-west": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:27:18.000Z",
+   "by": "claude",
+   "labelAt": [
+    22.86,
+    68.57
+   ]
+  },
+  "cayuse-creek": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:27:18.000Z",
+   "by": "claude",
+   "labelAt": [
+    23.65,
+    86.0
+   ]
+  }
+ }
+}

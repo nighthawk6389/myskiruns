@@ -1,0 +1,575 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "afterburner": {
+   "polylines": [
+    45,
+    76
+   ],
+   "confidence": "high",
+   "mapName": "AFTERBURNER",
+   "note": "checked on a crop"
+  },
+  "b-line": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "B-LINE",
+   "note": "under the symbol of B-Line"
+  },
+  "banff-ave": {
+   "polylines": [
+    3,
+    72,
+    83,
+    84
+   ],
+   "confidence": "high",
+   "mapName": "BANFF AVE.",
+   "note": "along Banff Ave. | under the symbol of Banff Ave. | checked on a crop"
+  },
+  "bluebell": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BLUEBELL",
+   "note": "along Bluebell"
+  },
+  "chicken": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "CHICKEN",
+   "note": "under the symbol of Chicken"
+  },
+  "christmas-tree": {
+   "polylines": [
+    24,
+    87
+   ],
+   "confidence": "high",
+   "mapName": "CHRISTMAS TREE",
+   "note": "under the symbol of Christmas Tree | checked on a crop"
+  },
+  "cleavage": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "CLEAVAGE",
+   "note": "along Cleavage"
+  },
+  "corral-cut-off": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "CORRAL CUT-OFF",
+   "note": "under the symbol of Corral Cut-off"
+  },
+  "cottontail": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "COTTONTAIL",
+   "note": "along Cottontail"
+  },
+  "eagle": {
+   "polylines": [
+    50,
+    52
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE",
+   "note": "continuation | along Eagle"
+  },
+  "eagle-creek": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE CREEK",
+   "note": "along Eagle Creek"
+  },
+  "eagle-glades": {
+   "noLine": true,
+   "label": [
+    66.46,
+    50.94
+   ],
+   "confidence": "high"
+  },
+  "ewe-first": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "EWE FIRST",
+   "note": "along Ewe First"
+  },
+  "fall-line": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "FALL LINE",
+   "note": "along Fall Line"
+  },
+  "farside": {
+   "polylines": [
+    44,
+    64
+   ],
+   "confidence": "high",
+   "mapName": "FARSIDE",
+   "note": "continuation | along Farside"
+  },
+  "fireweed": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "FIREWEED",
+   "note": "under the symbol of Fireweed"
+  },
+  "forget-me-not": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "FORGET-ME-NOT",
+   "note": "along Forget-Me-Not"
+  },
+  "freefall": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "FREEFALL",
+   "note": "along Freefall"
+  },
+  "gladerunner": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "GLADERUNNER",
+   "note": "along Gladerunner"
+  },
+  "goat-chicken-gully": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "GOAT CHICKEN GULLY",
+   "note": "along Goat Chicken Gully"
+  },
+  "goats-head-soup": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "GOAT'S HEAD SOUP",
+   "note": "along Goat's Head Soup"
+  },
+  "goatchicken-glade": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "GOATCHICKEN GLADE",
+   "note": "along Goatchicken Glade"
+  },
+  "goatsucker-glade": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "GOATSUCKER GLADE",
+   "note": "along Goatsucker Glade"
+  },
+  "hells-kitchen": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "HELL'S KITCHEN",
+   "note": "along Hell's Kitchen"
+  },
+  "jackrabbit": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "JACKRABBIT",
+   "note": "along Jackrabbit"
+  },
+  "juniper": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "JUNIPER",
+   "note": "along Juniper"
+  },
+  "kids-play": {
+   "polylines": [
+    19,
+    20,
+    21
+   ],
+   "confidence": "high",
+   "mapName": "KID'S PLAY",
+   "note": "along Kid's Play | checked on a crop"
+  },
+  "larch-glade": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LARCH GLADE",
+   "note": "under the symbol of Larch Glade"
+  },
+  "lower-canyon": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CANYON",
+   "note": "under the symbol of Lower Canyon"
+  },
+  "middle-canyon": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE CANYON",
+   "note": "along Middle Canyon"
+  },
+  "miss-gratz": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "MISS GRATZ",
+   "note": "along Miss Gratz"
+  },
+  "mother-in-law": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "MOTHER-IN-LAW",
+   "note": "along Mother-In-Law"
+  },
+  "powerline": {
+   "polylines": [
+    8,
+    29
+   ],
+   "confidence": "high",
+   "mapName": "POWERLINE",
+   "note": "checked on a crop | along Powerline"
+  },
+  "raptor": {
+   "polylines": [
+    48,
+    49
+   ],
+   "confidence": "high",
+   "mapName": "RAPTOR",
+   "note": "continuation | along Raptor"
+  },
+  "renegade": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "RENEGADE",
+   "note": "along Renegade"
+  },
+  "roller-coaster": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "ROLLER COASTER",
+   "note": "along Roller Coaster"
+  },
+  "rolling-thunder": {
+   "polylines": [
+    58,
+    79
+   ],
+   "confidence": "high",
+   "mapName": "ROLLING THUNDER",
+   "note": "under the symbol of Rolling Thunder | along Rolling Thunder"
+  },
+  "sasquatch": {
+   "polylines": [
+    42,
+    43
+   ],
+   "confidence": "high",
+   "mapName": "SASQUATCH",
+   "note": "under the circle of Sasquatch | along Sasquatch"
+  },
+  "scapegoat": {
+   "polylines": [
+    60,
+    77,
+    78
+   ],
+   "confidence": "high",
+   "mapName": "SCAPEGOAT",
+   "note": "along Scapegoat | checked on a crop | continuation"
+  },
+  "sergies-shortcut": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "SERGIE'S SHORTCUT",
+   "note": "under the symbol of Sergie's Shortcut"
+  },
+  "short-sweet": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SHORT & SWEET",
+   "note": "under the symbol of Short & Sweet"
+  },
+  "sky-dive": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "SKY DIVE",
+   "note": "checked on a crop"
+  },
+  "stampede": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "STAMPEDE",
+   "note": "along Stampede"
+  },
+  "stampeders-way": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "STAMPEDERS WAY",
+   "note": "under the symbol of Stampeders Way"
+  },
+  "sunshine-coast": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "SUNSHINE COAST",
+   "note": "along Sunshine Coast"
+  },
+  "supermodel": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "SUPERMODEL",
+   "note": "under the symbol of SuperModel"
+  },
+  "the-big-woody": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "THE BIG WOODY",
+   "note": "along The Big Woody"
+  },
+  "think-again": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "THINK AGAIN",
+   "note": "along Think Again"
+  },
+  "tower-30": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "TOWER 30",
+   "note": "along Tower 30"
+  },
+  "trappers": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "TRAPPERS",
+   "note": "along Trappers"
+  },
+  "upper-canyon": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CANYON",
+   "note": "along Upper Canyon"
+  },
+  "wildfire": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "WILDFIRE",
+   "note": "along Wildfire"
+  },
+  "wildside": {
+   "polylines": [
+    65,
+    66
+   ],
+   "confidence": "high",
+   "mapName": "WILDSIDE",
+   "note": "continuation | along Wildside"
+  },
+  "wolverine": {
+   "polylines": [
+    2,
+    4
+   ],
+   "confidence": "high",
+   "mapName": "WOLVERINE",
+   "note": "under the symbol of Wolverine | along Wolverine"
+  },
+  "wolverine-liftline": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "WOLVERINE LIFTLINE",
+   "note": "under the symbol of Wolverine Liftline"
+  },
+  "barners": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "BARNERS",
+   "note": "along Barners"
+  },
+  "bushwhackers": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "BUSHWHACKERS",
+   "note": "along Bushwhackers"
+  },
+  "hortos-revenge": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "HORTO'S REVENGE",
+   "note": "along Horto's Revenge"
+  },
+  "packers": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "PACKERS",
+   "note": "along Packers"
+  },
+  "pilgrims": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "PILGRIMS",
+   "note": "along Pilgrims"
+  },
+  "rock-ledges": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "ROCK LEDGES",
+   "note": "under the symbol of Rock Ledges"
+  },
+  "schoolmarm": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "SCHOOLMARM",
+   "note": "along Schoolmarm"
+  },
+  "tp-main-chutes": {
+   "polylines": [
+    34,
+    35
+   ],
+   "confidence": "high",
+   "mapName": "TP MAIN CHUTES",
+   "note": "along TP Main Chutes | checked on a crop"
+  },
+  "teepee-town-liftline": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TEEPEE TOWN LIFTLINE",
+   "note": "along Teepee Town Liftline"
+  },
+  "the-shoulder": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "THE SHOULDER",
+   "note": "along The Shoulder"
+  },
+  "meadow-park": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "MEADOW PARK",
+   "note": "along Meadow Park"
+  },
+  "old-t-bar": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "OLD T-BAR",
+   "note": "under the symbol of Old T-Bar"
+  },
+  "tilton-trail": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "TILTON TRAIL",
+   "note": "checked on a crop"
+  },
+  "wawa-bowl": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "WAWA BOWL",
+   "note": "checked on a crop"
+  }
+ }
+}

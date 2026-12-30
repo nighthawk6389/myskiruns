@@ -223,6 +223,11 @@ export const RESORTS: ResortEntry[] = [
     { id: 'main', name: 'Full map', paths: () => import('./data/resorts/sun-peaks/panels/main/trailPaths.json') },
     { id: 'west-bowl', name: 'West Bowl', paths: () => import('./data/resorts/sun-peaks/panels/west-bowl/trailPaths.json') },
   ], ['Sun Peaks Resort', 'Tod Mountain', 'Mount Tod', 'Mt. Morrisey', 'Sundance Mountain', 'Orient Ridge', 'Kamloops', 'Canada', 'BC']),
+  panels('banff-sunshine', 'Banff Sunshine', 'Alberta', () => import('./data/resorts/banff-sunshine/trails'), [
+    { id: 'goats-eye', name: "Goat's Eye", paths: () => import('./data/resorts/banff-sunshine/panels/goats-eye/trailPaths.json') },
+    { id: 'lookout', name: 'Lookout', paths: () => import('./data/resorts/banff-sunshine/panels/lookout/trailPaths.json') },
+    { id: 'standish', name: 'Mount Standish', paths: () => import('./data/resorts/banff-sunshine/panels/standish/trailPaths.json') },
+  ], ['Sunshine Village', 'Banff Sunshine Village', 'Lookout Mountain', "Goat's Eye Mountain", 'Delirium Dive', 'Great Divide', 'Banff', 'SkiBig3', 'Canada', 'AB']),
 ];
 
 export const DEFAULT_RESORT = RESORTS[0];

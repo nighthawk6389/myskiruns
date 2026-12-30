@@ -31,14 +31,14 @@ const SITE = 'https://www.myskiruns.app/';
 const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia']);
 // states and provinces east to west, for lists in ads (others go last)
 const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Colorado', 'Wyoming',
-  'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'British Columbia'];
+  'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'Alberta', 'British Columbia'];
 
 // budget: dollars a day. West gets the most: it has over twice East's resorts
 const CAMPAIGNS = [
   // resort trail-map searches in the EAST states;
   // French too: Quebec skiers fill Jay Peak, Stowe and the rest
   { key: 'east', name: 'Trail Maps - East', budget: 5, cpcLimit: 1, languages: 'en;fr' },
-  // the same everywhere else, British Columbia included
+  // the same everywhere else, Alberta and British Columbia included
   { key: 'west', name: 'Trail Maps - West', budget: 8, cpcLimit: 1, languages: 'en' },
   // people looking for a way to track their runs, at any resort
   { key: 'tracker', name: 'Ski Run Tracker', budget: 2, cpcLimit: 1.5, languages: 'en' },
@@ -708,6 +708,19 @@ const RESORT_ADS = {
     // the summer (the bike park, golf, the wine festival), the housing, lodging
     negatives: ['bike park', 'mountain bike', 'golf', 'hiking', 'alpine blooms', 'wine festival', 'concert', 'summer',
       'lodge', 'hotel', 'real estate', 'homes for sale', 'jobs', 'wedding'],
+  },
+  'banff-sunshine': {
+    short: 'Banff Sunshine',
+    path: 'Banff-Sunshine',
+    area: "Goat's Eye & Lookout",
+    names: ['banff sunshine', 'sunshine village', 'banff sunshine village'],
+    keywords: [
+      ['sunshine village piste map', 'phrase'],
+      ['delirium dive map', 'phrase'],
+    ],
+    // the summer (the meadows, hiking, the gondola), the town and the parking, lodging
+    negatives: ['meadows', 'hiking', 'hike', 'gondola', 'summer', 'parking', 'shuttle', 'lodge', 'hotel', 'webcam',
+      'jobs', 'wedding', 'camping'],
   },
 };
 

@@ -1,0 +1,484 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "banff-ave": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BANFF AVE.",
+   "note": "along Banff Ave."
+  },
+  "corral-cut-off": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "CORRAL CUT-OFF",
+   "note": "under the symbol of Corral Cut-off"
+  },
+  "cottontail": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "COTTONTAIL",
+   "note": "along Cottontail"
+  },
+  "fireweed": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "FIREWEED",
+   "note": "under the symbol of Fireweed"
+  },
+  "jackrabbit": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "JACKRABBIT",
+   "note": "along Jackrabbit"
+  },
+  "larch-glade": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LARCH GLADE",
+   "note": "along Larch Glade"
+  },
+  "miss-gratz": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "MISS GRATZ",
+   "note": "along Miss Gratz"
+  },
+  "powerline": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "POWERLINE",
+   "note": "along Powerline"
+  },
+  "short-sweet": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SHORT & SWEET",
+   "note": "along Short & Sweet"
+  },
+  "angel-flight": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "ANGEL FLIGHT",
+   "note": "along Angel Flight"
+  },
+  "assiniboine-trail": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "ASSINIBOINE TRAIL",
+   "note": "along Assiniboine Trail"
+  },
+  "barners": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "BARNERS",
+   "note": "along Barners"
+  },
+  "big-angel": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "BIG ANGEL",
+   "note": "along Big Angel"
+  },
+  "boundary-bowl": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "BOUNDARY BOWL",
+   "note": "along Boundary Bowl"
+  },
+  "boutrys-bowl": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "BOUTRY'S BOWL",
+   "note": "under the symbol of Boutry's Bowl"
+  },
+  "bronze-ecstasy": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "BRONZE ECSTASY",
+   "note": "along Bronze Ecstasy"
+  },
+  "bushwhackers": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "BUSHWHACKERS",
+   "note": "along Bushwhackers"
+  },
+  "bye-bye-bowl": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "BYE BYE BOWL",
+   "note": "along Bye Bye Bowl"
+  },
+  "cherub": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "CHERUB",
+   "note": "along Cherub"
+  },
+  "ecstasy": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "ECSTASY",
+   "note": "along Ecstasy"
+  },
+  "green-run": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "GREEN RUN",
+   "note": "checked on a crop"
+  },
+  "grizzly": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY",
+   "note": "along Grizzly"
+  },
+  "highway-one": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "HIGHWAY ONE",
+   "note": "along Highway One"
+  },
+  "hortos-revenge": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "HORTO'S REVENGE",
+   "note": "along Horto's Revenge"
+  },
+  "little-angel": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE ANGEL",
+   "note": "along Little Angel"
+  },
+  "n-pocket": {
+   "polylines": [
+    36,
+    37
+   ],
+   "confidence": "high",
+   "mapName": "N. POCKET",
+   "note": "along N. Pocket | checked on a crop"
+  },
+  "north-divide": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "NORTH DIVIDE",
+   "note": "along North Divide"
+  },
+  "os-pitch": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "OS PITCH",
+   "note": "along OS Pitch"
+  },
+  "packers": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "PACKERS",
+   "note": "along Packers"
+  },
+  "pilgrims": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "PILGRIMS",
+   "note": "along Pilgrims"
+  },
+  "piste-noir": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "PISTE NOIR",
+   "note": "along Piste Noir"
+  },
+  "red-90": {
+   "polylines": [
+    5,
+    6
+   ],
+   "confidence": "high",
+   "mapName": "RED 90",
+   "note": "along Red 90 | under the circle of Red 90"
+  },
+  "rock-ledges": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "ROCK LEDGES",
+   "note": "under the symbol of Rock Ledges"
+  },
+  "s-pocket": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "S. POCKET",
+   "note": "along S. Pocket"
+  },
+  "schoolmarm": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SCHOOLMARM",
+   "note": "along Schoolmarm"
+  },
+  "slush-cup": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "SLUSH CUP",
+   "note": "checked on a crop"
+  },
+  "south-205": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH 205",
+   "note": "along South 205"
+  },
+  "south-divide": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH DIVIDE",
+   "note": "along South Divide"
+  },
+  "tp-main-chutes": {
+   "polylines": [
+    27,
+    28
+   ],
+   "confidence": "high",
+   "mapName": "TP MAIN CHUTES",
+   "note": "under the symbol of TP Main Chutes | along TP Main Chutes"
+  },
+  "teepee-town-liftline": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "TEEPEE TOWN LIFTLINE",
+   "note": "along Teepee Town Liftline"
+  },
+  "the-shoulder": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "THE SHOULDER",
+   "note": "along The Shoulder"
+  },
+  "the-yellowhead": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "THE YELLOWHEAD",
+   "note": "along The Yellowhead"
+  },
+  "viking-ridge": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "VIKING RIDGE",
+   "note": "along Viking Ridge"
+  },
+  "world-cup-downhill": {
+   "polylines": [
+    3,
+    4,
+    10,
+    38
+   ],
+   "confidence": "high",
+   "mapName": "WORLD CUP DOWNHILL",
+   "note": "under the circle of World Cup Downhill | along World Cup Downhill"
+  },
+  "yellowhead-north": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "YELLOWHEAD NORTH",
+   "note": "under the symbol of Yellowhead North"
+  },
+  "angel-gully": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "ANGEL GULLY",
+   "note": "along Angel Gully"
+  },
+  "birdcage": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "BIRDCAGE",
+   "note": "along Birdcage"
+  },
+  "jerrys-run": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "JERRY'S RUN",
+   "note": "along Jerry's Run"
+  },
+  "laryx": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "LARYX",
+   "note": "along Laryx"
+  },
+  "meadow-park": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "MEADOW PARK",
+   "note": "along Meadow Park"
+  },
+  "old-t-bar": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "OLD T-BAR",
+   "note": "along Old T-Bar"
+  },
+  "prune-pickers-pass": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "PRUNE PICKERS PASS",
+   "note": "under the symbol of Prune Pickers Pass"
+  },
+  "rock-isle-road": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "ROCK ISLE ROAD",
+   "note": "along Rock Isle Road"
+  },
+  "snowsnake": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SNOWSNAKE",
+   "note": "along Snowsnake"
+  },
+  "springhill": {
+   "polylines": [
+    12,
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SPRINGHILL",
+   "note": "checked on a crop | along Springhill"
+  },
+  "strawberry-face": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "STRAWBERRY FACE",
+   "note": "along Strawberry Face"
+  },
+  "the-dell-valley": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "THE DELL VALLEY",
+   "note": "along The Dell Valley"
+  },
+  "tin-can-alley": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "TIN CAN ALLEY",
+   "note": "along Tin Can Alley"
+  },
+  "wawa-bowl": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "WAWA BOWL",
+   "note": "under the symbol of Wawa Bowl"
+  }
+ }
+}
