@@ -1,0 +1,134 @@
+{
+ "reviews": {
+  "lincoln-east-face": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:16:37.000Z",
+   "by": "claude",
+   "labelAt": [
+    33.92,
+    10.49
+   ]
+  },
+  "hellmans-chute": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:15:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    33.0,
+    20.79
+   ]
+  },
+  "the-58": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:15:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    45.1,
+    22.33
+   ]
+  },
+  "sisters": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:15:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.24,
+    25.73
+   ]
+  },
+  "the-palisades": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:16:37.000Z",
+   "by": "claude",
+   "labelAt": [
+    49.83,
+    29.14
+   ]
+  },
+  "roller-pass": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:15:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    23.11,
+    30.12
+   ]
+  },
+  "judah-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:17:13.000Z",
+   "by": "claude",
+   "labelAt": [
+    12.24,
+    33.01
+   ]
+  },
+  "crows-face": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:15:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    80.9,
+    35.99
+   ]
+  },
+  "strawberry-fields": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:15:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    81.57,
+    41.49
+   ]
+  },
+  "disney-meadow": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T18:15:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    70.2,
+    44.01
+   ]
+  }
+ }
+}

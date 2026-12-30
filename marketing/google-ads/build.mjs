@@ -426,6 +426,23 @@ const RESORT_ADS = {
     negatives: ['badia', 'summer', 'wildflower', 'hiking', 'lodge', 'peruvian', 'jobs', 'real estate', 'norway', 'california',
       'loma', 'snowboard'],
   },
+  'sugar-bowl': {
+    short: 'Sugar Bowl',
+    path: 'Sugar-Bowl',
+    area: 'Mt. Judah to Mt. Disney',
+    // bare "sugar bowl" is mostly the dish, the football game and the Scottsdale ice cream parlor
+    names: ['sugar bowl resort', 'sugar bowl ski resort', 'sugar bowl tahoe'],
+    keywords: [
+      ['sugar bowl trail map', 'exact'],
+      ['sugar bowl ski map', 'exact'],
+      ['sugar bowl ski map', 'phrase'],
+      ['sugar bowl ski trails', 'phrase'],
+    ],
+    // the game, the dish, the parlor, the ski academy, the cross-country trails next door
+    negatives: ['football', 'game', 'tickets', 'score', 'superdome', 'new orleans', 'bracket', 'parking', 'stadium',
+      'dish', 'lid', 'ceramic', 'antique', 'ice cream', 'scottsdale', 'academy', 'royal gorge', 'cross country',
+      'nordic', 'summer', 'hiking', 'jobs', 'real estate', 'webcam', 'weather'],
+  },
   northstar: {
     short: 'Northstar',
     path: 'Northstar',

@@ -283,6 +283,20 @@ python3 -I tools/trailmap/reports/killington_status.py work/killington/report/st
 179 rows (Pico's too). It lists the parts of a run by name (Cascade Headwall, Cascade, Cascade Runout; Upper, Middle
 and Lower Skyeburst), where the map prints the bare name by each part.
 
+## Sugar Bowl
+
+`https://www.sugarbowl.com/conditions` (plain curl) lists every run under its lift, open or not, with its rating and
+the number (`run_id_4004`) its interactive map gives the run's group. The reader is the resort folder's own.
+
+```bash
+curl -sSL -A Mozilla/5.0 https://www.sugarbowl.com/conditions -o work/sugar-bowl/conditions.html
+python3 -I tools/trailmap/resorts/sugar-bowl/status_report.py work/sugar-bowl/conditions.html \
+  --out tools/trailmap/resorts/sugar-bowl/report.json --date 2026-12-30
+```
+
+105 rows [name, lift, rating 1 to 5 (5 a park), number]. It halves Rob's Run, as the map does; it shortens some names
+(Sunset, Station B); three rows are on no map (Parking Return, LP Fingers, Mac Runout).
+
 ## Kicking Horse and Fernie
 
 `https://kickinghorseresort.com/conditions/grooming-report` fills its tables by script from `refresh/refresh.php`

@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's fifty-nine resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the fifty-nine resorts settled, so the next ones come out alike:
+What the sixty resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -671,6 +671,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/carry_review.py`, `review_diff.py` | A person's review of last season's map laid on a new edition's lines, and sheets of the reviewed line under the new overlay for each trail that differs (Killington) |
 | `tools/trailmap/trail_gaps.py` | Gaps between the parts of each trail's overlay, longest first: names and bridges to trace, stray pieces; `--joined`: the stretches of an overlay on none of the trail's own pieces, where a gap was joined |
 | `tools/trailmap/ink_check.py` | Lines from one export laid on another's image: the pieces that lie on none of its ink of their colour, and (`--extra`) its line ink on no piece |
+| `tools/trailmap/compose_layers.cjs` | A map image from an interactive map's layers: a painting and SVGs over it, drawn in headless Chromium at any scale, scripts off and nothing fetched |
 | `tools/trailmap/line_ink_diff.py` | The same question put to two editions, before any piece: the line ink a new image has and last season's PDF hasn't, and the reverse, each drawn side by side |
 | `tools/trailmap/region_audit.py` | Every overlay tagged with its name over zoomed regions: the whole map at a glance |
 | `tools/trailmap/symbol_audit.py` | Every named symbol against its trail's overlay: off it (`--mode off`), at its end (`ends`), every diamond on one sheet (`diamonds`) |
@@ -744,6 +745,7 @@ give the same.
 | [Alta](#alta) | PDF strokes, outlined black names, rounded symbols | `pdf_resort.py`, glyph sheets | `regen.sh` | strokes and glyph names, faces with no line |
 | [Snowbird](#snowbird) | one JPEG (its PDF the same image), two views in one; lines among blue-painted trees | the map read on crops (`names.py`), lines routed on the painting | `regen.sh` | a map whose PDF is only its image |
 | [Schweitzer](#schweitzer) | two images, runs painted with no line; two interactive maps | the groups' names and symbols on the prints, the stretch along each name, `names.py` | `regen.sh` | an image-only map of runs with no lines |
+| [Sugar Bowl](#sugar-bowl) | this season's print only a small flattened image; the resort's own interactive map, two SVGs over a painting, a group per run numbered as its conditions page numbers it | `compose_layers.cjs` for the image (the painting from last season's PDF), `prepare.py` reads each group's line, name and symbol, `GROUPED`; `LABEL_LINE` for names with no line | `regen.sh` | an interactive map that is the resort's own SVG (not Alterra's), run ids shared with the snow report |
 | [Northstar](#northstar) | PDF lines as filled outlines holding several runs, names as white glyphs haloed in the line's colour | `pdf_outline_lines.py` centre lines, the halo's colour as the rating, cuts at each junction | `regen.sh` | one outline for several runs |
 | [Beaver Creek](#beaver-creek) | a vector PDF (strokes, outlined names and symbols) with an inset on the same page | glyph names, symbols on the lines (`SYMBOL_ON_LINE`), the inset's lines as more pieces of the same trails | `regen.sh` | a Vail Resorts map with a PDF; an inset in its own frame |
 | [Big Bear](#big-bear) | three images, no PDF: one print drawing the lines, two painting the runs with none; three interactive maps | the print's own lines named by their symbols; the interactive maps' lines and stretches along the names elsewhere; `names.py` | `regen.sh` | an image-only map whose panels differ in kind |
@@ -1955,6 +1957,38 @@ areas too) · `tools/trailmap/resorts/schweitzer/`.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 6 and 7 sheets, every cell read; the Outback cat tracks
   routed again where they had strayed onto the trees' shadows and the boundary's yellow line); `compare.py` against
   the report; hover 136/136, 180/180.
+
+## Sugar Bowl
+
+102 trails · California · one map · areas: the four mountains, by each run's lift · `tools/trailmap/resorts/sugar-bowl/`.
+
+- **Source:** the interactive map (sugarbowl.com/interactive-map), this season's map in layers: a painting (1190 x 835)
+  under two SVGs, one of the lifts and signs, one with a group per run (`run_4004`: line, outlined name, symbol). Its
+  site's trail map PDF (`SugarBowl_Map_sm_2526.pdf`, in spite of its name made in November 2026) is the same season
+  flattened to one image, the map 1775 px wide: too small. Last season's PDF (skimap.org 42049) embeds the same painting
+  2431 px wide (`register_pages.py`: 0.19 px median). The older PDFs' larger painting (2014 to 2016) is from before its
+  trees were edited. The three files' SHA-256s are checked.
+- **Route:** `prepare.py` composes the image (`compose_layers.cjs`: the painting, the runs, then the signs, 3 px per
+  unit) and reads the groups: strokes; lines drawn as filled outlines by their middle; the parks' purple bands by their
+  skeleton; symbols by their shape. Each piece carries its run's name (`GROUPED`), so none was named by hand.
+- **Truth:** the conditions page (`report.json`, read by `status_report.py`: 105 rows) gives each number's name, lift
+  and rating. Every printed symbol is the page's rating; Sherpa Creek, Rob's Run Lower and the four parks print none.
+  Names as the map spells them (`_PRINTED`). On the page and not on the map: Parking Return, LP Fingers, Mac Runout.
+- **Names with no line:** many are printed along their slope with none: the overlay runs along the name to its symbol
+  (`LABEL_LINE`, 19), each letter put on the curve its name is set along (`smooth`). Upright names in two lines are
+  markers (10, and the four glades). "(Easiest Way Down)", printed on along six runs, is part of their overlay.
+- **Decisions:** Crow's Traverse's gap under its diamond traced; Crowley's Fingers' three lines not joined at the foot
+  (`GAPS`); three names beside their line take no stretch (`NO_STRETCH`).
+- **The print differs a little:** the same runs and names (`line_ink_diff.py`, last season's PDF by strokes), but it
+  draws a few short stubs the interactive map leaves out (below Carl's Nose and Sunset Boulevard Lower, above Golden
+  Gate, by Homeward Bound), and a line of its own down from MacTavish Upper where the interactive map has Disney
+  Traverse turn. The overlays follow the image the app shows.
+- **Not runs:** the yellow "Return to Main Lodge" and brown "Return to Village Lodge" ways, Royal Gorge's
+  cross-country trails, tubing.
+- **Rebuild:** `tools/trailmap/resorts/sugar-bowl/regen.sh` (`IMAGES=1` needs Playwright, as `prepare.py` does).
+- **Checked:** every overlay on crops (`overlay_audit.py`, 102 cells); every line on its ink (`ink_check.py`; the bands
+  and the black-on-yellow Trolley Lane by eye); `symbol_audit.py` (three off, beside their line as printed); hover 278 of 278;
+  the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Northstar
 

@@ -1,0 +1,849 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "black-bear": {
+   "polylines": [
+    77,
+    78,
+    192
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAR",
+   "note": "its group | along its printed name"
+  },
+  "broken-axle": {
+   "polylines": [
+    158
+   ],
+   "confidence": "high",
+   "mapName": "BROKEN AXLE",
+   "note": "along its printed name"
+  },
+  "buena-vista": {
+   "polylines": [
+    63,
+    64,
+    165,
+    169
+   ],
+   "confidence": "high",
+   "mapName": "BUENA VISTA",
+   "note": "its group | along its printed name"
+  },
+  "caboose": {
+   "polylines": [
+    189
+   ],
+   "confidence": "high",
+   "mapName": "CABOOSE",
+   "note": "along its printed name"
+  },
+  "calebs-way": {
+   "polylines": [
+    167
+   ],
+   "confidence": "high",
+   "mapName": "CALEB'S WAY",
+   "note": "along its printed name"
+  },
+  "central-pacific": {
+   "polylines": [
+    57,
+    58,
+    174
+   ],
+   "confidence": "high",
+   "mapName": "CENTRAL PACIFIC",
+   "note": "its group | along its printed name"
+  },
+  "century-club": {
+   "polylines": [
+    122
+   ],
+   "confidence": "high",
+   "mapName": "CENTURY CLUB",
+   "note": "along its printed name"
+  },
+  "chipmunk": {
+   "polylines": [
+    191
+   ],
+   "confidence": "high",
+   "mapName": "CHIPMUNK",
+   "note": "along its printed name"
+  },
+  "coldstream": {
+   "polylines": [
+    65,
+    66,
+    186
+   ],
+   "confidence": "high",
+   "mapName": "COLDSTREAM",
+   "note": "its group | along its printed name"
+  },
+  "donners-way": {
+   "polylines": [
+    59,
+    60,
+    183
+   ],
+   "confidence": "high",
+   "mapName": "DONNER'S WAY",
+   "note": "its group | along its printed name"
+  },
+  "emigrant-gap": {
+   "polylines": [
+    161
+   ],
+   "confidence": "high",
+   "mapName": "EMIGRANT GAP",
+   "note": "along its printed name"
+  },
+  "emigrant-glades": {
+   "noLine": true,
+   "label": [
+    15.52,
+    41.49
+   ],
+   "confidence": "high"
+  },
+  "gold-rush": {
+   "polylines": [
+    138
+   ],
+   "confidence": "high",
+   "mapName": "GOLD RUSH",
+   "note": "along its printed name"
+  },
+  "golden-gate": {
+   "polylines": [
+    67,
+    180
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN GATE",
+   "note": "its group | along its printed name"
+  },
+  "graydon-glades": {
+   "noLine": true,
+   "label": [
+    34.26,
+    60.47
+   ],
+   "confidence": "high"
+  },
+  "juniper": {
+   "polylines": [
+    101,
+    102,
+    153
+   ],
+   "confidence": "high",
+   "mapName": "JUNIPER",
+   "note": "its group | along its printed name"
+  },
+  "marmot": {
+   "polylines": [
+    75,
+    76,
+    193
+   ],
+   "confidence": "high",
+   "mapName": "MARMOT",
+   "note": "its group | along its printed name"
+  },
+  "pacific-crest-glades": {
+   "noLine": true,
+   "label": [
+    6.36,
+    54.55
+   ],
+   "confidence": "high"
+  },
+  "pacific-crest-trail": {
+   "polylines": [
+    72,
+    73,
+    190
+   ],
+   "confidence": "high",
+   "mapName": "PACIFIC CREST TRAIL",
+   "note": "its group | along its printed name"
+  },
+  "pine-marten": {
+   "polylines": [
+    74,
+    194
+   ],
+   "confidence": "high",
+   "mapName": "PINE MARTEN",
+   "note": "its group | along its printed name"
+  },
+  "pioneer-trail": {
+   "polylines": [
+    61,
+    62,
+    166
+   ],
+   "confidence": "high",
+   "mapName": "PIONEER TRAIL",
+   "note": "its group | along its printed name"
+  },
+  "railroad-run": {
+   "polylines": [
+    133
+   ],
+   "confidence": "high",
+   "mapName": "RAILROAD RUN",
+   "note": "along its printed name"
+  },
+  "river-run-gully": {
+   "polylines": [
+    184
+   ],
+   "confidence": "high",
+   "mapName": "RIVER RUN GULLY",
+   "note": "along its printed name"
+  },
+  "robs-run-lower": {
+   "polylines": [
+    109
+   ],
+   "confidence": "high",
+   "mapName": "ROB'S RUN LOWER",
+   "note": "its group"
+  },
+  "sherpa-creek": {
+   "polylines": [
+    37,
+    38,
+    39,
+    143
+   ],
+   "confidence": "high",
+   "mapName": "SHERPA CREEK",
+   "note": "its group | along its printed name"
+  },
+  "sidewinder": {
+   "polylines": [
+    56,
+    148
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group | along its printed name"
+  },
+  "steamers": {
+   "polylines": [
+    99,
+    100,
+    178
+   ],
+   "confidence": "high",
+   "mapName": "STEAMERS",
+   "note": "its group | along its printed name"
+  },
+  "sunset-boulevard-lower": {
+   "polylines": [
+    70,
+    71,
+    171
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET BOULEVARD LOWER",
+   "note": "its group | along its printed name"
+  },
+  "sunset-boulevard-upper": {
+   "polylines": [
+    68,
+    69,
+    157
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET BOULEVARD UPPER",
+   "note": "its group | along its printed name"
+  },
+  "trailblazer": {
+   "polylines": [
+    112,
+    113,
+    176
+   ],
+   "confidence": "high",
+   "mapName": "TRAILBLAZER",
+   "note": "its group | along its printed name"
+  },
+  "tunnel": {
+   "polylines": [
+    144
+   ],
+   "confidence": "high",
+   "mapName": "TUNNEL",
+   "note": "along its printed name"
+  },
+  "tunnel-41-lower": {
+   "polylines": [
+    103,
+    104,
+    185
+   ],
+   "confidence": "high",
+   "mapName": "TUNNEL 41 LOWER",
+   "note": "its group | along its printed name"
+  },
+  "tunnel-41-upper": {
+   "polylines": [
+    160
+   ],
+   "confidence": "high",
+   "mapName": "TUNNEL 41 UPPER",
+   "note": "along its printed name"
+  },
+  "bill-kleins-schuss": {
+   "polylines": [
+    135
+   ],
+   "confidence": "high",
+   "mapName": "BILL KLEIN'S SCHUSS",
+   "note": "along its printed name"
+  },
+  "blitzen": {
+   "polylines": [
+    28,
+    29,
+    159
+   ],
+   "confidence": "high",
+   "mapName": "BLITZEN",
+   "note": "its group | along its printed name"
+  },
+  "california-street": {
+   "polylines": [
+    121
+   ],
+   "confidence": "high",
+   "mapName": "CALIFORNIA STREET",
+   "note": "along its printed name"
+  },
+  "carls-nose": {
+   "polylines": [
+    51,
+    120
+   ],
+   "confidence": "high",
+   "mapName": "CARL'S NOSE",
+   "note": "its group | along its printed name"
+  },
+  "chicks": {
+   "polylines": [
+    52,
+    129
+   ],
+   "confidence": "high",
+   "mapName": "CHICK'S",
+   "note": "its group | along its printed name"
+  },
+  "christmas-tree-lane": {
+   "polylines": [
+    34,
+    35,
+    170
+   ],
+   "confidence": "high",
+   "mapName": "CHRISTMAS TREE LANE",
+   "note": "its group | along its printed name"
+  },
+  "crowleys-fingers": {
+   "polylines": [
+    46,
+    47,
+    48
+   ],
+   "confidence": "high",
+   "mapName": "CROWLEY'S FINGERS",
+   "note": "its group"
+  },
+  "crowleys-traverse": {
+   "polylines": [
+    42,
+    43,
+    44,
+    45,
+    115,
+    117
+   ],
+   "confidence": "high",
+   "mapName": "CROWLEY'S TRAVERSE",
+   "note": "its group | along its printed name"
+  },
+  "fullers-folly": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "FULLER'S FOLLY",
+   "note": "its group"
+  },
+  "golden-eagle": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN EAGLE",
+   "note": "its group"
+  },
+  "hari-kari-gully": {
+   "polylines": [
+    126
+   ],
+   "confidence": "high",
+   "mapName": "HARI-KARI GULLY",
+   "note": "along its printed name"
+  },
+  "harriets-hollow": {
+   "polylines": [
+    36,
+    154
+   ],
+   "confidence": "high",
+   "mapName": "HARRIET'S HOLLOW",
+   "note": "its group | along its printed name"
+  },
+  "hendersons-bowl": {
+   "polylines": [
+    130
+   ],
+   "confidence": "high",
+   "mapName": "HENDERSON'S BOWL",
+   "note": "along its printed name"
+  },
+  "hidden-gully": {
+   "polylines": [
+    124
+   ],
+   "confidence": "high",
+   "mapName": "HIDDEN GULLY",
+   "note": "along its printed name"
+  },
+  "homeward-bound": {
+   "polylines": [
+    150
+   ],
+   "confidence": "high",
+   "mapName": "HOMEWARD BOUND",
+   "note": "along its printed name"
+  },
+  "kerbys": {
+   "polylines": [
+    137
+   ],
+   "confidence": "high",
+   "mapName": "KERBY'S",
+   "note": "along its printed name"
+  },
+  "lake-view": {
+   "polylines": [
+    41,
+    114
+   ],
+   "confidence": "high",
+   "mapName": "LAKE VIEW",
+   "note": "its group | along its printed name"
+  },
+  "mistletoe": {
+   "polylines": [
+    30,
+    31,
+    163
+   ],
+   "confidence": "high",
+   "mapName": "MISTLETOE",
+   "note": "its group | along its printed name"
+  },
+  "peregrine-ridge": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "PEREGRINE RIDGE",
+   "note": "its group"
+  },
+  "rahlves-run": {
+   "polylines": [
+    49,
+    50,
+    118
+   ],
+   "confidence": "high",
+   "mapName": "RAHLVES' RUN",
+   "note": "its group | along its printed name"
+  },
+  "short-cut": {
+   "polylines": [
+    127
+   ],
+   "confidence": "high",
+   "mapName": "SHORT CUT",
+   "note": "along its printed name"
+  },
+  "silver-belt": {
+   "polylines": [
+    96,
+    97,
+    116
+   ],
+   "confidence": "high",
+   "mapName": "SILVER BELT",
+   "note": "its group | along its printed name"
+  },
+  "silver-belt-run-out": {
+   "polylines": [
+    24,
+    25,
+    156
+   ],
+   "confidence": "high",
+   "mapName": "SILVER BELT RUN-OUT",
+   "note": "its group | along its printed name"
+  },
+  "station-b": {
+   "polylines": [
+    119
+   ],
+   "confidence": "high",
+   "mapName": "STATION \"B\"",
+   "note": "along its printed name"
+  },
+  "steilhang": {
+   "polylines": [
+    95,
+    123
+   ],
+   "confidence": "high",
+   "mapName": "STEILHANG",
+   "note": "its group | along its printed name"
+  },
+  "steilhang-gully": {
+   "polylines": [
+    128
+   ],
+   "confidence": "high",
+   "mapName": "STEILHANG GULLY",
+   "note": "along its printed name"
+  },
+  "the-condor": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "THE CONDOR",
+   "note": "its group"
+  },
+  "union-pacific": {
+   "polylines": [
+    55,
+    141
+   ],
+   "confidence": "high",
+   "mapName": "UNION PACIFIC",
+   "note": "its group | along its printed name"
+  },
+  "van-ruitens-run": {
+   "polylines": [
+    32,
+    33,
+    162
+   ],
+   "confidence": "high",
+   "mapName": "VAN RUITEN'S RUN",
+   "note": "its group | along its printed name"
+  },
+  "vanderbilt": {
+   "polylines": [
+    53,
+    54,
+    134
+   ],
+   "confidence": "high",
+   "mapName": "VANDERBILT",
+   "note": "its group | along its printed name"
+  },
+  "avalanche": {
+   "polylines": [
+    83,
+    84,
+    164
+   ],
+   "confidence": "high",
+   "mapName": "AVALANCHE",
+   "note": "its group | along its printed name"
+  },
+  "bacons-gully": {
+   "polylines": [
+    93,
+    94,
+    149
+   ],
+   "confidence": "high",
+   "mapName": "BACON'S GULLY",
+   "note": "its group | along its printed name"
+  },
+  "disney-nose": {
+   "polylines": [
+    85,
+    86,
+    173
+   ],
+   "confidence": "high",
+   "mapName": "DISNEY NOSE",
+   "note": "its group | along its printed name"
+  },
+  "disney-ridge": {
+   "polylines": [
+    0,
+    155
+   ],
+   "confidence": "high",
+   "mapName": "DISNEY RIDGE",
+   "note": "its group | along its printed name"
+  },
+  "disney-traverse": {
+   "polylines": [
+    105,
+    106,
+    125,
+    188
+   ],
+   "confidence": "high",
+   "mapName": "DISNEY TRAVERSE",
+   "note": "its group | along its printed name"
+  },
+  "donald-duck": {
+   "polylines": [
+    15,
+    16,
+    139
+   ],
+   "confidence": "high",
+   "mapName": "DONALD DUCK",
+   "note": "its group | along its printed name"
+  },
+  "eagle": {
+   "polylines": [
+    13,
+    14,
+    151
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE",
+   "note": "its group | along its printed name"
+  },
+  "east-face": {
+   "polylines": [
+    9,
+    10,
+    146
+   ],
+   "confidence": "high",
+   "mapName": "EAST FACE",
+   "note": "its group | along its printed name"
+  },
+  "easy-street": {
+   "polylines": [
+    179
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "along its printed name"
+  },
+  "hannes-schroll": {
+   "polylines": [
+    1,
+    2
+   ],
+   "confidence": "high",
+   "mapName": "HANNES SCHROLL",
+   "note": "its group"
+  },
+  "hour-glass": {
+   "polylines": [
+    89,
+    90,
+    172
+   ],
+   "confidence": "high",
+   "mapName": "HOUR GLASS",
+   "note": "its group | along its printed name"
+  },
+  "john-johns-way": {
+   "polylines": [
+    110,
+    111
+   ],
+   "confidence": "high",
+   "mapName": "JOHN JOHN'S WAY",
+   "note": "its group"
+  },
+  "lonesome-pine": {
+   "polylines": [
+    22,
+    23,
+    177
+   ],
+   "confidence": "high",
+   "mapName": "LONESOME PINE",
+   "note": "its group | along its printed name"
+  },
+  "mactavish-lower": {
+   "polylines": [
+    18,
+    19,
+    182
+   ],
+   "confidence": "high",
+   "mapName": "MACTAVISH LOWER",
+   "note": "its group | along its printed name"
+  },
+  "mactavish-upper": {
+   "polylines": [
+    142
+   ],
+   "confidence": "high",
+   "mapName": "MACTAVISH UPPER",
+   "note": "along its printed name"
+  },
+  "market-street": {
+   "polylines": [
+    11,
+    12,
+    168
+   ],
+   "confidence": "high",
+   "mapName": "MARKET STREET",
+   "note": "its group | along its printed name"
+  },
+  "montgomery": {
+   "polylines": [
+    136
+   ],
+   "confidence": "high",
+   "mapName": "MONTGOMERY",
+   "note": "along its printed name"
+  },
+  "nancys-couloir": {
+   "polylines": [
+    87,
+    88,
+    131
+   ],
+   "confidence": "high",
+   "mapName": "NANCY'S COULOIR",
+   "note": "its group | along its printed name"
+  },
+  "overland": {
+   "polylines": [
+    20,
+    21,
+    152
+   ],
+   "confidence": "high",
+   "mapName": "OVERLAND",
+   "note": "its group | along its printed name"
+  },
+  "pony-express": {
+   "polylines": [
+    17,
+    147
+   ],
+   "confidence": "high",
+   "mapName": "PONY EXPRESS",
+   "note": "its group | along its printed name"
+  },
+  "sugar-bowl": {
+   "polylines": [
+    91,
+    92,
+    132
+   ],
+   "confidence": "high",
+   "mapName": "SUGAR BOWL",
+   "note": "its group | along its printed name"
+  },
+  "the-falconry": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "THE FALCONRY",
+   "note": "its group"
+  },
+  "trolley-lane": {
+   "polylines": [
+    81,
+    82,
+    175
+   ],
+   "confidence": "high",
+   "mapName": "TROLLEY LANE",
+   "note": "its group | along its printed name"
+  },
+  "union-street": {
+   "polylines": [
+    79,
+    181
+   ],
+   "confidence": "high",
+   "mapName": "UNION STREET",
+   "note": "its group | along its printed name"
+  },
+  "crows-nest-glades": {
+   "noLine": true,
+   "label": [
+    90.28,
+    35.29
+   ],
+   "confidence": "high"
+  },
+  "crows-traverse": {
+   "polylines": [
+    3,
+    4,
+    195
+   ],
+   "confidence": "high",
+   "mapName": "CROW'S TRAVERSE",
+   "note": "its group | traced along the drawn line"
+  },
+  "lower-overland": {
+   "polylines": [
+    7,
+    8,
+    187
+   ],
+   "confidence": "high",
+   "mapName": "LOWER OVERLAND",
+   "note": "its group | along its printed name"
+  },
+  "robs-run-upper": {
+   "polylines": [
+    5,
+    6,
+    145
+   ],
+   "confidence": "high",
+   "mapName": "ROB'S RUN UPPER",
+   "note": "its group | along its printed name"
+  },
+  "the-other-one": {
+   "polylines": [
+    107,
+    108,
+    140
+   ],
+   "confidence": "high",
+   "mapName": "THE OTHER ONE",
+   "note": "its group | along its printed name"
+  }
+ }
+}
