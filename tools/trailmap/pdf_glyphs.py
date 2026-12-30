@@ -145,8 +145,9 @@ def collect(a):
         classes[tuple(round(float(v), 2) for v in rgb.split(','))] = name
     excludes = [tuple(map(float, e.split(','))) for e in a.exclude]
     at = {}
+    seq = tuple(map(int, a.seq.split(','))) if a.seq else (0, math.inf)
     for d in page.get_drawings():
-        if d['type'] not in ('f', 'fs') or not d.get('fill'):
+        if d['type'] not in ('f', 'fs') or not d.get('fill') or not seq[0] <= d['seqno'] < seq[1]:
             continue
         col = classes.get(tuple(round(v, 2) for v in d['fill']))
         r = d['rect']
@@ -490,6 +491,8 @@ def main():
     c.add_argument('--min-size', type=float, default=0.6, help='pt; smaller fills are dots and specks')
     c.add_argument('--max-size', type=float, default=10.5, help='pt; larger fills are lines, icons or areas')
     c.add_argument('--exclude', action='append', default=[], help='x0,y0,x1,y1 pt: drop fills wholly inside (legend)')
+    c.add_argument('--seq', help='A,B: only what is drawn from step (seqno) A to before B. A page that places its '
+                   'artwork twice, cropped to another part each time, lists every glyph twice (Mont-Tremblant)')
     c.add_argument('--out', required=True)
     s = sub.add_parser('sheet')
     s.add_argument('pdf')

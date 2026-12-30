@@ -228,6 +228,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'lookout', name: 'Lookout', paths: () => import('./data/resorts/banff-sunshine/panels/lookout/trailPaths.json') },
     { id: 'standish', name: 'Mount Standish', paths: () => import('./data/resorts/banff-sunshine/panels/standish/trailPaths.json') },
   ], ['Sunshine Village', 'Banff Sunshine Village', 'Lookout Mountain', "Goat's Eye Mountain", 'Delirium Dive', 'Great Divide', 'Banff', 'SkiBig3', 'Canada', 'AB']),
+  panels('mont-tremblant', 'Mont-Tremblant', 'Quebec', () => import('./data/resorts/mont-tremblant/trails'), [
+    { id: 'south', name: 'South Side & Soleil', paths: () => import('./data/resorts/mont-tremblant/panels/south/trailPaths.json') },
+    { id: 'north', name: 'North Side & Edge', paths: () => import('./data/resorts/mont-tremblant/panels/north/trailPaths.json') },
+  ], ['Tremblant', 'Mont Tremblant', 'Mount Tremblant', 'Versant Sud', 'Versant Nord', 'Versant Soleil', 'Le Edge', 'The Edge', 'Laurentians', 'Laurentides', 'Québec', 'Canada', 'QC']),
 ];
 
 export const DEFAULT_RESORT = RESORTS[0];

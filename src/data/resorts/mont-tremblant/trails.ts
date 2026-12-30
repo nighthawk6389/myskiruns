@@ -1,0 +1,142 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Mont-Tremblant's 2026-27 trail map (tremblant.ca's maps page): one PDF
+// page with two paintings, a panel each: the South Side with Versant
+// Soleil, and the North Side with the Edge. Runs are drawn as thin strokes
+// in their colours, each name with its number in a gap of its line (on a
+// green box for the green runs), the symbol at one end. Names as printed;
+// a number printed with two names (Ryan Haut and Ryan Bas) is two trails.
+// Ratings are the printed symbols: two diamonds are the legend's Extreme. A
+// run printed with two symbols has the one printed more often, the harder
+// of two printed as often: Curé Deslauriers (black, a blue square above),
+// Flying Mile, Fuddle Duddle (green below) and Expo (its lower half blue);
+// a run whose line changes colour (Tiguidou, Les Rapides) its symbol's.
+// The orange stretches through the snowparks belong to the runs they are
+// part of; the four snowparks are markers at their names, squares by
+// default: the map rates none. Glades are the runs with a tree or the
+// painting's white dashes; Bon Vieux Temps, Brasse-Camarades, La Jamme and
+// Buzz have no line: markers at their names. Left out: the learning zones
+// Équilibre and Orée, a green way the map doesn't name (from Lowell
+// Thomas's foot to its lift), the ascent routes, and the new Timber lift's
+// summit, which opens in 2027-28. Areas are the four faces, with the tops
+// printed on the map (Versant Soleil's, not printed, is its lift's top on
+// Canada's elevation model). x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'south', name: 'South Side', elevation: 2871, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'soleil', name: 'Versant Soleil', elevation: 2861, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'north', name: 'North Side', elevation: 2871, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'edge', name: 'The Edge', elevation: 2756, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'adrenaline-snowpark', name: 'Adrénaline Snowpark', difficulty: 'blue', peak: 'south', isTerrainPark: true },
+  { id: 'beauvallon-bas', name: 'Beauvallon Bas', difficulty: 'green', peak: 'south' },
+  { id: 'beauvallon-haut', name: 'Beauvallon Haut', difficulty: 'blue', peak: 'south' },
+  { id: 'belvedere', name: 'Belvédère', difficulty: 'black', peak: 'south' },
+  { id: 'biere-en-bas', name: 'Bière-en-Bas', difficulty: 'green', peak: 'south' },
+  { id: 'bon-vivant', name: 'Bon Vivant', difficulty: 'green', peak: 'south' },
+  { id: 'chalumeau', name: 'Chalumeau', difficulty: 'blue', peak: 'south' },
+  { id: 'charron', name: 'Charron', difficulty: 'blue', peak: 'south' },
+  { id: 'cure-deslauriers', name: 'Curé Deslauriers', difficulty: 'black', peak: 'south' },
+  { id: 'dernier-cri', name: 'Dernier Cri', difficulty: 'black', peak: 'south' },
+  { id: 'deserres', name: 'Deserres', difficulty: 'blue', peak: 'south' },
+  { id: 'dunzee', name: 'Dunzee', difficulty: 'black', peak: 'south' },
+  { id: 'erik-guay', name: 'Erik Guay', difficulty: 'black', peak: 'south' },
+  { id: 'flying-mile', name: 'Flying Mile', difficulty: 'double-black', peak: 'south' },
+  { id: 'fripp', name: 'Fripp', difficulty: 'black', peak: 'south' },
+  { id: 'gaetan-boucher', name: 'Gaétan Boucher', difficulty: 'black', peak: 'south' },
+  { id: 'johannsen', name: 'Johannsen', difficulty: 'blue', peak: 'south' },
+  { id: 'kandahar', name: 'Kandahar', difficulty: 'black', peak: 'south' },
+  { id: 'la-crete', name: 'La Crête', difficulty: 'green', peak: 'south' },
+  { id: 'la-passe', name: 'La Passe', difficulty: 'green', peak: 'south' },
+  { id: 'le-ptit-parc-snowpark', name: "Le P'tit Parc Snowpark", difficulty: 'blue', peak: 'south', isTerrainPark: true },
+  { id: 'lucile-wheeler', name: 'Lucile Wheeler', difficulty: 'black', peak: 'south' },
+  { id: 'mcculloch', name: 'McCulloch', difficulty: 'black', peak: 'south' },
+  { id: 'mi-chemin', name: 'Mi-Chemin', difficulty: 'green', peak: 'south' },
+  { id: 'nansen', name: 'Nansen', difficulty: 'blue', peak: 'south' },
+  { id: 'nansen-bas', name: 'Nansen Bas', difficulty: 'green', peak: 'south' },
+  { id: 'nansen-haut', name: 'Nansen Haut', difficulty: 'green', peak: 'south' },
+  { id: 'onesime', name: 'Onésime', difficulty: 'green', peak: 'south' },
+  { id: 'panache', name: 'Panache', difficulty: 'green', peak: 'south' },
+  { id: 'progression-snowpark', name: 'Progression Snowpark', difficulty: 'blue', peak: 'south', isTerrainPark: true },
+  { id: 'promenade', name: 'Promenade', difficulty: 'blue', peak: 'south' },
+  { id: 'roger-mccarthy', name: 'Roger McCarthy', difficulty: 'blue', peak: 'south' },
+  { id: 'roy-scott', name: 'Roy Scott', difficulty: 'green', peak: 'south' },
+  { id: 'ryan-bas', name: 'Ryan Bas', difficulty: 'double-black', peak: 'south' },
+  { id: 'ryan-haut', name: 'Ryan Haut', difficulty: 'black', peak: 'south' },
+  { id: 'sentier-des-pruches', name: 'Sentier des Pruches', difficulty: 'blue', peak: 'south' },
+  { id: 'st-bernard', name: 'St-Bernard', difficulty: 'black', peak: 'south' },
+  { id: 'standard', name: 'Standard', difficulty: 'green', peak: 'south' },
+  { id: 'tam-tam', name: 'Tam-Tam', difficulty: 'green', peak: 'south', isGlade: true },
+  { id: 'taschereau', name: 'Taschereau', difficulty: 'black', peak: 'south' },
+  { id: 'toufou', name: 'Toufou', difficulty: 'green', peak: 'south' },
+  { id: 'vertige', name: 'Vertige', difficulty: 'double-black', peak: 'south' },
+  { id: 'voyageur', name: 'Voyageur', difficulty: 'green', peak: 'south' },
+  { id: 'zig-zag', name: 'Zig-Zag', difficulty: 'double-black', peak: 'south' },
+  { id: 'equilibre', name: 'Équilibre', difficulty: 'green', peak: 'south' },
+  { id: 'algonquin', name: 'Algonquin', difficulty: 'green', peak: 'soleil' },
+  { id: 'bon-vieux-temps', name: 'Bon Vieux Temps', difficulty: 'black', peak: 'soleil', isGlade: true },
+  { id: 'brasse-camarades', name: 'Brasse-Camarades', difficulty: 'double-black', peak: 'soleil', isGlade: true },
+  { id: 'cascades', name: 'Cascades', difficulty: 'black', peak: 'soleil' },
+  { id: 'franc-sud', name: 'Franc Sud', difficulty: 'green', peak: 'soleil' },
+  { id: 'la-carriole', name: 'La Carriole', difficulty: 'green', peak: 'soleil' },
+  { id: 'la-garette', name: 'La Garette', difficulty: 'blue', peak: 'soleil' },
+  { id: 'la-jamme', name: 'La Jamme', difficulty: 'blue', peak: 'soleil', isGlade: true },
+  { id: 'laurentienne', name: 'Laurentienne', difficulty: 'black', peak: 'soleil' },
+  { id: 'le-plateau', name: 'Le Plateau', difficulty: 'blue', peak: 'soleil' },
+  { id: 'les-bouleaux', name: 'Les Bouleaux', difficulty: 'black', peak: 'soleil', isGlade: true },
+  { id: 'porc-a-pic', name: 'Porc-à-Pic', difficulty: 'black', peak: 'soleil' },
+  { id: 'tapecul', name: 'Tapecul', difficulty: 'blue', peak: 'soleil' },
+  { id: 'tiguidou', name: 'Tiguidou', difficulty: 'black', peak: 'soleil' },
+  { id: 'toboggan', name: 'Toboggan', difficulty: 'blue', peak: 'soleil' },
+  { id: 'andy-moe', name: 'Andy-Moe', difficulty: 'blue', peak: 'north' },
+  { id: 'archipel-bas', name: 'Archipel Bas', difficulty: 'black', peak: 'north', isGlade: true },
+  { id: 'archipel-haut', name: 'Archipel Haut', difficulty: 'blue', peak: 'north', isGlade: true },
+  { id: 'axel', name: 'Axel', difficulty: 'blue', peak: 'north' },
+  { id: 'banzai', name: 'Banzaï', difficulty: 'black', peak: 'north' },
+  { id: 'beauchemin-bas', name: 'Beauchemin Bas', difficulty: 'green', peak: 'north' },
+  { id: 'beauchemin-haut', name: 'Beauchemin Haut', difficulty: 'blue', peak: 'north' },
+  { id: 'boiling-kettle', name: 'Boiling Kettle', difficulty: 'double-black', peak: 'north', isGlade: true },
+  { id: 'boomerang', name: 'Boomerang', difficulty: 'black', peak: 'north' },
+  { id: 'buzz', name: 'Buzz', difficulty: 'double-black', peak: 'north', isGlade: true },
+  { id: 'c-b-c', name: 'C.B.C.', difficulty: 'double-black', peak: 'north' },
+  { id: 'cossak', name: 'Cossak', difficulty: 'double-black', peak: 'north' },
+  { id: 'devils-river', name: "Devil's River", difficulty: 'black', peak: 'north' },
+  { id: 'duncan-bas', name: 'Duncan Bas', difficulty: 'blue', peak: 'north' },
+  { id: 'duncan-haut', name: 'Duncan Haut', difficulty: 'black', peak: 'north' },
+  { id: 'dynagriffe', name: 'Dynagriffe', difficulty: 'double-black', peak: 'north', isGlade: true },
+  { id: 'dynamite', name: 'Dynamite', difficulty: 'double-black', peak: 'north' },
+  { id: 'detour', name: 'Détour', difficulty: 'green', peak: 'north' },
+  { id: 'expo', name: 'Expo', difficulty: 'double-black', peak: 'north' },
+  { id: 'fuddle-duddle', name: 'Fuddle Duddle', difficulty: 'blue', peak: 'north' },
+  { id: 'gagnon', name: 'Gagnon', difficulty: 'blue', peak: 'north' },
+  { id: 'jasey-jay-anderson', name: 'Jasey-Jay Anderson', difficulty: 'black', peak: 'north' },
+  { id: 'lte', name: 'LTE', difficulty: 'blue', peak: 'north' },
+  { id: 'la-griffe', name: 'La Griffe', difficulty: 'black', peak: 'north' },
+  { id: 'la-traverse', name: 'La Traverse', difficulty: 'black', peak: 'north' },
+  { id: 'les-rapides', name: 'Les Rapides', difficulty: 'black', peak: 'north' },
+  { id: 'les-vallons', name: 'Les Vallons', difficulty: 'blue', peak: 'north', isGlade: true },
+  { id: 'letendre', name: 'Letendre', difficulty: 'green', peak: 'north' },
+  { id: 'lowell-thomas', name: 'Lowell Thomas', difficulty: 'blue', peak: 'north' },
+  { id: 'marie-claude-asselin', name: 'Marie-Claude Asselin', difficulty: 'black', peak: 'north' },
+  { id: 'mitik-snowpark', name: 'Mitik Snowpark', difficulty: 'blue', peak: 'north', isTerrainPark: true },
+  { id: 'ptit-bonheur', name: "P'tit Bonheur", difficulty: 'green', peak: 'north' },
+  { id: 'rigodon', name: 'Rigodon', difficulty: 'blue', peak: 'north' },
+  { id: 'rope-tow', name: 'Rope Tow', difficulty: 'blue', peak: 'north' },
+  { id: 'saute-moutons', name: 'Saute-Moutons', difficulty: 'black', peak: 'north' },
+  { id: 'short-cut', name: 'Short Cut', difficulty: 'black', peak: 'north', isGlade: true },
+  { id: 'sissy-schuss', name: 'Sissy Schuss', difficulty: 'blue', peak: 'north' },
+  { id: 'superieur', name: 'Supérieur', difficulty: 'black', peak: 'north' },
+  { id: 'taiga', name: 'Taïga', difficulty: 'double-black', peak: 'north', isGlade: true },
+  { id: 'tunnel', name: 'Tunnel', difficulty: 'black', peak: 'north', isGlade: true },
+  { id: 'vanier', name: 'Vanier', difficulty: 'blue', peak: 'north' },
+  { id: 'windigo', name: 'Windigo', difficulty: 'blue', peak: 'north', isGlade: true },
+  { id: 'action', name: 'Action', difficulty: 'black', peak: 'edge' },
+  { id: 'escapade', name: 'Escapade', difficulty: 'blue', peak: 'edge' },
+  { id: 'extension', name: 'Extension', difficulty: 'blue', peak: 'edge', isGlade: true },
+  { id: 'haute-tension', name: 'Haute Tension', difficulty: 'double-black', peak: 'edge' },
+  { id: 'reaction', name: 'Réaction', difficulty: 'black', peak: 'edge', isGlade: true },
+  { id: 'sensation-bas', name: 'Sensation Bas', difficulty: 'blue', peak: 'edge', isGlade: true },
+  { id: 'sensation-haut', name: 'Sensation Haut', difficulty: 'double-black', peak: 'edge', isGlade: true },
+  { id: 'emotion', name: 'Émotion', difficulty: 'double-black', peak: 'edge', isGlade: true },
+];

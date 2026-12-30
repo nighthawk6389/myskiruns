@@ -1,0 +1,21 @@
+// Mont-Tremblant's 2026-27 trail map (tremblant.ca's maps page): one PDF
+// page with two paintings, a panel each: the South Side with Versant
+// Soleil, and the North Side with the Edge. Runs are drawn as thin strokes
+// in their colours, each name with its number in a gap of its line (on a
+// green box for the green runs), the symbol at one end. Names as printed;
+// a number printed with two names (Ryan Haut and Ryan Bas) is two trails.
+// Ratings are the printed symbols: two diamonds are the legend's Extreme. A
+// run printed with two symbols has the one printed more often, the harder
+// of two printed as often: Curé Deslauriers (black, a blue square above),
+// Flying Mile, Fuddle Duddle (green below) and Expo (its lower half blue);
+// a run whose line changes colour (Tiguidou, Les Rapides) its symbol's.
+// The orange stretches through the snowparks belong to the runs they are
+// part of; the four snowparks are markers at their names, squares by
+// default: the map rates none. Glades are the runs with a tree or the
+// painting's white dashes; Bon Vieux Temps, Brasse-Camarades, La Jamme and
+// Buzz have no line: markers at their names. Left out: the learning zones
+// Équilibre and Orée, a green way the map doesn't name (from Lowell
+// Thomas's foot to its lift), the ascent routes, and the new Timber lift's
+// summit, which opens in 2027-28. Areas are the four faces, with the tops
+// printed on the map (Versant Soleil's, not printed, is its lift's top on
+// Canada's elevation model). x/y/baseY/width are unused layout fields.

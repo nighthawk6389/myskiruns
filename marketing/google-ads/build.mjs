@@ -28,9 +28,9 @@ const SITE = 'https://www.myskiruns.app/';
 // What the CSVs can't set (location option, AI Max, automatically created
 // assets, EU political ads) is set by hand: README.md, "Settings".
 
-const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia']);
+const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Quebec']);
 // states and provinces east to west, for lists in ads (others go last)
-const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Colorado', 'Wyoming',
+const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'Quebec', 'West Virginia', 'Colorado', 'Wyoming',
   'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'Alberta', 'British Columbia'];
 
 // budget: dollars a day. West gets the most: it has over twice East's resorts
@@ -721,6 +721,19 @@ const RESORT_ADS = {
     // the summer (the meadows, hiking, the gondola), the town and the parking, lodging
     negatives: ['meadows', 'hiking', 'hike', 'gondola', 'summer', 'parking', 'shuttle', 'lodge', 'hotel', 'webcam',
       'jobs', 'wedding', 'camping'],
+  },
+  'mont-tremblant': {
+    short: 'Mont-Tremblant',
+    path: 'Tremblant',
+    area: 'South, North & Soleil',
+    names: ['mont tremblant', 'tremblant', 'mount tremblant'],
+    keywords: [
+      ['carte des pistes tremblant', 'phrase'],
+      ['tremblant north side map', 'phrase'],
+    ],
+    // the village, the town and the national park, lodging, the summer (golf, hiking, the luge, Ironman)
+    negatives: ['village', 'hotel', 'lodging', 'condo', 'chalet', 'golf', 'hiking', 'randonnee', 'luge',
+      'ironman', 'casino', 'parc national', 'national park', 'camping', 'webcam', 'jobs', 'emploi'],
   },
 };
 

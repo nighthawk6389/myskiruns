@@ -778,7 +778,10 @@ class Resort:
         os.makedirs(self.work('tiles'), exist_ok=True)
         # (rosterId: the trail's id, as seed_roster.py makes it; two runs one name is printed for, on two mountains,
         # differ only in it)
-        lines = [{'id': pid, 'mapName': next(iter(v)), 'rosterId': tid(next(iter(v))), 'color': P[pid]['cls'],
+        # resort.NOT_PARKS: runs a terrain park is only a stretch of (drawn in the park's colour): not parks themselves
+        not_parks = getattr(R, 'NOT_PARKS', ())
+        lines = [{'id': pid, 'mapName': next(iter(v)), 'rosterId': tid(next(iter(v))),
+                  'color': None if P[pid]['cls'] == 'freestyle' and next(iter(v)) in not_parks else P[pid]['cls'],
                   'confidence': 'certain',
                   'note': 'checked on a crop' if self.why.get(pid) == 'checked' else self.why.get(pid, '')}
                  for pid, v in sorted(self.assign.items())]

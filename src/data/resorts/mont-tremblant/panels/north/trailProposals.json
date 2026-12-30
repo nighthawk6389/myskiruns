@@ -1,0 +1,506 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bon-vivant": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BON VIVANT",
+   "note": "symbol of Bon Vivant"
+  },
+  "andy-moe": {
+   "polylines": [
+    3,
+    78,
+    107
+   ],
+   "confidence": "high",
+   "mapName": "ANDY-MOE",
+   "note": "symbol of Andy-Moe | end of Andy-Moe | along its printed name"
+  },
+  "archipel-bas": {
+   "polylines": [
+    0,
+    103,
+    120
+   ],
+   "confidence": "high",
+   "mapName": "ARCHIPEL BAS",
+   "note": "end of Archipel Bas | symbol of Archipel Bas | along its printed name"
+  },
+  "archipel-haut": {
+   "polylines": [
+    101,
+    102,
+    113
+   ],
+   "confidence": "high",
+   "mapName": "ARCHIPEL HAUT",
+   "note": "symbol of Archipel Haut | end of Archipel Haut | along its printed name"
+  },
+  "axel": {
+   "polylines": [
+    11,
+    70,
+    118
+   ],
+   "confidence": "high",
+   "mapName": "AXEL",
+   "note": "symbol of Axel | end of Axel | along its printed name"
+  },
+  "banzai": {
+   "polylines": [
+    27,
+    46,
+    121
+   ],
+   "confidence": "high",
+   "mapName": "BANZA\u00cf",
+   "note": "symbol of Banza\u00ef | end of Banza\u00ef | along its printed name"
+  },
+  "beauchemin-bas": {
+   "polylines": [
+    76,
+    77
+   ],
+   "confidence": "high",
+   "mapName": "BEAUCHEMIN BAS",
+   "note": "checked on a crop | along Beauchemin Bas"
+  },
+  "beauchemin-haut": {
+   "polylines": [
+    12,
+    69,
+    114
+   ],
+   "confidence": "high",
+   "mapName": "BEAUCHEMIN HAUT",
+   "note": "symbol of Beauchemin Haut | end of Beauchemin Haut | along its printed name"
+  },
+  "boiling-kettle": {
+   "polylines": [
+    35,
+    36,
+    130
+   ],
+   "confidence": "high",
+   "mapName": "BOILING KETTLE",
+   "note": "end of Boiling Kettle | symbol of Boiling Kettle | along its printed name"
+  },
+  "boomerang": {
+   "polylines": [
+    30,
+    106
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "symbol of Boomerang | along its printed name"
+  },
+  "buzz": {
+   "noLine": true,
+   "label": [
+    28.75,
+    48.11
+   ],
+   "confidence": "high"
+  },
+  "c-b-c": {
+   "polylines": [
+    97,
+    98,
+    99,
+    100,
+    111,
+    117
+   ],
+   "confidence": "high",
+   "mapName": "C.B.C.",
+   "note": "checked on a crop | end of C.B.C. | symbol of C.B.C. | along its printed name"
+  },
+  "cossak": {
+   "polylines": [
+    20,
+    51,
+    144
+   ],
+   "confidence": "high",
+   "mapName": "COSSAK",
+   "note": "symbol of Cossak | end of Cossak | along its printed name"
+  },
+  "devils-river": {
+   "polylines": [
+    29,
+    37,
+    126
+   ],
+   "confidence": "high",
+   "mapName": "DEVIL'S RIVER",
+   "note": "symbol of Devil's River | end of Devil's River | along its printed name"
+  },
+  "duncan-bas": {
+   "polylines": [
+    55,
+    56,
+    142
+   ],
+   "confidence": "high",
+   "mapName": "DUNCAN BAS",
+   "note": "symbol of Duncan Bas | end of Duncan Bas | along its printed name"
+  },
+  "duncan-haut": {
+   "polylines": [
+    40,
+    41,
+    123
+   ],
+   "confidence": "high",
+   "mapName": "DUNCAN HAUT",
+   "note": "end of Duncan Haut | symbol of Duncan Haut | along its printed name"
+  },
+  "dynagriffe": {
+   "polylines": [
+    91,
+    92,
+    149
+   ],
+   "confidence": "high",
+   "mapName": "DYNAGRIFFE",
+   "note": "end of Dynagriffe | symbol of Dynagriffe | along its printed name"
+  },
+  "dynamite": {
+   "polylines": [
+    18,
+    53,
+    54,
+    148
+   ],
+   "confidence": "high",
+   "mapName": "DYNAMITE",
+   "note": "symbol of Dynamite | end of Dynamite | checked on a crop | along its printed name"
+  },
+  "detour": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "D\u00c9TOUR",
+   "note": "along D\u00e9tour"
+  },
+  "expo": {
+   "polylines": [
+    19,
+    52,
+    68,
+    147
+   ],
+   "confidence": "high",
+   "mapName": "EXPO",
+   "note": "symbol of Expo | checked on a crop | along its printed name"
+  },
+  "fuddle-duddle": {
+   "polylines": [
+    15,
+    61,
+    74,
+    75,
+    141,
+    150
+   ],
+   "confidence": "high",
+   "mapName": "FUDDLE DUDDLE",
+   "note": "symbol of Fuddle Duddle | end of Fuddle Duddle | along its printed name"
+  },
+  "gagnon": {
+   "polylines": [
+    16,
+    60,
+    135
+   ],
+   "confidence": "high",
+   "mapName": "GAGNON",
+   "note": "symbol of Gagnon | end of Gagnon | along its printed name"
+  },
+  "jasey-jay-anderson": {
+   "polylines": [
+    33,
+    34,
+    110
+   ],
+   "confidence": "high",
+   "mapName": "JASEY-JAY ANDERSON",
+   "note": "symbol of Jasey-Jay Anderson | end of Jasey-Jay Anderson | along its printed name"
+  },
+  "lte": {
+   "polylines": [
+    82,
+    83,
+    133
+   ],
+   "confidence": "high",
+   "mapName": "LTE",
+   "note": "end of LTE | symbol of LTE | along its printed name"
+  },
+  "la-griffe": {
+   "polylines": [
+    25,
+    48,
+    145
+   ],
+   "confidence": "high",
+   "mapName": "LA GRIFFE",
+   "note": "symbol of La Griffe | end of La Griffe | along its printed name"
+  },
+  "la-traverse": {
+   "polylines": [
+    24,
+    49,
+    124
+   ],
+   "confidence": "high",
+   "mapName": "LA TRAVERSE",
+   "note": "symbol of La Traverse | end of La Traverse | along its printed name"
+  },
+  "les-rapides": {
+   "polylines": [
+    42,
+    43,
+    67,
+    139
+   ],
+   "confidence": "high",
+   "mapName": "LES RAPIDES",
+   "note": "symbol of Les Rapides | end of Les Rapides | checked on a crop | along its printed name"
+  },
+  "les-vallons": {
+   "polylines": [
+    57,
+    58,
+    138
+   ],
+   "confidence": "high",
+   "mapName": "LES VALLONS",
+   "note": "end of Les Vallons | symbol of Les Vallons | along its printed name"
+  },
+  "letendre": {
+   "polylines": [
+    1,
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LETENDRE",
+   "note": "along Letendre | checked on a crop"
+  },
+  "lowell-thomas": {
+   "polylines": [
+    9,
+    10,
+    112
+   ],
+   "confidence": "high",
+   "mapName": "LOWELL THOMAS",
+   "note": "end of Lowell Thomas | symbol of Lowell Thomas | along its printed name"
+  },
+  "marie-claude-asselin": {
+   "polylines": [
+    28,
+    45,
+    119
+   ],
+   "confidence": "high",
+   "mapName": "MARIE-CLAUDE ASSELIN",
+   "note": "symbol of Marie-Claude Asselin | end of Marie-Claude Asselin | along its printed name"
+  },
+  "ptit-bonheur": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "P'TIT BONHEUR",
+   "note": "along P'tit Bonheur"
+  },
+  "rigodon": {
+   "polylines": [
+    6,
+    71,
+    129
+   ],
+   "confidence": "high",
+   "mapName": "RIGODON",
+   "note": "symbol of Rigodon | end of Rigodon | along its printed name"
+  },
+  "rope-tow": {
+   "polylines": [
+    7,
+    8,
+    115
+   ],
+   "confidence": "high",
+   "mapName": "ROPE TOW",
+   "note": "symbol of Rope Tow | end of Rope Tow | along its printed name"
+  },
+  "saute-moutons": {
+   "polylines": [
+    38,
+    39,
+    44,
+    116
+   ],
+   "confidence": "high",
+   "mapName": "SAUTE-MOUTONS",
+   "note": "end of Saute-Moutons | symbol of Saute-Moutons | checked on a crop | along its printed name"
+  },
+  "short-cut": {
+   "polylines": [
+    80,
+    81,
+    136
+   ],
+   "confidence": "high",
+   "mapName": "SHORT CUT",
+   "note": "symbol of Short Cut | end of Short Cut | along its printed name"
+  },
+  "sissy-schuss": {
+   "polylines": [
+    79,
+    84,
+    85,
+    86,
+    151
+   ],
+   "confidence": "high",
+   "mapName": "SISSY SCHUSS",
+   "note": "checked on a crop | symbol of Sissy Schuss | end of Sissy Schuss | along its printed name"
+  },
+  "superieur": {
+   "polylines": [
+    31,
+    32,
+    108
+   ],
+   "confidence": "high",
+   "mapName": "SUP\u00c9RIEUR",
+   "note": "symbol of Sup\u00e9rieur | end of Sup\u00e9rieur | along its printed name"
+  },
+  "taiga": {
+   "polylines": [
+    87,
+    88,
+    105,
+    109
+   ],
+   "confidence": "high",
+   "mapName": "TA\u00cfGA",
+   "note": "end of Ta\u00efga | symbol of Ta\u00efga | checked on a crop | along its printed name"
+  },
+  "tunnel": {
+   "polylines": [
+    26,
+    47,
+    128
+   ],
+   "confidence": "high",
+   "mapName": "TUNNEL",
+   "note": "symbol of Tunnel | end of Tunnel | along its printed name"
+  },
+  "vanier": {
+   "polylines": [
+    17,
+    59,
+    134
+   ],
+   "confidence": "high",
+   "mapName": "VANIER",
+   "note": "symbol of Vanier | end of Vanier | along its printed name"
+  },
+  "windigo": {
+   "polylines": [
+    89,
+    90,
+    146
+   ],
+   "confidence": "high",
+   "mapName": "WINDIGO",
+   "note": "end of Windigo | symbol of Windigo | along its printed name"
+  },
+  "action": {
+   "polylines": [
+    23,
+    50,
+    132
+   ],
+   "confidence": "high",
+   "mapName": "ACTION",
+   "note": "symbol of Action | end of Action | along its printed name"
+  },
+  "escapade": {
+   "polylines": [
+    14,
+    62,
+    137
+   ],
+   "confidence": "high",
+   "mapName": "ESCAPADE",
+   "note": "symbol of Escapade | end of Escapade | along its printed name"
+  },
+  "extension": {
+   "polylines": [
+    63,
+    66,
+    140
+   ],
+   "confidence": "high",
+   "mapName": "EXTENSION",
+   "note": "end of Extension | symbol of Extension | along its printed name"
+  },
+  "haute-tension": {
+   "polylines": [
+    2,
+    21,
+    127
+   ],
+   "confidence": "high",
+   "mapName": "HAUTE TENSION",
+   "note": "symbol of Haute Tension | end of Haute Tension | along its printed name"
+  },
+  "reaction": {
+   "polylines": [
+    64,
+    65,
+    131
+   ],
+   "confidence": "high",
+   "mapName": "R\u00c9ACTION",
+   "note": "symbol of R\u00e9action | end of R\u00e9action | along its printed name"
+  },
+  "sensation-bas": {
+   "polylines": [
+    94,
+    95,
+    143
+   ],
+   "confidence": "high",
+   "mapName": "SENSATION BAS",
+   "note": "end of Sensation Bas | symbol of Sensation Bas | along its printed name"
+  },
+  "sensation-haut": {
+   "polylines": [
+    93,
+    125
+   ],
+   "confidence": "high",
+   "mapName": "SENSATION HAUT",
+   "note": "end of Sensation Haut | along its printed name"
+  },
+  "emotion": {
+   "polylines": [
+    22,
+    96,
+    122
+   ],
+   "confidence": "high",
+   "mapName": "\u00c9MOTION",
+   "note": "end of \u00c9motion | symbol of \u00c9motion | along its printed name"
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's fifty-three resorts got their overlays, written so the next resort (or the next season of one of
+How the app's fifty-four resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -290,6 +290,7 @@ names really are paint:
 | names on their line (label boxes over it), no gap | `MATCH_ENDS = False`, a larger `ALONG` | Sunday River, Wildcat |
 | a gap in the print, but the stroke runs on whole under the name (its white halo hides it: a piece's points lie inside the name's box) | `MATCH_ENDS = False` with `ALONG_FIRST`, `ALONG_NEAREST`, `ALONG_SHORT` and `SYMBOL_ON_LINE`: the line under the letters is the name's; matching by line ends here names a run after its neighbour. Add `WHOLE_LINES` so `trails:apply` joins only ends that touch: it otherwise bridges the tops of two branches | Sun Peaks, Banff Sunshine |
 | symbols holding the run's number, some beside another run's name | `symbols.json` with each symbol's `group` (the number looked up in the map's key) and `GROUPED = True`: a symbol rates its own run, not the nearest name | Banff Sunshine |
+| overlays a constant step off the lines, or every line and name listed twice: the page places its artwork twice, each time cropped to another part, and the PDF lists both in full | `--seq A,B` (`extract_pdf_vectors.py`, `pdf_glyphs.py collect`) and the labels' `seq`: each panel from its own placing. Test it: line points against the render's colour | Mont-Tremblant |
 | names printed beside their line as well as in gaps | `NO_STRETCH_BESIDE = True` | Park City, Big Sky |
 | names between parallel lines | `ALONG_NEAREST = True` | Sunday River's inset |
 | the name's own line is the one it runs along, symbol at one end | `ALONG_FIRST = True` | Big Sky, Heavenly |
@@ -368,7 +369,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the fifty-three resorts settled, so the next ones come out alike:
+What the fifty-four resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -689,6 +690,7 @@ give the same.
 | [Grand Targhee](#grand-targhee) | PDF strokes and outlined names, each in a gap of its own line; the resort's live report | `pdf_resort.py`, Mt. Hood Meadows' `letters.json` | `regen.sh` | the plainest VistaMap PDF: strokes, glyph names, nothing to register |
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
+| [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
 
 ## Killington
 
@@ -2626,6 +2628,36 @@ map) · `tools/trailmap/resorts/mt-hood-meadows/`.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 72, 63 and 43 cells); every symbol on its own overlay but
   Corral Cut-off's on Standish, printed beside its line (`symbol_audit.py`); hover on the three panels; the app check;
   a rebuild from an empty work folder, byte for byte.
+
+## Mont-Tremblant
+
+110 trails · Quebec · two panels: South Side & Soleil, North Side & Edge · areas: the map's four faces ·
+`tools/trailmap/resorts/mont-tremblant/`.
+
+- **Source:** the 2026-27 trail map PDF tremblant.ca's maps page links (plain curl; 5.5 MB; SHA-256 checked). One page,
+  two paintings side by side, each a panel at 4 px/pt; the paintings are coarse (1 px/pt), the lines and names sharp.
+- **The artwork is there twice:** placed whole, cropped to its left half, then placed again 12.5 pt left and 17 pt down,
+  cropped to its right half. Read as one, every line and name came twice, one of the two off its line. Each panel reads
+  its own placing (`STEPS` in `prepare.py`, `--seq`). Check both panels: reading
+  only the first placing was right on the South Side and off on the North.
+- **Route:** the runs' 0.9 pt strokes (0.7 for three green ones, 1.06 for Windigo), orange where a run is a snowpark;
+  names in outlined letters (`letters.json`, 193 shapes) joined with their numbers and checked against `KEY`; two
+  diamonds touching are a double diamond. The green runs' lines run on under their boxes: `NO_STRETCH_BESIDE`.
+- **Ratings:** as printed; a run printed with two symbols has the one printed more often, the harder on a tie (Expo,
+  Flying Mile, Curé Deslauriers, Fuddle Duddle). OpenStreetMap has lower parts of its own for Expo, Les Rapides and
+  Fuddle Duddle (Bas), names the map doesn't print.
+- **Truth:** none public: the resort's report page shows a captcha and was left alone. The map's numbers, 1 to 102, are
+  all found, four of them with two names; OpenStreetMap agrees on the runs' order and on 17 of the 20 glades.
+- **Snowparks:** an orange stretch belongs to the run it is part of (`NOT_PARKS` keeps the park flag off it); the four
+  parks are markers at their pills.
+- **Glades:** 20, from the trees and the painting's white dashes. Four have no line: markers. The others keep the
+  stretch along their names, so `prepare.py` flags their labels instead of listing them in `GLADES`.
+- **Decisions** (`panels/*/decisions.py`): La Crête ends and Nansen Haut starts at Bon Vivant, C.B.C. leaves Taïga,
+  Saute-Moutons runs to Vanier (all OpenStreetMap). A green way from Lowell Thomas's foot has no name on the map.
+- **Rebuild:** `tools/trailmap/resorts/mont-tremblant/regen.sh`.
+- **Checked:** every overlay on crops (`overlay_audit.py`, 60 and 51 cells); symbols on their overlays but Nansen Bas'
+  and La Carriole's, printed beside their lines (`symbol_audit.py`); hover on both panels; the app check; a rebuild from
+  an empty work folder, byte for byte.
 
 # Part 4. Methods in detail
 

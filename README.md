@@ -5,13 +5,13 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Fifty-three resorts so far, 7,252 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Fifty-four resorts so far, 7,362 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Hunter Mountain, Wildcat Mountain, Loon Mountain, Sunday River, Sugarloaf, Snowshoe, Vail,
 Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat, Snowmass, Aspen
 Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird, Brighton,
 Solitude, Big Sky, Whitefish Mountain, Jackson Hole, Grand Targhee, Schweitzer, Sun Valley, Palisades Tahoe, Northstar, Heavenly,
-Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows, Crystal Mountain, Stevens Pass, Whistler Blackcomb, Sun Peaks and
-Banff Sunshine.
+Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows, Crystal Mountain, Stevens Pass, Whistler Blackcomb, Sun Peaks,
+Banff Sunshine and Mont-Tremblant.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
 drawn line, with the right name, on maps that were never made to be machine-read. How it is done, resort by
@@ -134,6 +134,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Whistler Blackcomb | British Columbia | 232 (209 + 23) | 3 | one PDF read as a main map and two insets | `tools/trailmap/resorts/whistler-blackcomb/regen.sh` |
 | Sun Peaks | British Columbia | 157 (133 + 24) | 2 | a vector PDF of strokes and text, the runs' lines drawn on whole under their names; the West Bowl inset a panel of its own | `tools/trailmap/resorts/sun-peaks/regen.sh` |
 | Banff Sunshine | Alberta | 134 | 3 | three vector PDFs, one per mountain, of whole strokes, text and numbered symbols; a run on two maps is one trail with an overlay on each | `tools/trailmap/resorts/banff-sunshine/regen.sh` |
+| Mont-Tremblant | Quebec | 110 | 2 | one vector PDF of two paintings: strokes, names in outlined letters with their numbers | `tools/trailmap/resorts/mont-tremblant/regen.sh` |
 
 "Lines" are trails drawn on their own line (or along their printed name, where the map draws no line), "markers"
 are trails with no line (bowls, glades, chutes, parks) shown as a clickable marker at their name. `IMAGES=1` before

@@ -1,0 +1,536 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "beauvallon-bas": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BEAUVALLON BAS",
+   "note": "along Beauvallon Bas"
+  },
+  "beauvallon-haut": {
+   "polylines": [
+    52,
+    53,
+    103
+   ],
+   "confidence": "high",
+   "mapName": "BEAUVALLON HAUT",
+   "note": "symbol of Beauvallon Haut | checked on a crop | along its printed name"
+  },
+  "belvedere": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "BELV\u00c9D\u00c8RE",
+   "note": "symbol of Belv\u00e9d\u00e8re"
+  },
+  "biere-en-bas": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "BI\u00c8RE-EN-BAS",
+   "note": "along Bi\u00e8re-en-Bas"
+  },
+  "bon-vivant": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "BON VIVANT",
+   "note": "along Bon Vivant"
+  },
+  "chalumeau": {
+   "polylines": [
+    61,
+    62,
+    63,
+    64,
+    127
+   ],
+   "confidence": "high",
+   "mapName": "CHALUMEAU",
+   "note": "checked on a crop | continuation | end of Chalumeau | symbol of Chalumeau | along its printed name"
+  },
+  "charron": {
+   "polylines": [
+    34,
+    35,
+    118
+   ],
+   "confidence": "high",
+   "mapName": "CHARRON",
+   "note": "symbol of Charron | end of Charron | along its printed name"
+  },
+  "cure-deslauriers": {
+   "polylines": [
+    7,
+    55,
+    56,
+    123
+   ],
+   "confidence": "high",
+   "mapName": "CUR\u00c9 DESLAURIERS",
+   "note": "end of Cur\u00e9 Deslauriers | checked on a crop | symbol of Cur\u00e9 Deslauriers | along its printed name"
+  },
+  "dernier-cri": {
+   "polylines": [
+    15,
+    85,
+    121
+   ],
+   "confidence": "high",
+   "mapName": "DERNIER CRI",
+   "note": "symbol of Dernier Cri | end of Dernier Cri | along its printed name"
+  },
+  "deserres": {
+   "polylines": [
+    32,
+    33,
+    119
+   ],
+   "confidence": "high",
+   "mapName": "DESERRES",
+   "note": "symbol of Deserres | end of Deserres | along its printed name"
+  },
+  "dunzee": {
+   "polylines": [
+    17,
+    84
+   ],
+   "confidence": "high",
+   "mapName": "DUNZEE",
+   "note": "symbol of Dunzee | checked on a crop"
+  },
+  "erik-guay": {
+   "polylines": [
+    31,
+    73,
+    108
+   ],
+   "confidence": "high",
+   "mapName": "ERIK GUAY",
+   "note": "symbol of Erik Guay | end of Erik Guay | along its printed name"
+  },
+  "flying-mile": {
+   "polylines": [
+    12,
+    88,
+    125
+   ],
+   "confidence": "high",
+   "mapName": "FLYING MILE",
+   "note": "end of Flying Mile | symbol of Flying Mile | along its printed name"
+  },
+  "fripp": {
+   "polylines": [
+    29,
+    30,
+    113
+   ],
+   "confidence": "high",
+   "mapName": "FRIPP",
+   "note": "end of Fripp | symbol of Fripp | along its printed name"
+  },
+  "gaetan-boucher": {
+   "polylines": [
+    18,
+    83,
+    102
+   ],
+   "confidence": "high",
+   "mapName": "GA\u00c9TAN BOUCHER",
+   "note": "symbol of Ga\u00e9tan Boucher | checked on a crop | along its printed name"
+  },
+  "johannsen": {
+   "polylines": [
+    59,
+    60,
+    128
+   ],
+   "confidence": "high",
+   "mapName": "JOHANNSEN",
+   "note": "end of Johannsen | symbol of Johannsen | along its printed name"
+  },
+  "kandahar": {
+   "polylines": [
+    26,
+    74,
+    110
+   ],
+   "confidence": "high",
+   "mapName": "KANDAHAR",
+   "note": "symbol of Kandahar | end of Kandahar | along its printed name"
+  },
+  "la-crete": {
+   "polylines": [
+    4,
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LA CR\u00caTE",
+   "note": "checked on a crop | along La Cr\u00eate"
+  },
+  "la-passe": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "LA PASSE",
+   "note": "along La Passe"
+  },
+  "lucile-wheeler": {
+   "polylines": [
+    6,
+    11,
+    122
+   ],
+   "confidence": "high",
+   "mapName": "LUCILE WHEELER",
+   "note": "end of Lucile Wheeler | symbol of Lucile Wheeler | along its printed name"
+  },
+  "mcculloch": {
+   "polylines": [
+    27,
+    28,
+    106
+   ],
+   "confidence": "high",
+   "mapName": "MCCULLOCH",
+   "note": "symbol of McCulloch | end of McCulloch | along its printed name"
+  },
+  "mi-chemin": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "MI-CHEMIN",
+   "note": "along Mi-Chemin"
+  },
+  "nansen": {
+   "polylines": [
+    36,
+    37,
+    105
+   ],
+   "confidence": "high",
+   "mapName": "NANSEN",
+   "note": "end of Nansen | symbol of Nansen | along its printed name"
+  },
+  "nansen-bas": {
+   "polylines": [
+    40,
+    42,
+    94
+   ],
+   "confidence": "high",
+   "mapName": "NANSEN BAS",
+   "note": "along Nansen Bas | checked on a crop | symbol of Nansen Bas"
+  },
+  "nansen-haut": {
+   "polylines": [
+    99
+   ],
+   "confidence": "high",
+   "mapName": "NANSEN HAUT",
+   "note": "checked on a crop"
+  },
+  "onesime": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "ON\u00c9SIME",
+   "note": "symbol of On\u00e9sime"
+  },
+  "panache": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "PANACHE",
+   "note": "along Panache"
+  },
+  "promenade": {
+   "polylines": [
+    57,
+    58,
+    126
+   ],
+   "confidence": "high",
+   "mapName": "PROMENADE",
+   "note": "checked on a crop | symbol of Promenade | along its printed name"
+  },
+  "roger-mccarthy": {
+   "polylines": [
+    49,
+    50,
+    51,
+    104
+   ],
+   "confidence": "high",
+   "mapName": "ROGER MCCARTHY",
+   "note": "checked on a crop | symbol of Roger McCarthy | end of Roger McCarthy | along its printed name"
+  },
+  "roy-scott": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ROY SCOTT",
+   "note": "checked on a crop"
+  },
+  "ryan-bas": {
+   "polylines": [
+    14,
+    86,
+    120
+   ],
+   "confidence": "high",
+   "mapName": "RYAN BAS",
+   "note": "symbol of Ryan Bas | end of Ryan Bas | along its printed name"
+  },
+  "ryan-haut": {
+   "polylines": [
+    24,
+    54,
+    76,
+    111
+   ],
+   "confidence": "high",
+   "mapName": "RYAN HAUT",
+   "note": "checked on a crop | end of Ryan Haut | along its printed name"
+  },
+  "sentier-des-pruches": {
+   "polylines": [
+    68,
+    69,
+    130
+   ],
+   "confidence": "high",
+   "mapName": "SENTIER DES PRUCHES",
+   "note": "end of Sentier des Pruches | symbol of Sentier des Pruches | along its printed name"
+  },
+  "st-bernard": {
+   "polylines": [
+    13,
+    87,
+    129
+   ],
+   "confidence": "high",
+   "mapName": "ST-BERNARD",
+   "note": "symbol of St-Bernard | end of St-Bernard | along its printed name"
+  },
+  "standard": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "STANDARD",
+   "note": "along Standard"
+  },
+  "tam-tam": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "TAM-TAM",
+   "note": "checked on a crop"
+  },
+  "taschereau": {
+   "polylines": [
+    25,
+    75,
+    109
+   ],
+   "confidence": "high",
+   "mapName": "TASCHEREAU",
+   "note": "symbol of Taschereau | end of Taschereau | along its printed name"
+  },
+  "toufou": {
+   "polylines": [
+    90
+   ],
+   "confidence": "high",
+   "mapName": "TOUFOU",
+   "note": "checked on a crop"
+  },
+  "vertige": {
+   "polylines": [
+    19,
+    82,
+    101
+   ],
+   "confidence": "high",
+   "mapName": "VERTIGE",
+   "note": "symbol of Vertige | end of Vertige | along its printed name"
+  },
+  "voyageur": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "VOYAGEUR",
+   "note": "along Voyageur"
+  },
+  "zig-zag": {
+   "polylines": [
+    20,
+    81,
+    112
+   ],
+   "confidence": "high",
+   "mapName": "ZIG-ZAG",
+   "note": "symbol of Zig-Zag | end of Zig-Zag | along its printed name"
+  },
+  "equilibre": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "\u00c9QUILIBRE",
+   "note": "end of \u00c9quilibre"
+  },
+  "algonquin": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "ALGONQUIN",
+   "note": "along Algonquin"
+  },
+  "bon-vieux-temps": {
+   "noLine": true,
+   "label": [
+    64.82,
+    20.32
+   ],
+   "confidence": "high"
+  },
+  "brasse-camarades": {
+   "noLine": true,
+   "label": [
+    60.11,
+    15.92
+   ],
+   "confidence": "high"
+  },
+  "cascades": {
+   "polylines": [
+    22,
+    79,
+    117
+   ],
+   "confidence": "high",
+   "mapName": "CASCADES",
+   "note": "symbol of Cascades | end of Cascades | along its printed name"
+  },
+  "franc-sud": {
+   "polylines": [
+    16,
+    89,
+    100
+   ],
+   "confidence": "high",
+   "mapName": "FRANC SUD",
+   "note": "symbol of Franc Sud | end of Franc Sud | along its printed name"
+  },
+  "la-carriole": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "LA CARRIOLE",
+   "note": "checked on a crop"
+  },
+  "la-garette": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LA GARETTE",
+   "note": "symbol of La Garette"
+  },
+  "la-jamme": {
+   "noLine": true,
+   "label": [
+    62.77,
+    23.92
+   ],
+   "confidence": "high"
+  },
+  "laurentienne": {
+   "polylines": [
+    77,
+    93,
+    116
+   ],
+   "confidence": "high",
+   "mapName": "LAURENTIENNE",
+   "note": "end of Laurentienne | symbol of Laurentienne | along its printed name"
+  },
+  "le-plateau": {
+   "polylines": [
+    65,
+    66,
+    67,
+    131
+   ],
+   "confidence": "high",
+   "mapName": "LE PLATEAU",
+   "note": "end of Le Plateau | symbol of Le Plateau | checked on a crop | along its printed name"
+  },
+  "les-bouleaux": {
+   "polylines": [
+    0,
+    95,
+    115
+   ],
+   "confidence": "high",
+   "mapName": "LES BOULEAUX",
+   "note": "end of Les Bouleaux | symbol of Les Bouleaux | along its printed name"
+  },
+  "porc-a-pic": {
+   "polylines": [
+    23,
+    78
+   ],
+   "confidence": "high",
+   "mapName": "PORC-\u00c0-PIC",
+   "note": "symbol of Porc-\u00e0-Pic | end of Porc-\u00e0-Pic"
+  },
+  "tapecul": {
+   "polylines": [
+    71,
+    72,
+    124
+   ],
+   "confidence": "high",
+   "mapName": "TAPECUL",
+   "note": "end of Tapecul | symbol of Tapecul | along its printed name"
+  },
+  "tiguidou": {
+   "polylines": [
+    1,
+    8,
+    107
+   ],
+   "confidence": "high",
+   "mapName": "TIGUIDOU",
+   "note": "end of Tiguidou | checked on a crop | along its printed name"
+  },
+  "toboggan": {
+   "polylines": [
+    2,
+    70,
+    114
+   ],
+   "confidence": "high",
+   "mapName": "TOBOGGAN",
+   "note": "symbol of Toboggan | end of Toboggan | along its printed name"
+  }
+ }
+}

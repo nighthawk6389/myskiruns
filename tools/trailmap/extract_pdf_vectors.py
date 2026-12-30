@@ -79,6 +79,8 @@ def main():
                          'no text is printed in (black glyphs are fills too) (Sugarbush: Snowball)')
     ap.add_argument('--solid', action='store_true',
                     help='skip dashed strokes (Whistler Blackcomb draws its access routes in the parks\' orange, dashed)')
+    ap.add_argument('--seq', help='A,B: only what is drawn from step (seqno) A to before B. A page that places its '
+                    'artwork twice, cropped to another part each time, lists every line twice (Mont-Tremblant)')
     ap.add_argument('--exclude', action='append', default=[],
                     help='x0,y0,x1,y1 in PDF points: drop runs lying wholly inside (a legend or panel printed on the map)')
     ap.add_argument('--image', help='write the map image here (omit with --append)')
@@ -103,7 +105,10 @@ def main():
         print(f'wrote {a.image} ({img.width}x{img.height})')
 
     pieces = []
+    seq = tuple(map(int, a.seq.split(','))) if a.seq else (0, math.inf)
     for d in page.get_drawings():
+        if not seq[0] <= d['seqno'] < seq[1]:
+            continue
         width = d.get('width') or 0
         items = d['items']
         if a.outlined:
