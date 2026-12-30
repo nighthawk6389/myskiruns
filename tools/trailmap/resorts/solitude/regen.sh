@@ -1,5 +1,5 @@
 #!/bin/bash
-# Solitude: rebuild the app data (src/data/resorts/solitude/) from the resort's 2025-26 trail map PDF (one flattened
+# Solitude: rebuild the app data (src/data/resorts/solitude/) from the resort's 2026-27 trail map PDF (one flattened
 # image), its interactive map's SVG (the map's vector layer drawn again), the map's reading (resort.py, report.json)
 # and the naming decisions (decisions.py). Run from anywhere; working files go to $SOLITUDE_WORK (default
 # work/solitude, git-ignored).
@@ -19,8 +19,8 @@ mkdir -p "$W/vicomap"
 # 1. the sources (plain curl): the winter trail map PDF solitudemountain.com's conditions-and-maps page links, and the
 #    interactive map's SVG and API (resorts-interactive.com map 1811: its trail lines, names and symbols grouped by
 #    trail)
-[ -f "$W/solitude_2025-26.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/solitude_2025-26.pdf" \
-  https://www.solitudemountain.com/-/media/Solitude/Trail-Map-PDFs/Solitude_Winter_Trail_Map_2526.pdf
+[ -f "$W/solitude_2026-27.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/solitude_2026-27.pdf" \
+  https://www.solitudemountain.com/-/media/Solitude/Trail-Map-PDFs/Solitude_Winter_Trail_Map_2627.pdf
 [ -f "$W/vicomap/map.svg" ] || curl -sSfL -o "$W/vicomap/map.svg" https://vicomap-cdn.resorts-interactive.com/map/1811/svg
 [ -f "$W/vicomap/api.json" ] || curl -sSfL -o "$W/vicomap/api.json" https://vicomap-cdn.resorts-interactive.com/api/maps/1811
 
@@ -32,7 +32,7 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/solitude_2025-26.pdf" b0dd41541f5c34793cc5d92e229d04cc5afb80f6748dd141c93a735d476e1570  # 5438404 bytes
+check "$W/solitude_2026-27.pdf" 681c4d11db06283996ce3c799f2759fb2779f8ec6f8f7db94d4d26e0bc244168  # 5731227 bytes
 check "$W/vicomap/map.svg" 464aa5655d9da8a815095a352db386d6449d9473b98c38bc533c22bf77b7c993  # 7693499 bytes
 
 # 2. the map image, the line pieces (the SVG's lines), names and symbols (prepare.py)

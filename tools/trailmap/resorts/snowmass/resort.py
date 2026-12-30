@@ -1,4 +1,4 @@
-"""Snowmass's 2025-26 trail map (aspensnowmass.com, its trail-map page: one Illustrator page, "layered"): the whole
+"""Snowmass's 2026-27 trail map (aspensnowmass.com, its trail-map page: one Illustrator page, "layered"): the whole
 mountain, and at the top an inset of Hanging Valley drawn larger. Trail lines are vectors over a 100 dpi painting:
 blue, black and green strokes, and the expert runs a black line in a yellow casing; names are white text on a pill
 in the run's colour, set on the run's line. Read by tools/trailmap/pdf_resort.py, panel by panel
@@ -48,6 +48,7 @@ AREA_OF.update({n: 'high-alpine' for n in (
 # the runs printed in the Burnt Mountain glades, off Elk Camp (the report's Burnt Mountain Glades)
 AREA_OF.update({n: 'elk-camp' for n in ('Rio', 'A-Line', 'Split Tree')})
 AREA_OF['Bridges'] = 'elk-camp'  # by Assay Hill, at the base
+AREA_OF['Pipeline'] = 'sams-knob'  # new on the 2026-27 map, off Sunnyside: not in the report yet
 
 
 def area(c):
@@ -62,23 +63,24 @@ def is_name(label):
 # diamond or an EX mark, is "expert")
 COLOR_SYMBOL = {'green': 'circle', 'blue': 'square', 'black': 'diamond', 'expert': 'double-diamond'}
 # names printed in parts (two or three lines), in reading order
-JOIN = [('JACK OF', 'HEARTS'), ('COYOTE', 'HOLLOW'), ('BUCKSKIN', 'CLIFFS'), ('GARRETT', 'GULCH'),
+JOIN = [('UPPER', 'GREEN CABIN'), ('JACK OF', 'HEARTS'), ('COYOTE', 'HOLLOW'), ('BUCKSKIN', 'CLIFFS'), ('GARRETT', 'GULCH'),
         ('WEST', 'GARRETT'), ('FREE FALL', 'GLADES'), ('SNEAKY’S', 'GLADES'), ('POWERLINE', 'GLADES'),
         ('HANGING', 'VALLEY', 'GLADES'), ('FROG POND', 'GLADES'), ('CIRQUE', 'HEADWALL'),
-        ('CIRQUE', 'CORNICE GATE'), ('CIRQUE', 'CORNICE'), ('HANG ON', 'HALVIN’S'), ('ROCK BAND', 'CHUTE'),
+        ('CIRQUE', 'CORNICE', 'GATE'), ('CIRQUE', 'CORNICE'), ('HANG ON', 'HALVIN’S'), ('ROCK BAND', 'CHUTE'),
         ('WEIRD', 'WOODS'), ('HANGING', 'VALLEY')]
 JOIN_GAP = 9
-TWO_LINE = {' '.join(p) for p in JOIN} - {'CIRQUE CORNICE'}  # (Cirque Cornice: two words on one line)
+TWO_LINE = {' '.join(p) for p in JOIN}
 # two names drawn as one text object, each on its own pill (prepare.py splits them before it reads the pills)
 SPLIT = {'BEAR BOTTOM GUNNER’S VIEW': ['BEAR BOTTOM', 'GUNNER’S VIEW'],
-         'UTE CHUTE FAST DRAW': ['UTE CHUTE', 'FAST DRAW'], 'AMF GOWDY’S': ['AMF', 'GOWDY’S']}
+         'UTE CHUTE FAST DRAW': ['UTE CHUTE', 'FAST DRAW']}
 # the area names in a black pill (Hanging Valley's, The Cirque's) and Spider Sabich's picnic and race area: no runs
 # and the Cirque Cornice gate's sign
 DROP = [('HANGING VALLEY', None), ('THE CIRQUE', None), ('SPIDER SABICH', None), ('PICNIC/RACE AREA', None),
         ('CIRQUE CORNICE GATE', None)]
 # as the report names them (NAMES spells the rest by their letters), or the map's own name where the report
 # abbreviates it
-RENAME = {'CAMP 3': 'Camp Three', 'WEST I & II': 'West 1 & 2', 'SUNKISS': 'Sunkiss Glades',
+RENAME = {'S’RADIER': "Reidar's", 'ESACWOHS': 'Showcase',  # the 2026-27 file sets their letters from the bottom up
+          'CAMP 3': 'Camp Three', 'WEST I & II': 'West 1 & 2', 'SUNKISS': 'Sunkiss Glades',
           'ROCKY MTN HIGH': 'Rocky Mountain High', 'POWERLINE GLADES': 'Powerline',
           'UPPER GREEN CABIN': 'Green Cabin (Upper)', 'GREEN CABIN': 'Green Cabin (Lower)',
           'LOWER BANZAI': 'Banzai (Lower)', 'HANGING VALLEY GLADES': 'Hanging Valley Glades',

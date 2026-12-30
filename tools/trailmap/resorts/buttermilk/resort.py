@@ -1,4 +1,4 @@
-"""Buttermilk's 2025-26 trail map (aspensnowmass.com, its trail-map page: one Illustrator page, "layered", drawn like
+"""Buttermilk's 2026-27 trail map (aspensnowmass.com, its trail-map page: one Illustrator page, "layered", drawn like
 Snowmass's): trail lines are vectors over a 100 dpi painting, blue, black and green strokes; names are white text on
 a pill in the run's colour, set on the run's line. Read by tools/trailmap/pdf_resort.py; prepare.py extracts it."""
 import json
@@ -6,7 +6,7 @@ import os
 
 CLIP = (0, 0, 1143, 741)  # PDF points: the page (the legend and the logo left out of the reading: prepare.py)
 SCALE = 3  # map px per PDF point
-SOURCE = ('Buttermilk 2025-26 trail map PDF (aspensnowmass.com): 1.12 pt blue, black and green strokes, '
+SOURCE = ('Buttermilk 2026-27 trail map PDF (aspensnowmass.com): 1.12 pt blue, black and green strokes, '
           'tools/trailmap/resorts/buttermilk/prepare.py; percent of the map image')
 SYMBOL_REACH = 10  # pt (no symbols are read: the rating is the pill's colour)
 END_REACH = 4  # pt from a name's end to the end of a line that runs into it
@@ -34,7 +34,7 @@ for _n, _a, _r in REPORT:
 # Glade, printed but not on the report (above Tiehack's Ptarmigan)
 AREA_OF.update({'Super Pipe': 'main', 'Uncle Chucks Glades': 'main', 'Spruce Face': 'main', 'Government': 'main',
                 "Red's Rover": 'west-buttermilk', 'Timberdoodle Glade': 'tiehack', 'Ptarmigan Glade': 'tiehack',
-                'Ridge Trail (Upper)': 'main', 'Ridge Trail (Lower)': 'main', "Jacob's Ladder": 'main'})
+                'Ridge Trail (Upper)': 'main', 'Ridge Trail (Lower)': 'main', "Alex's Alley": 'main'})
 
 
 def area(c):
@@ -63,7 +63,7 @@ DROP = []
 # and a blue Ridge Trail); the report's Timberdoodle Glad (sic)
 RENAME = {'HOMESTEAD': 'Homestead Road', 'LOWER': 'Lower Savio', 'SAVIO': 'Savio (Upper)',
           'RIDGE': 'Ridge Trail (Upper)', 'TRAIL': 'Ridge Trail (Lower)', 'TIMBER DOODLE GLADE': 'Timberdoodle Glade',
-          'SPRUCE': 'Spruce (Upper)', 'PTARMIGAN GLADE': 'Ptarmigan Glade', "JACOB'S LADDER": "Jacob's Ladder",
+          'SPRUCE': 'Spruce (Upper)', 'PTARMIGAN GLADE': 'Ptarmigan Glade', 'ALEX’S ALLEY': "Alex's Alley",
           'OREGON TRAIL (TO TIEHACK)': 'Oregon Trail'}
 RENAME_AT = [((1805, 1072), 'ROAD', 'Homestead Road'), ((1763, 1120), 'SAVIO', 'Lower Savio')]
 EXTRA = []
@@ -72,7 +72,7 @@ SYMBOL_OF = []
 DISPLAY = {'Uncle Chucks Glades': "Uncle Chuck's Glades"}  # (the report's typo)
 GLADES = set()
 # the terrain parks and pipes (the report's)
-# (JACOB'S LADDER, printed as a black run in the park's dots, is the report's Alex's Alley (formerly Jacob's ladder):
-# the map's name is kept)
-PARKS = {n for n, _a, r in REPORT if r == 'TerrainPark'} | {"Jacob's Ladder"}
+# (ALEX'S ALLEY, printed as a black run in the park's dots, is the report's Alex's Alley (formerly Jacob's ladder))
+PARKS = {n for n, _a, r in REPORT if r == 'TerrainPark'} | {"Alex's Alley"}
+KEEP_ID = {"Alex's Alley": 'jacobs-ladder'}  # renamed for 2026-27: marks and votes stay with it
 NO_LINE = {}

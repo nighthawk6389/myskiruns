@@ -1,4 +1,5 @@
-"""Sugarloaf's 2025-26 trail map (sugarloaf.com, Mountain Maps): one vector PDF page over a low-resolution painting.
+"""Sugarloaf's trail map (sugarloaf.com): the 2026-27 edition, one flattened image, with the lines and names of the
+2025-26 one, the same page as a vector PDF over a low-resolution painting.
 Trail lines are strokes in the difficulty colours; names are outlined glyphs in white label boxes along their lines,
 each run's symbol printed on its line. Glades and connecting trails are red numbered circles that refer to the key
 below the map; The Snowfields (the summit) is drawn in an inset. prepare.py extracts it; read by
@@ -6,7 +7,7 @@ tools/trailmap/pdf_resort.py."""
 
 CLIP = (0, 0, 1530, 955)  # PDF points: the map above the key
 SCALE = 2.5  # map px per PDF point
-SOURCE = ('Sugarloaf 2025-26 trail map PDF (sugarloaf.com mountain maps): 1.2 pt green and blue and 1.15 pt black '
+SOURCE = ('Sugarloaf 2025-26 trail map PDF (sugarloaf.com), the 2026-27 map\'s own lines: 1.2 pt green and blue and 1.15 pt black '
           'strokes, tools/trailmap/resorts/sugarloaf/prepare.py; percent of the map image')
 SYMBOL_REACH = 12  # pt from a name's first or last character to its symbol (on the line, past the label box)
 END_REACH = 6  # pt from a name's end (or its symbol) to the end of the line that runs into it
@@ -54,7 +55,10 @@ DROP = [('SUMMIT 4,237*', None), ('CLOSED TO SKIING', None), ('CONDO ACCESS ONLY
         ('UPPER LOG YARD', None), ('LOWER LOG YARD', None), ('SIM', None), ('MIL', None), ('BX', None)]
 RENAME = {'HIGH RIGGER (backside(': 'HIGH RIGGER', 'L* DOUBLE BITTER': 'L. DOUBLE BITTER'}
 EXTRA = []
-SYMBOL_FIX = []
+# green on the 2026-27 map (its line too; a size XS park), a double black on the 2025-26 one the symbols are read from
+SYMBOL_FIX = [((1895, 1182), 'circle')]  # DROP LINE
+# the 2026-27 map's key circles that moved: number -> (dx, dy), pt
+MOVED_CIRCLES = {28: (-2, -4)}
 # ((x, y), NAME): a symbol printed beside its name but out of SYMBOL_REACH: Winter's Way Ext.'s double diamond above
 # its circle 11 (sl_ngx.png)
 SYMBOL_OF = [((2312, 376), 'WINTER’S WAY EXT.')]

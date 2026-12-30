@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Alta Ski Area's 2025-26 trail map (alta.com: the resort's PDF, one
+// Alta Ski Area's 2026-27 trail map (alta.com: the resort's PDF, one
 // Illustrator page; James Niehues's painting under a vector layer). The
 // lines are the PDF's own: black, blue and green strokes, solid, dashed (the
 // traverses) or dotted (the easier ways down); the controlled-access areas'

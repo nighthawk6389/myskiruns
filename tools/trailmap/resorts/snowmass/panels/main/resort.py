@@ -9,9 +9,9 @@ _spec = importlib.util.spec_from_file_location('snowmass', os.path.join(os.path.
 TOP = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(TOP)
 
-CLIP = (0, 0, 1368, 520)  # PDF points: the page
+CLIP = (0, 0, 1368, 656)  # PDF points: the page
 SCALE = 3  # map px per PDF point
-SOURCE = ('Snowmass 2025-26 trail map PDF (aspensnowmass.com): 1.12 pt blue, black and green strokes and the expert '
+SOURCE = ('Snowmass 2026-27 trail map PDF (aspensnowmass.com): 1.12 pt blue, black and green strokes and the expert '
           "runs' yellow casings, tools/trailmap/resorts/snowmass/prepare.py; percent of the map image")
 SYMBOL_REACH = 10  # pt (no symbols are read: the rating is the pill's colour)
 END_REACH = 4  # pt from a name's end to the end of a line that runs into it

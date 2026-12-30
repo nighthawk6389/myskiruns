@@ -2,7 +2,7 @@
 
     python3 tools/trailmap/resorts/alta/prepare.py      # regen.sh runs it
 
-The 2025-26 trail map (alta.com's plan-your-trip page: Alta_Trailmap_2025_26.pdf, one Illustrator page, James
+The 2026-27 trail map (alta.com's plan-your-trip page: 26_27_Alta_Trailmap_WEB.pdf, one Illustrator page, James
 Niehues's painting at 300 dpi under a vector layer) draws its runs' lines as strokes in the three trail colours,
 solid (1.97 pt), dashed (the traverses) or dotted (2.62 pt: the easier ways down); the controlled-access areas'
 purple dash-dot outlines are no runs. Every name is outlined black glyphs on a white halo stroke, printed along its
@@ -30,7 +30,7 @@ sys.path.insert(0, HERE)
 from resort import CLIP, SCALE  # noqa: E402
 
 W = os.path.abspath(os.environ.get('ALTA_WORK', os.path.join(REPO, 'work/alta')))
-PDF = os.path.join(W, 'alta_2025-26.pdf')
+PDF = os.path.join(W, 'alta_2026-27.pdf')
 LETTERS = os.path.join(HERE, 'letters.json')
 COLOURS = {'black': (0.14, 0.12, 0.12), 'blue': (0.0, 0.61, 0.86), 'green': (0.0, 0.65, 0.32)}
 DIAMOND = (0.14, 0.12, 0.13)  # the symbols' black, a shade off the lines' and letters'

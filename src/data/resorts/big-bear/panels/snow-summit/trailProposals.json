@@ -29,11 +29,12 @@
    "polylines": [
     23,
     27,
-    30
+    30,
+    59
    ],
    "confidence": "high",
    "mapName": "CRUISER",
-   "note": "checked on a crop"
+   "note": "checked on a crop | traced along the drawn line"
   },
   "dickys": {
    "polylines": [
@@ -142,7 +143,7 @@
   "off-chute": {
    "polylines": [
     40,
-    59
+    60
    ],
    "confidence": "high",
    "mapName": "OFF CHUTE",

@@ -1,4 +1,4 @@
-"""Aspen Mountain's 2025-26 trail map (aspensnowmass.com, its trail-maps page: one Illustrator page, drawn like
+"""Aspen Mountain's 2026-27 trail map (aspensnowmass.com, its trail-maps page: one Illustrator page, drawn like
 Snowmass's): the whole mountain, and at the top right two insets drawing the summit and Hero's larger. Trail lines
 are vectors over a 100 dpi painting: blue and black strokes, the extreme terrain a black line in a yellow casing;
 names are white text on a pill in the run's colour, set on the run's line. Read by tools/trailmap/pdf_resort.py,

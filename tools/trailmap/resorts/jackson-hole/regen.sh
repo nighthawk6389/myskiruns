@@ -1,5 +1,5 @@
 #!/bin/bash
-# Jackson Hole Mountain Resort: rebuild the app data (src/data/resorts/jackson-hole/) from the resort's 2025-26 trail
+# Jackson Hole Mountain Resort: rebuild the app data (src/data/resorts/jackson-hole/) from the resort's 2026-27 trail
 # map image, the map's reading (names.py, resort.py, report.json) and the naming decisions (decisions.py). Run from
 # anywhere; working files go to $JACKSON_HOLE_WORK (default work/jackson-hole, git-ignored).
 #
@@ -15,10 +15,10 @@ T=tools/trailmap
 export JACKSON_HOLE_WORK=${JACKSON_HOLE_WORK:-$PWD/work/jackson-hole}; W=$JACKSON_HOLE_WORK
 mkdir -p "$W"
 
-# 1. the source (plain curl): the 2025-26 winter trail map the resort's winter trail map page shows and links for
-#    download (jacksonhole.com/maps/mountain-winter: DatoCMS's asset, the PNG as uploaded, 3000x1900)
-[ -f "$W/trailmap_2025-26.png" ] || curl -sSfL -o "$W/trailmap_2025-26.png" \
-  'https://www.datocms-assets.com/50871/1764786024-2025-26trailmapresized.png'
+# 1. the source (plain curl): the 2026-27 winter trail map the resort's winter trail map page shows and links for
+#    download (jacksonhole.com/maps/mountain-winter: DatoCMS's asset, a 4800x3180 WebP)
+[ -f "$W/map_2026-27.webp" ] || curl -sSfL -o "$W/map_2026-27.webp" \
+  'https://www.datocms-assets.com/50871/1795798329-jackson-hole-trail-map-website-4800x3180.webp'
 
 # the file this data was built from: another file (a new edition) stops the rebuild until its reading is checked
 # (docs/trail-map-playbook.md, "A new season's map"); FORCE=1 runs on it anyway
@@ -28,7 +28,7 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/trailmap_2025-26.png" 9bcdd3eef456d3d8e4840e38e82b2e4fe101a6002cf5b7b265210361f286dc63
+check "$W/map_2026-27.webp" 3d2e32b7fec2ca9132c8b95d9686f26907e795cec40253df3c9978c293f93b13  # 2260286 bytes
 
 # 2. the map image, the lines routed along the painted ones, the labels on their letters (prepare.py)
 python3 -I $T/resorts/jackson-hole/prepare.py

@@ -1,6 +1,6 @@
 # Sugarloaf: rebuild
 
-Sugarloaf's app data is built from the 2025-26 PDF (strokes, outlined glyphs, key circles, a raster inset), the map's reading (`resort.py`) and the decisions settled on crops
+Sugarloaf's app data is built from the 2026-27 map (one flattened image) and the same page's 2025-26 PDF (strokes, outlined glyphs, key circles, a raster inset), the map's reading (`resort.py`) and the decisions settled on crops
 (`decisions.py`), by `tools/trailmap/pdf_resort.py`. Its source, the quirks of its map and how it was checked are
 in [docs/trail-map-playbook.md, "Sugarloaf"](../../../../docs/trail-map-playbook.md#sugarloaf).
 

@@ -3,7 +3,7 @@
  "trails": {
   "alice-avenue": {
    "polylines": [
-    108
+    109
    ],
    "confidence": "high",
    "mapName": "ALICE AVENUE",
@@ -75,7 +75,7 @@
   },
   "bluebell": {
    "polylines": [
-    107
+    108
    ],
    "confidence": "high",
    "mapName": "BLUEBELL",
@@ -107,7 +107,7 @@
   },
   "cat-crew-cutoff": {
    "polylines": [
-    104
+    105
    ],
    "confidence": "high",
    "mapName": "CAT CREW CUTOFF",
@@ -139,7 +139,7 @@
   },
   "elbow-proper": {
    "polylines": [
-    120
+    121
    ],
    "confidence": "high",
    "mapName": "ELBOW PROPER",
@@ -259,7 +259,7 @@
   },
   "lazy-susan": {
    "polylines": [
-    109
+    110
    ],
    "confidence": "high",
    "mapName": "LAZY SUSAN",
@@ -299,7 +299,7 @@
   },
   "madam-annies": {
    "polylines": [
-    112
+    113
    ],
    "confidence": "high",
    "mapName": "MADAM ANNIE'S",
@@ -339,7 +339,7 @@
   },
   "miners-road": {
    "polylines": [
-    105
+    106
    ],
    "confidence": "high",
    "mapName": "MINER'S ROAD",
@@ -347,10 +347,18 @@
   },
   "mini-miners-camp": {
    "polylines": [
-    113
+    114
    ],
    "confidence": "high",
    "mapName": "MINI MINERS' CAMP",
+   "note": "its group"
+  },
+  "old-hollywood": {
+   "polylines": [
+    103
+   ],
+   "confidence": "high",
+   "mapName": "OLD HOLLYWOOD",
    "note": "its group"
   },
   "old-ladies": {
@@ -475,7 +483,7 @@
   },
   "thunder-alley": {
    "polylines": [
-    117
+    118
    ],
    "confidence": "high",
    "mapName": "THUNDER ALLEY",
@@ -491,7 +499,7 @@
   },
   "thunder-junction": {
    "polylines": [
-    116
+    117
    ],
    "confidence": "high",
    "mapName": "THUNDER JUNCTION",
@@ -499,7 +507,7 @@
   },
   "tiny-tiger": {
    "polylines": [
-    110
+    111
    ],
    "confidence": "high",
    "mapName": "TINY TIGER",
@@ -507,7 +515,7 @@
   },
   "tricep": {
    "polylines": [
-    121
+    122
    ],
    "confidence": "high",
    "mapName": "TRICEP",
@@ -539,7 +547,7 @@
   },
   "w-2nd-long": {
    "polylines": [
-    115
+    116
    ],
    "confidence": "high",
    "mapName": "W. 2ND LONG",
@@ -547,7 +555,7 @@
   },
   "w-2nd-s-on-ramp": {
    "polylines": [
-    111
+    112
    ],
    "confidence": "high",
    "mapName": "W. 2ND S. ON-RAMP",
@@ -555,7 +563,7 @@
   },
   "w-2nd-short": {
    "polylines": [
-    114
+    115
    ],
    "confidence": "high",
    "mapName": "W. 2ND SHORT",
@@ -563,7 +571,7 @@
   },
   "west-2nd-south": {
    "polylines": [
-    106
+    107
    ],
    "confidence": "high",
    "mapName": "WEST 2ND SOUTH",
@@ -579,7 +587,7 @@
   },
   "wilbere-cutoff": {
    "polylines": [
-    103
+    104
    ],
    "confidence": "high",
    "mapName": "WILBERE CUTOFF",
@@ -635,7 +643,7 @@
   },
   "chickadee": {
    "polylines": [
-    118
+    119
    ],
    "confidence": "high",
    "mapName": "CHICKADEE",
@@ -643,7 +651,7 @@
   },
   "chickadee-chutes": {
    "polylines": [
-    119
+    120
    ],
    "confidence": "high",
    "mapName": "CHICKADEE CHUTES",
@@ -651,7 +659,7 @@
   },
   "chips-access": {
    "polylines": [
-    155
+    156
    ],
    "confidence": "high",
    "mapName": "CHIP'S ACCESS",
@@ -691,7 +699,7 @@
   },
   "cliff-access": {
    "polylines": [
-    125
+    126
    ],
    "confidence": "high",
    "mapName": "CLIFF ACCESS",
@@ -699,7 +707,7 @@
   },
   "condo-bypass": {
    "polylines": [
-    124
+    125
    ],
    "confidence": "high",
    "mapName": "CONDO BYPASS",
@@ -899,7 +907,7 @@
   },
   "rothman-way": {
    "polylines": [
-    122
+    123
    ],
    "confidence": "high",
    "mapName": "ROTHMAN WAY",
@@ -939,7 +947,7 @@
   },
   "upper-chips-run": {
    "polylines": [
-    123
+    124
    ],
    "confidence": "high",
    "mapName": "UPPER CHIP'S RUN",
@@ -1019,7 +1027,7 @@
   },
   "49er-gully": {
    "polylines": [
-    143
+    144
    ],
    "confidence": "high",
    "mapName": "49ER GULLY",
@@ -1027,7 +1035,7 @@
   },
   "alimony-chutes": {
    "polylines": [
-    152
+    153
    ],
    "confidence": "high",
    "mapName": "ALIMONY CHUTES",
@@ -1035,7 +1043,7 @@
   },
   "altar-bowl": {
    "polylines": [
-    151
+    152
    ],
    "confidence": "high",
    "mapName": "ALTAR BOWL",
@@ -1043,7 +1051,7 @@
   },
   "bassanova": {
    "polylines": [
-    154
+    155
    ],
    "confidence": "high",
    "mapName": "BASSANOVA",
@@ -1051,7 +1059,7 @@
   },
   "birds-nest": {
    "polylines": [
-    147
+    148
    ],
    "confidence": "high",
    "mapName": "BIRD'S NEST",
@@ -1059,7 +1067,7 @@
   },
   "blue-by-you": {
    "polylines": [
-    136
+    137
    ],
    "confidence": "high",
    "mapName": "BLUE BY YOU",
@@ -1067,7 +1075,7 @@
   },
   "bookends-traverse": {
    "polylines": [
-    127
+    128
    ],
    "confidence": "high",
    "mapName": "BOOKENDS TRAVERSE",
@@ -1075,7 +1083,7 @@
   },
   "bookmark-gully": {
    "polylines": [
-    128
+    129
    ],
    "confidence": "high",
    "mapName": "BOOKMARK GULLY",
@@ -1083,7 +1091,7 @@
   },
   "chamonix-bowl": {
    "polylines": [
-    150
+    151
    ],
    "confidence": "high",
    "mapName": "CHAMONIX BOWL",
@@ -1091,7 +1099,7 @@
   },
   "chamonix-chutes": {
    "polylines": [
-    149
+    150
    ],
    "confidence": "high",
    "mapName": "CHAMONIX CHUTES",
@@ -1099,7 +1107,7 @@
   },
   "claim-jumper": {
    "polylines": [
-    145
+    146
    ],
    "confidence": "high",
    "mapName": "CLAIM JUMPER",
@@ -1107,7 +1115,7 @@
   },
   "double-down": {
    "polylines": [
-    140
+    141
    ],
    "confidence": "high",
    "mapName": "DOUBLE DOWN",
@@ -1115,7 +1123,7 @@
   },
   "high-stakes": {
    "polylines": [
-    138
+    139
    ],
    "confidence": "high",
    "mapName": "HIGH STAKES",
@@ -1123,7 +1131,7 @@
   },
   "juniors-powder-paradise": {
    "polylines": [
-    132
+    133
    ],
    "confidence": "high",
    "mapName": "JUNIOR'S POWDER PARADISE",
@@ -1131,7 +1139,7 @@
   },
   "lone-star": {
    "polylines": [
-    137
+    138
    ],
    "confidence": "high",
    "mapName": "LONE STAR",
@@ -1139,7 +1147,7 @@
   },
   "lower-white-diamonds": {
    "polylines": [
-    133
+    134
    ],
    "confidence": "high",
    "mapName": "LOWER WHITE DIAMONDS",
@@ -1147,7 +1155,7 @@
   },
   "luckey-boy": {
    "polylines": [
-    146
+    147
    ],
    "confidence": "high",
    "mapName": "LUCKEY BOY",
@@ -1155,8 +1163,8 @@
   },
   "lupine-loop": {
    "polylines": [
-    141,
-    142
+    142,
+    143
    ],
    "confidence": "high",
    "mapName": "LUPINE LOOP",
@@ -1164,7 +1172,7 @@
   },
   "nash-flora-lode": {
    "polylines": [
-    135
+    136
    ],
    "confidence": "high",
    "mapName": "NASH FLORA LODE",
@@ -1172,7 +1180,7 @@
   },
   "not-quite-corn": {
    "polylines": [
-    139
+    140
    ],
    "confidence": "high",
    "mapName": "NOT QUITE CORN",
@@ -1180,7 +1188,7 @@
   },
   "path-to-paradise": {
    "polylines": [
-    126
+    127
    ],
    "confidence": "high",
    "mapName": "PATH TO PARADISE",
@@ -1188,7 +1196,7 @@
   },
   "richies-run": {
    "polylines": [
-    130
+    131
    ],
    "confidence": "high",
    "mapName": "RICHIE'S RUN",
@@ -1196,7 +1204,7 @@
   },
   "silver-dipper": {
    "polylines": [
-    134
+    135
    ],
    "confidence": "high",
    "mapName": "SILVER DIPPER",
@@ -1204,7 +1212,7 @@
   },
   "ski-patrol-gully": {
    "polylines": [
-    148
+    149
    ],
    "confidence": "high",
    "mapName": "SKI PATROL GULLY",
@@ -1212,7 +1220,7 @@
   },
   "split-rock-gully": {
    "polylines": [
-    144
+    145
    ],
    "confidence": "high",
    "mapName": "SPLIT ROCK GULLY",
@@ -1220,7 +1228,7 @@
   },
   "tail-feathers": {
    "polylines": [
-    153
+    154
    ],
    "confidence": "high",
    "mapName": "TAIL FEATHERS",
@@ -1228,7 +1236,7 @@
   },
   "the-endoras": {
    "polylines": [
-    129
+    130
    ],
    "confidence": "high",
    "mapName": "THE ENDORAS",
@@ -1236,7 +1244,7 @@
   },
   "upper-white-diamonds": {
    "polylines": [
-    131
+    132
    ],
    "confidence": "high",
    "mapName": "UPPER WHITE DIAMONDS",

@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T18:11:42.000Z",
+   "at": "2026-12-30T11:13:47.000Z",
    "by": "claude",
    "labelAt": [
     53.78,
-    39.62
+    52.13
    ]
   },
   "west-garrett": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T18:11:42.000Z",
+   "at": "2026-12-30T11:13:47.000Z",
    "by": "claude",
    "labelAt": [
     57.87,
-    44.36
+    55.84
    ]
   },
   "fanny-hill": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T18:11:42.000Z",
+   "at": "2026-12-30T11:13:47.000Z",
    "by": "claude",
    "labelAt": [
     46.49,
-    83.33
+    86.74
    ]
   }
  }

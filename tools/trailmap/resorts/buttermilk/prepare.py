@@ -2,7 +2,7 @@
 
     python3 tools/trailmap/resorts/buttermilk/prepare.py      # regen.sh runs it
 
-The 2025-26 trail map (aspensnowmass.com: one Illustrator page, "layered", drawn like Snowmass's, see
+The 2026-27 trail map (aspensnowmass.com: one Illustrator page, "layered", drawn like Snowmass's, see
 ../snowmass/prepare.py) draws its trail lines as vectors over a 100 dpi painting and prints every name as text,
 white on a pill in the run's colour, set on the run's own line. It has no expert terrain.
 
@@ -32,8 +32,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
 T = os.path.join(REPO, 'tools/trailmap')
 ROOT = os.path.abspath(os.environ.get('BUTTERMILK_WORK', os.path.join(REPO, 'work/buttermilk')))
-PDF = os.path.join(ROOT, 'buttermilk_2025-26.pdf')
-PAINTINGS = (85, 86)  # the two paintings' image xrefs (both 100 dpi)
+PDF = os.path.join(ROOT, 'buttermilk_2026-27.pdf')
+PAINTINGS = (110, 111)  # the two paintings' image xrefs (both 100 dpi)
 LEGEND = (938, 533, 1143, 741)  # pt: the legend, bottom right
 LOGO = (918, 0, 1143, 80)  # pt: the Buttermilk logo, top right
 EXCLUDE = [LEGEND, LOGO]

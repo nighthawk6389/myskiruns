@@ -11,25 +11,25 @@ TRIMS    [((x, y), (x, y))]: the piece through the first point runs on along ano
 CHECKED = [
     # (work/aspen-mountain/summit/crops/) a line carrying two runs, each stretch named by the name printed on it, cut
     # at the junction between them (or between the names where none is)
-    ((420, 399), "Walsh's"), ((105, 614), "Lower Walsh's"),
-    ((405, 492), 'Kristi'), ((140, 643), 'Lower Kristi'),
+    ((405, 395), "Walsh's"), ((90, 611), "Lower Walsh's"),
+    ((390, 489), 'Kristi'), ((125, 640), 'Lower Kristi'),
     # MIDNIGHT from the top to Dipsy Doodle's line, Dipsy Doodle's on to the Ajax Express's foot, SPAR GULCH below
-    ((1377, 495), 'Midnight'), ((1484, 932), 'Dipsy Doodle'), ((1645, 1290), 'Spar Gulch'),
+    ((1364, 492), 'Midnight'), ((1471, 929), 'Dipsy Doodle'), ((1633, 1288), 'Spar Gulch'),
     # 1 & 2 LEAF (printed on both its lines) from the top to where its other line joins, SILVER DIP below
-    ((1017, 675), 'Silver Dip'), ((705, 351), '1 & 2 Leaf'),
-    ((526, 633), 'North Star'), ((331, 1172), "Gent's Ridge"),
-    ((524, 1058), 'Copper'), ((640, 1288), 'Copper Bowl'),
+    ((1003, 672), 'Silver Dip'), ((691, 347), '1 & 2 Leaf'),
+    ((512, 630), 'North Star'), ((316, 1170), "Gent's Ridge"),
+    ((510, 1056), 'Copper'), ((626, 1286), 'Copper Bowl'),
     # the line beside PUMP HOUSE HILL; the second line under SUNRISE/SUNSET (two runs, two lines); the cased line down
     # beside the gondola (the main map's Ridge of Bell); the line along the boundary that Rideout leaves (Buddy System)
-    ((1565, 661), 'Pump House Hill'), ((1397, 984), 'Sunrise/Sunset'), ((1063, 1335), 'Ridge of Bell'),
-    ((129, 388), 'Buddy System'),
+    ((1552, 658), 'Pump House Hill'), ((1384, 981), 'Sunrise/Sunset'), ((1050, 1333), 'Ridge of Bell'),
+    ((60, 318), 'Buddy System'),
 ]
 UNNAMED = [
-    ((775, 127), "the traverse from the gondola's top to the Hero's lift's: no name printed"),
+    ((761, 123), "the traverse from the gondola's top to the Hero's lift's: no name printed"),
 ]
 CUTS = [
-    ((420, 399), (214, 542)), ((405, 492), (242, 594)), ((1377, 495), (1437, 656)), ((1484, 932), (1627, 1166)),
-    ((1017, 675), (889, 520)), ((526, 633), (263, 881)), ((524, 1058), (575, 1175)),
+    ((405, 395), (199, 539)), ((390, 489), (227, 591)), ((1364, 492), (1424, 653)), ((1471, 929), (1615, 1164)),
+    ((1003, 672), (875, 517)), ((512, 630), (248, 878)), ((510, 1056), (561, 1173)),
 ]
 TRACED = []
 TRIMS = []

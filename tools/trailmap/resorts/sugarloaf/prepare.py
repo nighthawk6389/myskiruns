@@ -1,10 +1,12 @@
-"""Sugarloaf: the map image, line pieces, printed names and symbols from the 2025-26 trail-map PDF, for
+"""Sugarloaf: the 2026-27 map image, and the line pieces, printed names and symbols from the 2025-26 trail-map PDF, for
 tools/trailmap/pdf_resort.py.
 
     python3 tools/trailmap/resorts/sugarloaf/prepare.py      # regen.sh runs it
 
-- Image: the page's painting is only 1590x1146 for 1530x1323 pt, so the map image is the vector layer matted over
-  a smooth upscale of it (tools/trailmap/matte_pdf_layer.py), clipped to the map above the key.
+- Image: the 2026-27 PDF is one flattened 2125x1838 JPEG of the same page (editions_diff.py: the same frame, median
+  0.35 px): its map above the key, enlarged (Lanczos) to the 2025-26 page's 2.5 px per point. The 2025-26 PDF's vector
+  layer gives the rest: the new edition redraws no line (one run is green now, one key circle moved: resort.py
+  SYMBOL_FIX, MOVED_CIRCLES; icons and the "closed to skiing" strips aside).
 - Lines: 1.2 pt green and blue strokes and 1.15 pt black ones, and the Golden Road's orange dashes (the legend's
   other dashed routes are left out: egresses, the King Pine X-Cut, a hiking trail and a cat road, none in the key;
   its blue dashed logging roads come in with the blue). The Snowfields inset (top right) is a small raster with its
@@ -19,20 +21,25 @@ tools/trailmap/pdf_resort.py.
 
 Writes, in $SUGARLOAF_WORK (default work/sugarloaf): map.png, pieces.json, printed.json, symbols.json.
 """
+import io
 import json
 import math
 import os
 import subprocess
 import sys
 
+import pymupdf
+from PIL import Image
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
 T = os.path.join(REPO, 'tools/trailmap')
 sys.path.insert(0, HERE)
-from resort import CLIP, KEY, SCALE  # noqa: E402
+from resort import CLIP, KEY, MOVED_CIRCLES, SCALE  # noqa: E402
 
 W = os.path.abspath(os.environ.get('SUGARLOAF_WORK', os.path.join(REPO, 'work/sugarloaf')))
-PDF = os.path.join(W, 'sugarloaf.pdf')
+PDF = os.path.join(W, 'sugarloaf.pdf')  # 2025-26, vectors
+MAP = os.path.join(W, 'sugarloaf_2026-27.pdf')  # one flattened image
 LETTERS = os.path.join(HERE, 'letters.json')
 SNOWFIELDS = (1265, 0, 1530, 350)  # the inset (front side and back side), PDF points
 KEY_AREA = (0, 955, 1530, 1323)  # the key, legend and lift list below the map
@@ -52,8 +59,11 @@ def inside(p, r):
 
 def image():
     if not os.path.exists(os.path.join(W, 'map.png')) or os.environ.get('IMAGES'):
-        run('python3', f'{T}/matte_pdf_layer.py', '--pdf', PDF, '--out', os.path.join(W, 'map.png'), '--scale',
-            str(SCALE), '--clip', ','.join(map(str, CLIP)), '--xref', '159')
+        doc = pymupdf.open(MAP)
+        im = Image.open(io.BytesIO(doc.extract_image(doc[0].get_images()[0][0])['image'])).convert('RGB')
+        k = im.width / doc[0].rect.width  # its px per pt
+        size = (round((CLIP[2] - CLIP[0]) * SCALE), round((CLIP[3] - CLIP[1]) * SCALE))
+        im.resize(size, Image.LANCZOS, box=tuple(v * k for v in CLIP)).save(os.path.join(W, 'map.png'))
 
 
 def lines():
@@ -119,6 +129,8 @@ def labels():
                 print('  red label not in the key:', text, [round(v) for v in c])
                 continue
             keyed.append(int(text))
+            dx, dy = MOVED_CIRCLES.get(int(text), (0, 0))
+            c = [c[0] + dx, c[1] + dy]
             out.append({'text': KEY[int(text)], 'font': 'key', 'number': int(text), 'size': lab['size'],
                         'seq': lab['seq'], 'color': 'key', 'pts': [c], 'c': c})
             continue

@@ -11,10 +11,10 @@ TRIMS    [((x, y), (x, y))]: the piece through the first point runs on along ano
 CHECKED = [
     # (work/aspen-mountain/heros/crops/) the line from the Sundeck down beside the gondola (the summit inset's EASY
     # CHAIR); the line from the Sundeck down to 1 & 2 LEAF's pill
-    ((1368, 320), 'Easy Chair'), ((1190, 309), '1 & 2 Leaf'),
+    ((1339, 302), 'Easy Chair'), ((1159, 291), '1 & 2 Leaf'),
 ]
 UNNAMED = [
-    ((1146, 243), "the traverse from the Sundeck to the Hero's lift's top: no name printed"),
+    ((1114, 224), "the traverse from the Sundeck to the Hero's lift's top: no name printed"),
 ]
 CUTS = []
 TRACED = []

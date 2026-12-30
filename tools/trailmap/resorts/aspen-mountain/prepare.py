@@ -3,7 +3,7 @@ tools/trailmap/pdf_resort.py.
 
     python3 tools/trailmap/resorts/aspen-mountain/prepare.py      # regen.sh runs it
 
-The 2025-26 trail map (aspensnowmass.com: one Illustrator page, drawn like Snowmass's, see ../snowmass/prepare.py)
+The 2026-27 trail map (aspensnowmass.com: one Illustrator page, drawn like Snowmass's, see ../snowmass/prepare.py)
 draws its trail lines as vectors over a 100 dpi painting and prints every name as text, white on a pill in the run's
 colour, set on the run's own line. Two insets at the top right draw the summit and Hero's larger.
 
@@ -43,23 +43,24 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
 T = os.path.join(REPO, 'tools/trailmap')
 ROOT = os.path.abspath(os.environ.get('ASPEN_MOUNTAIN_WORK', os.path.join(REPO, 'work/aspen-mountain')))
-PDF = os.path.join(ROOT, 'aspen-mountain_2025-26.pdf')
-PAINTINGS = (112, 113, 114)  # the main painting's and the two insets' image xrefs (all 100 dpi)
-INSETS = (505, 0, 811, 525)  # pt: the two insets and the notice between them, top right
-LEGEND = (0, 745, 215, 1008)  # pt: the legend, bottom left
-LOGO = (0, 0, 357, 82)  # pt: the Aspen Mountain logo, top left
+PDF = os.path.join(ROOT, 'aspen_2026-27.pdf')
+PAINTINGS = (160, 162, 161)  # the main painting's and the two insets' image xrefs (all 150 dpi)
+INSETS = (505, 0, 900, 531)  # pt: the two insets and the notice between them, top right, and the lines their
+# frames hide
+LEGEND = (0, 678, 230, 1008)  # pt: the legend, bottom left
+LOGO = (0, 0, 371, 89)  # pt: the Aspen Mountain logo, top left
 
 BLUE = ['blue=0,0.64,0.88', 'blue2=0,0.65,0.89']
 BLACK = ['black=0.14,0.12,0.12', 'black2=0.14,0.12,0.13']
 SETUP = {
-    # strokes: the trail lines' width (the text halos are 1.06 and 0.71-0.74 pt); thin: the expert runs' thin yellow
+    # strokes: the trail lines' width (the insets' text halos are 0.68-0.70 pt); thin: the expert runs' thin yellow
     # stroke; diamond: the size of the symbols' diamonds, pt
     'main': {'strokes': ('--min-width', '0.95', '--max-width', '1.02'), 'thin': ('0.45', '0.7'),
              'diamond': (4.5, 8.5), 'exclude': [INSETS, LEGEND, LOGO]},
-    'summit': {'strokes': ('--min-width', '0.6', '--max-width', '0.7'), 'thin': ('0.3', '0.4'),
-               'diamond': (2.6, 5.2), 'exclude': []},
-    'heros': {'strokes': ('--min-width', '0.6', '--max-width', '0.695'), 'thin': ('0.3', '0.4'),
-              'diamond': (2.6, 5.2), 'exclude': []},
+    'summit': {'strokes': ('--min-width', '0.6', '--max-width', '0.67'), 'thin': ('0.3', '0.4'),
+               'diamond': (2.4, 4.9), 'exclude': []},
+    'heros': {'strokes': ('--min-width', '0.6', '--max-width', '0.66'), 'thin': ('0.3', '0.4'),
+              'diamond': (2.4, 4.9), 'exclude': []},
 }
 DARK = [(0.14, 0.12, 0.12), (0.14, 0.12, 0.13)]
 # the pills' colours, as rendered (RGB 0-255): a pixel takes the nearest
@@ -125,9 +126,11 @@ def lines(panel, R, W):
                         [(x * w / 100, y * h / 100) for x, y in p['points']]))
         os.remove(f)
     # an expert line's black is drawn as a stroke too in places: the stroke along a casing is its copy (and so is a
-    # casing along a longer one)
+    # casing along a longer one); and one path is drawn twice, solid down to the area closed for 2026-27 and, longer,
+    # faded on into it: a line along a longer one of its colour is a copy too
     def copy(i, r):
-        return any(c[1] and j != i and (not r[1] or (length(c[2]), j) > (length(r[2]), i))
+        return any(j != i and ((c[1] and not r[1]) or
+                               (c[:2] == r[:2] and (length(c[2]), j) > (length(r[2]), i)))
                    and all(near(q, c[2], 0.6 * R.SCALE) for q in dense(r[2], R.SCALE)) for j, c in enumerate(raw))
     raw = [r for i, r in enumerate(raw) if not copy(i, r)]
     # an inset's lines run on under its frame (the PDF masks them): only the part inside the panel
@@ -143,7 +146,7 @@ def lines(panel, R, W):
         P.append({'id': len(P), 'cls': cls, 'lengthPx': round(length(pts)),
                   'points': [[round(100 * x / w, 3), round(100 * y / h, 3)] for x, y in pts],
                   **({'expert': True} if expert else {})})
-    json.dump({'_source': 'Aspen Mountain 2025-26 trail map PDF: strokes and expert casings, '
+    json.dump({'_source': 'Aspen Mountain 2026-27 trail map PDF: strokes and expert casings, '
                           'tools/trailmap/resorts/aspen-mountain/prepare.py; percent of the map image',
                'polylines': P},
               open(os.path.join(W, 'pieces.json'), 'w'))

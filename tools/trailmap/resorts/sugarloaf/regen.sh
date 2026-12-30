@@ -15,7 +15,10 @@ T=tools/trailmap
 export SUGARLOAF_WORK=${SUGARLOAF_WORK:-$PWD/work/sugarloaf}; W=$SUGARLOAF_WORK
 mkdir -p "$W"
 
-# 1. the 2025-26 PDF, linked from https://www.sugarloaf.com/the-mountain/trail-map (plain curl works)
+# 1. the 2026-27 PDF, one flattened image, linked from https://www.sugarloaf.com/mountain-report, and the 2025-26
+# one, the same page as vectors (plain curl works)
+[ -f "$W/sugarloaf_2026-27.pdf" ] || curl -sSf -o "$W/sugarloaf_2026-27.pdf" \
+  https://cdn.sanity.io/files/k8yfdmw9/sugarloaf/8ad2db78d3f78824464f9a42c6afb133aba85c31.pdf
 [ -f "$W/sugarloaf.pdf" ] || curl -sSf -o "$W/sugarloaf.pdf" \
   https://cdn.sanity.io/files/k8yfdmw9/sugarloaf/dfcf8f514a7b5fd6c62814f5939fd7b6ea9d24c1.pdf
 
@@ -27,9 +30,10 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
+check "$W/sugarloaf_2026-27.pdf" cd3c6d562a222392f89d58f003e95e8ceb723b9b816bd9148f8a8c1b0a2b17fe  # 2587989 bytes
 check "$W/sugarloaf.pdf" 0c40f78fdd202da89658fac855ac8f31ef5d59df38c5ced3322c11e617c77a91  # 4886389 bytes
 
-# 2. the map image (the vector layer over the upscaled painting), the line pieces, names and symbols (prepare.py)
+# 2. the map image (the 2026-27 one, enlarged), the line pieces, names and symbols (prepare.py)
 python3 $T/resorts/sugarloaf/prepare.py
 if [ -n "$IMAGES" ]; then
   python3 -c "from PIL import Image; Image.open('$W/map.png').convert('RGB').save('public/maps/sugarloaf.jpg', quality=82, optimize=True, progressive=True)"

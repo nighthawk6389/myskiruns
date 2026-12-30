@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Snowmass's 2025-26 trail map (aspensnowmass.com: the resort's "layered" PDF,
+// Snowmass's 2026-27 trail map (aspensnowmass.com: the resort's "layered" PDF,
 // one page), drawn as two panels: the whole mountain, and the inset of Hanging
 // Valley, drawn larger with the names of runs the main map leaves unnamed. The
 // lines are the PDF's own: blue, black and green strokes, and the expert runs,
@@ -154,6 +154,7 @@ export const trails: Trail[] = [
   { id: 'fast-draw', name: 'Fast Draw', difficulty: 'black', peak: 'sams-knob' },
   { id: 'howler', name: 'Howler', difficulty: 'black', peak: 'sams-knob' },
   { id: 'moonshine', name: 'Moonshine', difficulty: 'blue', peak: 'sams-knob' },
+  { id: 'pipeline', name: 'Pipeline', difficulty: 'blue', peak: 'sams-knob' },
   { id: 'powderhorn', name: 'Powderhorn', difficulty: 'double-black', peak: 'sams-knob' },
   { id: 'promenade', name: 'Promenade', difficulty: 'black', peak: 'sams-knob' },
   { id: 'slot', name: 'Slot', difficulty: 'black', peak: 'sams-knob' },

@@ -3,7 +3,7 @@
  "trails": {
   "alta-chute-1": {
    "polylines": [
-    101
+    102
    ],
    "confidence": "high",
    "mapName": "ALTA CHUTE 1",
@@ -11,7 +11,7 @@
   },
   "alta-chute-2": {
    "polylines": [
-    102
+    103
    ],
    "confidence": "high",
    "mapName": "ALTA CHUTE 2",
@@ -19,7 +19,7 @@
   },
   "alta-chute-3": {
    "polylines": [
-    103
+    104
    ],
    "confidence": "high",
    "mapName": "ALTA CHUTE 3",
@@ -43,7 +43,7 @@
   },
   "antelope-flats": {
    "polylines": [
-    107
+    108
    ],
    "confidence": "high",
    "mapName": "ANTELOPE FLATS",
@@ -219,7 +219,7 @@
   },
   "eagles-rest": {
    "polylines": [
-    109
+    110
    ],
    "confidence": "high",
    "mapName": "EAGLE'S REST",
@@ -227,7 +227,7 @@
   },
   "eagles-rest-cutoff": {
    "polylines": [
-    110
+    111
    ],
    "confidence": "high",
    "mapName": "EAGLE'S REST CUTOFF",
@@ -339,7 +339,7 @@
   },
   "jerrys-way": {
    "polylines": [
-    98
+    99
    ],
    "confidence": "high",
    "mapName": "JERRY'S WAY",
@@ -403,7 +403,7 @@
   },
   "lupine-way": {
    "polylines": [
-    99
+    100
    ],
    "confidence": "high",
    "mapName": "LUPINE WAY",
@@ -475,7 +475,7 @@
   },
   "pooh-bear": {
    "polylines": [
-    105
+    107
    ],
    "confidence": "high",
    "mapName": "POOH BEAR",
@@ -611,7 +611,7 @@
   },
   "surprise": {
    "polylines": [
-    100
+    101
    ],
    "confidence": "high",
    "mapName": "SURPRISE",
@@ -700,7 +700,7 @@
   },
   "way-home": {
    "polylines": [
-    104
+    105
    ],
    "confidence": "high",
    "mapName": "WAY HOME",
@@ -717,10 +717,18 @@
   "woolsey-woods": {
    "noLine": true,
    "label": [
-    48.17,
-    36.84
+    50.9,
+    37.12
    ],
    "confidence": "high"
+  },
+  "yeti-or-not": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "YETI OR NOT",
+   "note": "its group"
   },
   "big-horn": {
    "polylines": [
@@ -766,8 +774,8 @@
   "grizzly-glade": {
    "noLine": true,
    "label": [
-    70.73,
-    41.68
+    75.53,
+    42.2
    ],
    "confidence": "high"
   },
@@ -830,7 +838,7 @@
   },
   "teewinot-lower": {
    "polylines": [
-    108
+    109
    ],
    "confidence": "high",
    "mapName": "TEEWINOT (LOWER)",
@@ -855,8 +863,8 @@
   "washakie-glade": {
    "noLine": true,
    "label": [
-    66.63,
-    42.89
+    71.1,
+    43.56
    ],
    "confidence": "high"
   },

@@ -36,16 +36,16 @@
   "e-m-ski-2-glade": {
    "noLine": true,
    "label": [
-    51.54,
-    54.84
+    50.59,
+    54.97
    ],
    "confidence": "high"
   },
   "el-avalanchero-glade": {
    "noLine": true,
    "label": [
-    37.07,
-    50.14
+    35.57,
+    50.18
    ],
    "confidence": "high"
   },
@@ -181,8 +181,8 @@
   "pancake-house-glade": {
    "noLine": true,
    "label": [
-    30.2,
-    36.25
+    28.52,
+    35.8
    ],
    "confidence": "high"
   },

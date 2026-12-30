@@ -1,0 +1,20 @@
+{
+ "killington": {"skimap": [211]}, "stowe": {"skimap": [212]}, "okemo": {"skimap": [204]}, "sugarbush": {"skimap": [205]},
+ "jay-peak": {"skimap": [202]}, "whiteface": {"skimap": [295]}, "winter-park": {"skimap": [503]},
+ "breckenridge": {"skimap": [510]}, "copper-mountain": {"skimap": [509]}, "keystone": {"skimap": [519]},
+ "vail": {"skimap": [507]}, "hunter": {"skimap": [315]}, "wildcat": {"skimap": [356]}, "sunday-river": {"skimap": [459]},
+ "sugarloaf": {"skimap": [448]}, "smugglers-notch": {"skimap": [209]}, "whistler-blackcomb": {"skimap": [28]},
+ "park-city": {"skimap": [229]}, "palisades-tahoe": {"skimap": [538, 522]}, "big-sky": {"skimap": [361]},
+ "heavenly": {"skimap": [544]}, "deer-valley": {"skimap": [223]}, "mt-bachelor": {"skimap": [270]},
+ "steamboat": {"skimap": [500]}, "mammoth": {"skimap": [530]}, "snowmass": {"skimap": [1033]},
+ "aspen-mountain": {"skimap": [1031]}, "buttermilk": {"skimap": [504]}, "snowbasin": {"skimap": [219]},
+ "whitefish": {"skimap": [367]}, "schweitzer": {"skimap": [476]}, "alta": {"skimap": [224]}, "northstar": {"skimap": [531]},
+ "beaver-creek": {"skimap": [497]}, "big-bear": {"skimap": [546, 536, 539]}, "jackson-hole": {"skimap": [151]},
+ "snowbird": {"skimap": [226]}, "arapahoe-basin": {"skimap": [513]}, "telluride": {"skimap": [517]},
+ "crested-butte": {"skimap": [514]}, "mount-snow": {"skimap": [210]}, "stratton": {"skimap": [213]},
+ "crystal-mountain": {"skimap": [193]}, "brighton": {"skimap": [222]}, "solitude": {"skimap": [225]},
+ "snowshoe": {"skimap": [181]}, "mt-hood-meadows": {"skimap": [271]}, "stevens-pass": {"skimap": [190]},
+ "loon": {"skimap": [352]}, "sun-valley": {"skimap": [480, 2293]}, "grand-targhee": {"skimap": [150]},
+ "sun-peaks": {"skimap": [36]}, "banff-sunshine": {"skimap": [10]}, "mont-tremblant": {"skimap": [101]},
+ "gore": {"skimap": [320]}
+}

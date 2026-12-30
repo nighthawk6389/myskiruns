@@ -1,6 +1,6 @@
 # Snowmass: rebuild
 
-Snowmass's 2025-26 trail map (the "layered" PDF aspensnowmass.com links) draws its trail lines as vectors (blue,
+Snowmass's 2026-27 trail map (the "layered" PDF aspensnowmass.com links) draws its trail lines as vectors (blue,
 black and green strokes; the expert runs a black line in a yellow casing) and prints every name as white text on a
 pill in its run's colour, with no symbol by any name: the rating is the pill's colour. The app data, two panels (the
 whole mountain and the inset of Hanging Valley), is built from the PDF, the map's reading (`resort.py`,

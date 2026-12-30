@@ -3,7 +3,7 @@
  "trails": {
   "a-m-f": {
    "polylines": [
-    133
+    134
    ],
    "confidence": "high",
    "mapName": "A.M.F.",
@@ -11,7 +11,7 @@
   },
   "buckskin": {
    "polylines": [
-    123
+    124
    ],
    "confidence": "high",
    "mapName": "BUCKSKIN",
@@ -19,7 +19,7 @@
   },
   "burn-cliffs": {
    "polylines": [
-    122
+    123
    ],
    "confidence": "high",
    "mapName": "BURN CLIFFS",
@@ -27,8 +27,8 @@
   },
   "cirque-cornice": {
    "polylines": [
-    124,
-    129
+    125,
+    130
    ],
    "confidence": "high",
    "mapName": "CIRQUE CORNICE",
@@ -36,7 +36,7 @@
   },
   "cirque-dikes": {
    "polylines": [
-    117
+    118
    ],
    "confidence": "high",
    "mapName": "CIRQUE DIKES",
@@ -44,7 +44,7 @@
   },
   "cirque-headwall": {
    "polylines": [
-    118
+    119
    ],
    "confidence": "high",
    "mapName": "CIRQUE HEADWALL",
@@ -52,7 +52,7 @@
   },
   "east-wall": {
    "polylines": [
-    151
+    152
    ],
    "confidence": "high",
    "mapName": "EAST WALL",
@@ -60,7 +60,7 @@
   },
   "gowdys": {
    "polylines": [
-    135
+    136
    ],
    "confidence": "high",
    "mapName": "GOWDY'S",
@@ -68,7 +68,7 @@
   },
   "hang-on-halvins": {
    "polylines": [
-    130
+    131
    ],
    "confidence": "high",
    "mapName": "HANG ON HALVIN'S",
@@ -84,7 +84,7 @@
   },
   "k-t-gully": {
    "polylines": [
-    120
+    121
    ],
    "confidence": "high",
    "mapName": "K.T. GULLY",
@@ -92,8 +92,8 @@
   },
   "little-headwall": {
    "polylines": [
-    131,
-    132
+    132,
+    133
    ],
    "confidence": "high",
    "mapName": "LITTLE HEADWALL",
@@ -101,7 +101,7 @@
   },
   "ptarmigan": {
    "polylines": [
-    119
+    120
    ],
    "confidence": "high",
    "mapName": "PTARMIGAN",
@@ -109,7 +109,7 @@
   },
   "rock-island": {
    "polylines": [
-    121
+    122
    ],
    "confidence": "high",
    "mapName": "ROCK ISLAND",
@@ -119,13 +119,13 @@
    "noLine": true,
    "label": [
     54.04,
-    33.08
+    46.9
    ],
    "confidence": "high"
   },
   "baby-ruth": {
    "polylines": [
-    104
+    105
    ],
    "confidence": "high",
    "mapName": "BABY RUTH",
@@ -133,7 +133,7 @@
   },
   "cassidys": {
    "polylines": [
-    115
+    116
    ],
    "confidence": "high",
    "mapName": "CASSIDY'S",
@@ -159,13 +159,13 @@
    "noLine": true,
    "label": [
     36.48,
-    33.14
+    46.95
    ],
    "confidence": "high"
   },
   "galavant": {
    "polylines": [
-    101
+    102
    ],
    "confidence": "high",
    "mapName": "GALAVANT",
@@ -206,7 +206,7 @@
   },
   "hanging-valley-glades": {
    "polylines": [
-    105
+    106
    ],
    "confidence": "high",
    "mapName": "HANGING VALLEY GLADES",
@@ -214,7 +214,7 @@
   },
   "hanging-valley-headwall": {
    "polylines": [
-    109
+    110
    ],
    "confidence": "high",
    "mapName": "HANGING VALLEY HEADWALL",
@@ -222,8 +222,8 @@
   },
   "high-pass-lower-bd": {
    "polylines": [
-    110,
-    128
+    111,
+    129
    ],
    "confidence": "high",
    "mapName": "HIGH PASS (LOWER BD)",
@@ -249,7 +249,7 @@
   },
   "lower-ladder": {
    "polylines": [
-    149
+    150
    ],
    "confidence": "high",
    "mapName": "LOWER LADDER",
@@ -273,7 +273,7 @@
   },
   "possible": {
    "polylines": [
-    107
+    108
    ],
    "confidence": "high",
    "mapName": "POSSIBLE",
@@ -289,7 +289,7 @@
   },
   "robertos": {
    "polylines": [
-    108
+    109
    ],
    "confidence": "high",
    "mapName": "ROBERTO'S",
@@ -347,7 +347,7 @@
   },
   "valley-valley": {
    "polylines": [
-    127
+    128
    ],
    "confidence": "high",
    "mapName": "VALLEY VALLEY",
@@ -355,7 +355,7 @@
   },
   "wall-one": {
    "polylines": [
-    111
+    112
    ],
    "confidence": "high",
    "mapName": "WALL ONE",
@@ -363,7 +363,7 @@
   },
   "wall-two": {
    "polylines": [
-    112
+    113
    ],
    "confidence": "high",
    "mapName": "WALL TWO",
@@ -371,8 +371,8 @@
   },
   "weird-woods": {
    "polylines": [
-    106,
-    148
+    107,
+    149
    ],
    "confidence": "high",
    "mapName": "WEIRD WOODS",
@@ -380,7 +380,7 @@
   },
   "willys": {
    "polylines": [
-    113
+    114
    ],
    "confidence": "high",
    "mapName": "WILLY'S",
@@ -420,7 +420,7 @@
   },
   "coney-glade": {
    "polylines": [
-    143
+    144
    ],
    "confidence": "high",
    "mapName": "CONEY GLADE",
@@ -428,7 +428,7 @@
   },
   "coyote-hollow": {
    "polylines": [
-    144
+    145
    ],
    "confidence": "high",
    "mapName": "COYOTE HOLLOW",
@@ -445,7 +445,7 @@
   },
   "dawdler": {
    "polylines": [
-    94
+    95
    ],
    "confidence": "high",
    "mapName": "DAWDLER",
@@ -463,14 +463,14 @@
    "noLine": true,
    "label": [
     56.02,
-    41.22
+    53.35
    ],
    "confidence": "high"
   },
   "garrett-gulch": {
    "polylines": [
     16,
-    139
+    140
    ],
    "confidence": "high",
    "mapName": "GARRETT GULCH",
@@ -488,7 +488,7 @@
    "polylines": [
     43,
     44,
-    152
+    154
    ],
    "confidence": "high",
    "mapName": "HAL'S HOLLOW",
@@ -504,7 +504,7 @@
   },
   "lunchline": {
    "polylines": [
-    98
+    99
    ],
    "confidence": "high",
    "mapName": "LUNCHLINE",
@@ -536,7 +536,7 @@
   },
   "nor-way": {
    "polylines": [
-    99
+    100
    ],
    "confidence": "high",
    "mapName": "NOR WAY",
@@ -546,7 +546,7 @@
    "noLine": true,
    "label": [
     66.4,
-    31.47
+    45.63
    ],
    "confidence": "high"
   },
@@ -560,7 +560,7 @@
   },
   "scooper": {
    "polylines": [
-    91
+    92
    ],
    "confidence": "high",
    "mapName": "SCOOPER",
@@ -588,7 +588,7 @@
    "noLine": true,
    "label": [
     68.71,
-    26.41
+    41.62
    ],
    "confidence": "high"
   },
@@ -602,7 +602,7 @@
   },
   "trestle": {
    "polylines": [
-    141
+    142
    ],
    "confidence": "high",
    "mapName": "TRESTLE",
@@ -635,7 +635,7 @@
   },
   "wineskin": {
    "polylines": [
-    140
+    141
    ],
    "confidence": "high",
    "mapName": "WINESKIN",
@@ -659,7 +659,7 @@
   },
   "assay-hill": {
    "polylines": [
-    92
+    93
    ],
    "confidence": "high",
    "mapName": "ASSAY HILL",
@@ -683,7 +683,7 @@
   },
   "bridges": {
    "polylines": [
-    138
+    139
    ],
    "confidence": "high",
    "mapName": "BRIDGES",
@@ -710,7 +710,7 @@
    "polylines": [
     74,
     76,
-    97
+    98
    ],
    "confidence": "high",
    "mapName": "CREEKSIDE",
@@ -718,7 +718,7 @@
   },
   "drumstick": {
    "polylines": [
-    100
+    101
    ],
    "confidence": "high",
    "mapName": "DRUMSTICK",
@@ -742,8 +742,8 @@
   },
   "funnel": {
    "polylines": [
-    93,
-    136
+    94,
+    137
    ],
    "confidence": "high",
    "mapName": "FUNNEL",
@@ -751,7 +751,7 @@
   },
   "funnel-bypass": {
    "polylines": [
-    102
+    103
    ],
    "confidence": "high",
    "mapName": "FUNNEL BYPASS",
@@ -824,7 +824,7 @@
   },
   "banzai-ridge": {
    "polylines": [
-    142
+    143
    ],
    "confidence": "high",
    "mapName": "BANZAI RIDGE",
@@ -840,7 +840,7 @@
   },
   "campground": {
    "polylines": [
-    146
+    147
    ],
    "confidence": "high",
    "mapName": "CAMPGROUND",
@@ -870,9 +870,18 @@
    "mapName": "MOONSHINE",
    "note": "along Moonshine"
   },
+  "pipeline": {
+   "polylines": [
+    91,
+    153
+   ],
+   "confidence": "high",
+   "mapName": "PIPELINE",
+   "note": "checked on a crop | along its printed name"
+  },
   "powderhorn": {
    "polylines": [
-    103
+    104
    ],
    "confidence": "high",
    "mapName": "POWDERHORN",
@@ -902,7 +911,7 @@
    ],
    "confidence": "high",
    "mapName": "SUNNYSIDE",
-   "note": "along Sunnyside"
+   "note": "checked on a crop"
   },
   "ute-chute": {
    "polylines": [

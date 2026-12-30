@@ -2,7 +2,7 @@
 
     python3 tools/trailmap/resorts/snowbird/prepare.py      # regen.sh runs it
 
-The resort publishes its 2025-26 trail map as one image (snowbird.com's winter trail map page: a 1920x2318 JPEG, James
+The resort publishes its 2026-27 trail map as one image (snowbird.com's winter trail map page: a 1920x2318 JPEG, James
 Niehues's painting, the front side above and Mineral Basin below; its "Download the Map" PDF holds the same image at
 72 dpi, no vectors). Each run is a thin line in its colour (green circles, blue squares, black diamonds on it), the
 name printed along it in the same colour; the easier ways down are cased dashes. The lines run among blue-painted
@@ -35,7 +35,7 @@ import names  # noqa: E402
 
 Image.MAX_IMAGE_PIXELS = None
 W = os.path.abspath(os.environ.get('SNOWBIRD_WORK', os.path.join(REPO, 'work/snowbird')))
-SOURCE = 'trailmap_2025-26.jpg'
+SOURCE = 'trailmap_2026-27.jpg'
 CLS = {'green': 'green', 'blue': 'blue', 'black': 'black', 'expert': 'black', 'park': 'blue'}
 LETTER = (5, 22)  # px: a letter's height or width
 LETTER_REACH = 12  # px: a letter's centre from the line through the label's points
@@ -87,7 +87,7 @@ def pieces(png):
             out.append({'id': len(out), 'cls': cls, 'name': name,
                         'lengthPx': round(sum(math.dist(a, b) for a, b in zip(pts, pts[1:]))),
                         'points': [[round(100 * x / Wd, 3), round(100 * y / H, 3)] for x, y in pts]})
-    json.dump({'_source': "Snowbird 2025-26: names.py's lines routed along the painted ones (prepare.py)",
+    json.dump({'_source': "Snowbird 2026-27: names.py's lines routed along the painted ones (prepare.py)",
                'polylines': out}, open(os.path.join(W, 'pieces.json'), 'w'))
     print(f'  {len(names.READING)} names, {len(out)} lines {dict(collections.Counter(p["cls"] for p in out))}')
     return R

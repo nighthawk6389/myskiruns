@@ -69,8 +69,8 @@
   "pancake-house-glade": {
    "noLine": true,
    "label": [
-    12.05,
-    20.76
+    11.43,
+    20.7
    ],
    "confidence": "high"
   },
@@ -273,8 +273,8 @@
   "midnight-glades": {
    "noLine": true,
    "label": [
-    80.8,
-    31.61
+    81.57,
+    31.74
    ],
    "confidence": "high"
   },

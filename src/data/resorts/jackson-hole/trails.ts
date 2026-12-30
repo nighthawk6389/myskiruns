@@ -1,25 +1,28 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Jackson Hole Mountain Resort's 2025-26 trail map (jacksonhole.com: one
-// 3000x1900 PNG, James Niehues's painting; no PDF, no interactive map). Each
-// run is a thin line in its colour with its name printed in a gap of it in
-// the same colour: the name's colour is the rating, the report's double black
-// diamonds and the resort's double blue squares (advanced intermediate: blue
-// here) taken from the trail report (report.json: the feed jacksonhole.com's
-// report pages load). The map was read on zoomed crops (names.py: each name's
-// label and its run's line as points) and each line routed along the painted
-// one; the base area's runs, printed in the slow zones' hatching, and the
-// Alta Chutes are the stretch along their printed names. Runs printed in
-// parts are the report's parts (Upper and Lower Sundance, Gros Ventre,
-// Kemmerer, Ashley Ridge, Hanna, Teewinot, Werner's three); St. John's is
-// printed twice, above and below the Saratoga Bowl Traverse: one trail. The
-// bowls, faces, chutes printed with no line, the parks and the Stash's three
-// parks are markers. Areas: Rendezvous Mountain and Après Vous Mountain (east
-// of the Teton lift and the Teewinot lift's west side). Not on this map:
-// Cirque Gully, St. John's Extension (perhaps the lower St. John's), The
-// Crags, Timbered Island. Printed and not in the report: Laramie Bowl, the
-// Eagle's Rest and Antelope Flats parks. x/y/baseY/width are unused layout
-// fields.
+// Jackson Hole Mountain Resort's 2026-27 trail map (jacksonhole.com: one
+// 4800x3180 WebP, James Niehues's painting, here 3000 px wide; no PDF, no
+// interactive map). Each run is a thin line in its colour with its name
+// printed in a gap of it in the same colour: the name's colour is the rating,
+// the report's double black diamonds and the resort's double blue squares
+// (advanced intermediate: blue here) taken from the trail report
+// (report.json: the feed jacksonhole.com's report pages load). The map was
+// read on zoomed crops (names.py: each name's label and its run's line as
+// points) and each line routed along the painted one; the base area's runs,
+// printed in the slow zones' hatching, and the Alta Chutes are the stretch
+// along their printed names. Runs printed in parts are the report's parts
+// (Upper and Lower Sundance, Gros Ventre, Kemmerer, Ashley Ridge, Hanna,
+// Teewinot, Werner's three); a run the report splits and the print doesn't
+// (Wide Open, Antelope Flats, the Amphitheater and South Pass Traverses) is
+// one trail, as printed. St. John's is printed twice, above and below the
+// Saratoga Bowl Traverse: one trail. The bowls, faces, chutes printed with no
+// line, the parks and the Stash's two parks are markers. Areas: Rendezvous
+// Mountain and Après Vous Mountain (east of the Teton lift and the Teewinot
+// lift's west side). Not on this map: Cirque Gully, St. John's Extension
+// (perhaps the lower St. John's), The Crags, Timbered Island, Grand Traverse,
+// Ballfield and the Stash's Antelope Flats park, where the new Yeti or Not is
+// printed. Printed and not in the report: Laramie Bowl and the Eagle's Rest
+// park. x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'rendezvous', name: 'Rendezvous Mountain', elevation: 10450, x: 0, y: 0, baseY: 0, width: 0 },
   { id: 'apres-vous', name: 'Après Vous Mountain', elevation: 8481, x: 0, y: 0, baseY: 0, width: 0 },
@@ -32,7 +35,6 @@ export const trails: Trail[] = [
   { id: 'amphitheater', name: 'Amphitheater', difficulty: 'blue', peak: 'rendezvous' },
   { id: 'amphitheater-traverse', name: 'Amphitheater Traverse', difficulty: 'blue', peak: 'rendezvous' },
   { id: 'antelope-flats', name: 'Antelope Flats', difficulty: 'green', peak: 'rendezvous' },
-  { id: 'antelope-flats-terrain-park', name: 'Antelope Flats Terrain Park', difficulty: 'blue', peak: 'rendezvous', isTerrainPark: true },
   { id: 'ashley-ridge-lower', name: 'Ashley Ridge (Lower)', difficulty: 'black', peak: 'rendezvous' },
   { id: 'ashley-ridge-upper', name: 'Ashley Ridge (Upper)', difficulty: 'blue', peak: 'rendezvous' },
   { id: 'avalanche', name: 'Avalanche', difficulty: 'black', peak: 'rendezvous' },
@@ -141,6 +143,7 @@ export const trails: Trail[] = [
   { id: 'way-home', name: 'Way Home', difficulty: 'blue', peak: 'rendezvous' },
   { id: 'wide-open', name: 'Wide Open', difficulty: 'blue', peak: 'rendezvous' },
   { id: 'woolsey-woods', name: 'Woolsey Woods', difficulty: 'black', peak: 'rendezvous', isGlade: true },
+  { id: 'yeti-or-not', name: 'Yeti or Not', difficulty: 'green', peak: 'rendezvous' },
   { id: 'big-horn', name: 'Big Horn', difficulty: 'black', peak: 'apres-vous' },
   { id: 'bronco-terrain-park', name: 'Bronco Terrain Park', difficulty: 'blue', peak: 'apres-vous', isTerrainPark: true },
   { id: 'buck-run', name: 'Buck Run', difficulty: 'blue', peak: 'apres-vous' },
@@ -157,7 +160,6 @@ export const trails: Trail[] = [
   { id: 'saratoga-bowl-traverse', name: 'Saratoga Bowl Traverse', difficulty: 'black', peak: 'apres-vous' },
   { id: 'secret-slope', name: 'Secret Slope', difficulty: 'black', peak: 'apres-vous' },
   { id: 'st-johns', name: "St. John's", difficulty: 'blue', peak: 'apres-vous' },
-  { id: 'stash-park-antelope-flats', name: 'Stash Park - Antelope Flats', difficulty: 'blue', peak: 'apres-vous', isTerrainPark: true },
   { id: 'symmetry', name: 'Symmetry', difficulty: 'blue', peak: 'apres-vous' },
   { id: 'teewinot-lower', name: 'Teewinot (Lower)', difficulty: 'green', peak: 'apres-vous' },
   { id: 'teewinot-upper', name: 'Teewinot (Upper)', difficulty: 'blue', peak: 'apres-vous' },

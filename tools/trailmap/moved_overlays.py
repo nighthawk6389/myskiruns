@@ -4,12 +4,13 @@ map). For a source that only came re-encoded, a new season's map, or a changed s
 looked at, not just counted.
 
     python3 tools/trailmap/moved_overlays.py --resort steamboat [--panel <panel>] [--map <image>] [--rev HEAD] \\
-        [--affine a,b,c,d,e,f] [--over 3] [--out work/moved/steamboat]
+        [--affine a,b,c,d,e,f [--box x0,y0,x1,y1]] [--over 3] [--out work/moved/steamboat]
 
 The distance is the farthest any point of one overlay lies from the other (Hausdorff, map px). --affine takes the
-old map's px to the new one's (editions_diff.py prints it), where the new image is cropped or scaled otherwise;
-A trail that gained or lost its overlay, or
-went from a line to a marker, is listed first. Writes sheet_NN.jpg (trails moved over --over px), prints them all.
+old map's px to the new one's (editions_diff.py prints it), where the new image is cropped or scaled otherwise; with
+--box only in that box of the old map (one panel of it moved, as convert_points.py). A trail that gained or lost its
+overlay, or went from a line to a marker, is listed first. Writes sheet_NN.jpg (trails moved over --over px), prints
+them all.
 """
 import argparse
 import io
@@ -50,6 +51,7 @@ def main():
     ap.add_argument('--map', help='the image to draw on (default public/maps/<resort>[-<panel>].jpg)')
     ap.add_argument('--rev', default='HEAD')
     ap.add_argument('--affine', help="a,b,c,d,e,f: the old map's px to the new one's")
+    ap.add_argument('--box', help='x0,y0,x1,y1 of the old map: --affine only there')
     ap.add_argument('--over', type=float, default=3.0, help='px: draw the trails that moved farther')
     ap.add_argument('--out')
     a = ap.parse_args()
@@ -64,6 +66,7 @@ def main():
     im = Image.open(image).convert('RGB')
     osize = Image.open(io.BytesIO(show(a.rev, f'public/maps/{tag}.jpg'))).size
     A = [float(v) for v in a.affine.split(',')] if a.affine else [im.size[0] / osize[0], 0, 0, 0, im.size[1] / osize[1], 0]
+    box = [float(v) for v in a.box.split(',')] if a.box else None
     old = json.loads(show(a.rev, f'{base}/trailPaths.json'))['trails']
     new = json.load(open(f'{base}/trailPaths.json'))['trails']
 
@@ -72,6 +75,8 @@ def main():
 
     def conv_old(q):
         x, y = px(q, osize)
+        if box and not (box[0] <= x <= box[2] and box[1] <= y <= box[3]):
+            return x * im.size[0] / osize[0], y * im.size[1] / osize[1]
         return A[0] * x + A[1] * y + A[2], A[3] * x + A[4] * y + A[5]
     rows = []
     for k in sorted(set(old) | set(new)):

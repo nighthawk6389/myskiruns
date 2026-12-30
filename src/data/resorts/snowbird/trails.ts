@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Snowbird's 2025-26 trail map (snowbird.com: one 1920x2318 JPEG, James
+// Snowbird's 2026-27 trail map (snowbird.com: one 1920x2318 JPEG, James
 // Niehues's painting, the front side above and Mineral Basin below; its PDF
 // is the same image, with no vectors). Each run is a thin line in its colour
 // with its symbol on it and its name printed along it in the same colour. The
@@ -8,13 +8,13 @@ import type { Trail, PeakData } from '../../../types';
 // line as points) and each line routed along the painted one. Names and areas
 // are the resort's lift and trail report's (report.json: the DOR trail list
 // snowbird.com's report page loads); the rating is the colour and symbol as
-// printed: Hot Lips Gully is printed blue (the report black), Lazy Susan and
-// Tiny Tiger with black diamonds (the report blue). Who Dunnit is printed
-// twice along the cased way down Gad Valley's west side: one trail. The
-// bowls, faces, cliffs and chutes printed with no line are markers; Baldy's
-// and Pipeline Bowls, Livin' the Dream, Hamilton, Flora and Sunday Cliffs and
-// Sunday Saddle are printed and not in the report. Not on this map: Lowest
-// Bassackwards and Old Hollywood. x/y/baseY/width are unused layout fields.
+// printed: Hot Lips Gully is printed blue (the report black). Who Dunnit is
+// printed twice along the cased way down Gad Valley's west side: one trail.
+// The bowls, faces, cliffs and chutes printed with no line are markers;
+// Baldy's and Pipeline Bowls, Livin' the Dream, Hamilton, Flora and Sunday
+// Cliffs and Sunday Saddle are printed and not in the report. Not on this map:
+// Lowest Bassackwards. New for 2026-27: Old Hollywood drawn, Lazy Susan and
+// Tiny Tiger blue. x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'gad-valley', name: 'Gad Valley', elevation: 9840, x: 0, y: 0, baseY: 0, width: 0 },
   { id: 'peruvian-gulch', name: 'Peruvian Gulch', elevation: 11000, x: 0, y: 0, baseY: 0, width: 0 },
@@ -60,7 +60,7 @@ export const trails: Trail[] = [
   { id: 'hoops', name: "Hoop's", difficulty: 'black', peak: 'gad-valley' },
   { id: 'jones-avenue', name: 'Jones Avenue', difficulty: 'double-black', peak: 'gad-valley' },
   { id: 'knucklehead-traverse', name: 'Knucklehead Traverse', difficulty: 'black', peak: 'gad-valley' },
-  { id: 'lazy-susan', name: 'Lazy Susan', difficulty: 'black', peak: 'gad-valley' },
+  { id: 'lazy-susan', name: 'Lazy Susan', difficulty: 'blue', peak: 'gad-valley' },
   { id: 'low-saddle', name: 'Low Saddle', difficulty: 'black', peak: 'gad-valley' },
   { id: 'lower-bassackwards', name: 'Lower Bassackwards', difficulty: 'blue', peak: 'gad-valley' },
   { id: 'lower-emma', name: 'Lower Emma', difficulty: 'green', peak: 'gad-valley' },
@@ -74,6 +74,7 @@ export const trails: Trail[] = [
   { id: 'mini-miners-camp', name: "Mini Miners' Camp", difficulty: 'green', peak: 'gad-valley' },
   { id: 'mozzarella-bowl', name: 'Mozzarella Bowl', difficulty: 'black', peak: 'gad-valley' },
   { id: 'mushroom-land', name: 'Mushroom Land', difficulty: 'double-black', peak: 'gad-valley' },
+  { id: 'old-hollywood', name: 'Old Hollywood', difficulty: 'black', peak: 'gad-valley' },
   { id: 'old-ladies', name: 'Old Ladies', difficulty: 'black', peak: 'gad-valley' },
   { id: 'old-same-place', name: 'Old Same Place', difficulty: 'black', peak: 'gad-valley' },
   { id: 'organ-grinder', name: 'Organ Grinder', difficulty: 'double-black', peak: 'gad-valley' },
@@ -95,7 +96,7 @@ export const trails: Trail[] = [
   { id: 'thunder-alley', name: 'Thunder Alley', difficulty: 'black', peak: 'gad-valley' },
   { id: 'thunder-bowl', name: 'Thunder Bowl', difficulty: 'double-black', peak: 'gad-valley' },
   { id: 'thunder-junction', name: 'Thunder Junction', difficulty: 'green', peak: 'gad-valley' },
-  { id: 'tiny-tiger', name: 'Tiny Tiger', difficulty: 'black', peak: 'gad-valley' },
+  { id: 'tiny-tiger', name: 'Tiny Tiger', difficulty: 'blue', peak: 'gad-valley' },
   { id: 'tricep', name: 'Tricep', difficulty: 'black', peak: 'gad-valley' },
   { id: 'upper-bassackwards', name: 'Upper Bassackwards', difficulty: 'blue', peak: 'gad-valley' },
   { id: 'upper-big-emma', name: 'Upper Big Emma', difficulty: 'blue', peak: 'gad-valley' },

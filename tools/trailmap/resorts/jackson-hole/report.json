@@ -1,5 +1,5 @@
 {
- "_source": "Jackson Hole Mountain Resort's mountain and grooming report (jacksonhole.com/grooming-report: the feed it loads, jacksonhole-prod.zaneray.com/api/all.json), fetched 2026-10-10 out of season (every run listed, closed for the season); tools/trailmap/resorts/jackson-hole/report_feed.py",
+ "_source": "Jackson Hole Mountain Resort's mountain and grooming report (jacksonhole.com/grooming-report: the feed it loads, jacksonhole-prod.zaneray.com/api/all.json), fetched 2026-12-30; tools/trailmap/resorts/jackson-hole/report_feed.py",
  "trails": [
   [
    "Nez Perce",
@@ -10,11 +10,6 @@
    "Washakie Glade",
    "",
    "DoubleBlack"
-  ],
-  [
-   "South Pass Traverse",
-   "",
-   "Blue"
   ],
   [
    "Hanging Rock",
@@ -50,6 +45,11 @@
    "Sundance (Upper)",
    "",
    "DoubleBlue"
+  ],
+  [
+   "Yeti or Not",
+   "",
+   "Green"
   ],
   [
    "Moran Woods",
@@ -112,6 +112,16 @@
    "DoubleBlack"
   ],
   [
+   "South Pass Traverse (Casper to Teton)",
+   "",
+   "Blue"
+  ],
+  [
+   "South Pass Traverse (Teewinot Switchback)",
+   "",
+   "Blue"
+  ],
+  [
    "Solitude Gully",
    "",
    "Black"
@@ -133,11 +143,6 @@
   ],
   [
    "St. John's Extension",
-   "",
-   "DoubleBlue"
-  ],
-  [
-   "Sundance",
    "",
    "DoubleBlue"
   ],
@@ -168,6 +173,11 @@
   ],
   [
    "Amphitheater",
+   "",
+   "Blue"
+  ],
+  [
+   "Amphitheater Traverse (Upper)",
    "",
    "Blue"
   ],
@@ -297,11 +307,6 @@
    "DoubleBlack"
   ],
   [
-   "Werner",
-   "",
-   "Blue"
-  ],
-  [
    "Bird In The Hand",
    "",
    "Black"
@@ -362,14 +367,14 @@
    "Blue"
   ],
   [
+   "South Pass Traverse (Teton to Teewinot Gully)",
+   "",
+   "Blue"
+  ],
+  [
    "Dick's Ditch (Upper)",
    "",
    "Black"
-  ],
-  [
-   "Amphitheater Traverse",
-   "",
-   "Blue"
   ],
   [
    "Central Chute",
@@ -457,11 +462,6 @@
    "Black"
   ],
   [
-   "Antelope Flats",
-   "",
-   "Green"
-  ],
-  [
    "Teewinot Face",
    "",
    "DoubleBlue"
@@ -542,6 +542,11 @@
    "Black"
   ],
   [
+   "Antelope Flats (Upper)",
+   "",
+   "Green"
+  ],
+  [
    "Laramie Traverse",
    "",
    "Blue"
@@ -592,9 +597,24 @@
    "Black"
   ],
   [
+   "Wide Open (Upper)",
+   "",
+   "DoubleBlue"
+  ],
+  [
+   "Antelope Flats (Lower)",
+   "",
+   "Green"
+  ],
+  [
    "Ranger",
    "",
    "Black"
+  ],
+  [
+   "Amphitheater Traverse (Lower)",
+   "",
+   "Blue"
   ],
   [
    "Rendezvous Trail",
@@ -607,9 +627,9 @@
    "Green"
   ],
   [
-   "Wide Open",
+   "Werner (Lower Face)",
    "",
-   "DoubleBlue"
+   "Blue"
   ],
   [
    "Cowboy Couloir",
@@ -632,12 +652,27 @@
    "DoubleBlack"
   ],
   [
+   "Ballfield",
+   "",
+   "Green"
+  ],
+  [
    "Dick's Ditch (Lower)",
    "",
    "Black"
   ],
   [
+   "Wide Open (Lower)",
+   "",
+   "DoubleBlue"
+  ],
+  [
    "Werner (Upper)",
+   "",
+   "Blue"
+  ],
+  [
+   "South Pass Traverse (Sublette to Marmot)",
    "",
    "Blue"
   ],
@@ -677,6 +712,11 @@
    "Black"
   ],
   [
+   "Sundance (Middle)",
+   "",
+   "DoubleBlue"
+  ],
+  [
    "Cirque Gully",
    "",
    "Blue"
@@ -685,6 +725,11 @@
    "Stash Park - Campground",
    "",
    "TerrainPark"
+  ],
+  [
+   "South Pass Traverse (Marmot to Casper)",
+   "",
+   "Blue"
   ],
   [
    "Shot 7",
@@ -715,6 +760,11 @@
    "Shot 8",
    "",
    "DoubleBlack"
+  ],
+  [
+   "Grand Traverse",
+   "",
+   "Blue"
   ],
   [
    "Buck Run",

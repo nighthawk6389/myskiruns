@@ -1,6 +1,6 @@
 # Buttermilk: rebuild
 
-Buttermilk's 2025-26 trail map (the "layered" PDF aspensnowmass.com links, drawn like Snowmass's) draws its trail
+Buttermilk's 2026-27 trail map (the "layered" PDF aspensnowmass.com links, drawn like Snowmass's) draws its trail
 lines as vectors (blue, black and green strokes, and the green dots of the "least difficult way down") and prints
 every name as white text on a pill in its run's colour, with no symbol by any name: the rating is the pill's colour.
 The app data is built from the PDF, the map's reading (`resort.py`) and the decisions settled on crops

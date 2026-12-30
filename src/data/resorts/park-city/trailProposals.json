@@ -14,7 +14,7 @@
   "1-4-load": {
    "polylines": [
     81,
-    630
+    631
    ],
    "confidence": "high",
    "mapName": "1/4 LOAD",
@@ -235,7 +235,7 @@
     33,
     34,
     64,
-    668
+    669
    ],
    "confidence": "high",
    "mapName": "CRESCENT",
@@ -245,7 +245,7 @@
    "polylines": [
     149,
     150,
-    662
+    661
    ],
    "confidence": "high",
    "mapName": "DETONATOR",
@@ -358,7 +358,7 @@
    "polylines": [
     156,
     157,
-    627
+    628
    ],
    "confidence": "high",
    "mapName": "GLORY HOLE",
@@ -422,7 +422,7 @@
     245,
     246,
     500,
-    611,
+    612,
     624,
     680,
     736,
@@ -561,7 +561,7 @@
    "polylines": [
     527,
     534,
-    606
+    607
    ],
    "confidence": "high",
    "mapName": "LITTLE KINGS",
@@ -657,7 +657,7 @@
    "polylines": [
     120,
     121,
-    732
+    731
    ],
    "confidence": "high",
    "mapName": "MONITOR",
@@ -667,7 +667,7 @@
    "polylines": [
     471,
     472,
-    607
+    606
    ],
    "confidence": "high",
    "mapName": "MUCKERS",
@@ -832,7 +832,7 @@
   "rose-bud": {
    "polylines": [
     137,
-    669
+    668
    ],
    "confidence": "high",
    "mapName": "ROSE BUD",
@@ -1119,7 +1119,7 @@
    "polylines": [
     20,
     21,
-    713
+    712
    ],
    "confidence": "high",
    "mapName": "WIDOWMAKER",
@@ -1139,7 +1139,7 @@
    "polylines": [
     55,
     56,
-    579
+    578
    ],
    "confidence": "high",
    "mapName": "WOODSIDE",
@@ -1196,13 +1196,13 @@
   },
   "another-world": {
    "polylines": [
-    319,
+    318,
+    322,
     323,
     324,
     325,
-    326,
-    612,
-    649,
+    611,
+    648,
     715
    ],
    "confidence": "high",
@@ -1234,7 +1234,7 @@
     396,
     409,
     410,
-    661
+    662
    ],
    "confidence": "high",
    "mapName": "APPARITION",
@@ -1263,7 +1263,7 @@
   },
   "badgers-bypass": {
    "polylines": [
-    301,
+    300,
     473
    ],
    "confidence": "high",
@@ -1361,9 +1361,9 @@
   },
   "chicane": {
    "polylines": [
+    309,
     310,
     311,
-    312,
     704,
     737
    ],
@@ -1393,9 +1393,9 @@
   },
   "cloud-9": {
    "polylines": [
+    314,
     315,
     316,
-    317,
     685
    ],
    "confidence": "high",
@@ -1446,8 +1446,8 @@
   },
   "deschutes": {
    "polylines": [
+    305,
     306,
-    307,
     632
    ],
    "confidence": "high",
@@ -1476,7 +1476,7 @@
   },
   "diamond-ridge": {
    "polylines": [
-    318,
+    317,
     485,
     644
    ],
@@ -1557,8 +1557,8 @@
   },
   "encore": {
    "polylines": [
+    312,
     313,
-    314,
     693
    ],
    "confidence": "high",
@@ -1567,9 +1567,9 @@
   },
   "escape": {
    "polylines": [
+    331,
     332,
-    333,
-    631
+    630
    ],
    "confidence": "high",
    "mapName": "ESCAPE",
@@ -1650,8 +1650,8 @@
   },
   "grande": {
    "polylines": [
+    303,
     304,
-    305,
     615
    ],
    "confidence": "high",
@@ -1776,10 +1776,10 @@
   },
   "lower-crowning-glory": {
    "polylines": [
+    344,
     345,
     346,
     347,
-    348,
     673
    ],
    "confidence": "high",
@@ -1788,6 +1788,7 @@
   },
   "lower-harmony": {
    "polylines": [
+    355,
     356,
     357,
     358,
@@ -1858,7 +1859,7 @@
    "polylines": [
     437,
     438,
-    731
+    732
    ],
    "confidence": "high",
    "mapName": "MERCURY",
@@ -1866,7 +1867,7 @@
   },
   "middle-crowning-glory": {
    "polylines": [
-    343,
+    342,
     811
    ],
    "confidence": "high",
@@ -1954,8 +1955,8 @@
   },
   "peace": {
    "polylines": [
-    334,
-    335
+    333,
+    334
    ],
    "confidence": "high",
    "mapName": "PEACE",
@@ -1996,8 +1997,8 @@
   },
   "power-alley": {
    "polylines": [
-    341,
-    342
+    340,
+    341
    ],
    "confidence": "high",
    "mapName": "POWER ALLEY",
@@ -2027,9 +2028,9 @@
   },
   "red-pine-road": {
    "polylines": [
+    337,
     338,
     339,
-    340,
     604,
     677
    ],
@@ -2061,8 +2062,8 @@
   "rhapsody": {
    "polylines": [
     3,
+    329,
     330,
-    331,
     654
    ],
    "confidence": "high",
@@ -2071,7 +2072,7 @@
   },
   "ripsaw": {
    "polylines": [
-    329,
+    328,
     620
    ],
    "confidence": "high",
@@ -2097,10 +2098,10 @@
   },
   "sanctuary": {
    "polylines": [
+    348,
     349,
     350,
-    351,
-    352
+    351
    ],
    "confidence": "high",
    "mapName": "SANCTUARY",
@@ -2118,9 +2119,9 @@
   },
   "serenity": {
    "polylines": [
+    352,
     353,
     354,
-    355,
     360,
     652
    ],
@@ -2142,8 +2143,8 @@
   },
   "sidewinder": {
    "polylines": [
+    307,
     308,
-    309,
     671
    ],
    "confidence": "high",
@@ -2154,7 +2155,7 @@
    "polylines": [
     288,
     289,
-    628
+    627
    ],
    "confidence": "high",
    "mapName": "SILVER HORSE",
@@ -2162,8 +2163,8 @@
   },
   "silver-spur": {
    "polylines": [
+    335,
     336,
-    337,
     603
    ],
    "confidence": "high",
@@ -2213,9 +2214,8 @@
   "snow-dancer": {
    "polylines": [
     299,
-    300,
+    301,
     302,
-    303,
     543,
     544,
     556,
@@ -2223,7 +2223,7 @@
    ],
    "confidence": "high",
    "mapName": "SNOW DANCER",
-   "note": "symbol of SNOW DANCER | checked on a crop | end of SNOW DANCER | along its printed name"
+   "note": "checked on a crop | end of SNOW DANCER | along its printed name"
   },
   "snow-draw": {
    "polylines": [
@@ -2249,7 +2249,7 @@
    "polylines": [
     367,
     368,
-    578
+    579
    ],
    "confidence": "high",
    "mapName": "SOLACE",
@@ -2257,7 +2257,7 @@
   },
   "south-fork": {
    "polylines": [
-    322
+    321
    ],
    "confidence": "high",
    "mapName": "SOUTH FORK",
@@ -2298,7 +2298,7 @@
     503,
     504,
     554,
-    802
+    801
    ],
    "confidence": "high",
    "mapName": "SUNRISE",
@@ -2326,8 +2326,8 @@
   },
   "the-drop": {
    "polylines": [
+    319,
     320,
-    321,
     727
    ],
    "confidence": "high",
@@ -2368,7 +2368,7 @@
    "polylines": [
     525,
     526,
-    712
+    713
    ],
    "confidence": "high",
    "mapName": "TOMBSTONE ALLEY",
@@ -2378,7 +2378,7 @@
    "polylines": [
     264,
     265,
-    801
+    802
    ],
    "confidence": "high",
    "mapName": "TOWER",
@@ -2396,8 +2396,8 @@
   },
   "tranquility": {
    "polylines": [
+    326,
     327,
-    328,
     729
    ],
    "confidence": "high",
@@ -2455,7 +2455,7 @@
   },
   "upper-crowning-glory": {
    "polylines": [
-    344,
+    343,
     496
    ],
    "confidence": "high",
@@ -2484,7 +2484,7 @@
   "upper-mainline": {
    "polylines": [
     294,
-    648
+    649
    ],
    "confidence": "high",
    "mapName": "UPPER MAINLINE",

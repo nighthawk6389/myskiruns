@@ -312,7 +312,8 @@ names really are paint:
 | each run's symbol on its line partway along it, the name beside: the piece under a named symbol takes the name | `SYMBOL_ON_LINE` | Beaver Creek |
 | symbols and names along the run, not at its start | `CUT_AT_SYMBOLS = False` and `CUTS` by hand | Wildcat |
 | symbols with no name (tree areas) | `LOOSE_SYMBOLS` (what they are) | Wildcat |
-| a misread symbol | `SYMBOL_FIX` | |
+| a misread symbol, or one a later edition changed | `SYMBOL_FIX` | Sugarloaf |
+| a run renamed since the last edition | `KEEP_ID` (its new name → the id it had) | Buttermilk |
 | the rating is the label's colour, not a symbol | `COLOR_SYMBOL` | Smugglers' Notch |
 | names with no symbol, or two | `DEFAULT_SYMBOL`, `RATING` | Heavenly's canyons, Smugglers' Notch |
 | numbered circles referring to a key | `KEY`, `ON_CIRCLE` | Sugarloaf |
@@ -439,13 +440,34 @@ Each settles a question only together with a crop of the map: a decision says wh
    Northway); if not, keep building from the file the app has, where `public/maps` holds the resort's own bytes
    (Steamboat).
 3. **Same artwork, small changes** (a renamed run, a new road): put the recorded points onto the new image by the affine
-   `editions_diff.py` prints, register an interactive map again (`register_pages.py --ref`), run `regen.sh`, see what
+   `editions_diff.py` prints (`convert_points.py` rewrites them in `resort.py`, `decisions.py` or `names.py`; `--box` where
+   only one view of the map moved: Snowbird's front side), register an interactive map again (`register_pages.py --ref`), run `regen.sh`, see what
    the matcher reports (undecided pieces, names that matched nothing), add or adjust decisions for what changed, update
-   the URL and SHA-256. `moved_overlays.py --affine ...` then lists what moved beyond the image's own change.
+   the URL and SHA-256. `moved_overlays.py --affine ...` then lists what moved beyond the image's own change. Three cases
+   with a way of their own:
+   - **Lines routed on an image, and only the image changed:** carry the routes already checked over instead of routing
+     them again (`carry_routes.py`, from the last commit's `pieces.json`; `--except` the redrawn runs): a palette sees
+     another compression's thin lines differently and routes stray (Jackson Hole's WebP).
+   - **This season's PDF flattened, last season's with vectors:** the image from the new one, the lines and names from
+     the old one if the new redraws none (Sugarloaf; Gore and Stratton with exports some years older: recipe D).
+   - **A run renamed:** `KEEP_ID = {"New Name": 'old-id'}` in `resort.py`, so people's marks and votes stay with it
+     (Buttermilk's Alex's Alley, before Jacob's Ladder).
+   What went wrong on the 2026-27 maps, to look for: a line colour that rounds to another key (0.896 before, 0.894 now), so
+   a whole style is missed; a decision's point exactly on a junction, now nearest to the other line; a name's text object
+   set backwards (`RENAME` it); a sponsor's logo in the lines' colours; one path drawn twice, solid and faded (compare
+   lines by distance, not by vertices); lines running on hidden past an inset's frame; signs faded where an area is
+   closed, read as no names (`EXTRA`).
 4. **New artwork:** redo the resort from step 5 of the process, using its folder as the template; a person's reviews
    of trails that are unchanged carry over (their ids stay), Claude's decisions do not.
 5. Fetch the trail report again: a run added or renamed shows there too. Then the audits and checks as for a new resort,
    and the header's "as of" notes (report date, edition).
+
+Where to look: `tools/trailmap/map_pages.json` has each resort's page on skimap.org, whose copies of this season's maps were
+the resorts' own files byte for byte; a resort's own trail-map page may be gone while its mountain-report page links the
+PDF (Sugarloaf). A rebuild in another container can shift a few overlays by a px or two with nothing changed: another
+version of PyMuPDF. 2.3 places the letters of names a px or so from where 1.28 does, which moves the stretches along
+them (Sugarloaf, Stratton, Sunday River, Northstar), so the data is built with 1.28 (`pip install "pymupdf<2"`).
+Rebuild the last commit there too (a `git worktree`) before blaming an edit.
 
 ## To fix one trail
 
@@ -528,7 +550,7 @@ instead (`pdf_resort.py <id> add`, or its `decisions.py`), then `regen.sh`.
 
 # Part 2. Tools
 
-Every script is run from the repository's root. Python tools need `pip install pymupdf pillow numpy
+Every script is run from the repository's root. Python tools need `pip install "pymupdf<2" pillow numpy
 opencv-python-headless scikit-image scipy fonttools`; browser tools need Playwright
 (`PLAYWRIGHT_PATH=$(npm root -g)/playwright` in this sandbox). Tools that work on one resort take `--resort <id>` and,
 for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built on it take `<id>` or
@@ -618,6 +640,9 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/piece_sheet.py` | Each piece alone on its own crop: maps where one line carries several runs |
 | `tools/trailmap/overlay_audit.py` | One cell per trail: its overlay thick, the others thin, its printed labels boxed, how it was named. The main audit |
 | `tools/trailmap/moved_overlays.py` | After a rebuild on another image or a changed tool: how far each overlay moved from the committed one, and those that moved, old and new side by side |
+| `tools/trailmap/convert_points.py` | Rewrites the hand-read points of a `resort.py`, `decisions.py` or `names.py` onto a new edition's image by an affine (`--box`: only one view of the map; without `--write` it only lists them) |
+| `tools/trailmap/carry_routes.py` | A read map's routed lines, already checked, moved onto a new edition's image as `routes.json`, instead of routing them again |
+| `tools/trailmap/map_pages.json` | Each resort's area on skimap.org (`skimap.org/skiareas/view/<id>`), to look for a new season's map |
 | `tools/trailmap/region_audit.py` | Every overlay tagged with its name over zoomed regions: the whole map at a glance |
 | `tools/trailmap/symbol_audit.py` | Every named symbol against its trail's overlay: off it (`--mode off`), at its end (`ends`), every diamond on one sheet (`diamonds`) |
 | `tools/trailmap/pdf_overlaps.py` | Overlays lying along another trail's line (a line drawn on under another, two runs on one stroke) |
@@ -670,7 +695,7 @@ give the same.
 | [Hunter Mountain](#hunter-mountain) | PDF strokes and text | `pdf_resort.py` | `regen.sh` | a PDF of strokes and text |
 | [Wildcat Mountain](#wildcat-mountain) | older export's strokes and text | `pdf_resort.py`, one line for several runs | `regen.sh` | an older export on this season's image |
 | [Sunday River](#sunday-river) | PDF strokes, glyph names, insets | `pdf_resort.py` | `regen.sh` | glyph names, insets at other scales |
-| [Sugarloaf](#sugarloaf) | strokes, glyph names, key circles, raster inset | `pdf_resort.py` | `regen.sh` | numbered key circles |
+| [Sugarloaf](#sugarloaf) | this season's PDF flattened; last season's strokes, glyph names, key circles, raster inset | `pdf_resort.py` | `regen.sh` | numbered key circles |
 | [Smugglers' Notch](#smugglers-notch) | glyph names on label boxes, leader lines | `pdf_resort.py` | `regen.sh` | label boxes and leaders |
 | [Whistler Blackcomb](#whistler-blackcomb) | one PDF, three panels, GIS | `pdf_resort.py` | `regen.sh` | one PDF in several panels |
 | [Park City](#park-city) | strokes, glyph names, an inset | `pdf_resort.py`, drawing order, OSM | `regen.sh` | names in ovals, a redrawn inset |
@@ -1069,9 +1094,11 @@ and text** (`resort.py`, `decisions.py`, `header.txt`, `regen.sh`, all run by `p
 
 175 trails (127 + 48) · Maine · one map · `tools/trailmap/resorts/sugarloaf/`.
 
-- **Source:** the 2025-26 PDF linked from `https://www.sugarloaf.com/the-mountain/trail-map` (on cdn.sanity.io;
-  curl): one vector page over a painting of only 1590x1146 px for 1530x1323 pt, so the map image is the vector layer
-  matted over a smooth upscale (`matte_pdf_layer.py --xref 159`).
+- **Source:** two PDFs on cdn.sanity.io (curl). The 2026-27 one, linked from `https://www.sugarloaf.com/mountain-report`,
+  is one flattened 2125x1838 JPEG: the map image, enlarged to 2.5 px/pt. The 2025-26 one (the trail-map page that linked it
+  is gone, the file is still served), the same page as vectors, gives the lines, names and symbols: the new edition is
+  in the same frame (0.35 px) and redraws no line. What it changes: Drop Line is green with one circle and a small
+  park (a double black diamond before: `SYMBOL_FIX`), Boomer Glade's circle moved (`MOVED_CIRCLES`), icons.
 - **Route:** `prepare.py`: lines (1.2 pt green and blue strokes, 1.15 pt black, the Golden Road's orange dashes; the
   legend's other dashed routes, not in the key, left out; its blue dashed logging roads come in with the blue),
   names (outlined glyphs, 222 shapes read on sheets, `letters.json`; the east side's names are text,
@@ -1164,8 +1191,9 @@ decisions in `panels/<panel>/`).
 `tools/trailmap/resorts/park-city/`.
 
 - **Source:**
-  `https://www.parkcitymountain.com/-/aemasset/sitecore/park-city/maps/20251114_PC_winter-trail_map_001.pdf`
-  (`fetch_pdf.cjs`): one page with the Park City side, Canyons and the High Meadow Park inset (a kids' area, redrawn
+  the 2026-27 PDF parkcitymountain.com's trail-maps page links (`20261130_PC_winter-trail_map_001.pdf`, on Vail
+  Resorts' new path, `/-/aemasset/digital-experience-assets-library/destination-resorts/<resort>/mountain-operations/winter-2026-2027/`;
+  `fetch_pdf.cjs`): one page with the Park City side, Canyons and the High Meadow Park inset (a kids' area, redrawn
   larger). Its paintings are about 1 px/pt, so `matte_pdf_layer.py --resample` swaps each for a Lanczos upscale and
   renders the page as it is (the inset's painting stays clipped to its frame).
 - **Route:** `prepare.py` (1.14 pt strokes in green, blue, two near-blacks and the parks' orange; 1.54 and 1.57 pt in
@@ -1187,7 +1215,8 @@ decisions in `panels/<panel>/`).
 - **Decisions:** 446 pieces named by the name at their end or along them, 97 settled on crops, 12 not trails (four
   links and two run-outs the map doesn't name, lines entering the inset, a leader, an arrowhead), 5 cuts (one where a
   junction falls between two drawn points and `trails:apply` would bridge the wrong way: Raptor Way onto Sunrise).
-- **Checked:** every overlay audited on crops, every symbol against its overlay; hover 849/849.
+- **Checked:** every overlay audited on crops, every symbol against its overlay; hover 848/849 (the one is on the dashed stretch
+  Sunrise and Raptor Way share, where rounding decides which of the two names shows; a tap lists both).
 
 ## Palisades Tahoe
 
@@ -1483,12 +1512,12 @@ trail report's three base lodges · `tools/trailmap/resorts/mammoth/`.
 
 ## Snowmass
 
-124 trails (114 + 10) · Colorado · two panels, the whole mountain and the inset of Hanging Valley (drawn larger, with
+125 trails (115 + 10) · Colorado · two panels, the whole mountain and the inset of Hanging Valley (drawn larger, with
 the names the main map leaves out) · areas: the five printed summits (Cirque, High Alpine, Big Burn, Elk Camp, Sam's
 Knob), each with the trail report's lift areas whose runs come down from it · `tools/trailmap/resorts/snowmass/`.
 
-- **Source:** the 2025-26 PDF that aspensnowmass.com's Snowmass trail-map page links ("layered", plain curl): one
-  Illustrator page, the trail lines vectors over two 100 dpi paintings (the mountain's and the inset's), every name
+- **Source:** the 2026-27 PDF that aspensnowmass.com's Snowmass trail-map page links ("layered", plain curl): one
+  Illustrator page, the trail lines vectors over two 150 dpi paintings (the mountain's and the inset's), every name
   text. Lines: blue, black and green strokes (1.12 pt on the main map, thinner in the inset); the expert runs are a
   black line in a yellow casing, drawn as filled outlines (in two yellows in the inset), a few as a thin yellow stroke
   over a wide black one (AMF, Gowdy's, an exit from the Cirque, the inset's West I & II) and a few black lines pure black instead of the
@@ -1514,7 +1543,7 @@ Knob), each with the trail report's lift areas whose runs come down from it · `
 - **Truth:** the trail report (`report.json`: Aspen Snowmass's grooming feed, `feed_trails.py`; reports README,
   "Aspen Snowmass"): 135 trails by lift area, its uphill routes left out. The map doesn't print the parks' and pipes'
   names (six), Burnt Mountain Glades (its three runs, Rio, A-Line and Split Tree, are printed instead), Cabin Cut
-  Off, Elk Camp Meadows, Mousetrap or Pipeline; it prints the inset's Hanging Valley runs the report doesn't list
+  Off, Elk Camp Meadows or Mousetrap; Pipeline (Sam's Knob, blue) is new on the 2026-27 map; it prints the inset's Hanging Valley runs the report doesn't list
   (Upper Ladder, Valley Valley, Wall One and Two, Strawberry Patch, Cassidy's, Union, Willy's, Glade One to Three,
   Waters, Weird Woods: as printed, title case) and Bridges. Ratings agree but Cabin's (a black pill; the report:
   blue; the map's kept). The inset's boundary traverse below High Pass prints no name: the report's High Pass (Lower
@@ -1530,7 +1559,7 @@ Knob), each with the trail report's lift areas whose runs come down from it · `
   3 `UNNAMED`). Markers: the glades with no line of their own (Free Fall, Sneaky's, Powerline, Sunkiss, Frog Pond),
   Buckskin Cliffs, West Garrett, Fanny Hill, Strawberry Patch, Union.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 29 and 7 sheets, every cell read; the cells that showed
-  a problem fixed and read again); `compare.py` against the report; hover 332/332 (main) and 75/75 (Hanging
+  a problem fixed and read again); `compare.py` against the report; hover 335/335 (main) and 75/75 (Hanging
   Valley).
 
 ## Aspen Mountain
@@ -1539,9 +1568,9 @@ Knob), each with the trail report's lift areas whose runs come down from it · `
 larger, with the names of Hero's runs the main map leaves out) · areas: Hero's (its lift's terrain, as the map's
 notice groups it) and Aspen Mountain · `tools/trailmap/resorts/aspen-mountain/`.
 
-- **Source:** the 2025-26 PDF that aspensnowmass.com's Aspen Mountain trail-maps page links (plain curl; not named
-  like the other three, `2526aspenmountainwebsite.pdf`), drawn like Snowmass's (Part 3, "Snowmass"): trail lines as
-  vectors over three 100 dpi paintings, every name white text on a pill in the run's colour, no symbol by any name.
+- **Source:** the 2026-27 PDF that aspensnowmass.com's Aspen Mountain trail-maps page links (plain curl; not named
+  like the other three, `2627aspenmain-maplayeredfinalweb.pdf`), drawn like Snowmass's (Part 3, "Snowmass"): trail lines as
+  vectors over three 150 dpi paintings, every name white text on a pill in the run's colour, no symbol by any name.
   No green runs. Lines: blue and black strokes (1 pt on the main map, 0.67-0.69 in the insets; the text halos are
   other widths); the extreme terrain is a black line under a thin yellow stroke, or in a yellow casing drawn as a
   filled outline (the Traynor chutes); expert-only runs carry a pair of diamonds on their line; EX marks (two
@@ -1562,6 +1591,9 @@ notice groups it) and Aspen Mountain · `tools/trailmap/resorts/aspen-mountain/`
   page loads it). Names are as printed, spelled out in `resort.py` (`NAMES`; NIAGRA as printed); GENTELMEN'S RIDGE,
   printed along the ridge, and GENT'S RIDGE, at its foot, are one line (Gent's Ridge); E=m(SKI)² GLADE with its 2
   set on its second line. In season, read the feed and check with `compare.py`.
+- **2026-27:** an area at the foot is closed for the winter ("homeowner access, no entry"), its signs faded: Norway,
+  Normandy and Lower Corkscrew stay in the list, their names from `EXTRA`. One path is drawn twice, solid and faded
+  (`copy()` in `prepare.py` keeps the longer).
 - **Decisions** (every piece settled on `grid_crop.py` crops; `tools/archive/aspen-mountain/` has the helpers): the
   main map draws long paths that carry several runs, each cut at the junction between two printed names (24 cuts on
   the main map, 7 in the summit's inset): Dipsy Doodle, Buckhorn and Midway Road to Tourtelotte Park, down Ruthie's
@@ -1582,7 +1614,7 @@ notice groups it) and Aspen Mountain · `tools/trailmap/resorts/aspen-mountain/`
 44 trails (43 + 1) · Colorado · one map · areas: its three printed bases (Main Buttermilk, Tiehack, West Buttermilk),
 the trail report's lift areas · `tools/trailmap/resorts/buttermilk/`.
 
-- **Source:** the 2025-26 PDF that aspensnowmass.com's Buttermilk trail-map page links ("layered", plain curl),
+- **Source:** the 2026-27 PDF that aspensnowmass.com's Buttermilk trail-map page links ("layered", plain curl),
   drawn like Snowmass's (Part 3, "Snowmass"): trail lines as vectors over two 100 dpi paintings, every name white
   text on a pill in the run's colour, no symbol by any name, no expert terrain. Lines: blue (in two blues), black and
   green 1.12 pt strokes; the uphill routes are orange dashes over black ones, the "least difficult way down" green
@@ -1598,8 +1630,9 @@ the trail report's lift areas · `tools/trailmap/resorts/buttermilk/`.
 - **Truth:** the trail report (`report.json`: the grooming feed, `mountain=Buttermilk`, fetched 2026-10-10; its
   uphill routes left out). RIDGE and TRAIL, printed on Ridge Trail's green upper line and its blue lower one, are the
   report's two Ridge Trails (green and blue): Ridge Trail (Upper) and (Lower). Not printed: Northeast Passage, and the
-  parks Panda Park, Teaser Park, Family Cross, the Mini Pipe and the Tiehack Snow Cross. JACOB'S LADDER is the
-  report's Alex's Alley (formerly Jacob's ladder): the map's name is kept, a park as the report has it. The report's
+  parks Panda Park, Teaser Park, Family Cross, the Mini Pipe and the Tiehack Snow Cross. The 2025-26
+  map's JACOB'S LADDER is ALEX'S ALLEY on the 2026-27 one, as on the report: a park, its id still `jacobs-ladder`
+  (`KEEP_ID`), so marks and votes stay with it. The report's
   Timberdoodle Glad and Uncle Chucks Glades shown as Timberdoodle Glade and Uncle Chuck's Glades; Ptarmigan Glade is
   printed and not on the report. Ratings agree but Spruce (Upper)'s (a black pill; the report: green; the map's
   kept).
@@ -1692,19 +1725,21 @@ sides, the areas too) · `tools/trailmap/resorts/whitefish/`.
 
 ## Jackson Hole
 
-142 trails (108 + 34) · Wyoming · one map · areas: Rendezvous Mountain and Après Vous Mountain (the map's two
+141 trails (109 + 32) · Wyoming · one map · areas: Rendezvous Mountain and Après Vous Mountain (the map's two
 summits; the report has no areas: `resort.area()` divides them along the Teton lift and the Teewinot lift's west
 side) · `tools/trailmap/resorts/jackson-hole/`.
 
 - **Source:** jacksonhole.com's winter trail map page shows and links one image (plain curl): DatoCMS's asset
-  `1764786024-2025-26trailmapresized.png`, a 3000x1900 PNG as uploaded (`?fm=json` gives its size), James Niehues's
-  painting. No PDF, no interactive map; skimap.org's copies are the same image or smaller. Each run is a thin line
+  `1795798329-jackson-hole-trail-map-website-4800x3180.webp`, James Niehues's painting, used at 3000 px wide. No PDF, no
+  interactive map. The 2026-27 edition adds Yeti or Not, redraws Split Rock and drops the two Antelope Flats parks'
+  signs. Each run is a thin line
   (1-2 px, solid or dashed) in its colour, green, blue or black, its name printed in a gap of it **in the same
   colour**, with no symbols: the colour is the rating. Lifts red, the boundary orange dots, slow zones yellow or
   green hatching, the parks orange pills, the Stash's three parks brown icons. Its SHA-256 is checked.
 - **Route:** recipe G, step 5: the map read on crops (`names.py`: per name its colour, its label's first and last
   letters, and its run's line as points from where it starts, through its label, to where it ends), on 2x grid tiles
-  and 3x zooms; `prepare.py` routes each line along the painted one (`route_trace.py`, `raster_lines.py`'s
+  and 3x zooms of the 2025-26 PNG, the points moved onto this image. The routes checked there were carried over
+  (`carry_routes.py`, `routes.json`); for the runs drawn since, `prepare.py` routes each line along the painted one (`route_trace.py`, `raster_lines.py`'s
   jackson-hole masks: the lines' lighter blue and greys as well as the names' solid colours), straight across its
   own label, and snaps each label onto its letters. `pdf_resort.py` names each piece by the reading (`GROUPED`),
   rates each name by its colour (`COLOR_SYMBOL`) and the report's double blacks (`RATING`); the base area's green
@@ -1718,7 +1753,7 @@ side) · `tools/trailmap/resorts/jackson-hole/`.
   TEEWINOT, UPPER WERNER and the two WERNERs: Middle and the plain one). The resort's double blue squares (advanced
   intermediate) are blue. ST. JOHN'S is printed twice, above and below the Saratoga Bowl Traverse: one trail. Not
   printed: Cirque Gully, St. John's Extension (perhaps the lower ST. JOHN'S), The Crags, Timbered Island. Printed and
-  not in the report: Laramie Bowl, the Eagle's Rest and Antelope Flats parks.
+  not in the report: Laramie Bowl, the Eagle's Rest park.
 - **Decisions:** none per piece: each line is one of the reading. Lines given as read where a route strayed
   (Thunder's beside Hoops Gap's label, Crowheart's lower part beside the trees' shadows, Cowboy Couloir's short line
   through its two-line label). Markers: the bowls, faces and chutes printed with no line (Tensleep Bowl, Headwall,
@@ -1726,15 +1761,15 @@ side) · `tools/trailmap/resorts/jackson-hole/`.
   Washakie), the parks and the Stash.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 27 sheets of lines and 6 of markers, every cell read;
   some 40 lines given more points where a route strayed or stopped short and read again, the long traverses on
-  larger cells); `compare.py` against the report; hover 358/358; the app check.
+  larger cells); `compare.py` against the report; hover 359/359; the app check.
 
 ## Alta
 
 116 trails (81 + 35) · Utah · one map · areas: the trail report's lifts (Sunnyside, Supreme, Sugarloaf, Collins,
 Wildcat) · `tools/trailmap/resorts/alta/`.
 
-- **Source:** the 2025-26 PDF alta.com's plan-your-trip page links (its Cloudinary CDN, plain curl; skimap.org's map
-  36318 is an image of it): one Illustrator page, James Niehues's painting at 300 dpi under a vector layer. Lines:
+- **Source:** the 2026-27 PDF alta.com's plan-your-trip page links (its Cloudinary CDN, plain curl; no run changed
+  from the 2025-26 one): one Illustrator page, James Niehues's painting at 300 dpi under a vector layer. Lines:
   1.97 pt strokes in black, blue and green, solid; the traverses dashed (black or blue, on a white casing), the
   easier ways down dotted (2.62 pt, round dots); the controlled-access areas purple dash-dot outlines, the lifts
   maroon. Names: outlined black glyphs (no text at all) on a white halo stroke, printed along their run's line, many
@@ -1766,12 +1801,13 @@ Wildcat) · `tools/trailmap/resorts/alta/`.
 
 ## Snowbird
 
-180 trails (155 + 25) · Utah · one map, two views (the front side above, Mineral Basin below) · areas: the trail
+181 trails (156 + 25) · Utah · one map, two views (the front side above, Mineral Basin below) · areas: the trail
 report's sectors (Gad Valley, Peruvian Gulch, Mineral Basin) · `tools/trailmap/resorts/snowbird/`.
 
-- **Source:** snowbird.com's winter trail map page shows a 1920x2318 JPEG (plain curl, its CMS) and links a "Download the
-  Map" PDF (`/winter-trail-map/` redirects to `snowbird_trailmap_winter_2526.pdf`): one page holding the same image at
-  72 dpi, no vectors. skimap.org's editions are images too (2024's 2023-24 PDF the same kind). James Niehues's
+- **Source:** snowbird.com's winter trail map page shows a 1920x2318 JPEG (plain curl, its CMS;
+  `TrailMap_1920x2318_2627.jpg`) and links a "Download the Map" PDF: one page holding the same image at
+  72 dpi, no vectors. The 2026-27 edition draws Old Hollywood and prints Lazy Susan and Tiny Tiger blue; its front
+  side sits a little elsewhere on the sheet than 2025-26's, Mineral Basin where it was (`convert_points.py --box`). skimap.org's editions are images too (2024's 2023-24 PDF the same kind). James Niehues's
   painting: each run a thin line in its colour with its symbol on it (green circles, blue squares, black diamonds,
   doubles for experts), the name along it in the same colour; the easier ways down cased dashes (blue and orange);
   the bowls, faces and cliffs printed as a name and a symbol with no line. Its SHA-256 is checked.
@@ -1785,9 +1821,9 @@ report's sectors (Gad Valley, Peruvian Gulch, Mineral Basin) · `tools/trailmap/
 - **Truth:** the trail report (`report.json`: the DOR trail list snowbird.com's lift and trail report page loads,
   `api.snowbird.com/api/v1/dor/drupal/trails`, fetched 2026-10-10 out of season: 175 runs by sector; `feed_trails.py`).
   Names as the report spells them (FIELDS CUT-OFF its Fields Cutoff, NIAGARA its Niagra). Ratings as printed where
-  they differ: Hot Lips Gully blue (the report black), Lazy Susan and Tiny Tiger black diamonds (the report blue).
+  they differ: Hot Lips Gully blue (the report black).
   Printed and not in the report: Baldy's and Pipeline Bowls, Livin' the Dream, Hamilton, Flora and Sunday Cliffs,
-  Sunday Saddle. In the report and not printed: Lowest Bassackwards, Old Hollywood. Who Dunnit is printed twice along
+  Sunday Saddle. In the report and not printed: Lowest Bassackwards. Who Dunnit is printed twice along
   the cased way down Gad Valley's west side, Lupine Loop twice in Mineral Basin, Mini Miners' Camp twice at Baby
   Thunder: one trail each, a line at each.
 - **Decisions:** none per piece: each line is one of the reading. Lines given as read where a route strayed onto
@@ -1797,7 +1833,7 @@ report's sectors (Gad Valley, Peruvian Gulch, Mineral Basin) · `tools/trailmap/
   line.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 39 sheets of lines and 5 of markers, every cell read; some 45
   lines given points or taken as read and read again, two markers moved onto their labels); `compare.py` against the
-  report; hover 490/490; the app check.
+  report; hover 493/493; the app check.
 
 ## Schweitzer
 
@@ -1971,7 +2007,8 @@ report's three areas too) · `tools/trailmap/resorts/big-bear/`.
   Rock, Quickie, Thunder Mountain, West Run) have the stretch along the name as well. Geronimo's double diamonds hold
   letters, so no group gives them: `names.py`. Two runs named Pipeline (Bear Mountain's blue, Snow Valley's black):
   `RENAME` per panel, `DISPLAY`, `AREA_OF`.
-- **Rebuild:** `tools/trailmap/resorts/big-bear/regen.sh` (20 s).
+- **Rebuild:** `tools/trailmap/resorts/big-bear/regen.sh` (20 s); `IMAGES=1` writes Snow Summit's image only (the other two stay
+  as made from the resort's files before it re-encoded them, a little sharper).
 - **Truth:** the trail report (`report.json`: the mtnpowder feed, mtnfeed path `big-bear-mountain`, resorts 57, 58
   and 173, fetched out of season: every run listed). Runs the report splits and the map draws as one line are one
   trail (Timber Ridge: one line, one square; Westridge Park: one line, its name printed three times). Ratings are
@@ -2338,7 +2375,7 @@ North, High Campbell, South, Lower Mountain) · `tools/trailmap/resorts/crystal-
 87 trails (61 + 26) · Utah · one panel · areas: the report's (Honeycomb Canyon, Fantasy Ridge, Highway to Heaven,
 Solitude Canyon, Evergreen Peak, Eagle Ridge, Moonbeam Area) · `tools/trailmap/resorts/solitude/`.
 
-- **Source:** the 2025-26 winter trail map PDF that solitudemountain.com's conditions-and-maps page links (plain
+- **Source:** the 2026-27 winter trail map PDF that solitudemountain.com's conditions-and-maps page links (plain
   curl; the trail-map page is a 404): James Niehues's painting flattened, the page one 3000 x 2320 image, the
   Highway to Heaven inset top left. skimap.org's 2023 and 2024 PDFs are flattened too; its 2019-2022 ones have live
   text and strokes, but of an earlier artwork. The interactive map (resorts-interactive.com map 1811, plain curl) is

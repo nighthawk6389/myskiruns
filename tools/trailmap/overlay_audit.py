@@ -48,12 +48,13 @@ def pdf_reading(rid, panel):
     with contextlib.redirect_stdout(io.StringIO()):
         r.build()
     labels, how = {}, {}
+    kept = getattr(r.R, 'KEEP_ID', {})
     for n in r.names_:
-        labels.setdefault(slug(n['name']), []).append([(100 * x / r.W, 100 * y / r.H) for x, y in n['pts']])
+        labels.setdefault(kept.get(n['name']) or slug(n['name']), []).append([(100 * x / r.W, 100 * y / r.H) for x, y in n['pts']])
     for pid, v in r.assign.items():
         tag = 'stretch' if pid in r.traced else ('checked' if r.why.get(pid, '') == 'checked' else 'auto')
         for name in v:
-            how.setdefault(slug(name), set()).add(tag)
+            how.setdefault(kept.get(name) or slug(name), set()).add(tag)
     return labels, how, r.work('map.png')
 
 

@@ -12,7 +12,7 @@ _spec.loader.exec_module(TOP)
 
 CLIP = (0, 0, 811, 1008)  # PDF points
 SCALE = 3  # map px per PDF point
-SOURCE = ('Aspen Mountain 2025-26 trail map PDF (aspensnowmass.com): its blue and black strokes and the extreme '
+SOURCE = ('Aspen Mountain 2026-27 trail map PDF (aspensnowmass.com): its blue and black strokes and the extreme '
           "terrain's yellow casings, tools/trailmap/resorts/aspen-mountain/prepare.py; percent of the map image")
 SYMBOL_REACH = 10  # pt (no symbols are read: the rating is the pill's colour)
 END_REACH = 4  # pt from a name's end to the end of a line that runs into it
@@ -44,7 +44,9 @@ LABEL_LINE = {"Blondie's", 'Blazing Star'}
 DROP = []
 RENAME = dict(TOP.RENAME)
 RENAME_AT = []
-EXTRA = []
+# the runs in the area closed for the 2026-27 winter: their pills are faded
+EXTRA = [('Norway', 1477, 2454, 'double-diamond'), ('Normandy', 1320, 2406, 'square'),
+         ('Lower Corkscrew', 1410, 2352, 'square')]
 SYMBOL_FIX = []
 SYMBOL_OF = []
 DISPLAY = dict(TOP.DISPLAY)

@@ -3,7 +3,7 @@ prepare.py, for this map's colours).
 
     python3 tools/trailmap/resorts/solitude/prepare.py      # regen.sh runs it
 
-The resort's 2025-26 trail map PDF is one flattened image (3000x2320 px), and its interactive map
+The resort's 2026-27 trail map PDF is one flattened image (3000x2320 px), and its interactive map
 (resorts-interactive.com map 1811)'s SVG is this map's vector layer drawn again: every trail's line, its name's
 letters and its symbol in a group named after the trail (tools/trailmap/vicomap.py parse --detail).
 
@@ -47,7 +47,7 @@ from resort import CLIP, NORDIC, VICOMAP_AFFINE  # noqa: E402
 from vicomap import dense_pts  # noqa: E402
 
 W = os.path.abspath(os.environ.get('SOLITUDE_WORK', os.path.join(REPO, 'work/solitude')))
-PDF = os.path.join(W, 'solitude_2025-26.pdf')
+PDF = os.path.join(W, 'solitude_2026-27.pdf')
 SVG_DIR = os.path.join(W, 'vicomap')
 
 CLS = {'#0095da': 'blue', '#0db14b': 'green', '#231f20': 'black'}

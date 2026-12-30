@@ -16,10 +16,10 @@ export PARK_CITY_WORK=${PARK_CITY_WORK:-$PWD/work/park-city}; W=$PARK_CITY_WORK
 mkdir -p "$W"
 
 # 1. the PDF (parkcitymountain.com returns an error page to curl: fetch it from inside its trail-map page)
-[ -f "$W/parkcity.pdf" ] || PLAYWRIGHT_PATH=${PLAYWRIGHT_PATH:-$(npm root -g)/playwright} node $T/fetch_pdf.cjs \
+[ -f "$W/parkcity_2026-27.pdf" ] || PLAYWRIGHT_PATH=${PLAYWRIGHT_PATH:-$(npm root -g)/playwright} node $T/fetch_pdf.cjs \
   https://www.parkcitymountain.com/the-mountain/about-the-mountain/trail-map.aspx \
-  https://www.parkcitymountain.com/-/aemasset/sitecore/park-city/maps/20251114_PC_winter-trail_map_001.pdf \
-  "$W/parkcity.pdf"
+  https://www.parkcitymountain.com/-/aemasset/digital-experience-assets-library/destination-resorts/park-city/mountain-operations/winter-2026-2027/20261130_PC_winter-trail_map_001.pdf \
+  "$W/parkcity_2026-27.pdf"
 
 # the files this data was built from: another file (a new edition) stops the rebuild until its decisions are
 # checked (docs/trail-map-playbook.md, "A new season's map"); FORCE=1 runs on it anyway
@@ -29,7 +29,7 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/parkcity.pdf" f4083cbffe906bb71bc4ffe20583372ffc11a95018f03d4e7ad9c7790a3ad3b4  # 3781294 bytes
+check "$W/parkcity_2026-27.pdf" 5a47142f789c7947e0e858f1c801702ca776ef9ca42e09073d51e2a8c9d2daed  # 13250328 bytes
 
 # 2. the map image (the page with its paintings upscaled), the line pieces, names and symbols (prepare.py)
 python3 $T/resorts/park-city/prepare.py

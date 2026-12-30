@@ -1,5 +1,5 @@
 #!/bin/bash
-# Snowbird: rebuild the app data (src/data/resorts/snowbird/) from the resort's 2025-26 trail map image, the
+# Snowbird: rebuild the app data (src/data/resorts/snowbird/) from the resort's 2026-27 trail map image, the
 # map's reading (names.py, resort.py, report.json) and the naming decisions (decisions.py). Run from
 # anywhere; working files go to $SNOWBIRD_WORK (default work/snowbird, git-ignored).
 #
@@ -15,10 +15,10 @@ T=tools/trailmap
 export SNOWBIRD_WORK=${SNOWBIRD_WORK:-$PWD/work/snowbird}; W=$SNOWBIRD_WORK
 mkdir -p "$W"
 
-# 1. the source (plain curl): the 2025-26 winter trail map the resort's winter trail map page shows
+# 1. the source (plain curl): the 2026-27 winter trail map the resort's winter trail map page shows
 #    (snowbird.com/the-mountain/maps/winter-trail-map: its CMS's JPEG, 1920x2318; the page's PDF holds the same image)
-[ -f "$W/trailmap_2025-26.jpg" ] || curl -sSfL -o "$W/trailmap_2025-26.jpg" \
-  'https://cms.snowbird.com/sites/default/files/2025-11/snowbird_trailmap_winter_2526.jpg'
+[ -f "$W/trailmap_2026-27.jpg" ] || curl -sSfL -o "$W/trailmap_2026-27.jpg" \
+  'https://cms.snowbird.com/sites/default/files/2026-10/TrailMap_1920x2318_2627.jpg'
 
 # the file this data was built from: another file (a new edition) stops the rebuild until its reading is checked
 # (docs/trail-map-playbook.md, "A new season's map"); FORCE=1 runs on it anyway
@@ -28,7 +28,7 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/trailmap_2025-26.jpg" 612073449c40140083930de53cc7e17c8176122ee73e73343553452809ba64db
+check "$W/trailmap_2026-27.jpg" a6edf368d80f5d305acbc21737ad8e245977e472eb91997aafe20c25280e24b2  # 4348213 bytes
 
 # 2. the map image, the lines routed along the painted ones, the labels on their letters (prepare.py)
 python3 -I $T/resorts/snowbird/prepare.py

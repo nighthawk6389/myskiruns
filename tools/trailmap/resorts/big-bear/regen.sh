@@ -5,7 +5,7 @@
 # work/big-bear, git-ignored).
 #
 #   tools/trailmap/resorts/big-bear/regen.sh            # data only
-#   IMAGES=1 tools/trailmap/resorts/big-bear/regen.sh   # also rewrite public/maps/big-bear-<panel>.jpg
+#   IMAGES=1 tools/trailmap/resorts/big-bear/regen.sh   # also rewrite public/maps/big-bear-snow-summit.jpg
 #   FORCE=1 ...                                          # go on although a source's SHA-256 differs (a new edition)
 #
 # A person's reviews in trailReviews.json are kept; Claude's ("by": "claude") are rebuilt, keeping their
@@ -51,8 +51,10 @@ check "$W/vicomap-1825/map.svg" cd03cb1b9a7a67d2c86bb5d481c2aa053799d82be3182366
 
 # 2. each panel's map image, its labels and symbols, its line pieces (prepare.py)
 python3 -I $T/resorts/big-bear/prepare.py | sed "s#$W/##"
+# (Bear Mountain's and Snow Valley's images stay the copies in public/maps/, made from the resort's files before it
+# re-encoded them in December 2026: the same maps, a little sharper)
 if [ -n "$IMAGES" ]; then
-  for p in snow-summit bear-mountain snow-valley; do
+  for p in snow-summit; do
     python3 -c "from PIL import Image; Image.open('$W/$p/map.png').convert('RGB').save('public/maps/big-bear-$p.jpg', quality=82, optimize=True, progressive=True)"
   done
 fi

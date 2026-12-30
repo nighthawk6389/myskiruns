@@ -1,13 +1,13 @@
-"""Jackson Hole Mountain Resort's 2025-26 trail map (jacksonhole.com's winter trail map page: one 3000x1900 PNG, James
-Niehues's painting; no PDF, no interactive map). names.py is the map read on zoomed crops: each name with its label
+"""Jackson Hole Mountain Resort's 2026-27 trail map (jacksonhole.com's winter trail map page: one 4800x3180 WebP, James
+Niehues's painting, here 3000 px wide; no PDF, no interactive map). names.py is the map read on zoomed crops: each name with its label
 and its run's line as points, which prepare.py routes along the painted line. Read by tools/trailmap/pdf_resort.py."""
 import json
 import os
 import re
 
-CLIP = (0, 0, 3000, 1900)  # the whole image, in px: the map's units are its pixels
+CLIP = (0, 0, 3000, 1988)  # the whole image, in px: the map's units are its pixels
 SCALE = 1
-SOURCE = ("Jackson Hole Mountain Resort trail map 2025-26 (jacksonhole.com, PNG): the lines read on crops and routed "
+SOURCE = ("Jackson Hole Mountain Resort trail map 2026-27 (jacksonhole.com, WebP): the lines read on crops and routed "
           'along the painted ones, tools/trailmap/resorts/jackson-hole/prepare.py; percent of the map image')
 GROUPED = True  # every line piece carries its trail's name (names.py)
 MATCH_ENDS = False
@@ -19,7 +19,7 @@ ALONG = 0
 AREAS = [('rendezvous', 'Rendezvous Mountain', 10450), ('apres-vous', 'Après Vous Mountain', 8481)]
 # Après Vous Mountain: east of the line from the Teton lift's summit down the Teton and Teewinot lifts' west side
 # (its runs, Werner's, Hanna's, Teewinot's, Saratoga Bowl's, and the Teewinot lift's at the base)
-_DIVIDE = [(1960, 280), (1960, 1040), (1640, 1330), (1560, 1520)]
+_DIVIDE = [(2089, 280), (2089, 1110), (1740, 1426), (1652, 1634)]
 
 # the trail report (report.json: the feed jacksonhole.com's report pages load): names and ratings, no areas
 REPORT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'report.json')))['trails']
@@ -68,8 +68,7 @@ SYMBOL_FIX = []
 SYMBOL_OF = []
 DISPLAY = {}
 GLADES = {'Grizzly Glade', 'Washakie Glade', 'Moran Woods', 'Woolsey Woods'}
-# the terrain parks: the report's, and the print's pills (Eagle's Rest's and Antelope Flats') and the Stash's icons
-PARKS = {n for n, _a, r in REPORT if r == 'TerrainPark'} | {"Eagle's Rest Terrain Park",
-                                                             'Antelope Flats Terrain Park'}
+# the terrain parks: the report's, and the print's pill (Eagle's Rest's) and the Stash's icons
+PARKS = {n for n, _a, r in REPORT if r == 'TerrainPark'} | {"Eagle's Rest Terrain Park"}
 DEFAULT_SYMBOL = {n: 'square' for n in PARKS}
 NO_LINE = {}

@@ -195,6 +195,14 @@
    "mapName": "TIMBERDOODLE GLADE",
    "note": "checked on a crop"
   },
+  "jacobs-ladder": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "ALEX'S ALLEY",
+   "note": "along Alex's Alley"
+  },
   "baby-doe": {
    "polylines": [
     27
@@ -244,14 +252,6 @@
    "confidence": "high",
    "mapName": "HOMESTEAD ROAD",
    "note": "along Homestead Road"
-  },
-  "jacobs-ladder": {
-   "polylines": [
-    15
-   ],
-   "confidence": "high",
-   "mapName": "JACOB'S LADDER",
-   "note": "along Jacob's Ladder"
   },
   "lovers-lane": {
    "polylines": [

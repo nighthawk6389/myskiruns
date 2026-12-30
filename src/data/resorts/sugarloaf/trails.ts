@@ -1,8 +1,9 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Sugarloaf's 2025-26 trail map from sugarloaf.com's trail-map page: one
-// vector PDF page over a low-resolution painting (the map image is the vector
-// layer over a smooth upscale of the painting). Trail lines are strokes in the
+// Sugarloaf's 2026-27 trail map (sugarloaf.com's mountain report links it), a
+// PDF of one flattened image; the lines and names come from the 2025-26 one,
+// the same page as vectors (the new edition redraws no line: Drop Line is
+// green now, a small park, black diamonds before). Trail lines are strokes in the
 // difficulty colours; names are outlined glyphs (text on the east side) on
 // label boxes in a gap of their lines, each run's symbol at one end of its
 // label (each glyph shape read once, then decoded:
@@ -63,7 +64,7 @@ export const trails: Trail[] = [
   { id: 'cross-haul', name: 'Cross Haul', difficulty: 'green', peak: 'sugarloaf' },
   { id: 'cutter', name: 'Cutter', difficulty: 'blue', peak: 'sugarloaf' },
   { id: 'double-bitter', name: 'Double Bitter', difficulty: 'black', peak: 'sugarloaf' },
-  { id: 'drop-line', name: 'Drop Line', difficulty: 'double-black', peak: 'sugarloaf', isTerrainPark: true },
+  { id: 'drop-line', name: 'Drop Line', difficulty: 'green', peak: 'sugarloaf', isTerrainPark: true },
   { id: 'edger-glade-1', name: 'Edger Glade 1', difficulty: 'black', peak: 'sugarloaf', isGlade: true },
   { id: 'edger-glade-2', name: 'Edger Glade 2', difficulty: 'black', peak: 'sugarloaf', isGlade: true },
   { id: 'extreme-chute', name: 'Extreme Chute', difficulty: 'double-black', peak: 'sugarloaf' },

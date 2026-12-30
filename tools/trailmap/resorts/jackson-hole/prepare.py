@@ -2,18 +2,19 @@
 
     python3 tools/trailmap/resorts/jackson-hole/prepare.py      # regen.sh runs it
 
-The resort publishes its 2025-26 trail map as one image (jacksonhole.com's winter trail map page: a 3000x1900 PNG,
-James Niehues's painting), with no PDF and no interactive map. Each run is a thin line (one or two px) in its colour,
+The resort publishes its 2026-27 trail map as one image (jacksonhole.com's winter trail map page: a 4800x3180
+WebP, James Niehues's painting), with no PDF and no interactive map. Each run is a thin line (one or two px) in its colour,
 green, blue or black, solid or dashed, its name printed in a gap of it in the same colour (no symbols: the name's
 colour is the rating). The names are solid and the colour masks find their letters; the lines blend into the snow and
 the masks find only stretches of them (raster_lines.py traced them into 136 pieces, a third of the runs), so they are
 read instead, as Whitefish's are: names.py holds each name's label and its run's line as points read on crops.
 
-- Image: the PNG as it is (resort.CLIP is the whole image, 1 px per unit).
-- Pieces: each line of names.py routed along its painted line between its points (tools/trailmap/route_trace.py with
-  raster_lines.py's jackson-hole masks: the cheapest path over a grid low on the run's colour, high elsewhere, so it
-  crosses only short gaps: its label's letters are in its colour too), one piece per line, carrying its trail's name
-  (resort.GROUPED).
+- Image: the WebP at 3000 px wide, the scale names.py was read at (resort.CLIP is the whole image, 1 px per unit).
+- Pieces: routes.json's lines, checked on the 2025-26 image's crops and moved onto this one (the same artwork:
+  tools/trailmap/carry_routes.py). A line it doesn't have (Split Rock, redrawn, and Yeti or Not, new) is names.py's,
+  as read or routed along its painted line between its points (tools/trailmap/route_trace.py with raster_lines.py's
+  jackson-hole masks: the cheapest path over a grid low on the run's colour, high elsewhere, so it crosses only short
+  gaps: its label's letters are in its colour too). One piece per line, carrying its trail's name (resort.GROUPED).
 - Labels: names.py's, each moved onto its letters: the letter-sized parts of its colour's mask within LETTER_REACH px
   of the line through its points, in order along it (a name printed on two lines, or a park's, keeps its point).
 
@@ -37,7 +38,8 @@ import names  # noqa: E402
 
 Image.MAX_IMAGE_PIXELS = None
 W = os.path.abspath(os.environ.get('JACKSON_HOLE_WORK', os.path.join(REPO, 'work/jackson-hole')))
-SOURCE = 'trailmap_2025-26.png'
+SOURCE = 'map_2026-27.webp'
+ROUTES = json.load(open(os.path.join(HERE, 'routes.json')))['routes']
 CLS = {'green': 'green', 'blue': 'blue', 'black': 'black', 'park': 'blue'}
 LETTER = (5, 22)  # px: a letter's height or width
 LETTER_REACH = 12  # px: a letter's centre from the line through the label's points
@@ -47,7 +49,7 @@ LABEL_END = 10  # px: a line's point at one of its label's points
 def image():
     out = os.path.join(W, 'map.png')
     if not os.path.exists(out) or os.environ.get('IMAGES'):
-        Image.open(os.path.join(W, SOURCE)).convert('RGB').save(out)
+        Image.open(os.path.join(W, SOURCE)).convert('RGB').resize((3000, 1988), Image.LANCZOS).save(out)  # of 4800x3180
     return out
 
 
@@ -82,14 +84,16 @@ def pieces(png):
     for name, colour, labels, lines in names.READING:
         cls = CLS[colour]
         ends = [q for lab in labels if len(lab) >= 2 for q in lab]
-        for line in lines:
-            # a line given 'as read' is taken as it is, not routed (where the route would snap onto another
-            # label's letters or the trees' shadows close by)
-            pts = [list(q) for q in line[1:]] if line[0] == 'as read' else route(R, cls, line, ends)
+        for n, line in enumerate(lines):
+            # the line as routed on the 2025-26 image, moved onto this one (routes.json), or else routed here; one given
+            # 'as read' is taken as it is, not routed (where the route would snap onto another label's letters or the
+            # trees' shadows close by)
+            pts = (ROUTES[name][n] if name in ROUTES else [list(q) for q in line[1:]] if line[0] == 'as read' else
+                   route(R, cls, line, ends))
             out.append({'id': len(out), 'cls': cls, 'name': name,
                         'lengthPx': round(sum(math.dist(a, b) for a, b in zip(pts, pts[1:]))),
                         'points': [[round(100 * x / Wd, 3), round(100 * y / H, 3)] for x, y in pts]})
-    json.dump({'_source': "Jackson Hole 2025-26: names.py's lines routed along the painted ones (prepare.py)",
+    json.dump({'_source': "Jackson Hole 2026-27: names.py's lines routed along the painted ones (prepare.py)",
                'polylines': out}, open(os.path.join(W, 'pieces.json'), 'w'))
     print(f'  {len(names.READING)} names, {len(out)} lines {dict(collections.Counter(p["cls"] for p in out))}')
     return R

@@ -83,6 +83,8 @@ TRACED = [
     # Log Road from its square along its name to its line, and Six Road along its name to its line (b1.png, b2.png)
     ('Log Road', [(906, 424), (877, 437), (840, 456), (802, 474), (796, 476)]),
     ('Six Road', [(836, 856), (859, 870), (880, 884), (886, 889)]),
+    # Cruiser's foot, which comes out from behind lift 9's circle (stub.png)
+    ('Cruiser', [(2080, 835), (2100, 847), (2121, 859), (2135, 866)]),
     # Off Chute's foot: the short black line at its label's end, under the mask's 60 px (c1.png)
     ('Off Chute', [(681, 758), (697, 763), (713, 770), (722, 775)]),
 ]

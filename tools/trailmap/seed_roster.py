@@ -59,6 +59,7 @@ def main() -> None:
     ap.add_argument('--labels', required=True, help='output labels.json')
     ap.add_argument('--glade-difficulty', default='black',
                     help='for glades printed with no symbol (the review can change it)')
+    ap.add_argument('--keep-id', default='{}', help='JSON {name: id}: a renamed run keeps its earlier id')
     a = ap.parse_args()
 
     areas = [dict(zip(('id', 'name', 'elevation'), s.split('='))) for s in a.areas.split(',')]
@@ -90,6 +91,7 @@ def main() -> None:
                 continue
             info[n]['colors'][line.get('color')] += 1
 
+    kept = {norm(k): v for k, v in json.loads(a.keep_id).items()}
     trails, labels = [], {}
     for n, e in info.items():
         sym = sorted(((s, c) for s, c in e['symbols'].items() if s in SYMBOL),
@@ -108,7 +110,7 @@ def main() -> None:
                     break
             else:
                 clusters.append({'pts': [p], 'mean': list(p)})
-        tid = slug(n)
+        tid = kept.get(n) or slug(n)
         trails.append({
             'id': tid, 'name': e['printed'].most_common(1)[0][0] if e['printed'] else title(n), 'difficulty': difficulty,
             'peak': e['area'].most_common(1)[0][0] if e['area'] else area_ids[0],

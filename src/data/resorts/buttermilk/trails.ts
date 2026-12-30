@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Buttermilk's 2025-26 trail map (aspensnowmass.com: the resort's "layered"
+// Buttermilk's 2026-27 trail map (aspensnowmass.com: the resort's "layered"
 // PDF, one page, drawn like Snowmass's). The lines are the PDF's own: blue,
 // black and green strokes, and the green dots of the "least difficult way
 // down" (Homestead Road from the top to the base, and Bear's lower part).
@@ -11,7 +11,8 @@ import type { Trail, PeakData } from '../../../types';
 // Ridge Trail's green upper line and its blue lower one, are the report's two
 // Ridge Trails; Ptarmigan Glade is printed but not on the report. The uphill
 // routes and the parks the map doesn't print (Panda Park, Teaser Park, Family
-// Cross, the Mini Pipe, the Snow Cross, Alex's Alley) are left out. Where one
+// Cross, the Mini Pipe, the Snow Cross) are left out. Alex's Alley was Jacob's
+// Ladder until 2026-27 (its id is still jacobs-ladder: KEEP_ID). Where one
 // line carries two runs, decisions.py cuts it where they part (Klaus' Way and
 // Racer's Edge, Buckskin and Rabbit Run, Spruce and the Super Pipe, Blue
 // Grouse and Westward Ho, Savio and its cut-across). Panda Hill, printed with
@@ -49,13 +50,13 @@ export const trails: Trail[] = [
   { id: 'sterner-gulch', name: 'Sterner Gulch', difficulty: 'blue', peak: 'tiehack' },
   { id: 'tiehack-trail', name: 'Tiehack Trail', difficulty: 'black', peak: 'tiehack' },
   { id: 'timberdoodle-glade', name: 'Timberdoodle Glade', difficulty: 'black', peak: 'tiehack', isGlade: true },
+  { id: 'jacobs-ladder', name: "Alex's Alley", difficulty: 'black', peak: 'main', isTerrainPark: true },
   { id: 'baby-doe', name: 'Baby Doe', difficulty: 'blue', peak: 'main' },
   { id: 'bear', name: 'Bear', difficulty: 'blue', peak: 'main' },
   { id: 'columbine', name: 'Columbine', difficulty: 'blue', peak: 'main' },
   { id: 'friedls', name: "Friedl's", difficulty: 'blue', peak: 'main' },
   { id: 'government', name: 'Government', difficulty: 'black', peak: 'main', isTerrainPark: true },
   { id: 'homestead-road', name: 'Homestead Road', difficulty: 'green', peak: 'main' },
-  { id: 'jacobs-ladder', name: "Jacob's Ladder", difficulty: 'black', peak: 'main', isTerrainPark: true },
   { id: 'lovers-lane', name: "Lover's Lane", difficulty: 'blue', peak: 'main' },
   { id: 'lower-savio', name: 'Lower Savio', difficulty: 'blue', peak: 'main' },
   { id: 'midway-avenue', name: 'Midway Avenue', difficulty: 'blue', peak: 'main' },

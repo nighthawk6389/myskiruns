@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Solitude Mountain Resort's 2025-26 trail map (solitudemountain.com's PDF:
+// Solitude Mountain Resort's 2026-27 trail map (solitudemountain.com's PDF:
 // one flattened image of James Niehues's painting, with the Highway to Heaven
 // inset top left). The lines and names are its interactive map's
 // (resorts-interactive.com map 1811), whose SVG is this map's vector layer

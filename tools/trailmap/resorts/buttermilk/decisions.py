@@ -22,7 +22,7 @@ CHECKED = [
     # Buckskin's line runs on at its foot round the loop past RABBIT RUN (see CUTS)
     ((1168, 1201), 'Buckskin'),
     ((888, 1385), 'Rabbit Run'),
-    # Main: the black line from the top through UNCLE CHUCK'S GLADES (a black box) down to Jacob's Ladder
+    # Main: the black line from the top through UNCLE CHUCK'S GLADES (a black box) down to Alex's Alley
     ((2003, 845), 'Uncle Chucks Glades'),
     ((1971, 953), 'Uncle Chucks Glades'),
     # the line from Lover's Lane's foot under MIDWAY AVENUE down to Homestead Road
@@ -45,7 +45,7 @@ CHECKED = [
 ]
 UNNAMED = [
     ((706, 1407), "from Buckskin's foot down below the Tiehack park to Oregon Trail: no name printed"),
-    ((1910, 1029), "from the Jacob's Ladder junction down to Homestead Road: no name printed"),
+    ((1910, 1029), "from the Alex's Alley junction down to Homestead Road: no name printed"),
     ((2601, 859), "from Westward Ho's foot under the lift to Camp Bird: no name printed"),
     ((1685, 847), "from Savio's foot across to Buckskin: no name printed"),
     ((1560, 705), "the traverse from the East Summit round the lift to Ptarmigan's and Buckskin's tops: no name "

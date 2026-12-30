@@ -1,4 +1,4 @@
-"""Snowbird's 2025-26 trail map (snowbird.com's winter trail map page: one 1920x2318 JPEG, James Niehues's painting,
+"""Snowbird's 2026-27 trail map (snowbird.com's winter trail map page: one 1920x2318 JPEG, James Niehues's painting,
 the front side and Mineral Basin; no vector PDF, no interactive map). names.py is the map read on zoomed crops: each
 name with its label and its run's line as points, which prepare.py routes along the painted line. Read by
 tools/trailmap/pdf_resort.py."""
@@ -8,7 +8,7 @@ import re
 
 CLIP = (0, 0, 1920, 2318)  # the whole image, in px: the map's units are its pixels
 SCALE = 1
-SOURCE = ('Snowbird trail map 2025-26 (snowbird.com, JPEG): the lines read on crops and routed along the painted ones, '
+SOURCE = ('Snowbird trail map 2026-27 (snowbird.com, JPEG): the lines read on crops and routed along the painted ones, '
           'tools/trailmap/resorts/snowbird/prepare.py; percent of the map image')
 GROUPED = True  # every line piece carries its trail's name (names.py)
 MATCH_ENDS = False

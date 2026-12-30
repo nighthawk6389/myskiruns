@@ -1,5 +1,5 @@
 #!/bin/bash
-# Aspen Mountain: rebuild the app data (src/data/resorts/aspen-mountain/) from the resort's 2025-26 trail map PDF, the
+# Aspen Mountain: rebuild the app data (src/data/resorts/aspen-mountain/) from the resort's 2026-27 trail map PDF, the
 # map's reading (resort.py, panels/<panel>/resort.py) and the naming decisions (panels/<panel>/decisions.py). Run from
 # anywhere; working files go to $ASPEN_MOUNTAIN_WORK (default work/aspen-mountain, git-ignored).
 #
@@ -16,8 +16,8 @@ export ASPEN_MOUNTAIN_WORK=${ASPEN_MOUNTAIN_WORK:-$PWD/work/aspen-mountain}; W=$
 mkdir -p "$W"
 
 # 1. the source (plain curl): the trail map PDF aspensnowmass.com's Aspen Mountain trail-maps page links
-[ -f "$W/aspen-mountain_2025-26.pdf" ] || curl -sSfL -o "$W/aspen-mountain_2025-26.pdf" \
-  "https://www.aspensnowmass.com/-/media/aspen-snowmass/documents/pdfs/25-26/2526-mountain-maps/2526aspenmountainwebsite.pdf"
+[ -f "$W/aspen_2026-27.pdf" ] || curl -sSfL -o "$W/aspen_2026-27.pdf" \
+  "https://www.aspensnowmass.com/-/media/aspen-snowmass/documents/pdfs/2026-2027/2627-trail-maps/2627aspenmain-maplayeredfinalweb.pdf"
 
 # the file this data was built from: another file (a new edition) stops the rebuild until its decisions are checked
 # (docs/trail-map-playbook.md, "A new season's map"); FORCE=1 runs on it anyway
@@ -27,7 +27,7 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/aspen-mountain_2025-26.pdf" eb07e849f42f13074f3f095b12c8e080433bcf664455ccee40d589e753f5ea9e
+check "$W/aspen_2026-27.pdf" 35799b3bfef752b8a75e2b18d5354ac5a01d318d8254e0fa0fa9cad78ea7e925  # 1962321 bytes
 
 # 2. per panel the map image, the line pieces, the names and their ratings (prepare.py)
 python3 $T/resorts/aspen-mountain/prepare.py | sed "s#$W/##"

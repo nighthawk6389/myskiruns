@@ -1,6 +1,6 @@
 # Alta: rebuild
 
-Alta Ski Area's 2025-26 trail map (the PDF alta.com's plan-your-trip page links, James Niehues's painting under an
+Alta Ski Area's 2026-27 trail map (the PDF alta.com's plan-your-trip page links, James Niehues's painting under an
 Illustrator vector layer) draws its runs' lines as black, blue and green strokes (solid, dashed traverses, dotted ways
 down), prints every name as outlined black glyphs along its run's line and sets the rounded difficulty symbols by the
 names. The app data is built from the PDF, the map's reading (`resort.py`, `letters.json`) and the decisions settled on

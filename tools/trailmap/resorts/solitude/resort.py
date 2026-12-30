@@ -1,4 +1,4 @@
-"""Solitude Mountain Resort's 2025-26 trail map (the resort's PDF: one flattened image, 3000x2320 px; James Niehues's
+"""Solitude Mountain Resort's 2026-27 trail map (the resort's PDF: one flattened image, 3000x2320 px; James Niehues's
 painting with the Highway to Heaven inset top left) with its interactive map's SVG as the vector layer
 (resorts-interactive.com map 1811: every trail's line, letters and symbol grouped under the trail's name). prepare.py
 extracts it; read by tools/trailmap/pdf_resort.py."""
@@ -10,9 +10,10 @@ CLIP = (0, 0, 3000, 2320)  # the whole image, in px: the map's units here are it
 SCALE = 1
 # the SVG's units on the image (px): registered on its painting (register_pages.py --ref background.png
 # --ref-scale 2.76778: 622 inliers, median 0.26 px; the painting's offset in the SVG added), then fitted on the
-# image's blue line ink (vicomap.py fit-ink: median 0.44 px to the nearest ink pixel)
-VICOMAP_AFFINE = (0.6150167, -0.0000117, 434.0412, 0.0000238, 0.6150899, -14.3717)
-SOURCE = ("Solitude 2025-26 trail map image (solitudemountain.com's PDF) with its interactive map's SVG lines "
+# image's blue line ink (vicomap.py fit-ink: median 0.44 px to the nearest ink pixel); carried over from the 2025-26
+# image, which this season's shows 0.5 % larger and 14 px higher (editions_diff.py)
+VICOMAP_AFFINE = (0.6181319, -0.0000127, 435.0311, 0.0000197, 0.6182576, -28.7711)
+SOURCE = ("Solitude 2026-27 trail map image (solitudemountain.com's PDF) with its interactive map's SVG lines "
           '(resorts-interactive.com map 1811), tools/trailmap/resorts/solitude/prepare.py; percent of the map image')
 GROUPED = True  # every line piece carries its group's name (pdf_resort.py names it by that)
 SYMBOL_REACH = 12  # px from a name's first or last letter to its symbol
@@ -65,7 +66,7 @@ DROP = []
 RENAME = {'Sundancer Lower': 'Sundancer'}
 # the Highway to Heaven, printed only in the inset (top left, outside the interactive map): the double-black terrain
 # under the traverse from the Fantasy Ridge gate toward Twin Lakes Pass, a name and two diamonds with no line
-EXTRA = [('Highway to Heaven', 280, 275, 'double-diamond')]
+EXTRA = [('Highway to Heaven', 280, 262, 'double-diamond')]
 SYMBOL_FIX = []
 SYMBOL_OF = []
 RATING = {'Tude Dudes': 'circle'}  # its name printed green (the interactive map's letters are blue), as the report

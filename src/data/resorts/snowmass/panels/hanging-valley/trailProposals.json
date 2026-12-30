@@ -28,8 +28,8 @@
   "frog-pond-glades": {
    "noLine": true,
    "label": [
-    56.04,
-    42.51
+    56.22,
+    42.6
    ],
    "confidence": "high"
   },
@@ -77,8 +77,8 @@
   },
   "high-pass-lower-bd": {
    "polylines": [
-    14,
-    21
+    21,
+    28
    ],
    "confidence": "high",
    "mapName": "HIGH PASS (LOWER BD)",
@@ -86,7 +86,7 @@
   },
   "lower-ladder": {
    "polylines": [
-    29
+    14
    ],
    "confidence": "high",
    "mapName": "LOWER LADDER",
@@ -142,7 +142,7 @@
   },
   "upper-ladder": {
    "polylines": [
-    28
+    29
    ],
    "confidence": "high",
    "mapName": "UPPER LADDER",

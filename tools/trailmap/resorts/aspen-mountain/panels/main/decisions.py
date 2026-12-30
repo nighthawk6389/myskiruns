@@ -29,13 +29,17 @@ CHECKED = [
     ((1506, 2374), 'W 5th Ave'),
     # 1 & 2 LEAF is two runs, two lines (the summit inset prints the name on both): the second from the top of the
     # gondola past the pill down to Silver Dip, SILVER DIP below
-    ((835, 1140), '1 & 2 Leaf'), ((908, 1235), 'Silver Dip'),
+    ((835, 1140), '1 & 2 Leaf'),
     # COPPER from the top down to Copper Connector's junction, COPPER BOWL from there to Spar Gulch
     ((914, 1703), 'Copper Bowl'), ((741, 1217), 'Copper'),
     ((1299, 1466), 'Upper Roch Run'), ((1330, 1650), 'Roch Run'),
     ((1531, 2158), 'Strawpile'), ((1467, 2308), 'Beattie Way'), ((1500, 2327), 'Strawpile'),
     # GENTELMEN'S RIDGE and GENT'S RIDGE are printed on one line (resort.py RENAME): Gent's Ridge, up to North Star's
     ((722, 1630), "Gent's Ridge"), ((680, 1204), 'North Star'),
+    # TOWER 7 ROAD runs on down across Schuss Gully to Little Nell's foot (2026-27; it ended at the old lift before)
+    ((1107, 2481), 'Tower 7 Road'),
+    # the runs in the area closed for the 2026-27 winter ("homeowner access, no entry") are drawn and named, faded
+    ((1488, 2425), 'Norway'),
     ((1315, 2373), 'Normandy'), ((1266, 2158), 'Magnifico'),
     # Aztec down to the Ruthie's lift's foot, Spring Pitch from there
     ((1553, 1796), 'Aztec'), ((1471, 1960), 'Spring Pitch'),
@@ -64,7 +68,6 @@ CUTS = [
     ((1413, 1645), (1537, 1708)), ((1454, 1718), (1353, 1754)), ((1385, 1903), (1498, 2047)),
     ((1657, 2237), (1584, 2360)),
     ((1506, 2374), (1429, 2394)),
-    ((835, 1140), (892, 1217)),
     ((914, 1703), (820, 1505)),
     ((1299, 1466), (1306, 1548)),
     ((1531, 2158), (1512, 2225)),
@@ -79,4 +82,6 @@ CUTS = [
 TRACED = [('Summer Road', [(1353, 1754), (1333, 1782), (1322, 1818), (1327, 1843), (1352, 1852), (1375, 1866),
                            (1384, 1884), (1385, 1910), (1388, 1934), (1396, 1954), (1409, 1970), (1425, 1985),
                            (1480, 2029), (1498, 2047)])]
-TRIMS = []
+TRIMS = [
+    ((835, 1140), (892, 1217)),  # 1 & 2 Leaf's path ends along the first stretch of Silver Dip's own line
+]

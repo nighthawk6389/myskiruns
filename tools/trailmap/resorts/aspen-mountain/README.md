@@ -1,6 +1,6 @@
 # Aspen Mountain: rebuild
 
-Aspen Mountain's 2025-26 trail map (the PDF aspensnowmass.com's trail-maps page links, drawn like Snowmass's) draws
+Aspen Mountain's 2026-27 trail map (the PDF aspensnowmass.com's trail-maps page links, drawn like Snowmass's) draws
 its trail lines as vectors (blue and black strokes; the extreme terrain a black line in a yellow casing) and prints
 every name as white text on a pill in its run's colour, with no symbol by any name: the rating is the pill's colour.
 The app data, three panels (the whole mountain and its two insets, the summit and Hero's), is built from the PDF,

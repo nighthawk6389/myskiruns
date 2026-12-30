@@ -3,7 +3,7 @@ tools/trailmap/pdf_resort.py.
 
     python3 tools/trailmap/resorts/snowmass/prepare.py      # regen.sh runs it
 
-The 2025-26 trail map (aspensnowmass.com: one Illustrator page, "layered") draws its trail lines as vectors over a
+The 2026-27 trail map (aspensnowmass.com: one Illustrator page, "layered") draws its trail lines as vectors over a
 100 dpi painting and prints every name as text, white on a pill in the run's colour, set on the run's own line.
 
 Panels (resort.py PANELS; each one's settings in panels/<panel>/resort.py, its files in work/.../<panel>/):
@@ -46,18 +46,22 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
 T = os.path.join(REPO, 'tools/trailmap')
 ROOT = os.path.abspath(os.environ.get('SNOWMASS_WORK', os.path.join(REPO, 'work/snowmass')))
-PDF = os.path.join(ROOT, 'snowmass_2025-26.pdf')
-PAINTINGS = (115, 116)  # the main painting's and the inset's image xrefs (both 100 dpi)
-INSET = (362, 0, 555, 129)  # pt: the Hanging Valley inset
-LEGEND = (1225, 0, 1368, 232)  # pt: the legend, top right
-LOGO = (0, 0, 166, 57)  # pt: the Snowmass logo, top left
+PDF = os.path.join(ROOT, 'snowmass_2026-27.pdf')
+PAINTINGS = (87, 88)  # the main painting's and the inset's image xrefs (both 150 dpi)
+INSET = (29, 32, 362, 254)  # pt: the Hanging Valley inset, top left
+LEGEND = (1140, 88, 1341, 338)  # pt: the legend, top right
+LOGO = (1138, 0, 1368, 75)  # pt: the Snowmass logo, top right
+PARKS = (380, 35, 675, 132)  # pt: the terrain parks' list, by the inset
+SPONSORS = (794, 577, 993, 634)  # pt: the resort partners' logos (one in the casings' yellow)
 
+# strokes: the trail lines' widths; thin, casing: a thin yellow stroke's and a casing's greatest width; letter: a
+# name's letter; all pt (the inset's are the main map's by its scale)
 SETUP = {
     'main': {'strokes': ('--min-width', '1.05', '--max-width', '1.2'), 'diamond': (4.5, 8.5),
-             'exclude': [INSET, LEGEND, LOGO]},
+             'thin': '0.8', 'casing': '3', 'letter': 5, 'exclude': [INSET, LEGEND, LOGO, PARKS, SPONSORS]},
     # (the inset's thin dashed black line along the ridge above High Pass is no run: --solid)
-    'hanging-valley': {'strokes': ('--min-width', '0.6', '--max-width', '1.3', '--solid'), 'diamond': (2.0, 4.0),
-                       'exclude': []},
+    'hanging-valley': {'strokes': ('--min-width', '1.03', '--max-width', '2.23', '--solid'), 'diamond': (3.4, 6.9),
+                       'thin': '1.35', 'casing': '5.15', 'letter': 4.5, 'exclude': []},
 }
 DARK = [(0.14, 0.12, 0.12), (0.14, 0.12, 0.13)]
 # the pills' colours, as rendered (RGB 0-255): a pixel takes the nearest
@@ -111,12 +115,12 @@ def lines(panel, R, W):
     # (a few black lines are pure black: Cabin, Camp 3, the foot of Garrett Gulch, the inset's West I & II)
     # (each class its own name: two --color of one name would keep the last)
     run('python3', '-I', f'{T}/pdf_outline_lines.py', PDF, '--clip', clip, '--scale', str(R.SCALE),
-        '--color', 'black=1.0,0.9,0.0', '--color', 'black2=0.97,0.86,0.0', '--max-width', '3', *ex, '--out', o)
+        '--color', 'black=1.0,0.89,0.0', '--color', 'black2=0.97,0.86,0.0', '--max-width', SETUP[panel]['casing'], *ex, '--out', o)
     # a few cased lines are a thin yellow stroke over a wide black one instead (AMF's and Gowdy's, the Cirque's exit,
     # the inset's West I & II): the yellow stroke
     y = os.path.join(W, 'thin_casings.json')
     run('python3', '-I', f'{T}/extract_pdf_vectors.py', PDF, '--clip', clip, '--scale', str(R.SCALE),
-        '--color', 'black=1.0,0.9,0.0', '--min-width', '0.4', '--max-width', '0.8', *ex, '--out', y)
+        '--color', 'black=1.0,0.89,0.0', '--min-width', '0.4', '--max-width', SETUP[panel]['thin'], *ex, '--out', y)
     w, h = (R.CLIP[2] - R.CLIP[0]) * R.SCALE, (R.CLIP[3] - R.CLIP[1]) * R.SCALE
     raw = []
     for f, expert in ((s, False), (o, True), (y, True)):
@@ -135,7 +139,7 @@ def lines(panel, R, W):
         P.append({'id': len(P), 'cls': cls, 'lengthPx': round(length(pts)),
                   'points': [[round(100 * x / w, 3), round(100 * y / h, 3)] for x, y in pts],
                   **({'expert': True} if expert else {})})
-    json.dump({'_source': f'Snowmass 2025-26 trail map PDF: strokes and expert casings, '
+    json.dump({'_source': f'Snowmass 2026-27 trail map PDF: strokes and expert casings, '
                           f'tools/trailmap/resorts/snowmass/prepare.py; percent of the map image', 'polylines': P},
               open(os.path.join(W, 'pieces.json'), 'w'))
     by = {}
@@ -210,9 +214,9 @@ def labels(panel, R, W, L, img, z, page, P):
               for p in P]
     # the EX marks (extreme terrain); the double diamonds are printed along the expert runs' cased lines, some far
     # from the names, so the casing tells those
-    marks = [tuple(lab['c']) for lab in L if lab['text'].replace(' ', '') == 'EX' and in_panel(panel, R, lab['c'])]
+    marks = [tuple(lab['c']) for lab in L if lab['text'].replace(' ', '') in ('EX', 'XE') and in_panel(panel, R, lab['c'])]
     marks += [q for q in ex_marks(page, *SETUP[panel]['diamond']) if in_panel(panel, R, q)]
-    reach = 2.5 * (5 if panel == 'main' else 2.6)  # pt from a name's letter to its mark: two and a half letters
+    reach = 2.5 * SETUP[panel]['letter']  # pt from a name's letter to its mark: two and a half letters
 
     def own_line_cased(lab):
         """Is the name's own line (the piece most of its letters lie on, within 0.6 of the type size) a casing?"""
@@ -238,7 +242,7 @@ def labels(panel, R, W, L, img, z, page, P):
     for lab in [part for lab in L for part in split(lab)]:
         if not in_panel(panel, R, lab['c']) or col(lab['color']) != (1.0, 1.0, 1.0):
             continue
-        if lab['text'].replace(' ', '') == 'EX' or not ('Semibold' in lab['font'] or lab['size'] >= 6):
+        if lab['text'].replace(' ', '') in ('EX', 'XE') or not ('Semibold' in lab['font'] or lab['size'] >= 6):
             continue  # (the lodges', areas' and notices' callouts are bold, smaller than the lifts' names)
         k = pill(img, z, lab)
         if k not in ('green', 'blue', 'black'):

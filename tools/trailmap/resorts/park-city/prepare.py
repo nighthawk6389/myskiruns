@@ -1,4 +1,4 @@
-"""Park City Mountain: the map image, line pieces, printed names and symbols from the 2025-26 trail-map PDF, for
+"""Park City Mountain: the map image, line pieces, printed names and symbols from the 2026-27 trail-map PDF, for
 tools/trailmap/pdf_resort.py.
 
     python3 tools/trailmap/resorts/park-city/prepare.py      # regen.sh runs it
@@ -36,14 +36,14 @@ sys.path.insert(0, HERE)
 from resort import CLIP, SCALE  # noqa: E402
 
 W = os.path.abspath(os.environ.get('PARK_CITY_WORK', os.path.join(REPO, 'work/park-city')))
-PDF = os.path.join(W, 'parkcity.pdf')
+PDF = os.path.join(W, 'parkcity_2026-27.pdf')
 LETTERS = os.path.join(HERE, 'letters.json')
 
 GREEN, BLUE, BLACK, BLACK2, ORANGE = (0, 0.62, 0.34), (0, 0.55, 0.77), (0.01, 0.02, 0.02), (0, 0, 0), (0.98, 0.67, 0.3)
 LINES = {'green': [GREEN], 'blue': [BLUE], 'black': [BLACK, BLACK2], 'freestyle': [ORANGE]}
-INSET = (1383.3, 30.3, 1667.4, 209.2)  # the High Meadow Park inset's frame (inside its 1.4 pt border), PDF points
+INSET = (1362.3, 9.3, 1646.4, 188.2)  # the High Meadow Park inset's frame (inside its 1.4 pt border), PDF points
 # on the map, wholly inside: the legend, and the closed-terrain notice
-EXCLUDE = [(83, 794, 632, 866), (1470, 748, 1688, 858)]
+EXCLUDE = [(62, 773, 611, 845), (1449, 727, 1667, 837)]
 
 
 def run(*cmd):

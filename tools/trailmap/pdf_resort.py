@@ -17,7 +17,8 @@ The resort's folder holds
                 DEFAULT_SYMBOL, RATING, COLOR_SYMBOL, AS_PRINTED, AREA_OF, SPLIT, GLADE_LINES, NO_STRETCH_BESIDE,
                 RENAME_AT, NOT_GLADES, NOT_PARKS, NAMES, ALONG_FIRST, GROUPED (pieces and symbols that carry their trail's
                 name: an interactive map's groups, Steamboat; symbols numbered as in the map's key, Banff Sunshine),
-                WHOLE_LINES (every run's line is drawn whole: trails:apply joins only ends that touch); in a map in
+                WHOLE_LINES (every run's line is drawn whole: trails:apply joins only ends that touch), KEEP_ID (a run
+                the resort renamed keeps its id, and with it people's marks: {new name: id}); in a map in
                 panels' top resort.py, MARK_ON_EACH (a name with no line gets its marker on every panel printing it)
   decisions.py  CHECKED / UNNAMED / CUTS / TRACED (and TRIMS), all keyed by points in map px (see its docstring)
   header.txt    the comment at the top of trails.ts
@@ -111,8 +112,10 @@ def glade_name(R, nm):
     return 'GLADE' in nm.upper() and nm not in getattr(R, 'NOT_GLADES', ())
 
 
-def tid(name):
-    return sr.slug(sr.norm(name))
+def tid(name, R=None):
+    """The trail's id: its name's slug, or the one resort.KEEP_ID gives it: {name: id} for a run the resort renamed
+    in a later edition, which keeps its id under the new name (people's marks and votes are kept by it)."""
+    return getattr(R, 'KEEP_ID', {}).get(name) or sr.slug(sr.norm(name))
 
 
 def join_text(parts):
@@ -780,7 +783,7 @@ class Resort:
         # differ only in it)
         # resort.NOT_PARKS: runs a terrain park is only a stretch of (drawn in the park's colour): not parks themselves
         not_parks = getattr(R, 'NOT_PARKS', ())
-        lines = [{'id': pid, 'mapName': next(iter(v)), 'rosterId': tid(next(iter(v))),
+        lines = [{'id': pid, 'mapName': next(iter(v)), 'rosterId': tid(next(iter(v)), R),
                   'color': None if P[pid]['cls'] == 'freestyle' and next(iter(v)) in not_parks else P[pid]['cls'],
                   'confidence': 'certain',
                   'note': 'checked on a crop' if self.why.get(pid) == 'checked' else self.why.get(pid, '')}
@@ -807,9 +810,9 @@ class Resort:
         markers = []
         for L in self.labels:
             nm = L['mapName']
-            if nm in drawn or nm in before or L['glade'] or any(tid(nm) == m['id'] for m in markers):
+            if nm in drawn or nm in before or L['glade'] or any(tid(nm, self.R) == m['id'] for m in markers):
                 continue
-            markers.append({'id': tid(nm), 'pieces': [], 'traced': [], 'confidence': 'high',
+            markers.append({'id': tid(nm, self.R), 'pieces': [], 'traced': [], 'confidence': 'high',
                             'note': getattr(self.R, 'NO_LINE', {}).get(
                                 nm, 'Named on the map with no line drawn: marker at its name')})
         json.dump({'trails': markers}, open(self.work('trace.json'), 'w'), indent=1)
@@ -825,14 +828,19 @@ def run(*cmd):
     return p.stdout
 
 
-def roster(rid, readings, areas, header, labels):
-    """trails.ts in src/data/resorts/<resort>/ from the readings (seed_roster.py), with the resort's header.txt;
-    seed_roster.py's labels.json goes to labels. Returns the data folder."""
+def keep_ids(R):
+    """seed_roster.py's --keep-id for resort.KEEP_ID."""
+    return ['--keep-id', json.dumps(R.KEEP_ID)] if getattr(R, 'KEEP_ID', None) else []
+
+
+def roster(rid, readings, R, header, labels):
+    """trails.ts in src/data/resorts/<resort>/ from the readings (seed_roster.py), with the resort's header.txt
+    (R: its resort.py: AREAS, KEEP_ID); seed_roster.py's labels.json goes to labels. Returns the data folder."""
     T = 'tools/trailmap'
     D = os.path.join(REPO, 'src/data/resorts', rid)
     os.makedirs(D, exist_ok=True)
-    areas = ','.join('='.join(map(str, a)) for a in areas)
-    print(run('python3', f'{T}/seed_roster.py', '--readings', readings, '--areas', areas,
+    areas = ','.join('='.join(map(str, a)) for a in R.AREAS)
+    print(run('python3', f'{T}/seed_roster.py', '--readings', readings, '--areas', areas, *keep_ids(R),
               '--trails', f'{D}/trails.ts', '--labels', labels).splitlines()[0])
     ts = open(f'{D}/trails.ts').read()
     head = ts[ts.index('// Seeded'):ts.index('export const peaks')]
@@ -877,7 +885,7 @@ def map_data(r, D, labels):
 def pipeline(r):
     """The readings -> the app's data in src/data/resorts/<resort>/: trails.ts (roster()), then the map's
     pieces, proposals, reviews and paths (map_data())."""
-    D = roster(r.id, r.work('tiles/result.json'), r.R.AREAS, os.path.join(r.dir, 'header.txt'), r.work('labels.json'))
+    D = roster(r.id, r.work('tiles/result.json'), r.R, os.path.join(r.dir, 'header.txt'), r.work('labels.json'))
     map_data(r, D, r.work('labels.json'))
 
 
@@ -898,13 +906,13 @@ def pipeline_panels(rid, top):
         if not getattr(top, 'MARK_ON_EACH', False):
             before |= {L['mapName'] for L in r.labels}
     root = work_root(rid)
-    D = roster(rid, os.path.join(root, '*', 'tiles', 'result.json'), top.AREAS,
+    D = roster(rid, os.path.join(root, '*', 'tiles', 'result.json'), top,
                os.path.join(HERE, 'resorts', rid, 'header.txt'), os.path.join(root, 'labels.json'))
     areas = ','.join('='.join(map(str, a)) for a in top.AREAS)
     for r in rs:
         print(f'== {r.panel}')
         # this panel's label positions (seed_roster.py on its reading alone): markers go on their own panel
-        run('python3', 'tools/trailmap/seed_roster.py', '--readings', r.work('tiles/result.json'), '--areas', areas,
+        run('python3', 'tools/trailmap/seed_roster.py', '--readings', r.work('tiles/result.json'), '--areas', areas, *keep_ids(top),
             '--trails', r.work('trails.ts'), '--labels', r.work('labels.json'))
         map_data(r, os.path.join(D, 'panels', r.panel), r.work('labels.json'))
 

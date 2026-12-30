@@ -15,5 +15,5 @@ TRACED = []
 TRIMS = [
     # Back Door's line runs on past the junction below its name, down Dynamite's line (its lower label): kept to the
     # junction (back-door cell, pieces draw 1840,240,2080,560)
-    ((1940, 293), (1883, 332)),
+    ((1949, 280), (1891, 319)),
 ]

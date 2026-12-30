@@ -1,4 +1,4 @@
-"""Alta Ski Area's 2025-26 trail map (alta.com: Alta_Trailmap_2025_26.pdf, one Illustrator page): James Niehues's
+"""Alta Ski Area's 2026-27 trail map (alta.com: 26_27_Alta_Trailmap_WEB.pdf, one Illustrator page): James Niehues's
 painting under vector strokes in the three trail colours; names outlined black glyphs printed along their run's line,
 the symbol at the name's start; many expert runs a name and a diamond with no line. Read by
 tools/trailmap/pdf_resort.py; prepare.py extracts it."""
@@ -7,7 +7,7 @@ import os
 
 CLIP = (0, 0, 1695, 952)  # PDF points: the page above the key bar
 SCALE = 2.5  # map px per PDF point
-SOURCE = ('Alta 2025-26 trail map PDF (alta.com): black, blue and green strokes, '
+SOURCE = ('Alta 2026-27 trail map PDF (alta.com): black, blue and green strokes, '
           'tools/trailmap/resorts/alta/prepare.py; percent of the map image')
 SYMBOL_REACH = 16  # pt from a name's first or last letter (or its middle) to its symbol
 SYMBOL_CENTRE = True  # the faces' and bowls' names printed level, the diamond under or over their middle

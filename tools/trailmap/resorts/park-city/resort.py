@@ -1,13 +1,13 @@
-"""Park City Mountain's 2025-26 trail map (parkcitymountain.com, its trail-map page): one vector PDF page over a
+"""Park City Mountain's 2026-27 trail map (parkcitymountain.com, its trail-map page): one vector PDF page over a
 low-resolution painting, the Park City side on the left and Canyons on the right, with the High Meadow Park inset
 at the top right. Trail lines are strokes in the difficulty colours (orange: the terrain parks); names are outlined
 glyphs in the run's colour, the symbol before the name. prepare.py extracts it; read by
 tools/trailmap/pdf_resort.py."""
 import re
 
-CLIP = (12, 12, 1758, 922)  # PDF points: the map, above the lift table
+CLIP = (0, 0, 1728, 901)  # PDF points: the map, above the lift table
 SCALE = 2.5  # map px per PDF point
-SOURCE = ('Park City Mountain 2025-26 trail map PDF (parkcitymountain.com): 1.14 pt green, blue, black and orange '
+SOURCE = ('Park City Mountain 2026-27 trail map PDF (parkcitymountain.com): 1.14 pt green, blue, black and orange '
           'strokes (1.54 and 1.57 pt in the High Meadow Park inset), tools/trailmap/resorts/park-city/prepare.py; '
           'percent of the map image')
 SYMBOL_REACH = 12  # pt from a name's first or last character to its symbol (a double diamond's middle)
@@ -45,7 +45,7 @@ LABEL_LINE = set()
 DROP = [(t, None) for t in ('JUPITER', 'N IN ETY-N I N E 9 O')]
 # the High Meadow Park inset prints WAPITI and FLYING SALMON at its top edge with no line under them (their lines
 # are on the main map): no stretch along them
-DROP += [('WAPITI', (3755, 113)), ('FLYING SALMON', (3717, 139))]
+DROP += [('WAPITI', (3732, 90)), ('FLYING SALMON', (3694, 116))]
 # misreadings (a 1 read as I, a letter drawn twice, Blaise's apostrophe read as a hyphen, Lazy Day's two lines read
 # as one run) and the map's abbreviations, as the resort's trail report spells
 # them; HARMONY is printed on the lower part of Upper Harmony's run (the report's Lower Harmony); PINECONE, by the
@@ -59,14 +59,14 @@ EXTRA = []
 SYMBOL_FIX = []
 # ((x, y), NAME): a symbol printed beside its name but out of SYMBOL_REACH: the diamonds under the middle of the
 # one-line names in grey ovals (tree areas and bowls)
-SYMBOL_OF = [((3348, 1521), 'BLACK HOLE'), ((3405, 705), 'THE PINES'), ((3625, 1007), 'TREE TIME'),
-             ((3287, 677), 'THE ASPENS')]
+SYMBOL_OF = [((3326, 1498), 'BLACK HOLE'), ((3382, 682), 'THE PINES'), ((3602, 984), 'TREE TIME'),
+             ((3264, 654), 'THE ASPENS')]
 DISPLAY = {}
 GLADES = set()
 # the terrain parks: orange lines named in orange (the halfpipe is a name with no line)
 PARKS = {'3 KINGS', 'LITTLE KINGS', 'PICK ’N SHOVEL', 'PICK AXE', 'HALFPIPE', 'TRANSITIONS'}
 NO_LINE = {}
-# the two sides, each with its summit elevation as printed (Jupiter Peak 10,026 ft; Ninety-Nine 90 9,990 ft)
+# the two sides, each with its summit elevation as printed (Jupiter 10,026 ft; Ninety-Nine 90 9,990 ft)
 AREAS = [('park-city', 'Park City Mountain Village', 10026), ('canyons', 'Canyons Village', 9990)]
 
 
@@ -74,4 +74,4 @@ def area(c):
     """The area (AREAS id) of a name printed at c (map px): the resort's trail report groups its lift pods into the
     Park City side (Payday to Jupiter) and the Canyons side (Iron Mountain to Condor); on the map they meet by Thaynes
     Canyon, between the Park City side's rightmost name (Pinecone Ridge) and the Canyons side's leftmost (The Highway)."""
-    return 'park-city' if c[0] < 1543 else 'canyons'
+    return 'park-city' if c[0] < 1520 else 'canyons'

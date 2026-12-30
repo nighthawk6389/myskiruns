@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Aspen Mountain's 2025-26 trail map (aspensnowmass.com: the resort's PDF,
+// Aspen Mountain's 2026-27 trail map (aspensnowmass.com: the resort's PDF,
 // one page, drawn like Snowmass's), drawn as three panels: the whole
 // mountain, and its two insets, the summit and Hero's (drawn larger, with the
 // names of Hero's runs the main map leaves out). The lines are the PDF's own:

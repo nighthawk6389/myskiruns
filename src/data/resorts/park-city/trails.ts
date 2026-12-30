@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Park City Mountain's 2025-26 trail map PDF from parkcitymountain.com's
+// Park City Mountain's 2026-27 trail map PDF from parkcitymountain.com's
 // trail-map page: one page with the Park City side on the left and Canyons
 // on the right, and the High Meadow Park inset (redrawn larger, not a copy:
 // its lines take its own names, and the four entering it from above, named
