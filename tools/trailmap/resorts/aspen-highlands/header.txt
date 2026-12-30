@@ -1,0 +1,26 @@
+// Aspen Highlands' 2026-27 trail map (aspensnowmass.com: the resort's PDF,
+// one page, drawn like Snowmass's and Aspen Mountain's), drawn as three
+// panels: the whole mountain, and its two insets, Highland Bowl and Olympic
+// Bowl (drawn larger, with the names of their runs). The lines are the PDF's
+// own: blue and black strokes, the expert runs' yellow outlines with a thin
+// black edge (by their centre line), and the blue dots of the "least
+// difficult way down", which are the only line of Red Onion, Jerome and the
+// middle of Park Avenue and the foot of Troyer's Trail; where another line
+// carries the way down the dots are left out. Every name is white text on a
+// pill in its run's colour, set along its own line: the rating is the pill's
+// colour (blue, black; the map has no green runs), a black run double black
+// where its own line is yellow, carries a pair of diamonds or an EX mark, or
+// a pair is printed by its name. Boomerang Woods is double black here and
+// black on the trail report. Names are spelled as the trail report spells
+// them (report.json: the resort's grooming feed), the map's own words where
+// they differ. Two lines have no name printed: Cakewalk (named there on the
+// 2005-06 map, and still on the report) and Oly Bowl Catwalk (the report's
+// name). On the whole mountain the Olympic Bowl's three yellow lines take the
+// inset's names in their order; it draws no line for Aerobie, nor any for
+// Highland Bowl's runs. A run drawn as two lines side by side (P-Chutes,
+// Audacious, Lower Golden Horn) is one trail. Names with no line (North Fork,
+// Canopy Cruiser, Jug's Hill, Moment Chutes, Jerome Bowl): markers at the
+// label. The uphill route and Highland Bowl's hiking trail are left out, and
+// so are the report's runs the map doesn't print. Areas: the parts of the
+// mountain, each at the height of its lift or summit.
+// x/y/baseY/width are unused layout fields.

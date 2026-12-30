@@ -1,0 +1,631 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bear-hollow-road": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BEAR HOLLOW ROAD",
+   "note": "end of Bear Hollow Road"
+  },
+  "middle-fork": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE FORK",
+   "note": "along Middle Fork"
+  },
+  "south-fork": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH FORK",
+   "note": "along South Fork"
+  },
+  "hyde-park": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "HYDE PARK",
+   "note": "along Hyde Park"
+  },
+  "lady-luck": {
+   "polylines": [
+    95
+   ],
+   "confidence": "high",
+   "mapName": "LADY LUCK",
+   "note": "checked on a crop"
+  },
+  "lucky-find": {
+   "polylines": [
+    48,
+    49,
+    53
+   ],
+   "confidence": "high",
+   "mapName": "LUCKY FIND",
+   "note": "checked on a crop | along Lucky Find"
+  },
+  "mushroom": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "MUSHROOM",
+   "note": "along Mushroom"
+  },
+  "south-castle": {
+   "polylines": [
+    47,
+    50,
+    106
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH CASTLE",
+   "note": "checked on a crop | traced along the drawn line"
+  },
+  "boomerang": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "along Boomerang"
+  },
+  "boomerang-woods": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG WOODS",
+   "note": "along Boomerang Woods"
+  },
+  "garmisch": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "GARMISCH",
+   "note": "along Garmisch"
+  },
+  "grand-reverse": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "GRAND REVERSE",
+   "note": "along Grand Reverse"
+  },
+  "grand-traverse": {
+   "polylines": [
+    7,
+    107
+   ],
+   "confidence": "high",
+   "mapName": "GRAND TRAVERSE",
+   "note": "checked on a crop | traced along the drawn line"
+  },
+  "kesslers": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "KESSLER'S",
+   "note": "along Kessler's"
+  },
+  "log-jam-gully": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "LOG JAM GULLY",
+   "note": "along Log Jam Gully"
+  },
+  "soddbuster": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SODDBUSTER",
+   "note": "along Soddbuster"
+  },
+  "st-moritz": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "ST. MORITZ",
+   "note": "along St. Moritz"
+  },
+  "aces-eights": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "ACES & EIGHTS",
+   "note": "checked on a crop"
+  },
+  "deception": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "DECEPTION",
+   "note": "checked on a crop"
+  },
+  "face-of-oly": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "FACE OF OLY",
+   "note": "along Face of Oly"
+  },
+  "lower-olympic": {
+   "polylines": [
+    93
+   ],
+   "confidence": "high",
+   "mapName": "LOWER OLYMPIC",
+   "note": "checked on a crop"
+  },
+  "no-name": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "NO NAME",
+   "note": "checked on a crop"
+  },
+  "oly-bowl-catwalk": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "OLY BOWL CATWALK",
+   "note": "checked on a crop"
+  },
+  "alps": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ALPS",
+   "note": "along Alps"
+  },
+  "broadway": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "BROADWAY",
+   "note": "checked on a crop"
+  },
+  "deanes": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "DEANE'S",
+   "note": "checked on a crop"
+  },
+  "grand-prix": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "GRAND PRIX",
+   "note": "along Grand Prix"
+  },
+  "gunbarrel": {
+   "polylines": [
+    27,
+    92
+   ],
+   "confidence": "high",
+   "mapName": "GUNBARREL",
+   "note": "checked on a crop"
+  },
+  "hayden": {
+   "polylines": [
+    90
+   ],
+   "confidence": "high",
+   "mapName": "HAYDEN",
+   "note": "checked on a crop"
+  },
+  "heatherbedlam": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "HEATHERBEDLAM",
+   "note": "along Heatherbedlam"
+  },
+  "i-70": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "I-70",
+   "note": "along I-70"
+  },
+  "kandahar": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "KANDAHAR",
+   "note": "along Kandahar"
+  },
+  "le-chamonix": {
+   "polylines": [
+    6,
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LE CHAMONIX",
+   "note": "along Le Chamonix | checked on a crop"
+  },
+  "meadows": {
+   "polylines": [
+    19,
+    25
+   ],
+   "confidence": "high",
+   "mapName": "MEADOWS",
+   "note": "checked on a crop"
+  },
+  "midway": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "MIDWAY",
+   "note": "checked on a crop"
+  },
+  "pyramid-park": {
+   "polylines": [
+    24,
+    94
+   ],
+   "confidence": "high",
+   "mapName": "PYRAMID PARK",
+   "note": "checked on a crop"
+  },
+  "scarletts-run": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SCARLETT'S RUN",
+   "note": "along Scarlett's Run"
+  },
+  "the-wall": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "THE WALL",
+   "note": "along The Wall"
+  },
+  "upper-robinsons": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "UPPER ROBINSON'S",
+   "note": "checked on a crop"
+  },
+  "wine-ridge": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "WINE RIDGE",
+   "note": "checked on a crop"
+  },
+  "apple-strudel": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "APPLE STRUDEL",
+   "note": "along Apple Strudel"
+  },
+  "exhibition": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "along Exhibition"
+  },
+  "memory-lane": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "MEMORY LANE",
+   "note": "along Memory Lane"
+  },
+  "moment-of-truth": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "MOMENT OF TRUTH",
+   "note": "along Moment of Truth"
+  },
+  "nugget": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "NUGGET",
+   "note": "checked on a crop"
+  },
+  "prospector": {
+   "polylines": [
+    38,
+    39
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR",
+   "note": "checked on a crop"
+  },
+  "prospector-gulch": {
+   "polylines": [
+    21,
+    23,
+    43
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR GULCH",
+   "note": "checked on a crop"
+  },
+  "red-onion": {
+   "polylines": [
+    99
+   ],
+   "confidence": "high",
+   "mapName": "RED ONION",
+   "note": "checked on a crop"
+  },
+  "riverside-drive": {
+   "polylines": [
+    97
+   ],
+   "confidence": "high",
+   "mapName": "RIVERSIDE DRIVE",
+   "note": "checked on a crop"
+  },
+  "robinsons-run": {
+   "polylines": [
+    9,
+    11
+   ],
+   "confidence": "high",
+   "mapName": "ROBINSON'S RUN",
+   "note": "along Robinson's Run | checked on a crop"
+  },
+  "troyers-trail": {
+   "polylines": [
+    86,
+    87,
+    103,
+    104
+   ],
+   "confidence": "high",
+   "mapName": "TROYER'S TRAIL",
+   "note": "checked on a crop | traced along the drawn line"
+  },
+  "willys": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "WILLY'S",
+   "note": "checked on a crop"
+  },
+  "bobs-glade": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "BOB'S GLADE",
+   "note": "along Bob's Glade"
+  },
+  "cakewalk": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "CAKEWALK",
+   "note": "checked on a crop"
+  },
+  "epicure": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "EPICURE",
+   "note": "checked on a crop"
+  },
+  "golden-horn": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN HORN",
+   "note": "along Golden Horn"
+  },
+  "golden-horn-woods": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN HORN WOODS",
+   "note": "checked on a crop"
+  },
+  "lower-golden-horn": {
+   "polylines": [
+    68,
+    70
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GOLDEN HORN",
+   "note": "checked on a crop"
+  },
+  "powder-bowl": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "POWDER BOWL",
+   "note": "along Powder Bowl"
+  },
+  "sepparator": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SEPPARATOR",
+   "note": "along Sepparator"
+  },
+  "sherwood-forest": {
+   "polylines": [
+    8,
+    12,
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SHERWOOD FOREST",
+   "note": "checked on a crop"
+  },
+  "smuggler": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "SMUGGLER",
+   "note": "along Smuggler"
+  },
+  "suzi-q": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SUZI Q",
+   "note": "along Suzi Q"
+  },
+  "t-lazy-7-catwalk": {
+   "polylines": [
+    96
+   ],
+   "confidence": "high",
+   "mapName": "T-LAZY-7 CATWALK",
+   "note": "checked on a crop"
+  },
+  "thunderbowl": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "THUNDERBOWL",
+   "note": "checked on a crop"
+  },
+  "upper-stein": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "UPPER STEIN",
+   "note": "along Upper Stein"
+  },
+  "audacious": {
+   "polylines": [
+    64,
+    65
+   ],
+   "confidence": "high",
+   "mapName": "AUDACIOUS",
+   "note": "checked on a crop"
+  },
+  "golden-barrel": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN BARREL",
+   "note": "checked on a crop"
+  },
+  "jerome": {
+   "polylines": [
+    84,
+    101
+   ],
+   "confidence": "high",
+   "mapName": "JEROME",
+   "note": "checked on a crop"
+  },
+  "limelight": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LIMELIGHT",
+   "note": "along Limelight"
+  },
+  "lower-stein": {
+   "polylines": [
+    63,
+    76
+   ],
+   "confidence": "high",
+   "mapName": "LOWER STEIN",
+   "note": "along Lower Stein | checked on a crop"
+  },
+  "p-chutes": {
+   "polylines": [
+    66,
+    67
+   ],
+   "confidence": "high",
+   "mapName": "P-CHUTES",
+   "note": "checked on a crop"
+  },
+  "p-chutes-road": {
+   "polylines": [
+    102
+   ],
+   "confidence": "high",
+   "mapName": "P-CHUTES ROAD",
+   "note": "along its printed name"
+  },
+  "park-avenue": {
+   "polylines": [
+    36,
+    83,
+    100,
+    105
+   ],
+   "confidence": "high",
+   "mapName": "PARK AVENUE",
+   "note": "checked on a crop | traced along the drawn line"
+  },
+  "upper-jerome": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "UPPER JEROME",
+   "note": "checked on a crop"
+  }
+ }
+}

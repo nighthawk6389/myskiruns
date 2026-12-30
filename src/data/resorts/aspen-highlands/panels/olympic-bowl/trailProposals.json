@@ -1,0 +1,86 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "aces-eights": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "ACES & EIGHTS",
+   "note": "along Aces & Eights"
+  },
+  "aerobie": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "AEROBIE",
+   "note": "along Aerobie"
+  },
+  "deception": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "DECEPTION",
+   "note": "along Deception"
+  },
+  "face-of-oly": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "FACE OF OLY",
+   "note": "along Face of Oly"
+  },
+  "lower-olympic": {
+   "polylines": [
+    5,
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LOWER OLYMPIC",
+   "note": "end of Lower Olympic | along its printed name"
+  },
+  "no-name": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "NO NAME",
+   "note": "along No Name"
+  },
+  "oly-bowl-catwalk": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "OLY BOWL CATWALK",
+   "note": "checked on a crop"
+  },
+  "spring-time": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SPRING TIME",
+   "note": "along Spring Time"
+  },
+  "why": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "WHY",
+   "note": "along Why"
+  },
+  "why-knot": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "WHY KNOT",
+   "note": "along Why Knot"
+  }
+ }
+}

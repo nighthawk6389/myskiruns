@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley and Mt. Hood Meadows keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley and Mt. Hood Meadows keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -144,7 +144,7 @@ Its grooming report page loads `https://www.aspensnowmass.com/AspenSnowmass/Groo
 `trails`), with its difficulty (beginner, intermediate, advanced, expert, extreme, terrain-park), listed out of
 season too. `feed_trails.py` reads it (beginner Green, intermediate Blue, advanced Black, expert DoubleBlack, extreme
 Extreme, terrain-park TerrainPark); Snowmass's `report.json` was fetched on 2026-10-09, Buttermilk's
-(`mountain=Buttermilk`) on 2026-10-10. Their uphill routes are an area of their own (Uphill Routes), left out of the
+(`mountain=Buttermilk`) on 2026-10-10, Aspen Highlands' (`mountain=AspenHighlands`) on 2026-12-30. Their uphill routes are an area of their own (Uphill Routes), left out of the
 trail list. Out of season the feed for Aspen Mountain (`mountain=AspenMountain`, its page's id) lists no trails.
 
 ```bash

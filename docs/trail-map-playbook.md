@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-eight resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-nine resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-eight resorts settled, so the next ones come out alike:
+What the sixty-nine resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -741,6 +741,7 @@ give the same.
 | [Mammoth Mountain](#mammoth-mountain) | a PDF with no trail lines, names as text; two interactive maps' SVGs | `vicomap.py` lines registered on the painting, names spelled as the groups, `GROUPED` | `regen.sh` | a map with no lines but an interactive map |
 | [Snowmass](#snowmass) | PDF strokes and filled casings, names as text on pills in the run's colour | `pdf_resort.py`, the rating from the pill's colour (`COLOR_SYMBOL`) | `regen.sh` | a map rated by its names' colours |
 | [Aspen Mountain](#aspen-mountain) | the same kind, three panels; no trail report | as Snowmass, names spelled as printed | `regen.sh` | a map of that kind with insets |
+| [Aspen Highlands](#aspen-highlands) | the same kind, three panels; the expert runs' yellow lines as filled outlines with an edge of their own | Aspen Mountain's `prepare.py`, the yellow outlines and the way down's dots read here | `regen.sh` | a dotted way down that is some runs' only line |
 | [Buttermilk](#buttermilk) | the same kind, one panel; the dotted way down | as Snowmass | `regen.sh` | a small map of that kind |
 | [Snowbasin](#snowbasin) | PDF strokes and text over a painting, symbols on the lines; a few lines as filled outlines | `pdf_resort.py`; the report from a Common Crawl capture of an HTML table | `regen.sh` | names printed along their lines, symbols on them |
 | [Whitefish Mountain](#whitefish-mountain) | a PDF per side, strokes and text, some names outlined | `pdf_resort.py` per panel, `WHOLE_LINES`; the outlined names read on crops (`EXTRA`) with their symbols (`SYMBOL_OF`) | `regen.sh` | each run one stroke drawn on under its name; paintings of 85 to 320 MB on skimap.org |
@@ -1689,6 +1690,48 @@ notice groups it) and Aspen Mountain · `tools/trailmap/resorts/aspen-mountain/`
   showed a problem fixed and read again: Corkscrew's and Corkscrew Gully's blue tails, Tourtelotte Park's western
   line, Blazing Star, Summer Road); hover 306/306 (main), 140/140 (summit), 108/108 (Hero's: before the insets' lines
   were cut at their frames, Lazy Boy's ran off the panel).
+
+## Aspen Highlands
+
+102 trails (80 + 18 + 4; six runs drawn on two panels) · Colorado · three panels: the whole mountain and its two insets,
+Highland Bowl and Olympic Bowl · areas: the trail report's, each at the height of its lift or printed summit ·
+`tools/trailmap/resorts/aspen-highlands/`.
+
+- **Source:** the 2026-27 PDF that aspensnowmass.com's Aspen Highlands trail-maps page links (plain curl, 1.6 MB;
+  `2627highlands-map-layeredfinalweb.pdf`), drawn like Aspen Mountain's: vectors over three paintings, every name white
+  text on a pill in its run's colour, no green runs. SHA-256 checked.
+- **Route:** `prepare.py` loads Aspen Mountain's and gives it this map's widths (strokes 1.1-1.3 pt), diamond sizes and
+  boxes. The expert runs are drawn otherwise here: one path, filled yellow with a thin black edge of its own, which
+  `pdf_outline_lines.py`'s own `main()` leaves out, so `outlined()` reads them with that script's functions (the centre
+  line, straightened at its two ends; a shape with more than one arm by its skeleton: where Lucky Find, Lady
+  Luck, South Castle and Kessler's meet). `dots()` chains the blue dots of the "least difficult way down".
+- **The dots are a run's line only where it has no other:** Red Onion, Jerome, Park Avenue between its two pills (with a
+  hairpin under P-Chutes) and Troyer's Trail's foot. Beside a run's own line, or with no name printed, they are left out
+  (`UNNAMED`).
+- **Ratings:** a pill is black for a black run and for a double black alike. Double black where the run's own line is
+  yellow, or a pair of diamonds or an EX mark is by the name; `RATING` where the pill stands beside its yellow line (Lady
+  Luck, South Castle, Golden Horn Woods, P-Chutes), over its diamonds (Canopy Cruiser, Moment Chutes), or has neither
+  line nor symbol (North Fork, Jug's Hill: the report's). Of 100 compared with the report one differs, as printed:
+  Boomerang Woods, double black here, black there.
+- **Truth:** the trail report (`report.json`: the grooming feed, `mountain=AspenHighlands`, 124 runs without its two
+  uphill routes). Some 24 of them are not on the map (G-1, G-Zero, Hot Y's, Y-12, Mousetrap, Northwoods, ...); Grand
+  Traverse and P-Chutes Road are on the map alone. Twelve names are spelled as the map does (`ELSEWHERE`: the
+  report's Moshpit, Sepperator, Sherwood Forrest, Why Not, ...).
+- **Two lines with no name printed, named:** Cakewalk, from T-Lazy-7 Catwalk's corner across to Nugget, as the 2005-06
+  map prints it (skimap.org 45113) and the report still lists it; Oly Bowl Catwalk, the report's name for the road the
+  Olympic Bowl runs end on (OpenStreetMap has it too).
+- **Two panels, one list:** the whole mountain draws three yellow lines in the Olympic Bowl and names none. The inset
+  draws four and names them; by their order and lengths the three are No Name, Deception and Aces & Eights, Aerobie left
+  out. That is a reading: the map doesn't say which one it drops.
+- **Decisions** (`panels/main/decisions.py`): 13 cuts where one line carries two runs, by OpenStreetMap's runs laid over
+  the map (`osm_overlay.py`): Broadway, Hayden and Meadows; Wine Ridge and Prospector Gulch; Gunbarrel and Deane's;
+  Lower Olympic, Pyramid Park and Upper Robinson's; and others. The black line below Moment of Truth's foot is Robinson's
+  Run. Audacious is both lines either side of its pill (the EX mark is on the left one); P-Chutes, Lower Golden Horn and
+  Pyramid Park are two lines each. `GAPS` keeps two side-by-side lines open where their ends are close.
+- **No line:** North Fork, Canopy Cruiser, Jug's Hill, Moment Chutes and Jerome Bowl are markers at their names.
+- **Rebuild:** `tools/trailmap/resorts/aspen-highlands/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on tiles of the three maps (`overlay_tiles.py`, 2.4x and 1.4x); hover 314/314 (230 + 54 + 30); the app check;
+  a rebuild from an empty work folder, byte for byte.
 
 ## Buttermilk
 

@@ -367,6 +367,17 @@ const RESORT_ADS = {
     negatives: ['aspen tree', 'aspen trees', 'aspen colorado hotels', 'summer', 'hiking', 'mountain bike', 'concert',
       'food and wine', 'ajax cleaner', 'ajax amsterdam', 'ajax football'],
   },
+  'aspen-highlands': {
+    short: 'Highlands',
+    path: 'Highlands',
+    area: 'Highland Bowl to Thunderbowl',
+    // bare "highlands" is Scotland and a dozen other places: only with Aspen or the bowl
+    names: ['aspen highlands', 'highlands aspen', 'highland bowl aspen'],
+    keywords: [],
+    // the village's lodging, the summer, the hike's guides and Scotland
+    negatives: ['scottish', 'scotland', 'hotel', 'ritz carlton', 'condo', 'real estate', 'homes for sale',
+      'mountain bike', 'hiking', 'summer', 'maroon bells', 'webcam', 'jobs'],
+  },
   buttermilk: {
     short: 'Buttermilk',
     path: 'Buttermilk',

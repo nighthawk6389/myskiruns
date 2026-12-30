@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Ski-run tracker for sixty-eight resorts (React 19 + TS + Vite). The hard part is
+Ski-run tracker for sixty-nine resorts (React 19 + TS + Vite). The hard part is
 putting a clickable, correctly *named* overlay on each trail of each resort's
 map (`public/maps/<id>.jpg`, or `<id>-<panel>.jpg` for a map in several panels
 such as Vail's). Read `docs/trail-map-playbook.md` before labeling another
@@ -71,7 +71,7 @@ the already-assigned path (that is circular).
   readings and decisions: Vail's from `names.py` + `decisions.py`; Hunter's and
   every PDF resort after it from `resort.py` + `decisions.py` through
   `tools/trailmap/pdf_resort.py` (per panel in `panels/<panel>/` for Whistler
-  Blackcomb, Palisades Tahoe, Big Sky, Heavenly, Mammoth, Snowmass, Aspen Mountain, Whitefish (a PDF per side,
+  Blackcomb, Palisades Tahoe, Big Sky, Heavenly, Mammoth, Snowmass, Aspen Mountain, Aspen Highlands, Whitefish (a PDF per side,
   some names outlined), Schweitzer (no PDF: its interactive maps' groups and a
   `names.py` read on crops), Big Bear (no PDF: one print's own lines, the others' interactive-map
   lines, its `names.py` read on crops), Arapahoe Basin and Stevens Pass (one PDF of two paintings), Sun Peaks and Revelstoke (one PDF and its inset; Revelstoke's inset painting is last season's sharper copy), Banff Sunshine (a PDF per mountain, their runs numbered alike), Panorama (one PDF of two paintings), Kicking Horse (one PDF: the painting and a sheet of ridge photographs, every run a number in its key; its painting swapped for an older PDF's sharper copy), Mont-Tremblant (one PDF of two paintings, its artwork placed twice), Bromont (one PDF of two paintings and a summit inset, every run a number in its key), Telluride (a PDF
@@ -85,8 +85,8 @@ the already-assigned path (that is circular).
   and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Fernie's 2025-26 PDF on its 2026-27 image (three panels: the map and two insets, every run a number in its key), and Sun Valley's
   2023-24 exports on this season's two images (their least-difficult-way-down dots the cat tracks' lines); Steamboat
   has no PDF: its interactive map's SVG is the vector layer, and so are Snowshoe's (an image only), Solitude's (a flattened PDF) and Loon's (an image that draws no lines); Bretton Woods' PDF is one flattened image and its inset: its `names.py` is the map read on crops, and so is Powder Mountain's (a PDF of two flattened images, most lines dashed) and Great Divide's (one JPEG, half its runs a symbol and a name with no line) and Lake Louise's (two JPEGs, two panels, every run a number in the resort's own list) and SilverStar's (a PDF of three flattened images, three panels); Kirkwood's PDF draws no lines either: its slopes are read on the bare painting, from its 2022-23 PDF's sharper copy (`slopes.py`); Sugar Bowl's map is its own interactive map, composed (`compose_layers.cjs`: its two SVGs over the PDF's sharper painting); Mammoth's PDF draws
-  no trail lines: its interactive maps' SVGs give them; Aspen Mountain's and
-  Buttermilk's are drawn like Snowmass's); Whiteface's,
+  no trail lines: its interactive maps' SVGs give them; Aspen Mountain's, Aspen Highlands'
+  and Buttermilk's are drawn like Snowmass's); Whiteface's,
   Winter Park's (its 2026-27 PDF laid on the 2025-26 one's frame, whose painting it keeps), Breckenridge's,
   Copper Mountain's and Keystone's by their own scripts; Okemo's, Sugarbush's and Jay Peak's from their archived readings.
   Stowe's lays last season's record (`last_season.json`: the readers' names, a person's 125 reviews) on its 2026-27 PDF's

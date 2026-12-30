@@ -1,0 +1,635 @@
+{
+ "_source": "Aspen Snowmass's grooming feed (AspenSnowmass/GroomingReport/Feed?mountain=AspenHighlands), 2026-12-30: name, area, rating",
+ "trails": [
+  [
+   "B-fore",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Ballroom",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Be One",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Bear Hollow Road",
+   "Highland Bowl",
+   "Black"
+  ],
+  [
+   "Boxcar",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Child's Play",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Filip's Leap",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Full Curl",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "G-1",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "G-2",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "G-3",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "G-4",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "G-6",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "G-8",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "G-Zero",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Grahamster's",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Hines Sight",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Hot Y's",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Middle Fork",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Moshpit",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "North Fork",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Northwoods",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "OZone",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "South Fork",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Steep & Deep",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Whip's Veneration",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "White Kitchen",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Y-12",
+   "Highland Bowl",
+   "DoubleBlack"
+  ],
+  [
+   "Audacious",
+   "Lower Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Finale",
+   "Lower Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Golden Barrel",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Jerome Bowl",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Jerome Park",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Limelight",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Lower Stein",
+   "Lower Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Mac 6",
+   "Lower Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "P-Chutes",
+   "Lower Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Park Avenue",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Upper Jerome",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Apple Strudel",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Exhibition",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Memory Lane",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Moment Catwalk",
+   "Mid Mountain",
+   "Black"
+  ],
+  [
+   "Moment Chutes",
+   "Mid Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Moment of Truth",
+   "Mid Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Nugget",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Prospector",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Prospector Gulch",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Red Onion",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Riverside Drive",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Robinson's Run",
+   "Mid Mountain",
+   "Black"
+  ],
+  [
+   "Troyer's",
+   "Mid Mountain",
+   "Blue"
+  ],
+  [
+   "Willy's",
+   "Mid Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Ace's & 8\"s",
+   "Olympic Side",
+   "DoubleBlack"
+  ],
+  [
+   "Aerobie",
+   "Olympic Side",
+   "DoubleBlack"
+  ],
+  [
+   "Deception",
+   "Olympic Side",
+   "DoubleBlack"
+  ],
+  [
+   "Face of Oly",
+   "Olympic Side",
+   "Black"
+  ],
+  [
+   "Hot Spot",
+   "Olympic Side",
+   "DoubleBlack"
+  ],
+  [
+   "Lower Olympic",
+   "Olympic Side",
+   "Blue"
+  ],
+  [
+   "No Name Bowl",
+   "Olympic Side",
+   "DoubleBlack"
+  ],
+  [
+   "Oly Bowl Catwalk",
+   "Olympic Side",
+   "Black"
+  ],
+  [
+   "Spring Time",
+   "Olympic Side",
+   "Black"
+  ],
+  [
+   "Why",
+   "Olympic Side",
+   "Black"
+  ],
+  [
+   "Why Not",
+   "Olympic Side",
+   "Black"
+  ],
+  [
+   "A+",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "Boomerang",
+   "Steeplechase",
+   "Black"
+  ],
+  [
+   "Boomerang Woods",
+   "Steeplechase",
+   "Black"
+  ],
+  [
+   "Fran's Love",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "Garmisch",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "GLE",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "Grand Reverse",
+   "Steeplechase",
+   "Black"
+  ],
+  [
+   "Hot Ridge",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "Kessler's",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "Log Jam Gully",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "Snyder's Ridge",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "Soddbuster",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "St. Moritz",
+   "Steeplechase",
+   "DoubleBlack"
+  ],
+  [
+   "Canopy Cruiser",
+   "Temerity",
+   "DoubleBlack"
+  ],
+  [
+   "Hyde Park",
+   "Temerity",
+   "DoubleBlack"
+  ],
+  [
+   "Lady Luck",
+   "Temerity",
+   "DoubleBlack"
+  ],
+  [
+   "Lucky Find",
+   "Temerity",
+   "DoubleBlack"
+  ],
+  [
+   "Mushroom",
+   "Temerity",
+   "DoubleBlack"
+  ],
+  [
+   "Mystery Gully",
+   "Temerity",
+   "Black"
+  ],
+  [
+   "South Castle",
+   "Temerity",
+   "DoubleBlack"
+  ],
+  [
+   "Thermal",
+   "Temerity",
+   "DoubleBlack"
+  ],
+  [
+   "Bob's Glades",
+   "Thunderbowl",
+   "DoubleBlack"
+  ],
+  [
+   "Cakewalk",
+   "Thunderbowl",
+   "Blue"
+  ],
+  [
+   "Epicure",
+   "Thunderbowl",
+   "DoubleBlack"
+  ],
+  [
+   "Golden Horn",
+   "Thunderbowl",
+   "Blue"
+  ],
+  [
+   "Golden Horn Woods",
+   "Thunderbowl",
+   "DoubleBlack"
+  ],
+  [
+   "Lower Golden Horn",
+   "Thunderbowl",
+   "DoubleBlack"
+  ],
+  [
+   "Powder Bowl",
+   "Thunderbowl",
+   "Black"
+  ],
+  [
+   "Sepperator",
+   "Thunderbowl",
+   "Black"
+  ],
+  [
+   "Sherwood Forrest",
+   "Thunderbowl",
+   "Black"
+  ],
+  [
+   "Shred It",
+   "Thunderbowl",
+   "DoubleBlack"
+  ],
+  [
+   "Smuggler",
+   "Thunderbowl",
+   "Blue"
+  ],
+  [
+   "Suzi Q",
+   "Thunderbowl",
+   "Black"
+  ],
+  [
+   "T-Lazy-7 Catwalk",
+   "Thunderbowl",
+   "Blue"
+  ],
+  [
+   "Thunderbowl",
+   "Thunderbowl",
+   "Blue"
+  ],
+  [
+   "Upper Stein",
+   "Thunderbowl",
+   "DoubleBlack"
+  ],
+  [
+   "Alps",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Broadway",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Deane's",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Easy Street",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "El's Wood",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Grand Prix",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Gunbarrel",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Hayden",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Heatherbedlam",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "I-70",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Jug's Hill",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Kandahar",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Le Chamonix",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Meadows",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Midway",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Mousetrap",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Pyramid Park",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Sashay",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Scarlett's",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "The Wall",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Turk's Delight",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Upper Meadows",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Upper Robinson's",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Wine Ridge",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Aspen Highlands (Lower)",
+   "Uphill Routes",
+   "Blue"
+  ],
+  [
+   "Aspen Highlands (Upper)",
+   "Uphill Routes",
+   "Blue"
+  ]
+ ]
+}

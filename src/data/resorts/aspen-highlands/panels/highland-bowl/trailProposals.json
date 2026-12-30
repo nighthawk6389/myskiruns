@@ -1,0 +1,149 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "b-fore": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "B-FORE",
+   "note": "along B-fore"
+  },
+  "ballroom": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BALLROOM",
+   "note": "along Ballroom"
+  },
+  "be-one": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BE ONE",
+   "note": "along Be One"
+  },
+  "boxcar": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "BOXCAR",
+   "note": "along Boxcar"
+  },
+  "filips-leap": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "FILIP'S LEAP",
+   "note": "along Filip's Leap"
+  },
+  "full-curl": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "FULL CURL",
+   "note": "along Full Curl"
+  },
+  "g-2": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "G-2",
+   "note": "along G-2"
+  },
+  "g-3": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "G-3",
+   "note": "along G-3"
+  },
+  "g-4": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "G-4",
+   "note": "along G-4"
+  },
+  "g-6": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "G-6",
+   "note": "along G-6"
+  },
+  "g-8": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "G-8",
+   "note": "along G-8"
+  },
+  "grahamsters": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GRAHAMSTER'S",
+   "note": "along Grahamster's"
+  },
+  "hines-sight": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "HINES-SIGHT",
+   "note": "along Hines-Sight"
+  },
+  "mosh-pit": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "MOSH PIT",
+   "note": "along Mosh Pit"
+  },
+  "ozone": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "OZONE",
+   "note": "along OZone"
+  },
+  "steep-n-deep": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "STEEP 'N DEEP",
+   "note": "along Steep 'n Deep"
+  },
+  "whips-veneration": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "WHIP'S VENERATION",
+   "note": "along Whip's Veneration"
+  },
+  "white-kitchen": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "WHITE KITCHEN",
+   "note": "along White Kitchen"
+  }
+ }
+}

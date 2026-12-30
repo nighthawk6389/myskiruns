@@ -157,6 +157,11 @@ export const RESORTS: ResortEntry[] = [
     { id: 'summit', name: 'Summit', paths: () => import('./data/resorts/aspen-mountain/panels/summit/trailPaths.json') },
     { id: 'heros', name: "Hero's", paths: () => import('./data/resorts/aspen-mountain/panels/heros/trailPaths.json') },
   ], ['Ajax', 'Aspen Snowmass', 'Aspen']),
+  panels('aspen-highlands', 'Aspen Highlands', 'Colorado', () => import('./data/resorts/aspen-highlands/trails'), [
+    { id: 'main', name: 'Whole mountain', paths: () => import('./data/resorts/aspen-highlands/panels/main/trailPaths.json') },
+    { id: 'highland-bowl', name: 'Highland Bowl', paths: () => import('./data/resorts/aspen-highlands/panels/highland-bowl/trailPaths.json') },
+    { id: 'olympic-bowl', name: 'Olympic Bowl', paths: () => import('./data/resorts/aspen-highlands/panels/olympic-bowl/trailPaths.json') },
+  ], ['Highlands', 'Highland Bowl', 'Olympic Bowl', 'Steeplechase', 'Aspen Snowmass', 'Aspen']),
   oneMap('buttermilk', 'Buttermilk', 'Colorado', () => import('./data/resorts/buttermilk/trails'), () => import('./data/resorts/buttermilk/trailPaths.json'), ['Aspen Snowmass', 'Aspen']),
   oneMap('snowbasin', 'Snowbasin', 'Utah', () => import('./data/resorts/snowbasin/trails'), () => import('./data/resorts/snowbasin/trailPaths.json'), ['Ogden']),
   panels('whitefish', 'Whitefish Mountain', 'Montana', () => import('./data/resorts/whitefish/trails'), [

@@ -5,10 +5,10 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Sixty-eight resorts so far, 9,147 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Sixty-nine resorts so far, 9,249 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Sunday River,
 Sugarloaf, Snowshoe, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat,
-Snowmass, Aspen Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
+Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Palisades Tahoe, Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt.
 Hood Meadows, Crystal Mountain, Stevens Pass, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar,
@@ -109,6 +109,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Steamboat | Colorado | 189 (144 + 45) | 1 | the map as an image; its interactive map's SVG as the vector layer, routed onto the print's lines | `tools/trailmap/resorts/steamboat/regen.sh` |
 | Snowmass | Colorado | 125 (115 + 10) | 2 | PDF strokes and filled casings, names as text on pills in the run's colour | `tools/trailmap/resorts/snowmass/regen.sh` |
 | Aspen Mountain | Colorado | 129 (121 + 8) | 3 | Snowmass's kind: PDF strokes and casings, names on pills in the run's colour; no trail report | `tools/trailmap/resorts/aspen-mountain/regen.sh` |
+| Aspen Highlands | Colorado | 102 (80 + 18 + 4) | 3 | Aspen Mountain's kind: PDF strokes and yellow outlines, names on pills in the run's colour; the dotted way down the only line of a few runs | `tools/trailmap/resorts/aspen-highlands/regen.sh` |
 | Buttermilk | Colorado | 44 (43 + 1) | 1 | PDF strokes, names as text on pills in the run's colour (Snowmass's kind) | `tools/trailmap/resorts/buttermilk/regen.sh` |
 | Telluride | Colorado | 138 (120 + 18) | 3 | PDF strokes and outlined names over a 100 dpi painting; the hike-to terrain on two inset images, read on crops | `tools/trailmap/resorts/telluride/regen.sh` |
 | Crested Butte | Colorado | 161 (91 + 70) | 2 | PDF lines as filled outlines, outlined names, over an older export's sharper copy of the painting; the Extremes and the Teocalli Bowls inset as markers | `tools/trailmap/resorts/crested-butte/regen.sh` |
@@ -419,7 +420,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 25,560 of 25,565 points (2026-12-30, all 68 resorts). The five misses are points where
+3. The hover check passes 25,874 of 25,879 points (2026-12-30, all 69 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its
