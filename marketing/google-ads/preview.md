@@ -362,7 +362,7 @@ Final URL: https://www.myskiruns.app/?resort=snowshoe (shown as myskiruns.app/Sn
 | Skier-Rated Trail Conditions | 28 |  |
 | My Ski Runs | 11 |  |
 
-Keywords: [snowshoe mountain trail map], [snowshoe mountain ski map], "snowshoe mountain trail map", "snowshoe mountain ski map", "snowshoe mountain ski trails", "snowshoe mountain trail list", "snowshoe mountain run map", [snowshoe mountain resort trail map], "snowshoe mountain resort trail map", "snowshoe mountain resort ski map", [snowshoe wv skiing trail map], "snowshoe wv skiing trail map", "snowshoe wv skiing ski map", "snowshoe ski trails", [snowshoe wv trail map]
+Keywords: [snowshoe mountain trail map], [snowshoe mountain ski map], "snowshoe mountain trail map", "snowshoe mountain ski map", "snowshoe mountain ski trails", "snowshoe mountain trail list", "snowshoe mountain run map", [snowshoe mountain resort trail map], "snowshoe mountain resort trail map", "snowshoe mountain resort ski map", [snowshoe wv skiing trail map], "snowshoe wv skiing trail map", "snowshoe wv skiing ski map", [snowshoe trail map], [snowshoe ski map], "snowshoe ski map", "snowshoe ski trails", [snowshoe wv trail map]
 
 Negative keywords (this ad group): buy, msr, tubbs, summer, bike park, mountain bike, hiking, lodging, condo, real estate, jobs, wedding
 
@@ -420,7 +420,7 @@ Negative keywords (this ad group): bird, birds, call, dollar, coin, lake, summer
 
 ## Trail Maps - West
 
-$5.00/day, Maximize clicks (max CPC $1.00), Google Search only, United States and Canada, languages en.
+$8.00/day, Maximize clicks (max CPC $1.00), Google Search only, United States and Canada, languages en.
 
 ### Winter Park
 
@@ -938,7 +938,7 @@ Final URL: https://www.myskiruns.app/?resort=schweitzer (shown as myskiruns.app/
 | Skier-Rated Trail Conditions | 28 |  |
 | My Ski Runs | 11 |  |
 
-Keywords: [schweitzer mountain trail map], [schweitzer mountain ski map], "schweitzer mountain trail map", "schweitzer mountain ski map", "schweitzer mountain ski trails", "schweitzer mountain trail list", "schweitzer mountain run map", [schweitzer ski resort trail map], "schweitzer ski resort trail map", "schweitzer ski resort ski map", [schweitzer idaho trail map], "schweitzer idaho trail map", "schweitzer idaho ski map"
+Keywords: [schweitzer mountain trail map], [schweitzer mountain ski map], "schweitzer mountain trail map", "schweitzer mountain ski map", "schweitzer mountain ski trails", "schweitzer mountain trail list", "schweitzer mountain run map", [schweitzer ski resort trail map], "schweitzer ski resort trail map", "schweitzer ski resort ski map", [schweitzer idaho trail map], "schweitzer idaho trail map", "schweitzer idaho ski map", [schweitzer trail map], [schweitzer ski map], "schweitzer ski map", "schweitzer ski trails"
 
 Negative keywords (this ad group): summer, mountain bike, bike park, hiking, lake pend oreille, real estate, condo, jobs, engineering, wedding
 
@@ -964,9 +964,9 @@ Final URL: https://www.myskiruns.app/?resort=alta (shown as myskiruns.app/Alta/T
 | Skier-Rated Trail Conditions | 28 |  |
 | My Ski Runs | 11 |  |
 
-Keywords: [alta ski area trail map], [alta ski area ski map], "alta ski area trail map", "alta ski area ski map", "alta ski area ski trails", "alta ski area trail list", "alta ski area run map", [alta utah skiing trail map], "alta utah skiing trail map", "alta utah skiing ski map", [alta ski resort trail map], "alta ski resort trail map", "alta ski resort ski map"
+Keywords: [alta ski area trail map], [alta ski area ski map], "alta ski area trail map", "alta ski area ski map", "alta ski area ski trails", "alta ski area trail list", "alta ski area run map", [alta utah skiing trail map], "alta utah skiing trail map", "alta utah skiing ski map", [alta ski resort trail map], "alta ski resort trail map", "alta ski resort ski map", [alta trail map], [alta ski map], "alta ski map", "alta ski trails"
 
-Negative keywords (this ad group): summer, wildflower, hiking, lodge, peruvian, jobs, real estate, norway, california, loma, snowboard
+Negative keywords (this ad group): badia, summer, wildflower, hiking, lodge, peruvian, jobs, real estate, norway, california, loma, snowboard
 
 ### Northstar
 
@@ -990,7 +990,7 @@ Final URL: https://www.myskiruns.app/?resort=northstar (shown as myskiruns.app/N
 | Skier-Rated Trail Conditions | 28 |  |
 | My Ski Runs | 11 |  |
 
-Keywords: [northstar california trail map], [northstar california ski map], "northstar california trail map", "northstar california ski map", "northstar california ski trails", "northstar california trail list", "northstar california run map", [northstar ski resort trail map], "northstar ski resort trail map", "northstar ski resort ski map", [northstar tahoe trail map], "northstar tahoe trail map", "northstar tahoe ski map"
+Keywords: [northstar california trail map], [northstar california ski map], "northstar california trail map", "northstar california ski map", "northstar california ski trails", "northstar california trail list", "northstar california run map", [northstar ski resort trail map], "northstar ski resort trail map", "northstar ski resort ski map", [northstar tahoe trail map], "northstar tahoe trail map", "northstar tahoe ski map", [northstar trail map], [northstar ski map], "northstar ski map", "northstar ski trails"
 
 Negative keywords (this ad group): summer, mountain bike, bike park, golf, hiking, real estate, condo, jobs, ritz carlton, ice skating
 
@@ -1016,7 +1016,7 @@ Final URL: https://www.myskiruns.app/?resort=beaver-creek (shown as myskiruns.ap
 | Skier-Rated Trail Conditions | 28 |  |
 | My Ski Runs | 11 |  |
 
-Keywords: [beaver creek colorado trail map], [beaver creek colorado ski map], "beaver creek colorado trail map", "beaver creek colorado ski map", "beaver creek colorado ski trails", "beaver creek colorado trail list", "beaver creek colorado run map", [beaver creek ski resort trail map], "beaver creek ski resort trail map", "beaver creek ski resort ski map", [beaver creek resort trail map], "beaver creek resort trail map", "beaver creek resort ski map"
+Keywords: [beaver creek colorado trail map], [beaver creek colorado ski map], "beaver creek colorado trail map", "beaver creek colorado ski map", "beaver creek colorado ski trails", "beaver creek colorado trail list", "beaver creek colorado run map", [beaver creek ski resort trail map], "beaver creek ski resort trail map", "beaver creek ski resort ski map", [beaver creek resort trail map], "beaver creek resort trail map", "beaver creek resort ski map", [beaver creek trail map], [beaver creek ski map], "beaver creek ski map", "beaver creek ski trails"
 
 Negative keywords (this ad group): summer, mountain bike, golf, hiking, real estate, condo, jobs, wedding, hotel, arizona, state park, ohio, oregon, cookie
 
@@ -1198,7 +1198,7 @@ Final URL: https://www.myskiruns.app/?resort=crystal-mountain (shown as myskirun
 | Skier-Rated Trail Conditions | 28 |  |
 | My Ski Runs | 11 |  |
 
-Keywords: [crystal mountain wa trail map], [crystal mountain wa ski map], "crystal mountain wa trail map", "crystal mountain wa ski map", "crystal mountain wa ski trails", "crystal mountain wa trail list", "crystal mountain wa run map", [crystal mountain washington trail map], "crystal mountain washington trail map", "crystal mountain washington ski map", [crystal mountain resort trail map], "crystal mountain resort trail map", "crystal mountain resort ski map", "crystal mountain ski trails", [crystal mountain trail map]
+Keywords: [crystal mountain wa trail map], [crystal mountain wa ski map], "crystal mountain wa trail map", "crystal mountain wa ski map", "crystal mountain wa ski trails", "crystal mountain wa trail list", "crystal mountain wa run map", [crystal mountain washington trail map], "crystal mountain washington trail map", "crystal mountain washington ski map", [crystal mountain resort trail map], "crystal mountain resort trail map", "crystal mountain resort ski map", [crystal mountain ski map], "crystal mountain ski trails", [crystal mountain trail map]
 
 Negative keywords (this ad group): michigan, thompsonville, mine, summit house, summer, hiking, mountain bike, hotel, lodging, rental, real estate, jobs, wedding, webcam, gondola tickets, disc golf
 
@@ -1224,9 +1224,9 @@ Final URL: https://www.myskiruns.app/?resort=brighton (shown as myskiruns.app/Br
 | Skier-Rated Trail Conditions | 28 |  |
 | My Ski Runs | 11 |  |
 
-Keywords: [brighton resort trail map], [brighton resort ski map], "brighton resort trail map", "brighton resort ski map", "brighton resort ski trails", "brighton resort trail list", "brighton resort run map", [brighton ski resort trail map], "brighton ski resort trail map", "brighton ski resort ski map", [brighton utah skiing trail map], "brighton utah skiing trail map", "brighton utah skiing ski map", "brighton ski trails", [brighton trail map utah]
+Keywords: [brighton resort trail map], [brighton resort ski map], "brighton resort trail map", "brighton resort ski map", "brighton resort ski trails", "brighton resort trail list", "brighton resort run map", [brighton ski resort trail map], "brighton ski resort trail map", "brighton ski resort ski map", [brighton utah skiing trail map], "brighton utah skiing trail map", "brighton utah skiing ski map", [brighton trail map], [brighton ski map], "brighton ski map", "brighton ski trails", [brighton trail map utah]
 
-Negative keywords (this ad group): england, uk, beach, pier, michigan, colorado, massachusetts, new york, summer, mountain bike, hiking, lodge, real estate, jobs, wedding, solitude
+Negative keywords (this ad group): mt brighton, mount brighton, england, uk, beach, pier, michigan, colorado, massachusetts, new york, summer, mountain bike, hiking, lodge, real estate, jobs, wedding, solitude
 
 ### Solitude
 
@@ -1250,7 +1250,7 @@ Final URL: https://www.myskiruns.app/?resort=solitude (shown as myskiruns.app/So
 | Skier-Rated Trail Conditions | 28 |  |
 | My Ski Runs | 11 |  |
 
-Keywords: [solitude mountain resort trail map], [solitude mountain resort ski map], "solitude mountain resort trail map", "solitude mountain resort ski map", "solitude mountain resort ski trails", "solitude mountain resort trail list", "solitude mountain resort run map", [solitude ski resort trail map], "solitude ski resort trail map", "solitude ski resort ski map", [solitude utah skiing trail map], "solitude utah skiing trail map", "solitude utah skiing ski map", "solitude ski trails", [solitude trail map utah]
+Keywords: [solitude mountain resort trail map], [solitude mountain resort ski map], "solitude mountain resort trail map", "solitude mountain resort ski map", "solitude mountain resort ski trails", "solitude mountain resort trail list", "solitude mountain resort run map", [solitude ski resort trail map], "solitude ski resort trail map", "solitude ski resort ski map", [solitude utah skiing trail map], "solitude utah skiing trail map", "solitude utah skiing ski map", [solitude trail map], [solitude ski map], "solitude ski map", "solitude ski trails", [solitude trail map utah]
 
 Negative keywords (this ad group): quotes, book, song, lyrics, poem, meditation, nordic, snowshoe, summer, mountain bike, hiking, lodging, inn, condo, real estate, jobs, wedding, brighton
 
@@ -1384,31 +1384,6 @@ Negative keywords (this ad group): national forest, caribou, bluegrass, music fe
 | Arapahoe Basin Trail Map | 148 runs to check off | Pallavicini to Zuma Bowl | https://www.myskiruns.app/?resort=arapahoe-basin |
 | Zuma Bowl Trail Map | 32 runs to check off | Zuma Cornice to Elk Meadows | https://www.myskiruns.app/?resort=arapahoe-basin&panel=zuma-bowl |
 | Keystone Trail Map | 145 runs to check off | Dercum, North Peak, Outback | https://www.myskiruns.app/?resort=keystone |
-| Jackson Hole Trail Map | 142 runs to check off | Corbet's to Apres Vous | https://www.myskiruns.app/?resort=jackson-hole |
-| Telluride Trail Map | 138 runs to check off | See Forever to Palmyra Peak | https://www.myskiruns.app/?resort=telluride |
-| Black Iron Bowl Map | 24 runs to check off | Palmyra Peak and its chutes | https://www.myskiruns.app/?resort=telluride&panel=black-iron-bowl |
-| Sun Valley Trail Map | 133 runs to check off | Baldy & Dollar Mountain | https://www.myskiruns.app/?resort=sun-valley |
-| Aspen Mountain Trail Map | 129 runs to check off | Ajax, from Bell to the Ridge | https://www.myskiruns.app/?resort=aspen-mountain |
-| Copper Mountain Trail Map | 128 runs to check off | Copper Mountain, Colorado | https://www.myskiruns.app/?resort=copper-mountain |
-| Mt. Hood Meadows Map | 126 runs to check off | Cascade to Heather Canyon | https://www.myskiruns.app/?resort=mt-hood-meadows |
-| Snowbasin Trail Map | 125 runs to check off | Strawberry to John Paul | https://www.myskiruns.app/?resort=snowbasin |
-| Snowmass Trail Map | 124 runs to check off | Elk Camp to the Cirque | https://www.myskiruns.app/?resort=snowmass |
-| Crystal Mountain Map | 122 runs to check off | Northway to Southback | https://www.myskiruns.app/?resort=crystal-mountain |
-| Crystal Northway Map | 28 runs to check off | Brand-X, Glory Days, Paradise | https://www.myskiruns.app/?resort=crystal-mountain&panel=northway |
-| Heavenly Trail Map | 120 runs to check off | California and Nevada Sides | https://www.myskiruns.app/?resort=heavenly |
-| Alta Trail Map | 116 runs to check off | Collins to Supreme | https://www.myskiruns.app/?resort=alta |
-| Whitefish Mountain Map | 113 runs to check off | Front Side to Hellroaring | https://www.myskiruns.app/?resort=whitefish |
-| Mt. Bachelor Trail Map | 110 runs to check off | Summit, Westside & Eastside | https://www.myskiruns.app/?resort=mt-bachelor |
-| Schweitzer Trail Map | 103 runs to check off | Schweitzer & Outback Bowls | https://www.myskiruns.app/?resort=schweitzer |
-| Northstar Trail Map | 99 runs to check off | Mt. Pluto to Lookout Mountain | https://www.myskiruns.app/?resort=northstar |
-| Big Bear Trail Map | 93 runs to check off | Snow Summit to Snow Valley | https://www.myskiruns.app/?resort=big-bear |
-| Bear Mountain Trail Map | 29 runs to check off | Geronimo, Park Run, Central Park | https://www.myskiruns.app/?resort=big-bear&panel=bear-mountain |
-| Snow Valley Trail Map | 31 runs to check off | Wine Rock to Thunder Mountain | https://www.myskiruns.app/?resort=big-bear&panel=snow-valley |
-| Grand Targhee Trail Map | 93 runs to check off | Fred's & Peaked Mountains | https://www.myskiruns.app/?resort=grand-targhee |
-| Brighton Trail Map | 91 runs to check off | Great Western to Milly | https://www.myskiruns.app/?resort=brighton |
-| Solitude Trail Map | 87 runs to check off | Honeycomb Canyon | https://www.myskiruns.app/?resort=solitude |
-| Stevens Pass Trail Map | 71 runs to check off | Front Side & Mill Valley | https://www.myskiruns.app/?resort=stevens-pass |
-| Buttermilk Trail Map | 44 runs to check off | Tiehack to West Buttermilk | https://www.myskiruns.app/?resort=buttermilk |
 
 **Callouts:** Free to Use · No App to Download · No Sign-Up Needed · Works Offline · No GPS Needed · Trip Recaps to Share · Skier-Rated Conditions · 6,961 Runs on 51 Maps · Phone, Tablet or Computer · Add to Your Home Screen
 
@@ -1416,7 +1391,7 @@ Negative keywords (this ad group): national forest, caribou, bluegrass, music fe
 
 ## Ski Run Tracker
 
-$5.00/day, Maximize clicks (max CPC $1.50), Google Search only, United States and Canada, languages en.
+$2.00/day, Maximize clicks (max CPC $1.50), Google Search only, United States and Canada, languages en.
 
 ### Ski Run Tracker
 
@@ -1427,7 +1402,7 @@ Final URL: https://www.myskiruns.app/ (shown as myskiruns.app/Ski-Run-Tracker)
 | Free Ski Run Tracker *(pin 1)* | 20 | Tap the runs you ski on the resort's own trail map. See your progress and what's left. |
 | Track Every Run You Ski *(pin 1)* | 23 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | East Coast to the West Coast | 28 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| Tap the Runs You Skied | 22 | 51 resorts from Vermont to Washington. |
+| Tap the Runs You Skied | 22 | 51 resorts from Vermont to British Columbia. |
 | On the Resort's Own Trail Map | 29 |  |
 | No GPS, Just Tap the Map | 24 |  |
 | Works Offline on the Mountain | 29 |  |
@@ -1451,7 +1426,7 @@ Final URL: https://www.myskiruns.app/ (shown as myskiruns.app/Trail-Checklist)
 | Your Ski Trail Checklist *(pin 1)* | 24 | Every run on the trail map is a checkbox. Tap the ones you ski and see what's left. |
 | Check Off Every Ski Run *(pin 1)* | 23 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Ski Every Trail on the Map | 26 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| Progress by Difficulty | 22 | 51 resorts from Vermont to Washington. |
+| Progress by Difficulty | 22 | 51 resorts from Vermont to British Columbia. |
 | Tap the Runs You Skied | 22 |  |
 | On the Resort's Own Trail Map | 29 |  |
 | No GPS, Just Tap the Map | 24 |  |
@@ -1475,7 +1450,7 @@ Final URL: https://www.myskiruns.app/ (shown as myskiruns.app/Ski-Trip-Log)
 | Your Ski Trip Log *(pin 1)* | 17 | Name each trip, tap the runs you ski, and get a day-by-day log with your toughest runs. |
 | Log Every Ski Day *(pin 1)* | 17 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Day-by-Day Run Log | 18 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| Runs That Are New to You | 24 | 51 resorts from Vermont to Washington. |
+| Runs That Are New to You | 24 | 51 resorts from Vermont to British Columbia. |
 | Free Ski Journal App | 20 |  |
 | Tap the Runs You Skied | 22 |  |
 | On the Resort's Own Trail Map | 29 |  |
@@ -1499,7 +1474,7 @@ Final URL: https://www.myskiruns.app/ (shown as myskiruns.app/Trail-Maps)
 | Interactive Ski Trail Maps *(pin 1)* | 26 | The resorts' own trail maps, every run clickable. Search a run and the map zooms to it. |
 | Offline Ski Trail Maps *(pin 1)* | 22 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Search Any Run by Name | 22 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| Add It to Your Home Screen | 26 | 51 resorts from Vermont to Washington. |
+| Add It to Your Home Screen | 26 | 51 resorts from Vermont to British Columbia. |
 | Tap the Runs You Skied | 22 |  |
 | On the Resort's Own Trail Map | 29 |  |
 | No GPS, Just Tap the Map | 24 |  |
@@ -1523,7 +1498,7 @@ Final URL: https://www.myskiruns.app/ (shown as myskiruns.app/Ski-Run-Tracker)
 | My Ski Runs *(pin 1)* | 11 | Tap the runs you ski on the resort's own trail map. See your progress and what's left. |
 | My Ski Runs: Track Every Run *(pin 1)* | 28 | A free, independent web app. No app download or sign-up, and it works offline once opened. |
 | Tap the Runs You Skied | 22 | Log every trip, see runs that are new to you and your difficulty mix, and share a recap. |
-| On the Resort's Own Trail Map | 29 | 51 resorts from Vermont to Washington. |
+| On the Resort's Own Trail Map | 29 | 51 resorts from Vermont to British Columbia. |
 | No GPS, Just Tap the Map | 24 |  |
 | Works Offline on the Mountain | 29 |  |
 | 51 Resorts, 6,961 Runs | 22 |  |
@@ -1551,4 +1526,4 @@ Keywords: [myskiruns], [my ski runs], [myskiruns app], "my ski runs", "my ski ru
 
 **Callouts:** Free to Use · No App to Download · No Sign-Up Needed · Works Offline · No GPS Needed · Trip Recaps to Share · Skier-Rated Conditions · 6,961 Runs on 51 Maps · Phone, Tablet or Computer · Add to Your Home Screen
 
-**Structured snippet (Destinations):** Vermont, New York, New Hampshire, Maine, West Virginia, Colorado, Montana, Utah, California, Oregon
+**Structured snippet (Destinations):** Vermont, New York, New Hampshire, Maine, West Virginia, Colorado, Wyoming, Montana, Utah, Idaho
