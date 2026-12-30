@@ -22,7 +22,9 @@ mkdir -p "$W"
 PAGE=https://www.crystalmountainresort.com/the-mountain/trail-maps
 MEDIA=https://www.crystalmountainresort.com/-/media/crystal
 export PLAYWRIGHT_PATH=${PLAYWRIGHT_PATH:-$(npm root -g)/playwright}
-# (since the 2026-27 map replaced it on the site, the PDF is a 404 there: skimap.org keeps the same file, tried first)
+# (since the 2026-27 map replaced it on the site, the PDF is a 404 there: skimap.org keeps the same file, tried first.
+# The 2026-27 map is a JPEG only (skimap.org 49278), the same artwork with another partner in the bar below it:
+# editions_diff.py finds no difference within this map's crop, so its vectors stand)
 [ -f "$W/crystal_2025-26.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/crystal_2025-26.pdf" \
   https://skimap.org/skimaps/view/45729 || node $T/fetch_pdf.cjs $PAGE \
   "$MEDIA/pdf-files/trail-maps/2025-trail-maps/crystal-winter-2425-trail-map-with-key-and-partner-bar-(2).pdf?rev=416881ea32124e0da980b6c6951ca34a" \
@@ -40,7 +42,8 @@ check() {
   [ -n "$FORCE" ] || exit 1
 }
 check "$W/crystal_2025-26.pdf" f3563891491cda67992122682d727d4ad242823a58a18b43cfb204655e33f9e6  # 10485746 bytes
-check "$W/northway_2425.webp" 2e490cf98f142e735f297349a0e3acb4e594a4e9e31f2262d83c198719b30039  # 262504 bytes
+check "$W/northway_2425.webp" ccba4619c8d609f77e3b895aee6db0e7bd52735d7a60102c6a4e0d5dfd3bb98c  # 310265 bytes (re-encoded by the site
+# by 2026-12-30: the same picture)
 
 # 2. each panel's map image, line pieces, names and symbols (prepare.py)
 python3 $T/resorts/crystal-mountain/prepare.py

@@ -3,7 +3,7 @@
  "trails": {
   "7-down": {
    "polylines": [
-    20
+    28
    ],
    "confidence": "high",
    "mapName": "7 DOWN",
@@ -11,17 +11,25 @@
   },
   "bear-bottom-beginner-area": {
    "polylines": [
-    29
+    35
    ],
    "confidence": "high",
    "mapName": "BEAR BOTTOM BEGINNER AREA",
    "note": "end of Bear Bottom Beginner Area"
   },
+  "comeback-trail": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "COMEBACK TRAIL",
+   "note": "traced along the drawn line"
+  },
   "cruiser": {
    "polylines": [
-    21,
-    24,
-    32
+    23,
+    27,
+    30
    ],
    "confidence": "high",
    "mapName": "CRUISER",
@@ -29,7 +37,7 @@
   },
   "dickys": {
    "polylines": [
-    34
+    45
    ],
    "confidence": "high",
    "mapName": "DICKY'S",
@@ -38,7 +46,7 @@
   "east-why": {
    "polylines": [
     7,
-    8
+    13
    ],
    "confidence": "high",
    "mapName": "EAST WHY",
@@ -46,8 +54,8 @@
   },
   "ego-trip": {
    "polylines": [
-    35,
-    43
+    46,
+    49
    ],
    "confidence": "high",
    "mapName": "EGO TRIP",
@@ -55,8 +63,8 @@
   },
   "hog-back": {
    "polylines": [
-    14,
-    17
+    11,
+    14
    ],
    "confidence": "high",
    "mapName": "HOG BACK",
@@ -64,7 +72,7 @@
   },
   "jos": {
    "polylines": [
-    0
+    8
    ],
    "confidence": "high",
    "mapName": "JO'S",
@@ -72,8 +80,8 @@
   },
   "last-chance": {
    "polylines": [
-    30,
-    33
+    32,
+    34
    ],
    "confidence": "high",
    "mapName": "LAST CHANCE",
@@ -81,7 +89,7 @@
   },
   "log-chute-lower": {
    "polylines": [
-    44
+    38
    ],
    "confidence": "high",
    "mapName": "LOG CHUTE (LOWER)",
@@ -89,16 +97,26 @@
   },
   "log-chute-upper": {
    "polylines": [
-    2,
-    6
+    17,
+    19
    ],
    "confidence": "high",
    "mapName": "LOG CHUTE (UPPER)",
-   "note": "end of Log Chute (Upper) | checked on a crop"
+   "note": "checked on a crop | end of Log Chute (Upper)"
+  },
+  "log-road": {
+   "polylines": [
+    5,
+    53,
+    57
+   ],
+   "confidence": "high",
+   "mapName": "LOG ROAD",
+   "note": "end of Log Road | along its printed name | traced along the drawn line"
   },
   "mainstream": {
    "polylines": [
-    4
+    16
    ],
    "confidence": "high",
    "mapName": "MAINSTREAM",
@@ -106,7 +124,7 @@
   },
   "miracle-mile-lower": {
    "polylines": [
-    48
+    9
    ],
    "confidence": "high",
    "mapName": "MIRACLE MILE (LOWER)",
@@ -114,17 +132,17 @@
   },
   "miracle-mile-upper": {
    "polylines": [
-    12,
-    15
+    18,
+    52
    ],
    "confidence": "high",
    "mapName": "MIRACLE MILE (UPPER)",
-   "note": "checked on a crop | end of Miracle Mile (Upper)"
+   "note": "end of Miracle Mile (Upper) | checked on a crop"
   },
   "off-chute": {
    "polylines": [
-    45,
-    49
+    40,
+    59
    ],
    "confidence": "high",
    "mapName": "OFF CHUTE",
@@ -132,7 +150,7 @@
   },
   "olympic": {
    "polylines": [
-    41
+    47
    ],
    "confidence": "high",
    "mapName": "OLYMPIC",
@@ -140,8 +158,8 @@
   },
   "perfect-pitches": {
    "polylines": [
-    13,
-    16
+    0,
+    4
    ],
    "confidence": "high",
    "mapName": "PERFECT PITCHES",
@@ -149,7 +167,7 @@
   },
   "pipe-dream": {
    "polylines": [
-    1
+    10
    ],
    "confidence": "high",
    "mapName": "PIPE DREAM",
@@ -157,24 +175,35 @@
   },
   "side-chute": {
    "polylines": [
-    46
+    50,
+    55
    ],
    "confidence": "high",
    "mapName": "SIDE CHUTE",
-   "note": "end of Side Chute"
+   "note": "checked on a crop | traced along the drawn line"
   },
   "side-show": {
    "polylines": [
-    9
+    15
    ],
    "confidence": "high",
    "mapName": "SIDE SHOW",
    "note": "end of Side Show"
   },
+  "six-road": {
+   "polylines": [
+    20,
+    54,
+    58
+   ],
+   "confidence": "high",
+   "mapName": "SIX ROAD",
+   "note": "end of Six Road | along its printed name | traced along the drawn line"
+  },
   "skyline-creek": {
    "polylines": [
-    27,
-    31
+    25,
+    33
    ],
    "confidence": "high",
    "mapName": "SKYLINE CREEK",
@@ -182,7 +211,7 @@
   },
   "sugarpine": {
    "polylines": [
-    10
+    3
    ],
    "confidence": "high",
    "mapName": "SUGARPINE",
@@ -190,7 +219,7 @@
   },
   "summit-connection": {
    "polylines": [
-    23
+    24
    ],
    "confidence": "high",
    "mapName": "SUMMIT CONNECTION",
@@ -198,8 +227,8 @@
   },
   "summit-run-lower": {
    "polylines": [
-    19,
-    25
+    22,
+    29
    ],
    "confidence": "high",
    "mapName": "SUMMIT RUN (LOWER)",
@@ -207,8 +236,8 @@
   },
   "summit-run-upper": {
    "polylines": [
-    22,
-    26
+    21,
+    31
    ],
    "confidence": "high",
    "mapName": "SUMMIT RUN (UPPER)",
@@ -216,7 +245,7 @@
   },
   "sundown": {
    "polylines": [
-    28
+    26
    ],
    "confidence": "high",
    "mapName": "SUNDOWN",
@@ -224,7 +253,7 @@
   },
   "the-wall": {
    "polylines": [
-    37
+    36
    ],
    "confidence": "high",
    "mapName": "THE WALL",
@@ -232,8 +261,8 @@
   },
   "timber-ridge": {
    "polylines": [
-    3,
-    5
+    2,
+    12
    ],
    "confidence": "high",
    "mapName": "TIMBER RIDGE",
@@ -249,8 +278,8 @@
   },
   "westridge-park": {
    "polylines": [
-    11,
-    47
+    6,
+    51
    ],
    "confidence": "high",
    "mapName": "WESTRIDGE PARK",
@@ -258,7 +287,7 @@
   },
   "zzyzx-park": {
    "polylines": [
-    18
+    1
    ],
    "confidence": "high",
    "mapName": "ZZYZX PARK",

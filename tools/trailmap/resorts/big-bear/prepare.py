@@ -3,7 +3,7 @@ tools/trailmap/pdf_resort.py.
 
     python3 tools/trailmap/resorts/big-bear/prepare.py      # regen.sh runs it
 
-The resort publishes its 2025-26 trail maps as images only (Snow Summit 2500x1859, Bear Mountain 2500x1770, Snow
+The resort publishes its trail maps as images only (Snow Summit's of 2026, 2400x1790, Bear Mountain 2500x1770, Snow
 Valley 1965x2400: James Niehues's paintings), and an interactive map of each (resorts-interactive.com maps 1818, 1808,
 1825) whose SVG draws the same painting with, per run, a group named after it holding its symbols' fills and a line
 (tools/trailmap/vicomap.py parse --detail): the symbols land on the prints' own, but the lines are an older drawing,
@@ -53,7 +53,7 @@ ROOT = os.path.abspath(os.environ.get('BIG_BEAR_WORK', os.path.join(REPO, 'work/
 # interactive map's), the symbols' size range in SVG units (the larger side), the SVG's x beyond which its inset
 # lies (None: no inset), and whether the groups' symbols are the print's (Snow Valley's interactive map is an older
 # edition: its names and symbols are read on the print instead, names.py)
-SOURCES = {'snow-summit': ('snow-summit_2025-26.webp', 'vicomap-1818', 'print', (28, 66), None, True),
+SOURCES = {'snow-summit': ('snow-summit_2026.jpg', 'vicomap-1818', 'print', (28, 66), None, True),
            'bear-mountain': ('bear-mountain_2025-26.jpg', 'vicomap-1808', 'vicomap', (18, 40), None, True),
            'snow-valley': ('snow-valley_2025-26.png', 'vicomap-1825', 'vicomap', (50, 95), 3083, False)}
 LINE_CLS = {'blue': 'blue', 'green': 'green', 'black': 'black', 'double-black': 'black'}

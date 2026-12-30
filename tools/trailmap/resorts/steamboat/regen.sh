@@ -16,22 +16,16 @@ T=tools/trailmap
 export STEAMBOAT_WORK=${STEAMBOAT_WORK:-$PWD/work/steamboat}; W=$STEAMBOAT_WORK
 mkdir -p "$W/vicomap"
 
-# 1. the sources: the trail map image steamboat.com's trail map page links (its largest JPEG rendition: ?w=6000
-#    returns the full 2400 px as JPEG; without it the CDN sends WebP), and the interactive map's SVG
+# 1. the sources: the trail map image steamboat.com's trail map page links, as public/maps/steamboat.jpg keeps it (the
+#    resort's own JPEG, byte for byte: its largest rendition, ?w=6000, 2400 px), and the interactive map's SVG
 #    (resorts-interactive.com map 1800: its trail lines, names and symbols grouped by trail; plain curl).
+#    The site re-encodes the image now and then (2026-12-30: the same picture, other bytes): the lines routed on
+#    another encoding differ by some px and a few go wrong (Big Foot, Cabin Fever), so the kept file is used.
+#    To compare what the site serves (a new edition: tools/trailmap/editions_diff.py):
+#      $M/maps/winter-26-27/winter-trail-map-final-2026-2027.jpg?w=6000 with M=https://www.steamboat.com/-/media/steamboat
 #    steamboat.com's bot check (Incapsula) answers with a 212-byte page instead, to curl now and then and to every
-#    client for a while after many requests: then curl is tried in headless Chromium from the page; if that is
-#    blocked too, wait and run again (nothing is kept from a failed download)
-IMG="https://www.steamboat.com/-/media/steamboat/maps/winter-26-27/winter-trail-map-final-2026-2027.jpg?w=6000"
-is_jpeg() { [ "$(head -c 2 "$1" | od -An -tx1 | tr -d ' ')" = "ffd8" ]; }
-if [ ! -f "$W/steamboat_2026-27.jpg" ]; then
-  curl -sSfL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36" \
-    -H "Accept: image/jpeg,image/*;q=0.8" -o "$W/image.part" "$IMG"
-  is_jpeg "$W/image.part" || PLAYWRIGHT_PATH=${PLAYWRIGHT_PATH:-$(npm root -g)/playwright} node $T/fetch_pdf.cjs \
-    https://www.steamboat.com/the-mountain/trail-map "$IMG" "$W/image.part" > /dev/null
-  is_jpeg "$W/image.part" || { rm -f "$W/image.part"; echo "steamboat.com's bot check blocked the image: run again later" >&2; exit 1; }
-  mv "$W/image.part" "$W/steamboat_2026-27.jpg"
-fi
+#    client for a while after many requests: then tools/trailmap/fetch_pdf.cjs from the page, or wait
+[ -f "$W/steamboat_2026-27.jpg" ] || cp public/maps/steamboat.jpg "$W/steamboat_2026-27.jpg"
 [ -f "$W/vicomap/map.svg" ] || curl -sSfL -o "$W/vicomap/map.svg" https://vicomap-cdn.resorts-interactive.com/map/1800/svg
 
 # the files this data was built from: another file (a new edition, or the interactive map redrawn) stops the rebuild

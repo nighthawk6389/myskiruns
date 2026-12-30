@@ -15,11 +15,11 @@ T=tools/trailmap
 export LOON_WORK=${LOON_WORK:-$PWD/work/loon}; W=$LOON_WORK
 mkdir -p "$W/vicomap"
 
-# 1. the sources (plain curl): the winter trail map PDF loonmtn.com's mountain-maps page links (its Sanity CDN), and
-#    the interactive map's SVG and API (resorts-interactive.com map 14: its trail lines, names and symbols grouped by
-#    trail)
+# 1. the sources (plain curl): the winter trail map PDF loonmtn.com's mountain-maps page links (its Sanity CDN;
+#    the edition of 2026-11-04), and the interactive map's SVG and API (resorts-interactive.com map 14: its trail
+#    lines, names and symbols grouped by trail)
 [ -f "$W/loon_winter.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/loon_winter.pdf" \
-  https://cdn.sanity.io/files/k8yfdmw9/loon/eefd64da1beb25f588c0365dd97c52c217f8b781.pdf
+  https://cdn.sanity.io/files/k8yfdmw9/loon/f7600a6bb741283b28fcb04a7e1f065111f17fe6.pdf
 [ -f "$W/vicomap/map.svg" ] || curl -sSfL -o "$W/vicomap/map.svg" https://vicomap-cdn.resorts-interactive.com/map/14/svg
 [ -f "$W/vicomap/api.json" ] || curl -sSfL -o "$W/vicomap/api.json" https://vicomap-cdn.resorts-interactive.com/api/maps/14
 
@@ -31,7 +31,7 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/loon_winter.pdf" e36914fc2f0a70a107a4d73b1365460731d9f03fb82a1c359e8d110043332e79  # 8536494 bytes
+check "$W/loon_winter.pdf" 90ef6b82d3b2c712b10cfd66b9bfbc255f8f582444f371a6f10aeb2a984f1dad  # 8155065 bytes
 check "$W/vicomap/map.svg" b3f51d65a52df18caa1be13063bd8baf01733bbc61a65e19dbd031b56e1b230f  # 7657654 bytes
 
 # 2. the map image, the line pieces (the SVG's lines), names and symbols (prepare.py)

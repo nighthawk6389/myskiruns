@@ -260,11 +260,11 @@
   },
   "off-the-grid": {
    "polylines": [
-    2
+    81
    ],
    "confidence": "high",
    "mapName": "OFF THE GRID",
-   "note": "its group"
+   "note": "traced along the drawn line"
   },
   "picaroon": {
    "polylines": [

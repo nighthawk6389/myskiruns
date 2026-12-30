@@ -1,5 +1,5 @@
-"""Loon Mountain's winter trail map (loonmtn.com's mountain-maps page: one image, 2500x1406 px, in a Photoshop PDF;
-Rob Smith's painting, the Black Ridge expansion shaded in, not yet open) with its interactive map's SVG as the vector
+"""Loon Mountain's winter trail map (loonmtn.com's mountain-maps page: one image, 2500x1406 px, in a Photoshop PDF
+of November 2026; Rob Smith's painting, the Black Ridge expansion shaded in, not yet open) with its interactive map's SVG as the vector
 layer (resorts-interactive.com map 14: every trail's line, letters and symbol grouped under the trail's name). The
 print draws no lines: each run is a cut through the trees, its name and symbol printed in it. prepare.py extracts it;
 read by tools/trailmap/pdf_resort.py."""
@@ -10,8 +10,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CLIP = (0, 0, 2500, 1406)  # the whole image, in px: the map's units here are its pixels
 SCALE = 1
 # the SVG's units on the image (px): registered on its painting (register_pages.py --ref background.png
-# --ref-scale 2.77778: 1314 inliers, median 0.11 px; the print stretches the painting 1% more tall than wide)
-VICOMAP_AFFINE = (0.3671699, -0.0000006, 436.0732, 0.0000003, 0.3708860, 244.2682)
+# --ref-scale 2.77778: 1351 inliers, median 0.13 px)
+VICOMAP_AFFINE = (0.3718941, 0.0000028, 444.4316, -0.0000012, 0.3715170, 245.5299)
 SOURCE = ("Loon winter trail map image (loonmtn.com's PDF) with its interactive map's SVG lines "
           '(resorts-interactive.com map 14), tools/trailmap/resorts/loon/prepare.py; percent of the map image')
 GROUPED = True  # every line piece carries its group's name (pdf_resort.py names it by that)
@@ -24,10 +24,10 @@ NO_STRETCH_BESIDE = True  # names printed in the cut beside the line (the line i
 # uphill routes are no runs of the alpine map
 REPORT = [r for r in json.load(open(os.path.join(HERE, 'report.json')))['trails']
           if r[1] not in ('Nordic', 'Uphill Routes')]
-# its areas, each with the elevation printed at its top (North Peak 3,050', Loon Peak 2,733', South Peak 2,461'; West
+# its areas, each with the elevation printed at its top (North Peak 3,050', Loon Peak 2,733', South Peak 2,462'; West
 # Basin's runs start at Loon Peak's summit)
 AREAS = [('north-peak', 'North Peak', 3050), ('loon-peak', 'Loon Peak', 2733), ('west-basin', 'West Basin', 2733),
-         ('south-peak', 'South Peak', 2461)]
+         ('south-peak', 'South Peak', 2462)]
 _AREA_ID = {name: aid for aid, name, _e in AREAS}
 NAMES = sorted({n for n, *_r in REPORT})
 AS_PRINTED = False
@@ -60,7 +60,7 @@ RENAME = {}
 # woods left of Lower Bear Claw (the middle one), and the Air Site's name and freestyle pill (the report's other parks,
 # Little Sister Park, Springboard Park, Superpipe, Progression Park, Top Secret Parks and Mini Pipe, print only an
 # orange pill or a halfpipe icon on a run, no name: left out)
-EXTRA = [("Lil' Stash", 722, 1050, 'square'), ('Air Site', 888, 615, 'square')]
+EXTRA = [("Lil' Stash", 734, 1053, 'square'), ('Air Site', 902, 617, 'square')]
 SYMBOL_FIX = []
 SYMBOL_OF = []
 # the interactive map's symbols for these differ from the print's (and the print is the report's): Undercut prints two

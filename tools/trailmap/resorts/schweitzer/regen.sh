@@ -40,7 +40,8 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/schweitzer-bowl_2025-26.jpg" b7feff7b8237781d3c494a6c06e8512ca404382c862bac474da6e53c26571b3e  # 2120280 bytes
+check "$W/schweitzer-bowl_2025-26.jpg" ee5602082c25a41bdb8a5dfcf9da9e777f982d203e24988fd5424ca34486989e  # 1902122 bytes (re-encoded by the
+# site by 2026-12-30: the same picture, editions_diff.py)
 check "$W/outback-bowl_2025-26-web.jpg" e07ce08e27db947b0b55405682c5d44ad406137d946e8367095b050da8f53aea  # 937608 bytes
 check "$W/outback-bowl_2024-25.webp" 1fa3d50b137210f09040b85c75ad451ff86ecf9e605622f9f68afe293cf9b354  # 1926980 bytes
 check "$W/vicomap-1826/map.svg" 4ff0ac9e2c3a1d29d370ab29f1d4d8cac807bcff90f58159adcf8e1ab8e5e6b8  # 2516140 bytes

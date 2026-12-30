@@ -1,4 +1,4 @@
-"""Big Bear Mountain Resort's 2025-26 trail maps (bigbearmountainresort.com's trail-maps page: images only, James
+"""Big Bear Mountain Resort's trail maps (Snow Summit's of 2026, the others' of 2025-26; bigbearmountainresort.com's trail-maps page: images only, James
 Niehues's paintings): Snow Summit, Bear Mountain and Snow Valley, one panel each. Snow Summit's print draws each run's
 line (blue, black, green); Bear Mountain's and Snow Valley's paint the runs as slopes, with a name and a symbol and no
 line. The resort's interactive maps (resorts-interactive.com maps 1818, 1808 and 1825) draw the same paintings with
@@ -18,12 +18,15 @@ AREAS = [('snow-summit', 'Snow Summit', 8200), ('bear-mountain', 'Bear Mountain'
 
 # the resort's trail report (report.json: the mtnpowder feed, every run with its mountain and rating)
 REPORT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'report.json')))['trails']
-NAMES = sorted({n for n, _a, _r in REPORT})
+# Snow Summit's three roads, on its print and in its interactive map, not in the report (nor on 2026-12-30, in season)
+NOT_REPORTED = {'Comeback Trail', 'Log Road', 'Six Road'}
+NAMES = sorted({n for n, _a, _r in REPORT} | NOT_REPORTED)
 AS_PRINTED = True  # names are shown as the report spells them (the interactive maps' groups spell them so too)
 _AREA_ID = {name: aid for aid, name, _e in AREAS}
 AREA_OF = {}
 for _n, _a, _r in REPORT:
     AREA_OF.setdefault(_n, _AREA_ID[_a])
+AREA_OF.update({n: 'snow-summit' for n in NOT_REPORTED})
 # Bear Mountain and Snow Valley each have a Pipeline (blue and black): two trails, renamed apart on their panels and
 # shown alike
 AREA_OF.update({'Pipeline (Bear Mountain)': 'bear-mountain', 'Pipeline (Snow Valley)': 'snow-valley'})
@@ -48,4 +51,4 @@ DISPLAY = {'Pipeline (Bear Mountain)': 'Pipeline', 'Pipeline (Snow Valley)': 'Pi
 # the terrain parks and pipes (the report's Halfpipe rows, and the parks printed on orange pills): blue, the parks'
 # default where no symbol is printed by them
 PARKS = {n for n, _a, r in REPORT if r == 'Halfpipe'}
-DEFAULT_SYMBOL = {n: 'square' for n in PARKS}
+DEFAULT_SYMBOL = {n: 'square' for n in PARKS} | {'Six Road': 'square'}  # (Six Road: its line is blue)

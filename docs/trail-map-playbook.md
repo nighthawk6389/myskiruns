@@ -428,18 +428,24 @@ Each settles a question only together with a crop of the map: a decision says wh
 
 ## A new season's map
 
-1. Download the new edition (the URL pattern usually just changes its date) and compare it with the old one:
-   `pdf_inspect.py` on both, and `register_pages.py` to overlay them. Same artwork, small changes (a renamed run, a
-   new park): run `FORCE=1 regen.sh` on the new file, see what the matcher reports (undecided pieces, names that
-   matched nothing), add or adjust decisions for what changed, update the URL and SHA-256 in `regen.sh`.
-2. New artwork: redo the resort from step 5 of the process, using its folder as the template; a person's reviews
+1. Download the new edition (the URL pattern usually just changes its date) and compare it with the app's image:
+   `editions_diff.py --old public/maps/<x>.jpg --new <file> --paths <trailPaths.json>` registers the two and draws every
+   place they differ side by side, with the trails it touches. Read every sheet. The place it finds can be small (a run
+   added, a name moved), and a map with no difference is the same map: say so in `regen.sh` and stop.
+2. **Only re-encoded** (the site serves the same picture in other bytes, so the SHA-256 stops the rebuild): run
+   `FORCE=1 regen.sh`, then `moved_overlays.py` for how far each overlay moved, old and new side by side. Names and lines
+   from vectors don't move. Lines routed or detected on the image do, by a few px, and some go wrong (Steamboat's Big
+   Foot became a stub). If all are as good as before, take the new data and SHA-256 (Schweitzer, Crystal Mountain's
+   Northway); if not, keep building from the file the app has, where `public/maps` holds the resort's own bytes
+   (Steamboat).
+3. **Same artwork, small changes** (a renamed run, a new road): put the recorded points onto the new image by the affine
+   `editions_diff.py` prints, register an interactive map again (`register_pages.py --ref`), run `regen.sh`, see what
+   the matcher reports (undecided pieces, names that matched nothing), add or adjust decisions for what changed, update
+   the URL and SHA-256. `moved_overlays.py --affine ...` then lists what moved beyond the image's own change.
+4. **New artwork:** redo the resort from step 5 of the process, using its folder as the template; a person's reviews
    of trails that are unchanged carry over (their ids stay), Claude's decisions do not.
-3. Then the audits and checks as for a new resort, and the header's "as of" notes (report date, edition).
-
-**Waiting for this** (found 2026-12-30, when every resort was rebuilt from its site; the app's data is unaffected, only a
-rebuild from an empty work folder stops): Loon (its PDF is a 404 now), Crystal Mountain (a 2026-27 map is out; the
-Northway inset re-encoded), Big Bear (Snow Summit's image), Steamboat (the 2026-27 image) and Schweitzer (Schweitzer
-Bowl's image).
+5. Fetch the trail report again: a run added or renamed shows there too. Then the audits and checks as for a new resort,
+   and the header's "as of" notes (report date, edition).
 
 ## To fix one trail
 
@@ -539,6 +545,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/pdf_classes.py` | The most common stroke classes (or fill colours) of a page, each drawn alone on one contact sheet |
 | `tools/trailmap/extract_pdf_image.py` | The lossless raster of a PDF, and whether it has vector text or drawings |
 | `tools/trailmap/register_pages.py` | The affine that puts a PDF page on a map image (SIFT, ratio test, RANSAC): an older export on this season's image; `--ref` registers an image instead (an interactive map's painting) |
+| `tools/trailmap/editions_diff.py` | Two editions of one map compared: registered, every place they differ drawn side by side with the trails it touches (`--paths`); prints the affine from the old image to the new |
 
 **The map image**
 
@@ -610,6 +617,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/pieces.py` | For a `pdf_resort.py` resort: `info` (pieces and names in a box), `pair` (a crop plain and annotated side by side), `seq` (a piece's place in the PDF's drawing order among other runs' strokes), `at` (the point a fraction along a piece, for `decisions.py`), `draw` (chosen pieces alone over a crop, each in its own colour: where one stroke ends and the next starts) |
 | `tools/trailmap/piece_sheet.py` | Each piece alone on its own crop: maps where one line carries several runs |
 | `tools/trailmap/overlay_audit.py` | One cell per trail: its overlay thick, the others thin, its printed labels boxed, how it was named. The main audit |
+| `tools/trailmap/moved_overlays.py` | After a rebuild on another image or a changed tool: how far each overlay moved from the committed one, and those that moved, old and new side by side |
 | `tools/trailmap/region_audit.py` | Every overlay tagged with its name over zoomed regions: the whole map at a glance |
 | `tools/trailmap/symbol_audit.py` | Every named symbol against its trail's overlay: off it (`--mode off`), at its end (`ends`), every diamond on one sheet (`diamonds`) |
 | `tools/trailmap/pdf_overlaps.py` | Overlays lying along another trail's line (a line drawn on under another, two runs on one stroke) |
@@ -1386,7 +1394,9 @@ California, Nevada, Top of Gondola · `tools/trailmap/resorts/heavenly/`.
 - **Source:** steamboat.com's trail map page links the 2026-27 map as an image only (2400x1682 px; `?w=6000` gets
   the full size as JPEG, plain curl; without it the CDN sends WebP), with the Morningside Park inset top left. No
   PDF anywhere (skimap.org has the 2025-26 image at 10156 px, the same artwork with a few runs redrawn:
-  `checks/editions.py`). The interactive map (resorts-interactive.com map 1800; its id found by asking the map API
+  `checks/editions.py`). The site re-encodes the image (by 2026-12-30: the same picture,
+  other bytes), and lines routed on the new bytes come out worse in places (Big Foot a stub, Cabin Fever round by
+  another run): `regen.sh` builds from `public/maps/steamboat.jpg`, the resort's file byte for byte. The interactive map (resorts-interactive.com map 1800; its id found by asking the map API
   for the ids near Deer Valley's, 1815, as the page sits behind a bot check) is this artwork's vector layer again:
   every trail's line, letters and symbol in a group named after the trail. It is the vector source.
 - **Route:** `prepare.py`: the SVG parsed (`vicomap.py parse --detail`: each line's stroke and dashes, each group's
@@ -1800,7 +1810,8 @@ areas too) · `tools/trailmap/resorts/schweitzer/`.
   letters and lift lines: `tools/archive/schweitzer/editions.py`), used for its resolution. No PDF anywhere (skimap's
   PDFs are 2022's, images in a PDF). James Niehues's paintings: the runs are painted slopes with **no line**, the name
   printed along each in black on a white halo and its symbol by it; only the cat tracks are navy lines; the parks are
-  orange pills. The resort's interactive maps (resorts-interactive.com maps 1826 and 1827, found by asking the map API
+  orange pills. Schweitzer Bowl's image was re-encoded on the site by 2026-12-30 (the page still links the 2025-26
+  maps): the cat tracks were routed again on it, Down the Hatch's under its name. The resort's interactive maps (resorts-interactive.com maps 1826 and 1827, found by asking the map API
   for the ids near Deer Valley's) draw the same paintings, each run's white letters (the print's halos) and symbol in a
   group named after it (the report's names, the upper and lower parts of a run apart), and on the front the cat
   tracks' lines. The Outback map's groups have no black symbols, and 21 of its groups no letters.
@@ -1928,22 +1939,24 @@ skiways, the Landing) · `tools/trailmap/resorts/beaver-creek/`.
 
 ## Big Bear
 
-93 trails (91 + 2) · California · three panels, one per mountain: Snow Summit, Bear Mountain, Snow Valley (the
+94 trails · California · three panels, one per mountain: Snow Summit, Bear Mountain, Snow Valley (the
 report's three areas too) · `tools/trailmap/resorts/big-bear/`.
 
-- **Source:** bigbearmountainresort.com's trail-maps page links the 2025-26 maps as images only (plain curl): Snow
-  Summit 2500x1859, Bear Mountain 2500x1770, Snow Valley 1965x2400 (a PNG), James Niehues's paintings. No PDF
-  anywhere. The CDN (Imperva) answers one request for Snow Summit's with its own WebP and the next with the origin's
-  JPEG: `regen.sh` fetches again until the WebP the data was built from comes (both are the same painting). Snow
+- **Source:** bigbearmountainresort.com's trail-maps page links the maps as images only (plain curl): Snow Summit's of
+  2026, 2400x1790; Bear Mountain 2500x1770; Snow Valley's as a 1965x1400 image (the map at 0.58 of the size of the
+  1965x2400 one still on the site, which is used; its one difference is a lift's label, "Chair 12"). James Niehues's
+  paintings. No PDF anywhere. Compared for 2026-27 on 2026-12-30: Snow Summit's names and draws three roads the 2025-26
+  one didn't (Comeback Trail, Log Road, Six Road), the other two are the same maps re-encoded. Snow
   Summit's print **draws each run's line** (blue, green, black; lifts red); Bear Mountain's and Snow Valley's paint
   the runs as slopes with **no line**, the name and symbol printed by each. The resort's interactive maps
   (resorts-interactive.com maps 1818, 1808, 1825) draw the same paintings, each run's symbols and a line in a group
   named after it, but not the names' letters; the lines are an older drawing (Snow Summit's lie up to 25 px off its
   print's), and Snow Valley's map is an older edition (some symbols and lines differ from the print's; it adds the summit
-  drawn bigger in an inset). All six SHA-256s are
+  drawn bigger in an inset); 1818 and 1825 were redrawn between October and December 2026 (1818 has Six Road now), with
+  no change to the data but that. All six SHA-256s are
   checked.
 - **Route:** `prepare.py`, per panel: each SVG registered on its print (`register_pages.py --ref` on the SVG's
-  painting: 1753 inliers, 0.25 px; 1951, 0.22 px; 1963, 0.19 px; `VICOMAP_AFFINE` in each panel's `resort.py`); per
+  painting: 2377 inliers, 0.14 px; 1951, 0.22 px; 1963, 0.19 px; `VICOMAP_AFFINE` in each panel's `resort.py`); per
   group its fills shaped like a symbol at the panel's size (a square, a diamond, two side by side a double, a
   circle), with a label at each (the name is printed by its symbol). Snow Summit's lines are the print's own: colour
   masks per class, `raster_lines.py`'s `clean()` (text, symbols, icons out, the legend and the sky excluded) and
@@ -1964,18 +1977,20 @@ report's three areas too) · `tools/trailmap/resorts/big-bear/`.
   trail (Timber Ridge: one line, one square; Westridge Park: one line, its name printed three times). Ratings are
   the printed symbols; a run printed with two takes the report's (Miracle Mile (Upper): squares and a diamond,
   black; Side Chute and Olympic: diamonds and a double, double black); 7 Down's line is green, its symbols blue
-  squares: blue. Printed and not in the report: Backdoors (Bear Mountain; in the interactive map too), Comeback Trail
-  and Log Road (Snow Summit: a square each by the summit, no name or line, named by their groups: markers). In the
+  squares: blue. Printed and not in the report: Backdoors (Bear Mountain; in the interactive map too), Comeback Trail,
+  Log Road and Six Road (Snow Summit; in the interactive map too): their overlays run along the name and its line. In the
   report and not printed: Snow Valley's The Hideout. (`compare.py` lists Pipeline's rating as differing: it pairs
   the report's two Pipelines with one name; each panel's is right.)
-- **Decisions:** Snow Summit's on crops (`panels/snow-summit/decisions.py`): 27 pieces checked (Timber Ridge, 7
-  Down, Miracle Mile's Upper and Lower parts, the runs past a junction), 4 no trail (two trees, lift 6's hut icon), 2
-  cuts, Off Chute's stretch traced. Bear Mountain: Easy Street (its three stretches would bridge across trees) and
+- **Decisions:** Snow Summit's on crops (`panels/snow-summit/decisions.py`): 28 pieces checked (Timber Ridge, 7
+  Down, Miracle Mile's Upper and Lower parts, the runs past a junction), no trail for streaks of trees and lift 6's hut
+  icon, 2 cuts, Off Chute's stretch, Side Chute's top (above the lift that crosses it) and the three roads' names traced.
+  The points were read on the 2025-26 image and moved onto the 2026 one by `editions_diff.py`'s affine. Bear Mountain: Easy Street (its three stretches would bridge across trees) and
   Outlaw's Alley (its symbol mid-label) traced. Snow Valley: the older map's Bubble Gum line where the print draws the
   cat track's red dashes is no trail; the Cat Track's waypoints on the dashes (`names.py`, `LINES`).
 - **Checked:** every overlay on crops (`overlay_audit.py`, 9, 8 and 8 sheets, every cell read; Off Chute, Miracle
   Mile, Easy Street, Outlaw's Alley, The Gulch, the Cat Track, Bubble Gum and Snow Valley's six stubs fixed and read
-  again); `compare.py` against the report; hover 95/95, 87/87, 93/93; the app check.
+  again); `compare.py` against the report; hover; the app check. On the 2026 map: every Snow Summit overlay drawn on it, all
+  within 3 px of the old one's place but Log Chute (Lower)'s top, nearer its line's end now.
 
 ## Arapahoe Basin
 
@@ -2240,9 +2255,11 @@ North, High Campbell, South, Lower Mountain) · `tools/trailmap/resorts/crystal-
   curved ones also as single letters; JACK'S CUT's J in another font), symbols rounded fills (a double diamond one
   fill), the peaks' and basins' names navy. The interactive map (resorts-interactive.com 1809) draws the main map's
   runs only, as a looser drawing (its lines pair with only 501 of 5910 points of the print's). Both files' SHA-256s
-  are checked. Since then the resort put up a 2026-27 map (skimap.org 49278, not done here yet): the PDF is
-  taken from skimap.org's 45729, the same file, and the inset, re-encoded on the resort's site, stops the check
-  (`FORCE=1` runs on it: its routed lines move by a pixel or so).
+  are checked. The resort's 2026-27 map (a JPEG only, 9147 px; skimap.org 49278) is the
+  same artwork with another partner in the bar below it: `editions_diff.py` finds no difference within this map's crop
+  (four changes planted in it as a test were all found). So the 2025-26 PDF's vectors stand; it is a 404 on the site and
+  is taken from skimap.org's 45729, the same file. The inset is re-encoded on the resort's site (2026-12): its routed
+  lines were compared (`moved_overlays.py`) and rebuilt on it.
 - **Route (recipe A, plus an image panel):** `prepare.py`: the page at 1.5 px/pt above the partners' band, the 1.5 pt
   strokes (`extract_pdf_vectors.py`), `pdf_labels.py`, `pdf_symbols.py --rounded` (diamonds and squares up to 14 pt);
   `pdf_resort.py` with `SYMBOL_REACH` 14, `END_REACH` 10, `ALONG` 6, `ALONG_NEAREST`, `SYMBOL_CENTRE` (the expert
@@ -2394,14 +2411,14 @@ Solitude Canyon, Evergreen Peak, Eagle Ridge, Moonbeam Area) · `tools/trailmap/
 `tools/trailmap/resorts/loon/`.
 
 - **Source:** the winter trail map loonmtn.com's mountain-maps page links (a Photoshop PDF holding one 2500 x 1406
-  px image, saved 2026-08-31: Rob Smith's painting with the Black Ridge expansion shaded in; plain curl from its Sanity
-  CDN). The painting draws no trail lines: each run is a cut through the trees, its name and symbol printed in it.
+  px image, saved 2026-11-04: Rob Smith's painting with the Black Ridge expansion shaded in; plain curl from its Sanity
+  CDN). It replaced one of 2026-08-31, stretched 1% otherwise, with Loon Mountain Park's and Off The Grid's names
+  elsewhere and a freestyle pill on Springboard since; its runs and ratings are the same. The painting draws no trail lines: each run is a cut through the trees, its name and symbol printed in it.
   The page's uphill-route PDF embeds the same painting larger (8327 px) but without names, and with the routes over
   it: not used. The interactive map (resorts-interactive.com map 14, plain curl) is this artwork's vector layer: 73
   groups, every trail's line, letters and symbol. Both files' SHA-256s are checked.
 - **Route (Solitude's, the lines as they are):** `prepare.py` is Solitude's for this map: the SVG parsed, registered
-  on the image (`register_pages.py --ref background.png`: 1314 inliers, median 0.11 px; the print is stretched 1% more
-  tall than wide, `VICOMAP_AFFINE`), the 5.56-unit trail strokes kept as they are (no line on the print to route them
+  on the image (`register_pages.py --ref background.png`: 1351 inliers, median 0.13 px, `VICOMAP_AFFINE`), the 5.56-unit trail strokes kept as they are (no line on the print to route them
   onto, as Mammoth's) and named by their group (`GROUPED`); the thinner blue strokes are the tree-skiing icons' trunks,
   left out. Symbols: the groups' equal-sided four-line fills (black diamonds, blue squares) and four-curve green
   circles, 18 to 50 units (`symbol_shape()`); letters only the black fills. The interactive map's symbols sit a few px
@@ -2414,7 +2431,9 @@ Solitude Canyon, Evergreen Peak, Eagle Ridge, Moonbeam Area) · `tools/trailmap/
   Site's name and freestyle pill (under the North Peak lift) are markers (`EXTRA`, blue); the report's other parks
   (Little Sister Park, Springboard Park, the Superpipe, Progression Park, Top Secret Parks, Mini Pipe) print only a
   pill or a halfpipe icon on a run, with no name: left out.
-- **Decisions:** none needed: every piece is named by its group. Hannah's Bypass, printed on two lines beside its line,
+- **Decisions:** every piece is named by its group. Off The Grid's line on the interactive map, older, lies 45 px west
+  of where the print has its name now, in woods with no line drawn: left out, the overlay along the printed name
+  (`UNNAMED`, `TRACED`). Hannah's Bypass, printed on two lines beside its line,
   gets no stretch along its name (`NO_STRETCH`).
 - **Checked:** every overlay on crops (`overlay_audit.py`, 13 sheets, every cell read; Hannah's Bypass read again);
   `compare.py` against the report (ratings all agree); hover 221/221; the app check; a rebuild from an empty work

@@ -9,6 +9,11 @@ LINES    {panel: [(NAME, class, [(x, y), ...])]}: on a panel whose lines are the
          line for, as points along the run's painted slope
 """
 LABELS = {
+    # Snow Summit's three roads, which the 2026 print names in capitals along their blue lines
+    'snow-summit': [
+        ('Comeback Trail', (793, 395), (889, 415)), ('Log Road', (802, 474), (877, 436)),
+        ('Six Road', (838, 857), (880, 882)),
+    ],
     # Bear Mountain's names in no group (crops tiles/, tiles2/): the beginner runs, the parks' runs and pipes, the
     # Park Runs, Expressway, The Gulch, Showdown's two
     'bear-mountain': [
@@ -52,14 +57,14 @@ SYMBOLS = {
     # and on its line, Skyline Creek's, Sundown's; Westridge Park's squares along its line (the report's Upper and
     # Lower: one line, the name printed three times), ZZYZX Park's by its label
     'snow-summit': [
-        ('circle', (1531, 375), 'Cruiser'), ('circle', (1727, 490), 'Cruiser'), ('circle', (2001, 579), 'Cruiser'),
-        ('circle', (2045, 716), 'Cruiser'),
-        ('circle', (1557, 340), 'Skyline Creek'), ('circle', (1794, 469), 'Skyline Creek'),
-        ('circle', (2328, 670), 'Skyline Creek'),
-        ('circle', (2192, 759), 'Sundown'),
-        ('square', (1619, 503), 'Westridge Park'), ('square', (1755, 766), 'Westridge Park'),
-        ('square', (1849, 1032), 'Westridge Park'), ('square', (1597, 1348), 'Westridge Park'),
-        ('square', (1671, 725), 'ZZYZX Park'),
+        ('circle', (1467, 354), 'Cruiser'), ('circle', (1655, 464), 'Cruiser'), ('circle', (1918, 550), 'Cruiser'),
+        ('circle', (1960, 681), 'Cruiser'),
+        ('circle', (1492, 320), 'Skyline Creek'), ('circle', (1719, 444), 'Skyline Creek'),
+        ('circle', (2232, 637), 'Skyline Creek'),
+        ('circle', (2101, 723), 'Sundown'),
+        ('square', (1552, 477), 'Westridge Park'), ('square', (1682, 729), 'Westridge Park'),
+        ('square', (1772, 985), 'Westridge Park'), ('square', (1530, 1288), 'Westridge Park'),
+        ('square', (1601, 690), 'ZZYZX Park'),
     ],
     # Bear Mountain's (symfind on the print, each checked on tiles/ and tiles2/): by the names above, and Hidden
     # Valley's square (its group has only its park pill)
