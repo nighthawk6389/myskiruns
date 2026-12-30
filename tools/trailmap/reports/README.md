@@ -283,6 +283,12 @@ python3 -I tools/trailmap/reports/killington_status.py work/killington/report/st
 179 rows (Pico's too). It lists the parts of a run by name (Cascade Headwall, Cascade, Cascade Runout; Upper, Middle
 and Lower Skyeburst), where the map prints the bare name by each part.
 
+## Kirkwood
+
+A Vail Resorts site: kirkwood.com's `terrain-and-lift-status` page works as above: `report.json` is its trail
+widget's feed of 2026-12-30, 110 rows, 19 of them the cross-country center's, which `resort.py` leaves out. It lists
+no Corner Chute and no Bandit Park, both printed on the map; its "Terrain Parks" area is empty.
+
 ## Sugar Bowl
 
 `https://www.sugarbowl.com/conditions` (plain curl) lists every run under its lift, open or not, with its rating and

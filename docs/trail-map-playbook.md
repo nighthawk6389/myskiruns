@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-one resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty resorts settled, so the next ones come out alike:
+What the sixty-one resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -611,6 +611,8 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
 | `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird) |
 | `tools/trailmap/slope_trace.py` | The counterpart for a run painted as a slope with no line: the middle of the white cut between a few points, as a module (`Slopes(image).trace(points)`) or alone with `--show` (Gore). Give it the painting without its overprint: names and lift lines are obstacles to it |
+| `tools/trailmap/show_slopes.py` | Check crops of a resort's `slopes.py`: its points and traced lines on the bare painting, or on the map (`--map`), with a grid to read new points off (Gore, Kirkwood) |
+| `tools/trailmap/osm_overlay.py` | OpenStreetMap's named runs laid over a map: tied at the lifts' ends (`resort.LIFT_ENDS`) by a thin-plate spline, for which painted cut is whose and where one run becomes the next. Good to a cut's width near a lift, worse far from one (Kirkwood) |
 | `scripts/lib/lineDetector.mjs`, `scripts/tracePolylines.mjs`, `scripts/evaluateLines.mjs` | Killington's colour-line detector, its vectorisation into pieces, and its ground-truth score (`npm run lines:eval`) |
 
 **Names and symbols**
@@ -745,6 +747,7 @@ give the same.
 | [Alta](#alta) | PDF strokes, outlined black names, rounded symbols | `pdf_resort.py`, glyph sheets | `regen.sh` | strokes and glyph names, faces with no line |
 | [Snowbird](#snowbird) | one JPEG (its PDF the same image), two views in one; lines among blue-painted trees | the map read on crops (`names.py`), lines routed on the painting | `regen.sh` | a map whose PDF is only its image |
 | [Schweitzer](#schweitzer) | two images, runs painted with no line; two interactive maps | the groups' names and symbols on the prints, the stretch along each name, `names.py` | `regen.sh` | an image-only map of runs with no lines |
+| [Kirkwood](#kirkwood) | a PDF with live names and symbols and no lines at all; the 2022-23 one has the same painting four times as sharp, bare | every run's slope from points read on crops (`slopes.py`): cuts between trees by `slope_trace.py`, open slopes the points themselves; `osm_overlay.py` for which cut is whose | `regen.sh` | runs painted with no line anywhere, and OpenStreetMap's runs to say where they go |
 | [Sugar Bowl](#sugar-bowl) | this season's print only a small flattened image; the resort's own interactive map, two SVGs over a painting, a group per run numbered as its conditions page numbers it | `compose_layers.cjs` for the image (the painting from last season's PDF), `prepare.py` reads each group's line, name and symbol, `GROUPED`; `LABEL_LINE` for names with no line | `regen.sh` | an interactive map that is the resort's own SVG (not Alterra's), run ids shared with the snow report |
 | [Northstar](#northstar) | PDF lines as filled outlines holding several runs, names as white glyphs haloed in the line's colour | `pdf_outline_lines.py` centre lines, the halo's colour as the rating, cuts at each junction | `regen.sh` | one outline for several runs |
 | [Beaver Creek](#beaver-creek) | a vector PDF (strokes, outlined names and symbols) with an inset on the same page | glyph names, symbols on the lines (`SYMBOL_ON_LINE`), the inset's lines as more pieces of the same trails | `regen.sh` | a Vail Resorts map with a PDF; an inset in its own frame |
@@ -1958,6 +1961,36 @@ areas too) · `tools/trailmap/resorts/schweitzer/`.
   routed again where they had strayed onto the trees' shadows and the boundary's yellow line); `compare.py` against
   the report; hover 136/136, 180/180.
 
+## Kirkwood
+
+91 trails · California · one map · areas: Frontside, Backside, Timber Creek (the terrain page's) and the bowls ·
+`tools/trailmap/resorts/kirkwood/`.
+
+- **Source:** the 2025-26 trail map PDF kirkwood.com still links in the 2026-27 season (headless Chromium), the same
+  file as skimap.org's map 38415 (plain curl). James Niehues's painting, names in outlined letters (`letters.json`),
+  symbols and lifts as vectors, and no line for any run. The 2022-23 PDF (map 23768) has the same painting four times
+  as sharp: registered on this one (4338 inliers, median 0.15 px), it is the map image's painting. SHA-256s checked.
+- **Route (recipe D without its strokes):** the painting comes without its overprint, so each run is points read down
+  its slope on crops of it (`slopes.py`). `SLOPES` are cuts between trees, where `slope_trace.py` runs the middle of the
+  white; `OPEN` are wide or shaded slopes, where the snow's own shading pulls the tracer about, and the points are only
+  smoothed (`trace(points, straight=True)`). The lines go in as pieces with their run's name (`GROUPED`).
+- **Which cut is whose:** the names are printed on the slopes, but not where a run starts, ends or turns.
+  OpenStreetMap names nearly every run here (74); `osm_overlay.py` lays them over the map from the ends of 11 lifts.
+  It settled Olympic and Lower Olympic, Mokelumne and Race Course, Home Run's way across to Timber Creek, and the four
+  chutes of Wagon Wheel Bowl, whose leader lines end at the ridge above them.
+- **Along the name only** (`LABEL_LINE`, 10): the six chutes stacked under Thunder Saddle, and four short names on open
+  snow. The backside's open runs (Hully Gully, Cold Shoulder, Coyote, ...) go through their name and on down the slope.
+- **Markers** (13): the bowls, upright names in the backside's bowl (Covered Wagon, The Wave, Upper Devil's Draw),
+  names at the end of a leader line (Trench of Terror, Ditch of Doom, Gold Rush), Norm's Nose, Bandit Park.
+- **Truth:** the terrain page (`report.json`): every printed symbol is its rating. Corner Chute and Bandit Park are on
+  the map alone. Snowkirk and Hay Flat are printed twice, Home Run three times: one trail each.
+- **Not runs:** the blue dashes "To Chairs 5&6"; Thimble Peak, Glove Rock and the other peaks; the cross-country
+  trails. The green dashes "Easiest Way Down" lead into Squirrel Ridge and are part of its overlay.
+- **Rebuild:** `tools/trailmap/resorts/kirkwood/regen.sh` (`IMAGES=1` for the image).
+- **Checked:** every overlay on crops (`overlay_audit.py`, 91 cells) and every name's distance to its line; symbols on their
+  overlays or printed beside the slope's middle, 21 by 10 to 34 px (`symbol_audit.py`); hover 247 of 247;
+  the app check; a rebuild from an empty work folder, byte for byte.
+
 ## Sugar Bowl
 
 102 trails · California · one map · areas: the four mountains, by each run's lift · `tools/trailmap/resorts/sugar-bowl/`.
@@ -3054,7 +3087,7 @@ Northwoods, North Side, Burnt Ridge Mountain, North Creek Ski Bowl) · `tools/tr
   Lower Sunway at Otter Slide's top, Wild Air and Pot Luck below the cross course, 3B and Quicksilver where they meet),
   all as OpenStreetMap has them; the stroke on from the cross course has no name there and is taken as Wild Air's.
 - **Glades:** no line printed: markers at their names.
-- **Rebuild:** `tools/trailmap/resorts/gore/regen.sh`; `show_slopes.py` draws the slopes' check crops.
+- **Rebuild:** `tools/trailmap/resorts/gore/regen.sh`; `tools/trailmap/show_slopes.py` draws the slopes' check crops.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 108 cells); symbols on their overlays but The Loop's and Half
   'n' Half's, printed 10 and 12 px beside theirs (`symbol_audit.py`); hover; the app check; a rebuild from an empty work
   folder, byte for byte.

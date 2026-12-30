@@ -1,0 +1,173 @@
+{
+ "reviews": {
+  "wagon-wheel-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    43.83,
+    27.44
+   ]
+  },
+  "covered-wagon": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    2.14,
+    28.73
+   ]
+  },
+  "sentinel-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    66.09,
+    29.65
+   ]
+  },
+  "the-wave": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    13.1,
+    31.23
+   ]
+  },
+  "upper-devils-draw": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    9.72,
+    32.26
+   ]
+  },
+  "palisades-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    76.57,
+    36.46
+   ]
+  },
+  "devils-corral": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    29.21,
+    37.02
+   ]
+  },
+  "reuter-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    89.66,
+    37.94
+   ]
+  },
+  "norms-nose": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl, or a name across an open slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    32.56,
+    40.14
+   ]
+  },
+  "trench-of-terror": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map by a leader line to a spot on the slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    65.46,
+    47.77
+   ]
+  },
+  "ditch-of-doom": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map by a leader line to a spot on the slope, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    65.83,
+    49.51
+   ]
+  },
+  "gold-rush": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A kids' adventure zone in the trees, with no line drawn: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    72.88,
+    52.59
+   ]
+  },
+  "bandit-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A terrain park in Free 'n' Easy, with no line of its own: marker at its name",
+   "at": "2026-12-30T18:36:44.000Z",
+   "by": "claude",
+   "labelAt": [
+    62.72,
+    57.4
+   ]
+  }
+ }
+}

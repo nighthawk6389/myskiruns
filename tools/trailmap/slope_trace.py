@@ -7,7 +7,8 @@ the trees, then smoothed. The counterpart of route_trace.py, which follows a dra
 Snow is what is light and hardly coloured, and slow-zone yellow; what is narrower than FILL px across it (a slow zone's
 dots, thin trees' shadows) is filled in. Names, symbols and lift lines are wider, and a path goes around them: trace on
 the painting without its overprint where an export holds it as its own image (Gore's 2022-23 PDF), or give closer points
-there. On a slope as wide as it is long the middle says little: pass the points themselves instead. The first and last points are kept as given, the others
+there. On a slope as wide as it is long the middle says little: pass the points themselves instead (trace(points,
+straight=True) joins and smooths them). The first and last points are kept as given, the others
 only steer: they move to the middle of their cut. Prints the path as JSON ([[x, y], ...], image px, simplified to
 within 1 px). As a module: Slopes(image).trace(points).
 
@@ -28,6 +29,11 @@ FILL = 7  # px: the dots of a slow zone, thin trees' shadows
 TREES = 40.0  # cost per px off the snow
 MARGIN = 60  # px around the points: the part of the grid searched
 SMOOTH = 9.0  # px along the path
+
+
+def joined(a, b):
+    n = max(1, round(max(abs(b[0] - a[0]), abs(b[1] - a[1]))))
+    return [(a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n) for i in range(n + 1)]
 
 
 class Slopes:
@@ -57,11 +63,12 @@ class Slopes:
         j, i = np.unravel_index(int(np.argmin(c)), c.shape)
         return (max(0, x - r) + int(i), max(0, y - r) + int(j)) if c[j, i] < TREES else q
 
-    def trace(self, points):
-        pts = [points[0], *(self.middle(q) for q in points[1:-1]), points[-1]]
+    def trace(self, points, straight=False):
+        """straight: the points themselves joined, only smoothed (open slopes, slopes in deep blue shade)."""
+        pts = list(points) if straight else [points[0], *(self.middle(q) for q in points[1:-1]), points[-1]]
         path = [pts[0]]
         for a, b in zip(pts, pts[1:]):
-            path += self.leg(a, b)[1:]
+            path += (joined(a, b) if straight else self.leg(a, b))[1:]
         P = np.array(path, float)
         n = int(3 * SMOOTH)
         # each end extended straight through itself, so the smoothing leaves it where it is

@@ -1,0 +1,15 @@
+// Kirkwood's 2025-26 winter trail map (James Niehues's painting), the PDF the
+// resort's trail-map page links in the 2026-27 season. The painting is taken
+// from the 2022-23 PDF, which holds the same picture four times as sharp; the
+// names, symbols and lifts are this season's. The map draws no lines for its
+// runs: where a run is a white slope between trees, or a chute, its overlay
+// runs down the middle of that slope, read on crops of the bare painting
+// (slopes.py), with OpenStreetMap's runs for which cut is whose and where one
+// run becomes the next; on open slopes it runs along the printed name, on
+// down the slope where there is room; bowls, upright names and the three names on leader lines are markers.
+// Names and ratings are the terrain page's, and every printed symbol agrees
+// with them; Corner Chute and Bandit Park (a terrain park with no rating:
+// Free 'n' Easy's) are on the map alone. The cross-country trails are left
+// out. Area elevations: the tops of The Wall, Sunrise and TC Express chairs
+// (OpenStreetMap and USGS), and The Sisters above the bowls, as printed.
+// x/y/baseY/width are unused layout fields.

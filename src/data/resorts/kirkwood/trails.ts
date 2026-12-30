@@ -1,0 +1,117 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Kirkwood's 2025-26 winter trail map (James Niehues's painting), the PDF the
+// resort's trail-map page links in the 2026-27 season. The painting is taken
+// from the 2022-23 PDF, which holds the same picture four times as sharp; the
+// names, symbols and lifts are this season's. The map draws no lines for its
+// runs: where a run is a white slope between trees, or a chute, its overlay
+// runs down the middle of that slope, read on crops of the bare painting
+// (slopes.py), with OpenStreetMap's runs for which cut is whose and where one
+// run becomes the next; on open slopes it runs along the printed name, on
+// down the slope where there is room; bowls, upright names and the three names on leader lines are markers.
+// Names and ratings are the terrain page's, and every printed symbol agrees
+// with them; Corner Chute and Bandit Park (a terrain park with no rating:
+// Free 'n' Easy's) are on the map alone. The cross-country trails are left
+// out. Area elevations: the tops of The Wall, Sunrise and TC Express chairs
+// (OpenStreetMap and USGS), and The Sisters above the bowls, as printed.
+// x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'frontside', name: 'Frontside', elevation: 9446, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'backside', name: 'Backside', elevation: 9455, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'timber-creek', name: 'Timber Creek', elevation: 8282, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'bowls', name: 'Bowls', elevation: 9400, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'all-the-way', name: 'All The Way', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'bark-shanty', name: 'Bark Shanty', difficulty: 'blue', peak: 'frontside' },
+  { id: 'bogies-slide', name: "Bogie's Slide", difficulty: 'double-black', peak: 'frontside' },
+  { id: 'boylermaker', name: 'Boylermaker', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'buckboard', name: 'Buckboard', difficulty: 'blue', peak: 'frontside' },
+  { id: 'chamoix', name: 'Chamoix', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'cliff-chute', name: 'Cliff Chute', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'conestoga', name: 'Conestoga', difficulty: 'black', peak: 'frontside' },
+  { id: 'corner-chute', name: 'Corner Chute', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'devils-corral', name: "Devil's Corral", difficulty: 'blue', peak: 'frontside' },
+  { id: 'dicks-drop', name: "Dick's Drop", difficulty: 'double-black', peak: 'frontside' },
+  { id: 'false-peak-chute', name: 'False Peak Chute', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'fireball', name: 'Fireball', difficulty: 'black', peak: 'frontside' },
+  { id: 'flying-carpet', name: 'Flying Carpet', difficulty: 'blue', peak: 'frontside' },
+  { id: 'hay-flat', name: 'Hay Flat', difficulty: 'green', peak: 'frontside' },
+  { id: 'headwaters', name: 'Headwaters', difficulty: 'black', peak: 'frontside' },
+  { id: 'hells-delight', name: "Hell's Delight", difficulty: 'double-black', peak: 'frontside' },
+  { id: 'high-whiskey', name: 'High Whiskey', difficulty: 'black', peak: 'frontside' },
+  { id: 'home-run', name: 'Home Run', difficulty: 'blue', peak: 'frontside' },
+  { id: 'jeffs-line', name: "Jeff's Line", difficulty: 'black', peak: 'frontside' },
+  { id: 'jims', name: "Jim's", difficulty: 'black', peak: 'frontside' },
+  { id: 'juniper', name: 'Juniper', difficulty: 'blue', peak: 'frontside' },
+  { id: 'kgf', name: 'KGF', difficulty: 'black', peak: 'frontside' },
+  { id: 'lightning', name: 'Lightning', difficulty: 'black', peak: 'frontside' },
+  { id: 'look-out-janek', name: 'Look Out Janek', difficulty: 'black', peak: 'frontside' },
+  { id: 'lost-cabin', name: 'Lost Cabin', difficulty: 'black', peak: 'frontside' },
+  { id: 'low-whiskey', name: 'Low Whiskey', difficulty: 'blue', peak: 'frontside' },
+  { id: 'lower-monte-wolfe', name: 'Lower Monte Wolfe', difficulty: 'blue', peak: 'frontside' },
+  { id: 'lower-olympic', name: 'Lower Olympic', difficulty: 'black', peak: 'frontside' },
+  { id: 'lower-zachary', name: 'Lower Zachary', difficulty: 'blue', peak: 'frontside' },
+  { id: 'mokelumne', name: 'Mokelumne', difficulty: 'blue', peak: 'frontside' },
+  { id: 'monte-wolfe', name: 'Monte Wolfe', difficulty: 'black', peak: 'frontside' },
+  { id: 'norms-nose', name: "Norm's Nose", difficulty: 'double-black', peak: 'frontside' },
+  { id: 'notch-chute', name: 'Notch Chute', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'olympic', name: 'Olympic', difficulty: 'black', peak: 'frontside' },
+  { id: 'one-man-chute', name: 'One Man Chute', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'rabbit-runs', name: 'Rabbit Runs', difficulty: 'black', peak: 'frontside' },
+  { id: 'race-course', name: 'Race Course', difficulty: 'blue', peak: 'frontside' },
+  { id: 'saddle-chute', name: 'Saddle Chute', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'scotts-run', name: "Scott's Run", difficulty: 'blue', peak: 'frontside' },
+  { id: 'sentinel', name: 'Sentinel', difficulty: 'black', peak: 'frontside' },
+  { id: 'short-spoke', name: 'Short Spoke', difficulty: 'black', peak: 'frontside' },
+  { id: 'shot-5', name: 'Shot 5', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'shotgun', name: 'Shotgun', difficulty: 'black', peak: 'frontside' },
+  { id: 'snowkirk', name: 'Snowkirk', difficulty: 'green', peak: 'frontside' },
+  { id: 'snowsnake-gully', name: 'Snowsnake Gully', difficulty: 'black', peak: 'frontside' },
+  { id: 'stump-run', name: 'Stump Run', difficulty: 'black', peak: 'frontside' },
+  { id: 'the-drain', name: 'The Drain', difficulty: 'black', peak: 'frontside' },
+  { id: 'the-sisters-chute', name: "The Sisters' Chute", difficulty: 'double-black', peak: 'frontside' },
+  { id: 'the-wall', name: 'The Wall', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'thunder-saddle', name: 'Thunder Saddle', difficulty: 'black', peak: 'frontside' },
+  { id: 'two-man-chute', name: 'Two Man Chute', difficulty: 'double-black', peak: 'frontside' },
+  { id: 'wagon-trail', name: 'Wagon Trail', difficulty: 'black', peak: 'frontside' },
+  { id: 'whiskey-slide', name: 'Whiskey Slide', difficulty: 'blue', peak: 'frontside' },
+  { id: 'zachary', name: 'Zachary', difficulty: 'black', peak: 'frontside' },
+  { id: 'buds-alley', name: "Bud's Alley", difficulty: 'blue', peak: 'backside' },
+  { id: 'button-bowl', name: 'Button Bowl', difficulty: 'black', peak: 'backside' },
+  { id: 'cold-shoulder', name: 'Cold Shoulder', difficulty: 'black', peak: 'backside' },
+  { id: 'covered-wagon', name: 'Covered Wagon', difficulty: 'black', peak: 'backside' },
+  { id: 'coyote', name: 'Coyote', difficulty: 'black', peak: 'backside' },
+  { id: 'deadwood-spur', name: 'Deadwood Spur', difficulty: 'black', peak: 'backside' },
+  { id: 'devils-draw', name: "Devil's Draw", difficulty: 'blue', peak: 'backside' },
+  { id: 'easy-rider', name: 'Easy Rider', difficulty: 'blue', peak: 'backside' },
+  { id: 'happiness-is', name: 'Happiness Is', difficulty: 'blue', peak: 'backside' },
+  { id: 'herringbone-straight', name: 'Herringbone Straight', difficulty: 'blue', peak: 'backside' },
+  { id: 'hully-gully', name: 'Hully Gully', difficulty: 'black', peak: 'backside' },
+  { id: 'larrys-lip', name: "Larry's Lip", difficulty: 'black', peak: 'backside' },
+  { id: 'lower-elevator-shaft', name: 'Lower Elevator Shaft', difficulty: 'blue', peak: 'backside' },
+  { id: 'sunnyside', name: 'Sunnyside', difficulty: 'black', peak: 'backside' },
+  { id: 'the-wave', name: 'The Wave', difficulty: 'black', peak: 'backside' },
+  { id: 'upper-devils-draw', name: "Upper Devil's Draw", difficulty: 'black', peak: 'backside' },
+  { id: 'upper-elevator-shaft', name: 'Upper Elevator Shaft', difficulty: 'blue', peak: 'backside' },
+  { id: 'bandit-park', name: 'Bandit Park', difficulty: 'blue', peak: 'timber-creek', isTerrainPark: true },
+  { id: 'ditch-of-doom', name: 'Ditch of Doom', difficulty: 'blue', peak: 'timber-creek' },
+  { id: 'free-n-easy', name: "Free 'n' Easy", difficulty: 'blue', peak: 'timber-creek' },
+  { id: 'funny-bunny', name: 'Funny Bunny', difficulty: 'green', peak: 'timber-creek' },
+  { id: 'gold-rush', name: 'Gold Rush', difficulty: 'green', peak: 'timber-creek' },
+  { id: 'graduation', name: 'Graduation', difficulty: 'green', peak: 'timber-creek' },
+  { id: 'hide-and-seek', name: 'Hide and Seek', difficulty: 'green', peak: 'timber-creek' },
+  { id: 'hole-n-wall', name: "Hole 'n' Wall", difficulty: 'blue', peak: 'timber-creek' },
+  { id: 'jambis-jaunt', name: "Jambi's Jaunt", difficulty: 'blue', peak: 'timber-creek' },
+  { id: 'janes-jaunt', name: "Jane's Jaunt", difficulty: 'blue', peak: 'timber-creek' },
+  { id: 'school-run', name: 'School Run', difficulty: 'green', peak: 'timber-creek' },
+  { id: 'squirrel-ridge', name: 'Squirrel Ridge', difficulty: 'green', peak: 'timber-creek' },
+  { id: 'trench-of-terror', name: 'Trench of Terror', difficulty: 'blue', peak: 'timber-creek' },
+  { id: 'up-n-over', name: "Up 'n' Over", difficulty: 'blue', peak: 'timber-creek' },
+  { id: 'eagle-bowl', name: 'Eagle Bowl', difficulty: 'black', peak: 'bowls' },
+  { id: 'palisades-bowl', name: 'Palisades Bowl', difficulty: 'black', peak: 'bowls' },
+  { id: 'reuter-bowl', name: 'Reuter Bowl', difficulty: 'black', peak: 'bowls' },
+  { id: 'sentinel-bowl', name: 'Sentinel Bowl', difficulty: 'black', peak: 'bowls' },
+  { id: 'wagon-wheel-bowl', name: 'Wagon Wheel Bowl', difficulty: 'double-black', peak: 'bowls' },
+];

@@ -1,42 +1,51 @@
-"""Check sheets of the slopes slopes.py traces: each path (magenta, its ends ringed) and the 2022-23 export's strokes
-(cyan, with their piece ids) on a zoomed crop with a 50 px grid, on the bare painting or on this season's map.
+"""Check sheets for runs painted as slopes with no line (a resort's slopes.py, traced by slope_trace.py: Gore,
+Kirkwood): each path (magenta, its ends ringed) and the other line pieces (cyan, with their ids) on a zoomed crop
+with a grid in map px, on the bare painting or on the map. Before any slope is read, the grid to read its points on.
 
-    python3 tools/trailmap/resorts/gore/show_slopes.py [--map] 3 northstar:1180,620,1560,800 ...
+    python3 tools/trailmap/show_slopes.py gore [--map] [--grid 50] 3 northstar:1180,620,1560,800 ...
 
-Writes $GORE_WORK/c/<name>.png. Run prepare.py first.
+Writes work/<resort>/c/<name>.png ($<RESORT>_WORK overrides). Run the resort's prepare.py first.
 
 Requires: pip install pillow (and slope_trace.py's)
 """
+import argparse
 import json
 import os
-import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path[:0] = [HERE, os.path.join(HERE, '../..')]
-W = os.environ.get('GORE_WORK', os.path.join(HERE, '../../../../work/gore'))
+Image.MAX_IMAGE_PIXELS = None
 
 
 def main():
-    args = [a for a in sys.argv[1:] if a != '--map']
-    z = float(args[0])
-    im0 = Image.open(os.path.join(W, 'map.png' if '--map' in sys.argv else 'painting.png')).convert('RGB')
+    ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
+    ap.add_argument('resort')
+    ap.add_argument('--map', action='store_true', help='on the map (default: the bare painting)')
+    ap.add_argument('--grid', type=int, default=50, help='px')
+    ap.add_argument('zoom', type=float)
+    ap.add_argument('crops', nargs='+', help='name:x0,y0,x1,y1 (map px)')
+    a = ap.parse_args()
+    z, g = a.zoom, a.grid
+    W = os.environ.get(a.resort.upper().replace('-', '_') + '_WORK', os.path.join(HERE, '../../work', a.resort))
+    # the painting on the map's own grid: Gore's painting.png, Kirkwood's bare.png
+    bare = next(f for f in ('bare.png', 'painting.png', 'map.png') if os.path.exists(os.path.join(W, f)))
+    im0 = Image.open(os.path.join(W, 'map.png' if a.map else bare)).convert('RGB')
     font = ImageFont.load_default(13)
     pieces = json.load(open(os.path.join(W, 'pieces.json')))['polylines']
     os.makedirs(os.path.join(W, 'c'), exist_ok=True)
-    for a in args[1:]:
-        name, box = a.split(':')
+    for crop in a.crops:
+        name, box = crop.split(':')
         x0, y0, x1, y1 = (int(v) for v in box.split(','))
         im = im0.crop((x0, y0, x1, y1)).resize((int((x1 - x0) * z), int((y1 - y0) * z)), Image.LANCZOS)
         d = ImageDraw.Draw(im)
 
         def at(p):
             return (p[0] - x0) * z, (p[1] - y0) * z
-        for x in range(x0 - x0 % 50 + 50, x1, 50):
+        for x in range(x0 - x0 % g + g, x1, g):
             d.line([at((x, y0)), at((x, y1))], fill=(150, 150, 220))
             d.text((at((x, 0))[0] + 1, 0), str(x), fill=(150, 0, 150), font=font)
-        for y in range(y0 - y0 % 50 + 50, y1, 50):
+        for y in range(y0 - y0 % g + g, y1, g):
             d.line([at((x0, y)), at((x1, y))], fill=(150, 150, 220))
             d.text((0, at((0, y))[1] + 1), str(y), fill=(150, 0, 150), font=font)
         for p in pieces:

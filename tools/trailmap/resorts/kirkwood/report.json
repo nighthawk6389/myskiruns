@@ -1,0 +1,555 @@
+{
+ "_source": "kirkwood.com terrain-and-lift-status, 2026-12-30",
+ "trails": [
+  [
+   "Bud's Alley",
+   "Backside",
+   "Blue"
+  ],
+  [
+   "Devil's Draw",
+   "Backside",
+   "Blue"
+  ],
+  [
+   "Easy Rider",
+   "Backside",
+   "Blue"
+  ],
+  [
+   "Happiness is",
+   "Backside",
+   "Blue"
+  ],
+  [
+   "Herringbone Straight",
+   "Backside",
+   "Blue"
+  ],
+  [
+   "Lower Elevator Shaft",
+   "Backside",
+   "Blue"
+  ],
+  [
+   "Upper Elevator Shaft",
+   "Backside",
+   "Blue"
+  ],
+  [
+   "Button Bowl",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Cold Shoulder",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Covered Wagon",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Coyote",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Deadwood Spur",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Hully Gully",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Larry's Lip",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Sunnyside",
+   "Backside",
+   "Black"
+  ],
+  [
+   "The Wave",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Upper Devil's Draw",
+   "Backside",
+   "Black"
+  ],
+  [
+   "Thimble Peak",
+   "Backside",
+   "DoubleBlack"
+  ],
+  [
+   "Eagle Bowl",
+   "Bowls",
+   "Black"
+  ],
+  [
+   "Palisades Bowl",
+   "Bowls",
+   "Black"
+  ],
+  [
+   "Reuter Bowl",
+   "Bowls",
+   "Black"
+  ],
+  [
+   "Sentinel Bowl",
+   "Bowls",
+   "Black"
+  ],
+  [
+   "Wagon Wheel Bowl",
+   "Bowls",
+   "DoubleBlack"
+  ],
+  [
+   "Schneider-Barn Loop-.5km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Schneider-Juniper-2.7km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Schneider-Last Round Up-1.9km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Schneider-Outpost-1.7km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Schneider-Rambler-2.3km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Schneider-Coyote Pass-.8KM",
+   "Cross Country Center",
+   "Black"
+  ],
+  [
+   "*Meadow Trail System",
+   "Cross Country Center",
+   "Green"
+  ],
+  [
+   "Caples - Kiddie Kilometer",
+   "Cross Country Center",
+   "Green"
+  ],
+  [
+   "Caples - Waldear Academy - 1km",
+   "Cross Country Center",
+   "Green"
+  ],
+  [
+   "*Caples Trail System",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "*Schneider Trail System - 15+km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Caples - Beaver Pond - .6km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Caples - Caples Creek - 2.5km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Caples - Granite Rock - 1km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Caples - High Trail - 2km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Caples - High Trail Ext. - .5km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Caples - Jobes Jaunt - 1km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Caples - Lynx - 3km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Schneider- Sierra Vista-1.9km",
+   "Cross Country Center",
+   "Blue"
+  ],
+  [
+   "Hay Flat",
+   "Frontside",
+   "Green"
+  ],
+  [
+   "Snowkirk",
+   "Frontside",
+   "Green"
+  ],
+  [
+   "Bark Shanty",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Buckboard",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Devil's Corral",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Flying Carpet",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Home Run to Timber Creek",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Juniper",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Low Whiskey",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Lower Monte Wolfe",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Lower Zachary",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Mokelumne",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Race Course",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Scott's Run",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Whiskey Slide",
+   "Frontside",
+   "Blue"
+  ],
+  [
+   "Conestoga",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Fireball",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Headwaters",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "High Whiskey",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Jeff's Line",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Jim's",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "KGF",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Lightning",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Look Out Janek",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Lost Cabin",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Lower Olympic",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Monte Wolfe",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Olympic",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Rabbit Runs",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Sentinel",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Short Spoke",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Shotgun",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Snowsnake Gully",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Stump Run",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "The Drain",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Thunder Saddle",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Wagon Trail",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "Zachary",
+   "Frontside",
+   "Black"
+  ],
+  [
+   "All The Way",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Bogies Slide",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Boylemaker",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Chamoix",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Cliff Chute",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Dick's Drop",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "False Peak",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Glove Rock",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Hell's Delight",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Norm's Nose",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Notch Chute",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "One Man Chute",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Saddle Chute",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Shot 5",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Sisters Chute",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "The Wall",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Two Man Chute",
+   "Frontside",
+   "DoubleBlack"
+  ],
+  [
+   "Funny Bunny",
+   "Timber Creek",
+   "Green"
+  ],
+  [
+   "Gold Rush",
+   "Timber Creek",
+   "Green"
+  ],
+  [
+   "Graduation",
+   "Timber Creek",
+   "Green"
+  ],
+  [
+   "Hide N' Seek",
+   "Timber Creek",
+   "Green"
+  ],
+  [
+   "School Run",
+   "Timber Creek",
+   "Green"
+  ],
+  [
+   "Squirrel Ridge",
+   "Timber Creek",
+   "Green"
+  ],
+  [
+   "Ditch of Doom",
+   "Timber Creek",
+   "Blue"
+  ],
+  [
+   "Free 'N' Easy",
+   "Timber Creek",
+   "Blue"
+  ],
+  [
+   "Hole N' Wall",
+   "Timber Creek",
+   "Blue"
+  ],
+  [
+   "Jambi's Jaunt",
+   "Timber Creek",
+   "Blue"
+  ],
+  [
+   "Jane's Juant",
+   "Timber Creek",
+   "Blue"
+  ],
+  [
+   "Trench of Terror",
+   "Timber Creek",
+   "Blue"
+  ],
+  [
+   "Up N' Over",
+   "Timber Creek",
+   "Blue"
+  ]
+ ]
+}

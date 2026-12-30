@@ -426,6 +426,23 @@ const RESORT_ADS = {
     negatives: ['badia', 'summer', 'wildflower', 'hiking', 'lodge', 'peruvian', 'jobs', 'real estate', 'norway', 'california',
       'loma', 'snowboard'],
   },
+  kirkwood: {
+    short: 'Kirkwood',
+    path: 'Kirkwood',
+    area: 'The Wall to Timber Creek',
+    // bare "kirkwood" is mostly the towns in Missouri and Delaware, and the community college in Iowa
+    names: ['kirkwood ski resort', 'kirkwood mountain resort', 'kirkwood tahoe'],
+    keywords: [
+      ['kirkwood trail map', 'exact'],
+      ['kirkwood ski map', 'exact'],
+      ['kirkwood ski map', 'phrase'],
+      ['kirkwood ski trails', 'phrase'],
+    ],
+    // the towns, the college, the cross-country center, the summer
+    negatives: ['missouri', 'mo', 'st louis', 'delaware', 'atlanta', 'georgia', 'iowa', 'cedar rapids', 'college',
+      'community college', 'highway', 'mall', 'high school', 'school district', 'cross country', 'nordic', 'summer',
+      'hiking', 'mountain bike', 'jobs', 'real estate', 'cabin', 'webcam', 'weather'],
+  },
   'sugar-bowl': {
     short: 'Sugar Bowl',
     path: 'Sugar-Bowl',
