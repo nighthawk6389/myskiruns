@@ -282,3 +282,17 @@ python3 -I tools/trailmap/reports/killington_status.py work/killington/report/st
 
 179 rows (Pico's too). It lists the parts of a run by name (Cascade Headwall, Cascade, Cascade Runout; Upper, Middle
 and Lower Skyeburst), where the map prints the bare name by each part.
+
+## Revelstoke
+
+`https://www.revelstokemountainresort.com/mountain/conditions/lifts-grooming/` (plain curl) has a table of runs per lift
+or stretch, each row with its rating's class. In season; only the runs it grooms.
+
+```bash
+curl -sSL -A Mozilla/5.0 https://www.revelstokemountainresort.com/mountain/conditions/lifts-grooming/ \
+  -o work/revelstoke/report/page.html
+python3 -I tools/trailmap/reports/revelstoke_grooming.py work/revelstoke/report/page.html \
+  --out tools/trailmap/resorts/revelstoke/report.json --date 2026-12-30
+```
+
+44 rows in five sections. A run in parts (The Last Spike) is listed once under each stretch it runs down.

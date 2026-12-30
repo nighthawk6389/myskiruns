@@ -223,6 +223,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'main', name: 'Full map', paths: () => import('./data/resorts/sun-peaks/panels/main/trailPaths.json') },
     { id: 'west-bowl', name: 'West Bowl', paths: () => import('./data/resorts/sun-peaks/panels/west-bowl/trailPaths.json') },
   ], ['Sun Peaks Resort', 'Tod Mountain', 'Mount Tod', 'Mt. Morrisey', 'Sundance Mountain', 'Orient Ridge', 'Kamloops', 'Canada', 'BC']),
+  panels('revelstoke', 'Revelstoke', 'British Columbia', () => import('./data/resorts/revelstoke/trails'), [
+    { id: 'main', name: 'Full map', paths: () => import('./data/resorts/revelstoke/panels/main/trailPaths.json') },
+    { id: 'north-bowl', name: 'North Bowl', paths: () => import('./data/resorts/revelstoke/panels/north-bowl/trailPaths.json') },
+  ], ['Revelstoke Mountain Resort', 'RMR', 'Mount Mackenzie', 'Mt. Mackenzie', 'North Bowl', 'Greely Bowl', 'Selkirks', 'Canada', 'BC']),
   panels('banff-sunshine', 'Banff Sunshine', 'Alberta', () => import('./data/resorts/banff-sunshine/trails'), [
     { id: 'goats-eye', name: "Goat's Eye", paths: () => import('./data/resorts/banff-sunshine/panels/goats-eye/trailPaths.json') },
     { id: 'lookout', name: 'Lookout', paths: () => import('./data/resorts/banff-sunshine/panels/lookout/trailPaths.json') },

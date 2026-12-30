@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's fifty-five resorts got their overlays, written so the next resort (or the next season of one of
+How the app's fifty-six resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the fifty-five resorts settled, so the next ones come out alike:
+What the fifty-six resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -650,7 +650,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 |---|---|
 | `tools/trailmap/reports/` | A resort's trail report: terrain feeds of Vail Resorts' sites (`fetch_page.cjs`, `extract_feed.py`, `feed_trails.py`), their Common Crawl captures (`cc_query.sh`, `cc_lookup.py`, `warc_to_html.py`), mtnfeed (`feed_trails.py` reads its feed too, and a DOR trail list like Mt. Bachelor's) and others (its README); `compare.py`: a resort's `trails.ts` against its `report.json` (runs only one lists, ratings, spellings; a run the report splits into upper and lower parts stands for the map's one run, or for the parts the map prints apart) |
 | `tools/trailmap/osm_check.py` | OpenStreetMap's runs: `fetch` a box from an Overpass mirror; `check` each piece against the runs projected by a local fit on the named pieces around it; `topo`: which runs each run starts from, meets and ends on |
-| `tools/trailmap/lift_tops.py` | Each lift's top from OpenStreetMap's lift lines (`work/<id>/osm.json`) on the USGS's 10 m elevation model (api.opentopodata.org): an area's elevation where the resort publishes none (US resorts) |
+| `tools/trailmap/lift_tops.py` | Each lift's top from OpenStreetMap's lift lines (`work/<id>/osm.json`) on the USGS's 10 m elevation model, or `--dataset srtm30m` outside the US (api.opentopodata.org): an area's elevation where the resort publishes none (US resorts) |
 | `tools/trailmap/vicomap.py` | A resort's interactive map on resorts-interactive.com (Alterra's resorts): `fetch` its JSON and SVG, `parse` each trail's line and label (grouped by name in the SVG; `--detail`: each line's style, every fill, the paths outside the groups), `fit` the registration on the line pieces (`fit-ink`: on an image's line pixels, where there are no pieces yet), `check` every piece against the trail covering it (`--along`: stretch by stretch), `show` a trail's lines over the map |
 
 **Looking at pieces and overlays on crops**
@@ -761,6 +761,7 @@ give the same.
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
 | [Grand Targhee](#grand-targhee) | PDF strokes and outlined names, each in a gap of its own line; the resort's live report | `pdf_resort.py`, Mt. Hood Meadows' `letters.json` | `regen.sh` | the plainest VistaMap PDF: strokes, glyph names, nothing to register |
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
+| [Revelstoke](#revelstoke) | PDF strokes and text, each line drawn on whole under its name; an inset of the North Bowl, its painting sharper in last season's PDF; the resort's grooming report | Sun Peaks' settings, no `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends | `regen.sh` | an inset printed coarser than an older edition has it, runs named in parts |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
@@ -2777,6 +2778,43 @@ map) · `tools/trailmap/resorts/mt-hood-meadows/`.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 157 and 18 cells); every symbol on its own overlay but Front
   Door's and Mid Mountain's, printed beside their lines (`symbol_audit.py`); hover on both panels; the app check; a
   rebuild from an empty work folder, byte for byte.
+
+## Revelstoke
+
+88 trails (69 + 19) · British Columbia · two panels: Full map, North Bowl · areas: the lifts and stretches the
+grooming report lists its runs under, and the North Bowl · `tools/trailmap/resorts/revelstoke/`.
+
+- **Source:** the 2026-27 map PDF revelstokemountainresort.com's trail-maps page links (plain curl, 1.6 MB; skimap.org
+  50979 is the same file): one page, a James Niehues painting under vectors, the North Bowl from its other side in a
+  frame at the lower left. SHA-256s checked. The full map's image is the page at 0.8 px/pt (the painting has 0.43 in
+  every edition) with the logo, the patrol's telephone number and the inset's frame painted over with the painting
+  under them (`COVER` in `prepare.py`), the North Bowl's at 2 px/pt.
+- **The inset's painting:** 0.26 px/pt in this PDF, a blur. The 2025-26 one (skimap.org 39313) holds it at 2.1 as an
+  image of its own (xref 203): registered on this season's by SIFT (`OLD_INSET`: 373 matches, 0.3 px rms) and laid into
+  it. Compare the embedded images of the older editions before settling for a coarse one.
+- **Route:** the runs' 9 pt strokes (the inset's 5; the return route's dashed ones 11) in their colours, names as live
+  text drawn three times each (a dark copy, a white halo, the name), symbols small fills. The strokes run on whole under
+  the names: Sun Peaks' settings. Left out: the straight black lines from the signs and the four bowl runs' names on the
+  full map to the places they name (`SIGN_LINES`).
+- **Truth:** the resort's Lifts & Grooming page (`report.json`: 44 rows under five lifts and stretches, in season;
+  `tools/trailmap/reports/revelstoke_grooming.py`). It lists only what is groomed: the bowls, the glades and the
+  expert runs are the map's. Two ratings differ, as printed here: Bread & Butter (map black, report blue) and Hickory
+  Run (map blue, report black). Pole Drop is on the report and not named on the map: the blue line beside the Stellar
+  chair, the third of the three blue runs the report has there. The Last Spike, Snow Rodeo, Devil's Club and Pitch
+  Black are printed in parts, each a trail in the stretch the report lists it for.
+- **Decisions** (`panels/*/decisions.py`): OpenStreetMap's network (`osm_check.py topo`) settled the unlabelled ends:
+  Critical Path is the black line from the Stoke chair's top and the one below The Last Spike, Fast Fred's starts on
+  Snow Rodeo (black as far as Devil's Club), Greenhorn ends back on The Last Spike, Big Woody starts at Monkey Bars'
+  end, the bowl runs' common way out is Powder Assault's, the blue leg beside the dashed Downtowner is Downtowner's too.
+  Pitch Black's parts meet on The Last Spike by the Stoke chair's base, as the others' do where the colour changes.
+  In the inset Burn Down's line lies under Sally Alley's for 145 px: that stretch is Sally Alley's.
+- **Heights:** printed on the map, or the resort's Mountain Stats page's (the Stoke chair); Ripper's and Stellar's from
+  the ground at their tops (`lift_tops.py --dataset srtm30m`).
+- **On both panels:** thirteen runs of the Ripper and Stellar chairs (and Big Woody), an overlay on each. The full map only
+  points at Mania, Drop In, Sweet Spot and Meet the Neighbours: theirs are on the North Bowl panel.
+- **Rebuild:** `tools/trailmap/resorts/revelstoke/regen.sh`.
+- **Checked:** every overlay on crops (`overlay_audit.py`, 67 and 34 cells); every symbol on its own overlay
+  (`symbol_audit.py`: none off); hover 181/181 and 84/84; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

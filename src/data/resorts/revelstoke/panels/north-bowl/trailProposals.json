@@ -1,0 +1,289 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "3-bears": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "3 BEARS",
+   "note": "along 3 Bears"
+  },
+  "back-40-glades": {
+   "noLine": true,
+   "label": [
+    30.72,
+    70.23
+   ],
+   "confidence": "high"
+  },
+  "beauty-glades": {
+   "noLine": true,
+   "label": [
+    26.91,
+    46.53
+   ],
+   "confidence": "high"
+  },
+  "big-woody": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "BIG WOODY",
+   "note": "checked on a crop"
+  },
+  "brake-check": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "BRAKE CHECK",
+   "note": "along Brake Check"
+  },
+  "discipline": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "DISCIPLINE",
+   "note": "along Discipline"
+  },
+  "drop-in": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "DROP IN",
+   "note": "along Drop In"
+  },
+  "gracias-ridge": {
+   "noLine": true,
+   "label": [
+    36.24,
+    26.75
+   ],
+   "confidence": "high"
+  },
+  "greely-bowl": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "GREELY BOWL",
+   "note": "checked on a crop"
+  },
+  "mania": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MANIA",
+   "note": "along Mania"
+  },
+  "meet-the-neighbours": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "MEET THE NEIGHBOURS",
+   "note": "under the symbol of Meet the Neighbours"
+  },
+  "monkey-bars": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "MONKEY BARS",
+   "note": "along Monkey Bars"
+  },
+  "parachute": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "PARACHUTE",
+   "note": "along Parachute"
+  },
+  "powder-assault": {
+   "polylines": [
+    14,
+    24
+   ],
+   "confidence": "high",
+   "mapName": "POWDER ASSAULT",
+   "note": "along Powder Assault | checked on a crop"
+  },
+  "sweet-spot": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SWEET SPOT",
+   "note": "along Sweet Spot"
+  },
+  "top-40-glades": {
+   "noLine": true,
+   "label": [
+    38.92,
+    51.96
+   ],
+   "confidence": "high"
+  },
+  "unlimited-assets": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "UNLIMITED ASSETS",
+   "note": "along Unlimited Assets"
+  },
+  "ripper-connector": {
+   "polylines": [
+    0,
+    21,
+    25,
+    37
+   ],
+   "confidence": "high",
+   "mapName": "RIPPER CONNECTOR",
+   "note": "checked on a crop | along Ripper Connector | traced along the drawn line"
+  },
+  "burn-down": {
+   "polylines": [
+    12,
+    35
+   ],
+   "confidence": "high",
+   "mapName": "BURN DOWN",
+   "note": "along Burn Down | checked on a crop"
+  },
+  "chopper": {
+   "polylines": [
+    11,
+    26
+   ],
+   "confidence": "high",
+   "mapName": "CHOPPER",
+   "note": "along Chopper | checked on a crop"
+  },
+  "coursier-way": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "COURSIER WAY",
+   "note": "along Coursier Way"
+  },
+  "denver-dollars": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "DENVER DOLLARS",
+   "note": "along Denver Dollars"
+  },
+  "downtowner": {
+   "polylines": [
+    7,
+    23
+   ],
+   "confidence": "high",
+   "mapName": "DOWNTOWNER",
+   "note": "checked on a crop | along Downtowner"
+  },
+  "glades-of-glory": {
+   "noLine": true,
+   "label": [
+    73.17,
+    60.63
+   ],
+   "confidence": "high"
+  },
+  "gunnarsen-trail": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "GUNNARSEN TRAIL",
+   "note": "under the symbol of Gunnarsen Trail"
+  },
+  "lower-back-glades": {
+   "noLine": true,
+   "label": [
+    45.79,
+    79.77
+   ],
+   "confidence": "high"
+  },
+  "powder-monkey-glades": {
+   "noLine": true,
+   "label": [
+    53.17,
+    60.66
+   ],
+   "confidence": "high"
+  },
+  "sally-alley": {
+   "polylines": [
+    27,
+    28,
+    29,
+    30,
+    32
+   ],
+   "confidence": "high",
+   "mapName": "SALLY ALLEY",
+   "note": "checked on a crop | continuation | along Sally Alley"
+  },
+  "snorkel-glades": {
+   "noLine": true,
+   "label": [
+    62.55,
+    41.01
+   ],
+   "confidence": "high"
+  },
+  "stop-at-the-road-glades": {
+   "noLine": true,
+   "label": [
+    83.53,
+    49.29
+   ],
+   "confidence": "high"
+  },
+  "big-bend": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BIG BEND",
+   "note": "along Big Bend"
+  },
+  "fowlies-lap": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "FOWLIE'S LAP",
+   "note": "along Fowlie's Lap"
+  },
+  "over-easy": {
+   "polylines": [
+    2,
+    31
+   ],
+   "confidence": "high",
+   "mapName": "OVER EASY",
+   "note": "along Over Easy | checked on a crop"
+  },
+  "practically-pro": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "PRACTICALLY PRO",
+   "note": "along Practically Pro"
+  }
+ }
+}

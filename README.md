@@ -5,13 +5,13 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Fifty-five resorts so far, 7,501 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Fifty-six resorts so far, 7,589 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Sunday River, Sugarloaf, Snowshoe, Vail,
 Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat, Snowmass, Aspen
 Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird, Brighton,
 Solitude, Big Sky, Whitefish Mountain, Jackson Hole, Grand Targhee, Schweitzer, Sun Valley, Palisades Tahoe, Northstar, Heavenly,
 Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows, Crystal Mountain, Stevens Pass, Whistler Blackcomb, Sun Peaks,
-Banff Sunshine and Mont-Tremblant.
+Revelstoke, Banff Sunshine and Mont-Tremblant.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
 drawn line, with the right name, on maps that were never made to be machine-read. How it is done, resort by
@@ -134,6 +134,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Stevens Pass | Washington | 71 (55 + 16) | 2 | one PDF of two paintings (Front Side, Mill Valley) under strokes and outlined names | `tools/trailmap/resorts/stevens-pass/regen.sh` |
 | Whistler Blackcomb | British Columbia | 231 (209 + 22) | 3 | one PDF read as a main map and two insets | `tools/trailmap/resorts/whistler-blackcomb/regen.sh` |
 | Sun Peaks | British Columbia | 157 (133 + 24) | 2 | a vector PDF of strokes and text, the runs' lines drawn on whole under their names; the West Bowl inset a panel of its own | `tools/trailmap/resorts/sun-peaks/regen.sh` |
+| Revelstoke | British Columbia | 88 (69 + 19) | 2 | a vector PDF of strokes and text over a painting, the lines drawn on whole under their names; the North Bowl inset a panel of its own, its painting from last season's sharper copy | `tools/trailmap/resorts/revelstoke/regen.sh` |
 | Banff Sunshine | Alberta | 134 | 3 | three vector PDFs, one per mountain, of whole strokes, text and numbered symbols; a run on two maps is one trail with an overlay on each | `tools/trailmap/resorts/banff-sunshine/regen.sh` |
 | Mont-Tremblant | Quebec | 110 | 2 | one vector PDF of two paintings: strokes, names in outlined letters with their numbers | `tools/trailmap/resorts/mont-tremblant/regen.sh` |
 
@@ -405,7 +406,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 20,467 of 20,472 points (2026-12-30, all 55 resorts). The five misses are points where
+3. The hover check passes 20,732 of 20,737 points (2026-12-30, all 56 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

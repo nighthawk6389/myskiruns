@@ -1,0 +1,19 @@
+// Revelstoke's 2026-27 trail map (revelstokemountainresort.com's trail-maps
+// page, one PDF page): the whole mountain and, framed at its lower left, the
+// North Bowl from its other side, a panel each. Runs are drawn as thick
+// strokes in their colours, the return route to the gondola dashed; each
+// line runs on whole under its own name, its symbol before the name. Names
+// as printed: The Last Spike, Snow Rodeo, Devil's Club and Pitch Black are
+// in parts (Upper, Mid, Lower), each its own trail here. Pole Drop is the
+// blue line beside the Stellar chair, the one run of the resort's report
+// that the map draws and doesn't name. Ratings are the printed symbols.
+// None is printed for the glades and bowls, SWF, Kill the Banker, Greely
+// Bowl, Monkey Bars and Big Woody (black, as their lines and names are; Big
+// Woody's own diamond is on the main map), Gracias Ridge (expert, as
+// OpenStreetMap rates it), the Gnome Zone (its line is green) and the
+// terrain park (a park's default, blue). Left out: Little Bit (the
+// learners' carpet), the Lemming Line and the Sub Peak Climb (ways up on
+// foot). Areas are the lifts and stretches the resort's Lifts & Grooming
+// page lists its runs under, and the North Bowl for the runs it doesn't
+// groom, each with its top's height.
+// x/y/baseY/width are unused layout fields.

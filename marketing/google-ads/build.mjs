@@ -709,6 +709,20 @@ const RESORT_ADS = {
     negatives: ['bike park', 'mountain bike', 'golf', 'hiking', 'alpine blooms', 'wine festival', 'concert', 'summer',
       'lodge', 'hotel', 'real estate', 'homes for sale', 'jobs', 'wedding'],
   },
+  revelstoke: {
+    short: 'Revelstoke',
+    path: 'Revelstoke',
+    area: 'Stoke, Ripper & North Bowl',
+    // bare "revelstoke" is mostly the town (and a dam and a national park): the map keywords only
+    names: ['revelstoke', 'revelstoke mountain resort'],
+    keywords: [
+      ['revelstoke piste map', 'phrase'],
+      ['revelstoke north bowl map', 'phrase'],
+    ],
+    // the town, the national park and the dam, the summer (the coaster, the bikes), the heli-skiing, lodging
+    negatives: ['national park', 'dam', 'hiking', 'mountain bike', 'bike park', 'coaster', 'golf', 'summer',
+      'snowmobile', 'sledding', 'heli', 'hotel', 'real estate', 'road conditions', 'jobs', 'weather'],
+  },
   'banff-sunshine': {
     short: 'Banff Sunshine',
     path: 'Banff-Sunshine',
