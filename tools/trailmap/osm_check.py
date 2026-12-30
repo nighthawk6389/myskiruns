@@ -5,6 +5,7 @@ either run's, which run does it follow? (Park City, Palisades Tahoe, Big Sky: do
     python3 tools/trailmap/osm_check.py check big-sky/main                  # named pieces another run covers
     python3 tools/trailmap/osm_check.py check big-sky/main --undecided      # each undecided piece's best runs
     python3 tools/trailmap/osm_check.py check park-city --only 412,413 --plot work/park-city/osm.png --along
+    python3 tools/trailmap/osm_check.py topo sun-peaks "Munro Ridge" "Blazer"   # what each run starts from and meets
 
 fetch: piste:type=downhill ways and aerialways in the box (south,west,north,east) from an Overpass mirror (the main
 one resets connections from here; kumi.systems answers), saved to work/<id>/osm.json.
@@ -16,6 +17,10 @@ another covers most (or, with --only, every piece asked for; with --undecided, e
 `--plot` draws the projected runs over the piece's crop, `--along` lists the nearest runs every few px along it.
 OpenStreetMap is not the truth where runs lie side by side (the fit can't tell them apart): settle each case on a
 crop of the map itself. Run the resort's regen.sh first (it leaves pieces_cut.json and names.json in work/).
+
+topo: per OSM way of each run named (or `#<n>`, a way by the number topo prints), its rating and length and the runs
+within `--reach` metres (25) of its start, of its end and along it, in order: which runs it leaves, crosses and ends
+on. No projection, so it holds where runs lie side by side; needs only osm.json.
 """
 import argparse
 import collections
@@ -51,7 +56,7 @@ def fetch(a):
     out = a.out or os.path.join(pr.work_root(a.resort.partition('/')[0]), 'osm.json')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     for url in MIRRORS:
-        r = subprocess.run(['curl', '-sS', '-m', '120', '-A', 'myskiruns-trailmap/1.0', '--data-urlencode', f'data={q}',
+        r = subprocess.run(['curl', '-sS', '-m', '120', '-A', 'trailmap-check/1.0', '--data-urlencode', f'data={q}',
                             url, '-o', out], capture_output=True, text=True)
         try:
             d = json.load(open(out))
@@ -219,6 +224,36 @@ def check(a):
         print(f'{t:4d} {str(nm):26s} {note:18s} {cov}')
 
 
+def topo(a):
+    W = [(e.get('tags', {}), [(g['lat'], g['lon']) for g in e['geometry']])
+         for e in json.load(open(a.osm or os.path.join(pr.work_root(a.resort.partition('/')[0]), 'osm.json')))['elements']
+         if len(e.get('geometry') or []) > 1]
+    lat0 = W[0][1][0][0]
+    ky, kx = 111320, 111320 * math.cos(math.radians(lat0))
+    W = [(t.get('name', '?'), t.get('piste:difficulty') or t.get('aerialway'),
+          [((la - lat0) * ky, lo * kx) for la, lo in g]) for t, g in W]
+
+    def dist(q, p1, p2):
+        dx, dy = p2[0] - p1[0], p2[1] - p1[1]
+        n = dx * dx + dy * dy
+        t = max(0, min(1, ((q[0] - p1[0]) * dx + (q[1] - p1[1]) * dy) / n)) if n else 0
+        return math.dist(q, (p1[0] + t * dx, p1[1] + t * dy))
+
+    def near(q, me):
+        return sorted({n if n != '?' else f'?{t}#{i}' for i, (n, t, g) in enumerate(W)
+                       if i != me and min(dist(q, p1, p2) for p1, p2 in zip(g, g[1:])) < a.reach})
+
+    for want in a.runs:
+        hits = [i for i, w in enumerate(W) if w[0].lower() == want.lower() or want == f'#{i}']
+        if not hits:
+            print(f'{want}: not in OpenStreetMap')
+        for i in hits:
+            n, t, g = W[i]
+            met = list(dict.fromkeys(x for q in g[1:-1] for x in near(q, i)))
+            print(f'{n} #{i} {t} {sum(math.dist(p, q) for p, q in zip(g, g[1:])):.0f} m | start {near(g[0], i)} | '
+                  f'end {near(g[-1], i)} | along {met}')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     sub = ap.add_subparsers(dest='cmd', required=True)
@@ -236,8 +271,13 @@ def main():
     c.add_argument('--plot')
     c.add_argument('--show', default='', help='plot only these OSM runs (names, comma-separated)')
     c.add_argument('--along', action='store_true')
+    t = sub.add_parser('topo')
+    t.add_argument('resort')
+    t.add_argument('runs', nargs='+', help='run names as OSM spells them, or #<way number>')
+    t.add_argument('--osm', help='Overpass JSON (default work/<id>/osm.json)')
+    t.add_argument('--reach', type=float, default=25, help='metres')
     a = ap.parse_args()
-    (fetch if a.cmd == 'fetch' else check)(a)
+    {'fetch': fetch, 'check': check, 'topo': topo}[a.cmd](a)
 
 
 if __name__ == '__main__':

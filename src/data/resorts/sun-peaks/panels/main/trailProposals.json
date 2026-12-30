@@ -1,0 +1,1206 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "5-mile": {
+   "polylines": [
+    119,
+    124
+   ],
+   "confidence": "high",
+   "mapName": "5 MILE",
+   "note": "checked on a crop | along 5 Mile"
+  },
+  "5th-avenue": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "5TH AVENUE",
+   "note": "along 5th Avenue"
+  },
+  "7-mile-road": {
+   "polylines": [
+    109
+   ],
+   "confidence": "high",
+   "mapName": "7 MILE ROAD",
+   "note": "along 7 Mile Road"
+  },
+  "alley": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "ALLEY",
+   "note": "along Alley"
+  },
+  "back-door": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "BACK DOOR",
+   "note": "under the symbol of Back Door"
+  },
+  "black-line": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BLACK LINE",
+   "note": "along Black Line"
+  },
+  "blazer": {
+   "polylines": [
+    105
+   ],
+   "confidence": "high",
+   "mapName": "BLAZER",
+   "note": "checked on a crop"
+  },
+  "bling-glades": {
+   "noLine": true,
+   "label": [
+    56.77,
+    36.9
+   ],
+   "confidence": "high"
+  },
+  "blue-line": {
+   "polylines": [
+    90,
+    94
+   ],
+   "confidence": "high",
+   "mapName": "BLUE LINE",
+   "note": "checked on a crop | along Blue Line"
+  },
+  "bluff": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "BLUFF",
+   "note": "along Bluff"
+  },
+  "boundary-road": {
+   "polylines": [
+    111
+   ],
+   "confidence": "high",
+   "mapName": "BOUNDARY ROAD",
+   "note": "along Boundary Road"
+  },
+  "broadway": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BROADWAY",
+   "note": "along Broadway"
+  },
+  "burfield-outrun": {
+   "polylines": [
+    133
+   ],
+   "confidence": "high",
+   "mapName": "BURFIELD OUTRUN",
+   "note": "along Burfield Outrun"
+  },
+  "bushwacker-glades": {
+   "noLine": true,
+   "label": [
+    50.33,
+    25.34
+   ],
+   "confidence": "high"
+  },
+  "cahilty": {
+   "polylines": [
+    135
+   ],
+   "confidence": "high",
+   "mapName": "CAHILTY",
+   "note": "along Cahilty"
+  },
+  "cahilty-glades": {
+   "noLine": true,
+   "label": [
+    60.37,
+    30.37
+   ],
+   "confidence": "high"
+  },
+  "cariboo": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "CARIBOO",
+   "note": "along Cariboo"
+  },
+  "cariboo-glades": {
+   "noLine": true,
+   "label": [
+    55.28,
+    31.76
+   ],
+   "confidence": "high"
+  },
+  "challenger": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "CHALLENGER",
+   "note": "along Challenger"
+  },
+  "chillway-glades": {
+   "noLine": true,
+   "label": [
+    55.8,
+    21.15
+   ],
+   "confidence": "high"
+  },
+  "chute-lower": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE LOWER",
+   "note": "along Chute Lower"
+  },
+  "chute-upper": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE UPPER",
+   "note": "along Chute Upper"
+  },
+  "connector": {
+   "polylines": [
+    129
+   ],
+   "confidence": "high",
+   "mapName": "CONNECTOR",
+   "note": "along Connector"
+  },
+  "coquihalla": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "COQUIHALLA",
+   "note": "along Coquihalla"
+  },
+  "coquihalla-glades": {
+   "noLine": true,
+   "label": [
+    60.23,
+    34.74
+   ],
+   "confidence": "high"
+  },
+  "cruiser": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "CRUISER",
+   "note": "along Cruiser"
+  },
+  "cruiser-glades": {
+   "noLine": true,
+   "label": [
+    46.17,
+    40.01
+   ],
+   "confidence": "high"
+  },
+  "crystal-cat-track": {
+   "polylines": [
+    108
+   ],
+   "confidence": "high",
+   "mapName": "CRYSTAL CAT TRACK",
+   "note": "along Crystal Cat Track"
+  },
+  "crystal-glades": {
+   "noLine": true,
+   "label": [
+    45.58,
+    22.99
+   ],
+   "confidence": "high"
+  },
+  "crystal-lane": {
+   "polylines": [
+    134
+   ],
+   "confidence": "high",
+   "mapName": "CRYSTAL LANE",
+   "note": "along Crystal Lane"
+  },
+  "crystal-run": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "CRYSTAL RUN",
+   "note": "along Crystal Run"
+  },
+  "distributor": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "DISTRIBUTOR",
+   "note": "along Distributor"
+  },
+  "east-bushwacker": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "EAST BUSHWACKER",
+   "note": "along East Bushwacker"
+  },
+  "exhibition": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "along Exhibition"
+  },
+  "expo": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "EXPO",
+   "note": "along Expo"
+  },
+  "father-toms": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "FATHER TOM'S",
+   "note": "under the symbol of Father Tom's"
+  },
+  "front-door": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "FRONT DOOR",
+   "note": "checked on a crop"
+  },
+  "gateway": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "GATEWAY",
+   "note": "along Gateway"
+  },
+  "gils-access": {
+   "polylines": [
+    116
+   ],
+   "confidence": "high",
+   "mapName": "GIL'S ACCESS",
+   "note": "along Gil's Access"
+  },
+  "gils-cat-track": {
+   "polylines": [
+    110
+   ],
+   "confidence": "high",
+   "mapName": "GIL'S CAT TRACK",
+   "note": "along Gil's Cat Track"
+  },
+  "gils-traverse": {
+   "polylines": [
+    112
+   ],
+   "confidence": "high",
+   "mapName": "GIL'S TRAVERSE",
+   "note": "along Gil's Traverse"
+  },
+  "green-door": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "GREEN DOOR",
+   "note": "along Green Door"
+  },
+  "hat-trick": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "HAT TRICK",
+   "note": "along Hat Trick"
+  },
+  "headwalls": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALLS",
+   "note": "along Headwalls"
+  },
+  "highway-22": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "HIGHWAY 22",
+   "note": "along Highway 22"
+  },
+  "highway-22a": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "HIGHWAY 22A",
+   "note": "along Highway 22A"
+  },
+  "hot-shot": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "HOT SHOT",
+   "note": "along Hot Shot"
+  },
+  "intimidator": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "INTIMIDATOR",
+   "note": "along Intimidator"
+  },
+  "juniper-ridge": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "JUNIPER RIDGE",
+   "note": "along Juniper Ridge"
+  },
+  "kookamungas": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "KOOKAMUNGAS",
+   "note": "under the symbol of Kookamungas"
+  },
+  "last-chance": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "along Last Chance"
+  },
+  "little-headwalls": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE HEADWALLS",
+   "note": "under the symbol of Little Headwalls"
+  },
+  "lunch-time": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "LUNCH TIME",
+   "note": "along Lunch Time"
+  },
+  "mid-mountain": {
+   "polylines": [
+    13,
+    14
+   ],
+   "confidence": "high",
+   "mapName": "MID MOUNTAIN",
+   "note": "checked on a crop"
+  },
+  "munro-ridge": {
+   "polylines": [
+    84,
+    147
+   ],
+   "confidence": "high",
+   "mapName": "MUNRO RIDGE",
+   "note": "along Munro Ridge | checked on a crop"
+  },
+  "osv": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "OSV",
+   "note": "along OSV"
+  },
+  "offset": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "OFFSET",
+   "note": "along Offset"
+  },
+  "pink-flamingos": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "PINK FLAMINGOS",
+   "note": "along Pink Flamingos"
+  },
+  "quick-shot": {
+   "polylines": [
+    103
+   ],
+   "confidence": "high",
+   "mapName": "QUICK SHOT",
+   "note": "along Quick Shot"
+  },
+  "ralphs-reach": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "RALPH'S REACH",
+   "note": "along Ralph's Reach"
+  },
+  "ralphs-reach-glades": {
+   "noLine": true,
+   "label": [
+    43.82,
+    23.68
+   ],
+   "confidence": "high"
+  },
+  "rice-bowl": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "RICE BOWL",
+   "note": "under the symbol of Rice Bowl"
+  },
+  "roller-coaster": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "ROLLER COASTER",
+   "note": "along Roller Coaster"
+  },
+  "round-a-bout": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "ROUND-A-BOUT",
+   "note": "along Round-A-Bout"
+  },
+  "runaway-lane": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "RUNAWAY LANE",
+   "note": "along Runaway Lane"
+  },
+  "shortcut": {
+   "polylines": [
+    99
+   ],
+   "confidence": "high",
+   "mapName": "SHORTCUT",
+   "note": "along Shortcut"
+  },
+  "spillway": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "SPILLWAY",
+   "note": "along Spillway"
+  },
+  "sting": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "STING",
+   "note": "along Sting"
+  },
+  "sunny-side": {
+   "polylines": [
+    97
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY SIDE",
+   "note": "along Sunny Side"
+  },
+  "the-other-way": {
+   "polylines": [
+    101
+   ],
+   "confidence": "high",
+   "mapName": "THE OTHER WAY",
+   "note": "along The Other Way"
+  },
+  "tighten-yer-boots": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TIGHTEN YER BOOTS",
+   "note": "along Tighten Yer Boots"
+  },
+  "toilet-bowl": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "TOILET BOWL",
+   "note": "along Toilet Bowl"
+  },
+  "trans-canada": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "TRANS CANADA",
+   "note": "checked on a crop"
+  },
+  "west-bushwacker": {
+   "polylines": [
+    93
+   ],
+   "confidence": "high",
+   "mapName": "WEST BUSHWACKER",
+   "note": "along West Bushwacker"
+  },
+  "westsyde": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "WESTSYDE",
+   "note": "along Westsyde"
+  },
+  "white-rabbit": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "WHITE RABBIT",
+   "note": "along White Rabbit"
+  },
+  "fall-line": {
+   "polylines": [
+    96
+   ],
+   "confidence": "high",
+   "mapName": "FALL LINE",
+   "note": "under the symbol of Fall Line"
+  },
+  "harrys-run": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "HARRY'S RUN",
+   "note": "along Harry's Run"
+  },
+  "long-draw": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "LONG DRAW",
+   "note": "along Long Draw"
+  },
+  "saddle-up": {
+   "polylines": [
+    95
+   ],
+   "confidence": "high",
+   "mapName": "SADDLE UP",
+   "note": "along Saddle Up"
+  },
+  "short-draw": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SHORT DRAW",
+   "note": "under the symbol of Short Draw"
+  },
+  "the-spine": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "THE SPINE",
+   "note": "along The Spine"
+  },
+  "whytes-ride": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "WHYTE'S RIDE",
+   "note": "along Whyte's Ride"
+  },
+  "base-camp": {
+   "polylines": [
+    150
+   ],
+   "confidence": "high",
+   "mapName": "BASE CAMP",
+   "note": "traced along the drawn line"
+  },
+  "basic-training": {
+   "polylines": [
+    152
+   ],
+   "confidence": "high",
+   "mapName": "BASIC TRAINING",
+   "note": "traced along the drawn line"
+  },
+  "bug-out-glades": {
+   "noLine": true,
+   "label": [
+    81.44,
+    51.46
+   ],
+   "confidence": "high"
+  },
+  "cowabunga": {
+   "polylines": [
+    139
+   ],
+   "confidence": "high",
+   "mapName": "COWABUNGA",
+   "note": "along Cowabunga"
+  },
+  "drop-zone": {
+   "polylines": [
+    151
+   ],
+   "confidence": "high",
+   "mapName": "DROP ZONE",
+   "note": "traced along the drawn line"
+  },
+  "flight-school": {
+   "polylines": [
+    153
+   ],
+   "confidence": "high",
+   "mapName": "FLIGHT SCHOOL",
+   "note": "traced along the drawn line"
+  },
+  "gentle-giant": {
+   "polylines": [
+    136
+   ],
+   "confidence": "high",
+   "mapName": "GENTLE GIANT",
+   "note": "along Gentle Giant"
+  },
+  "grannie-greenes": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "GRANNIE GREENE'S",
+   "note": "along Grannie Greene's"
+  },
+  "grannie-greenes-glades": {
+   "noLine": true,
+   "label": [
+    68.53,
+    45.17
+   ],
+   "confidence": "high"
+  },
+  "home-instead": {
+   "polylines": [
+    121
+   ],
+   "confidence": "high",
+   "mapName": "HOME INSTEAD",
+   "note": "along Home Instead"
+  },
+  "homesteader": {
+   "polylines": [
+    127,
+    146
+   ],
+   "confidence": "high",
+   "mapName": "HOMESTEADER",
+   "note": "along Homesteader | checked on a crop"
+  },
+  "lone-fir-centre": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "LONE FIR CENTRE",
+   "note": "along Lone Fir Centre"
+  },
+  "lone-fir-west": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "LONE FIR WEST",
+   "note": "along Lone Fir West"
+  },
+  "lonesome-fir-glades": {
+   "noLine": true,
+   "label": [
+    72.78,
+    37.5
+   ],
+   "confidence": "high"
+  },
+  "moonbeam": {
+   "polylines": [
+    138
+   ],
+   "confidence": "high",
+   "mapName": "MOONBEAM",
+   "note": "along Moonbeam"
+  },
+  "pv-x-course": {
+   "polylines": [
+    145
+   ],
+   "confidence": "high",
+   "mapName": "PV X-COURSE",
+   "note": "checked on a crop"
+  },
+  "peak-a-boo": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "PEAK-A-BOO",
+   "note": "along Peak-A-Boo"
+  },
+  "rambler": {
+   "polylines": [
+    140,
+    143
+   ],
+   "confidence": "high",
+   "mapName": "RAMBLER",
+   "note": "along Rambler | checked on a crop"
+  },
+  "sun-downer": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "SUN DOWNER",
+   "note": "along Sun Downer"
+  },
+  "sunbeam": {
+   "polylines": [
+    137
+   ],
+   "confidence": "high",
+   "mapName": "SUNBEAM",
+   "note": "along Sunbeam"
+  },
+  "sundance": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "along Sundance"
+  },
+  "sunrise": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE",
+   "note": "along Sunrise"
+  },
+  "three-bears": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "THREE BEARS",
+   "note": "along Three Bears"
+  },
+  "three-bears-glades": {
+   "noLine": true,
+   "label": [
+    78.18,
+    42.85
+   ],
+   "confidence": "high"
+  },
+  "agitator": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "AGITATOR",
+   "note": "along Agitator"
+  },
+  "anticipation": {
+   "polylines": [
+    132
+   ],
+   "confidence": "high",
+   "mapName": "ANTICIPATION",
+   "note": "along Anticipation"
+  },
+  "back-in-time": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "BACK IN TIME",
+   "note": "along Back In Time"
+  },
+  "burfield-return": {
+   "polylines": [
+    114
+   ],
+   "confidence": "high",
+   "mapName": "BURFIELD RETURN",
+   "note": "along Burfield Return"
+  },
+  "c-c-riders": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "C.C. RIDERS",
+   "note": "along C.C. Riders"
+  },
+  "cover-shot": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "COVER SHOT",
+   "note": "along Cover Shot"
+  },
+  "downtown": {
+   "polylines": [
+    149
+   ],
+   "confidence": "high",
+   "mapName": "DOWNTOWN",
+   "note": "along its printed name"
+  },
+  "fairways-ski-back": {
+   "polylines": [
+    107
+   ],
+   "confidence": "high",
+   "mapName": "FAIRWAYS SKI-BACK",
+   "note": "along Fairways Ski-Back"
+  },
+  "grand-return": {
+   "polylines": [
+    48,
+    102
+   ],
+   "confidence": "high",
+   "mapName": "GRAND RETURN",
+   "note": "checked on a crop | along Grand Return"
+  },
+  "home-run": {
+   "polylines": [
+    120
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "along Home Run"
+  },
+  "idunno": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "I'DUNNO",
+   "note": "along I'Dunno"
+  },
+  "in-tatters": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "IN TATTERS",
+   "note": "along In Tatters"
+  },
+  "lint-trap": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LINT TRAP",
+   "note": "along Lint Trap"
+  },
+  "mid-life-crisis": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "MID-LIFE CRISIS",
+   "note": "along Mid-Life Crisis"
+  },
+  "out-of-the-woods": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "OUT OF THE WOODS",
+   "note": "along Out Of The Woods"
+  },
+  "second-growth": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "SECOND GROWTH",
+   "note": "along Second Growth"
+  },
+  "shiner": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "SHINER",
+   "note": "along Shiner"
+  },
+  "showboat": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "SHOWBOAT",
+   "note": "along Showboat"
+  },
+  "spin-cycle": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SPIN CYCLE",
+   "note": "along Spin Cycle"
+  },
+  "static-cling": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "STATIC CLING",
+   "note": "along Static Cling"
+  },
+  "static-cling-return": {
+   "polylines": [
+    106
+   ],
+   "confidence": "high",
+   "mapName": "STATIC CLING RETURN",
+   "note": "along Static Cling Return"
+  },
+  "still-smokin": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "STILL SMOKIN'",
+   "note": "along Still Smokin'"
+  },
+  "telly-gram": {
+   "polylines": [
+    78,
+    148
+   ],
+   "confidence": "high",
+   "mapName": "TELLY GRAM",
+   "note": "along Telly Gram | checked on a crop"
+  },
+  "the-sticks": {
+   "polylines": [
+    131,
+    142
+   ],
+   "confidence": "high",
+   "mapName": "THE STICKS",
+   "note": "along The Sticks"
+  },
+  "tumble-dry": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "TUMBLE DRY",
+   "note": "along Tumble Dry"
+  },
+  "wringer": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "WRINGER",
+   "note": "along Wringer"
+  },
+  "ausfahrt": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "AUSFAHRT",
+   "note": "along Ausfahrt"
+  },
+  "carpe-diem": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "CARPE DIEM",
+   "note": "along Carpe Diem"
+  },
+  "chikamichi": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "CHIKAMICHI",
+   "note": "along Chikamichi"
+  },
+  "czesc": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "CZE\u015a\u0106",
+   "note": "along Cze\u015b\u0107"
+  },
+  "czesc-glades": {
+   "noLine": true,
+   "label": [
+    76.94,
+    84.2
+   ],
+   "confidence": "high"
+  },
+  "east-village-ski-way": {
+   "polylines": [
+    130
+   ],
+   "confidence": "high",
+   "mapName": "EAST VILLAGE SKI WAY",
+   "note": "along East Village Ski Way"
+  },
+  "fair-dinkum": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "FAIR DINKUM",
+   "note": "along Fair Dinkum"
+  },
+  "hasta-la-vista": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "HASTA LA VISTA",
+   "note": "along Hasta La Vista"
+  },
+  "hasta-la-vista-glades": {
+   "noLine": true,
+   "label": [
+    76.12,
+    80.17
+   ],
+   "confidence": "high"
+  },
+  "kia-ora": {
+   "polylines": [
+    104
+   ],
+   "confidence": "high",
+   "mapName": "KIA ORA",
+   "note": "along Kia Ora"
+  },
+  "main-village": {
+   "polylines": [
+    126
+   ],
+   "confidence": "high",
+   "mapName": "MAIN VILLAGE",
+   "note": "along Main Village"
+  },
+  "mcgillivray-ski-back": {
+   "polylines": [
+    117
+   ],
+   "confidence": "high",
+   "mapName": "MCGILLIVRAY SKI-BACK",
+   "note": "along McGillivray Ski-Back"
+  },
+  "mt-morrisey-connector": {
+   "polylines": [
+    125
+   ],
+   "confidence": "high",
+   "mapName": "MT. MORRISEY CONNECTOR",
+   "note": "along Mt. Morrisey Connector"
+  },
+  "orient-return": {
+   "polylines": [
+    144
+   ],
+   "confidence": "high",
+   "mapName": "ORIENT RETURN",
+   "note": "along Orient Return"
+  },
+  "ca-ma-fait-plaisir": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "\u00c7A M'A FAIT PLAISIR",
+   "note": "along \u00c7a M'a Fait Plaisir"
+  },
+  "ca-ma-fait-plaisir-glades": {
+   "noLine": true,
+   "label": [
+    73.0,
+    76.09
+   ],
+   "confidence": "high"
+  }
+ }
+}

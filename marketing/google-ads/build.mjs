@@ -697,6 +697,18 @@ const RESORT_ADS = {
     negatives: ['national forest', 'caribou', 'bluegrass', 'music festival', 'summer', 'bike park', 'hiking',
       'camping', 'lodging', 'jobs', 'wedding'],
   },
+  'sun-peaks': {
+    short: 'Sun Peaks',
+    path: 'Sun-Peaks',
+    area: 'Tod, Sundance & Morrisey',
+    names: ['sun peaks', 'sun peaks resort'],
+    keywords: [
+      ['sun peaks piste map', 'phrase'],
+    ],
+    // the summer (the bike park, golf, the wine festival), the housing, lodging
+    negatives: ['bike park', 'mountain bike', 'golf', 'hiking', 'alpine blooms', 'wine festival', 'concert', 'summer',
+      'lodge', 'hotel', 'real estate', 'homes for sale', 'jobs', 'wedding'],
+  },
 };
 
 /** Keywords for a resort's names: the first gets the full set. */

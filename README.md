@@ -5,12 +5,12 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Fifty-one resorts so far, 6,961 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Fifty-two resorts so far, 7,118 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Hunter Mountain, Wildcat Mountain, Loon Mountain, Sunday River, Sugarloaf, Snowshoe, Vail,
 Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat, Snowmass, Aspen
 Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird, Brighton,
 Solitude, Big Sky, Whitefish Mountain, Jackson Hole, Grand Targhee, Schweitzer, Sun Valley, Palisades Tahoe, Northstar, Heavenly,
-Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows, Crystal Mountain, Stevens Pass and Whistler Blackcomb.
+Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows, Crystal Mountain, Stevens Pass, Whistler Blackcomb and Sun Peaks.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
 drawn line, with the right name, on maps that were never made to be machine-read. How it is done, resort by
@@ -131,6 +131,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Crystal Mountain | Washington | 122 (76 + 46) | 2 | a vector PDF of strokes and text; its Northway inset image read on crops, the lines routed along the painted ones | `tools/trailmap/resorts/crystal-mountain/regen.sh` |
 | Stevens Pass | Washington | 71 (55 + 16) | 2 | one PDF of two paintings (Front Side, Mill Valley) under strokes and outlined names | `tools/trailmap/resorts/stevens-pass/regen.sh` |
 | Whistler Blackcomb | British Columbia | 232 (209 + 23) | 3 | one PDF read as a main map and two insets | `tools/trailmap/resorts/whistler-blackcomb/regen.sh` |
+| Sun Peaks | British Columbia | 157 (133 + 24) | 2 | a vector PDF of strokes and text, the runs' lines drawn on whole under their names; the West Bowl inset a panel of its own | `tools/trailmap/resorts/sun-peaks/regen.sh` |
 
 "Lines" are trails drawn on their own line (or along their printed name, where the map draws no line), "markers"
 are trails with no line (bowls, glades, chutes, parks) shown as a clickable marker at their name. `IMAGES=1` before
@@ -231,6 +232,7 @@ work/                    git-ignored: downloads and intermediate files of the pi
 | `node tools/offline_check.cjs [dist]` | offline: first visit, reload without the server, a deploy, the load-error screen |
 | `node tools/accounts_check.cjs` | accounts: two devices sign in, sync, edit offline, delete (with `scripts/mockSupabase.cjs`) |
 | `python3 tools/check_doc_paths.py` | every repo path the docs mention exists (after moving or renaming a script) |
+| `python3 tools/resort_counts.py` | writes the resort and trail counts into this file, `CLAUDE.md` and the playbook (after adding a resort) |
 | `node tools/serve_dist.cjs dist 4199` | serve a build the way Vercel serves it (cache headers, ETags; `THROTTLE_MBPS`, `RTT_MS`) |
 
 Every pipeline tool (extraction, glyph reading, matching, audits, OpenStreetMap, trail reports, source finding) is

@@ -1,0 +1,20 @@
+// Sun Peaks' 2026-27 alpine trail map (sunpeaksresort.com's trail-maps page,
+// one PDF page): the whole resort and, framed at its top left, the West Bowl
+// from its other side, a panel each. Runs are drawn as thick strokes in
+// their colours, the easiest way to the village green dashed in light green,
+// ski-outs and connectors yellow dashed in orange; each line runs on whole
+// under its own name, its symbol before the name. Names as the resort's
+// lifts & trail status page spells them; a run it lists in upper and lower
+// parts is one trail here, as printed (Chute Upper and Chute Lower are two
+// names on the map). Ratings are the printed symbols. No symbol is printed
+// for the glades (numbers on navy squares: black here, as OpenStreetMap
+// rates them), the PV X-Course and the four terrain parks (blue, the
+// report's "more difficult" and a park's default) and the ski-outs: 7 Mile
+// Road black (the map: "for advanced skiers or riders"), Gil's Access,
+// Traverse and Cat Track and Static Cling Return black, Boundary Road blue,
+// Crystal Cat Track, Burfield Return, Fairways Ski-Back and McGillivray
+// Ski-Back green (OpenStreetMap's ratings, or the runs they serve). The
+// ski-outs are on the map only. Left out: Gil's Hike and Skunk Hike
+// (uphill), the links the map doesn't name, Gil's Area (the area's title).
+// Areas are the report's mountains, each with the top printed on the map.
+// x/y/baseY/width are unused layout fields.

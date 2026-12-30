@@ -64,7 +64,7 @@ def main():
     img = Image.open(a.image).convert('RGB')
     W, H = img.size
     paths = json.load(open(a.paths))['trails']
-    ids = {norm(m.group(2).strip('"\'')): m.group(1) for m in re.finditer(
+    ids = {norm(m.group(2)[1:-1]): m.group(1) for m in re.finditer(
         r"id: '([^']+)', name: (\"[^\"]+\"|'[^']+')", open(a.trails).read())}
     syms = json.load(open(a.symbols))
     font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 12)

@@ -1,0 +1,149 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "5-mile": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "5 MILE",
+   "note": "along 5 Mile"
+  },
+  "7-mile-road": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "7 MILE ROAD",
+   "note": "along 7 Mile Road"
+  },
+  "back-door": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "BACK DOOR",
+   "note": "along Back Door"
+  },
+  "father-toms": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "FATHER TOM'S",
+   "note": "along Father Tom's"
+  },
+  "gateway": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "GATEWAY",
+   "note": "along Gateway"
+  },
+  "juniper-ridge": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "JUNIPER RIDGE",
+   "note": "along Juniper Ridge"
+  },
+  "kookamungas": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "KOOKAMUNGAS",
+   "note": "along Kookamungas"
+  },
+  "round-a-bout": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "ROUND-A-BOUT",
+   "note": "along Round-A-Bout"
+  },
+  "sunny-side": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY SIDE",
+   "note": "along Sunny Side"
+  },
+  "toilet-bowl": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "TOILET BOWL",
+   "note": "along Toilet Bowl"
+  },
+  "westsyde": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "WESTSYDE",
+   "note": "along Westsyde"
+  },
+  "fall-line": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "FALL LINE",
+   "note": "along Fall Line"
+  },
+  "harrys-run": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "HARRY'S RUN",
+   "note": "along Harry's Run"
+  },
+  "long-draw": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LONG DRAW",
+   "note": "along Long Draw"
+  },
+  "saddle-up": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SADDLE UP",
+   "note": "along Saddle Up"
+  },
+  "short-draw": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SHORT DRAW",
+   "note": "along Short Draw"
+  },
+  "the-spine": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "THE SPINE",
+   "note": "along The Spine"
+  },
+  "whytes-ride": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "WHYTE'S RIDE",
+   "note": "along Whyte's Ride"
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "reviews": {
+  "skunk": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:09:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    65.98,
+    11.77
+   ]
+  },
+  "main-face": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:09:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    74.14,
+    15.46
+   ]
+  },
+  "crystal-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:09:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    44.26,
+    15.64
+   ]
+  },
+  "inner-gils": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:09:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    60.24,
+    15.85
+   ]
+  },
+  "rollers": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:09:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    68.94,
+    16.36
+   ]
+  },
+  "easy-out": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:09:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    65.03,
+    16.83
+   ]
+  },
+  "chief": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:09:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    40.17,
+    17.72
+   ]
+  },
+  "freddys": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T04:09:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.16,
+    31.37
+   ]
+  }
+ }
+}
