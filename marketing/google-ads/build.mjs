@@ -386,6 +386,22 @@ const RESORT_ADS = {
     // the summer and the concerts, the bike park
     negatives: ['summer', 'concert', 'blues and brews', 'mountain bike', 'bike park', 'hiking', 'wedding', 'jobs'],
   },
+  'great-divide': {
+    short: 'Great Divide',
+    path: 'Great-Divide',
+    area: 'Rawhide Gulch to Wild West',
+    // bare "great divide" is the Continental Divide, its bike route and trail, a brewery: only with skiing or the map
+    names: ['great divide ski area', 'great divide montana ski', 'great divide ski resort'],
+    keywords: [
+      ['great divide trail map', 'exact'],
+      ['great divide ski map', 'exact'],
+      ['great divide helena ski', 'exact'],
+    ],
+    // the bike route and the hiking trail, the brewery, the band and the book, the Wisconsin highway, lodging
+    negatives: ['mountain bike route', 'gdmbr', 'bike', 'bikepacking', 'hiking', 'continental divide trail', 'cdt',
+      'brewing', 'brewery', 'beer', 'yeti', 'song', 'lyrics', 'book', 'campground', 'baldur', 'highway', 'lodging',
+      'jobs', 'webcam', 'weather'],
+  },
   whitefish: {
     short: 'Whitefish',
     path: 'Whitefish',

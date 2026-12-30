@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-four resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-five resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-four resorts settled, so the next ones come out alike:
+What the sixty-five resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -609,7 +609,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/split_pieces.py` | Cuts a piece at a point where it runs into a differently named trail |
 | `tools/trailmap/snap_trace.py` | A few rough points read off a grid crop snapped onto the painted line: a stretch the extraction missed |
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
-| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods, Powder Mountain) |
+| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods, Powder Mountain, Great Divide) |
 | `tools/trailmap/slope_trace.py` | The counterpart for a run painted as a slope with no line: the middle of the white cut between a few points, as a module (`Slopes(image).trace(points)`) or alone with `--show` (Gore). Give it the painting without its overprint: names and lift lines are obstacles to it |
 | `tools/trailmap/show_slopes.py` | Check crops of a resort's `slopes.py`: its points and traced lines on the bare painting, or on the map (`--map`), with a grid to read new points off (Gore, Kirkwood) |
 | `tools/trailmap/osm_overlay.py` | OpenStreetMap's named runs laid over a map: tied at the lifts' ends (`resort.LIFT_ENDS`) by a thin-plate spline, for which painted cut is whose and where one run becomes the next. Good to a cut's width near a lift, worse far from one (Kirkwood) |
@@ -765,6 +765,7 @@ give the same.
 | [Loon](#loon) | an image that draws no lines (each run a cut through the trees); the interactive map's SVG | Solitude's `prepare.py`, the lines as they are, `GROUPED`; the report's ratings checked against the print | `regen.sh` | an Alterra map whose print has no trail lines |
 | [Bretton Woods](#bretton-woods) | a PDF whose map is one flattened image, sharp, its lines in exact inks; an inset of glades printed under it | the map read on crops (`names.py`), lines routed down the middle of the inked ones (`prepare.py`), straight through the glades' letters | `regen.sh` | a flattened PDF with clean lines, glades marked by letters with a key |
 | [Powder Mountain](#powder-mountain) | a PDF of two flattened images (the mountain from two sides), its lines in exact inks, most of them dashed, the names printed over them | Bretton Woods' way, with a cost that rises away from the ink instead of closed gaps | `regen.sh` | a flattened PDF with dashed lines beside each other |
+| [Great Divide](#great-divide) | one flattened JPEG in exact colours; half the runs drawn as line, symbol, name, line, the others a symbol and a name with no line | the map read on numbered crops (`names.py`), the lines routed, the names' stretches straight from their symbols | `regen.sh` | a flattened map whose names stand in gaps of their lines, or alone |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
@@ -2713,6 +2714,36 @@ Country, Woody's World) · `tools/trailmap/resorts/powder-mountain/`.
   `check_lines.py` (stretches off their ink, inked lines without an overlay, sharp turns), every one looked at: the
   stretches pass under a lift, a sign or an area's name, the lines left are those above; hover 599 of 599; the app check; a
   rebuild from an empty work folder, byte for byte.
+
+## Great Divide
+
+127 trails (six of them terrain parks) · Montana · one panel · areas: the lifts' faces (Rawhide Gulch, Mount Belmont, Good
+Luck & Meadow Mountain, Wild West; the 2016 map's inset calls them the three faces) · `tools/trailmap/resorts/great-divide/`.
+
+- **Source:** the image on the resort's trail map page (plain curl; 6880 x 3096 px, 2.3 MB; SHA-256 checked): one flattened
+  JPEG, redrawn since the maps skimap.org has (its 2023 file is this painting bare, small). No PDF, no interactive map, no
+  trail report: the conditions page lists lifts and snow.
+- **Route (Powder Mountain's, recipe G, step 5):** the inks are exact, so the lines could be found by colour; numbered, they
+  were read on 32 tiles with a pixel ruler, and each run written down as points (`names.py`). A run is drawn as line,
+  symbol, name, line: the drawn parts are routed (`route_trace.py`), the symbol and the name joined straight. Trees and
+  letters share the lines' black and green, so nothing is taken by colour alone. Rawhide Road's line is 1 or 2 px wide and
+  paler: an ink of its own.
+- **No line:** 50 of the runs are a symbol (or a park's orange pill) and a name along the slope: the stretch from the symbol along the name; 34 a name
+  printed level beside its symbol: a marker at the symbol.
+- **Which line is whose:** Pluto's leads down to Red Tail Trail and Hi-Voltage's starts below it; at the foot of Wild
+  Acres' name the upper line is Go West's; the line under Quick Draw's name is Great Beyond's (`names.py` says why).
+- **Letters that lost strokes** in the export (CUTLAW, KICKAFOO, HAYHCOK, MCCSE) are read with the 2016 map (skimap.org
+  21337) and OpenStreetMap, which have nearly every name. Spelled as printed where the older maps differ: Attitude,
+  Desparado, Voyager.
+- **Ratings:** the symbols'. The red-edged diamond with a "!" is the legend's Special Conditions; OpenStreetMap rates those
+  runs expert and the plain diamonds advanced: a double diamond in the app.
+- **Left out:** Tall Timbers (future expansion, not patrolled), the Backyard Learning Slope (its rope tow's sign), the white
+  cat roads with no name. The 2016 map's Hombre, Piskun Ridge, Forgotten Forest, Nacho, Show-Me, Dwight's Fright,
+  Shady Glade and Sidewinder are no longer printed.
+- **Rebuild:** `tools/trailmap/resorts/great-divide/regen.sh` (`IMAGES=1` for the image).
+- **Checked:** every overlay, on 18 tiles (`overlay_tiles.py`); `check_lines.py`: no routed stretch off its ink but Red Tail
+  Trail's under the drawn bridge, no line left without an overlay; hover 313/313; the app check; a rebuild from an empty
+  work folder, byte for byte.
 
 ## Stevens Pass
 

@@ -1,0 +1,446 @@
+{
+ "reviews": {
+  "fourth-of-july": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    28.23,
+    20.96
+   ]
+  },
+  "shanty": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    33.82,
+    20.96
+   ]
+  },
+  "sunshine-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.63,
+    22.2
+   ]
+  },
+  "snow-fields": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    53.63,
+    29.72
+   ]
+  },
+  "north-woods": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    74.42,
+    29.72
+   ]
+  },
+  "1806": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    77.44,
+    31.02
+   ]
+  },
+  "hibernation-headwall": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    65.29,
+    32.56
+   ]
+  },
+  "hals": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    57.28,
+    33.45
+   ]
+  },
+  "snake-tracks": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    82.37,
+    35.35
+   ]
+  },
+  "dark-forest": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    47.07,
+    35.41
+   ]
+  },
+  "bonanza": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    59.91,
+    38.72
+   ]
+  },
+  "dago-face": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.5,
+    39.19
+   ]
+  },
+  "trapper": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    81.04,
+    40.97
+   ]
+  },
+  "snaggletooth": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    41.21,
+    41.86
+   ]
+  },
+  "big-open": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    13.0,
+    43.1
+   ]
+  },
+  "old-doug": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    51.24,
+    46.89
+   ]
+  },
+  "relic": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    48.57,
+    49.26
+   ]
+  },
+  "mine-dumps": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    43.93,
+    51.04
+   ]
+  },
+  "honduran-woods": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    40.32,
+    51.27
+   ]
+  },
+  "miners-basin": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    35.22,
+    52.1
+   ]
+  },
+  "belmont-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    55.58,
+    54.47
+   ]
+  },
+  "waterfall": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a red-edged black diamond with a '!' on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    31.8,
+    54.83
+   ]
+  },
+  "lower-big-open": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    17.31,
+    55.12
+   ]
+  },
+  "vigilante": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    71.77,
+    59.8
+   ]
+  },
+  "sleepy-hollow": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    40.2,
+    60.33
+   ]
+  },
+  "desparado": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    73.91,
+    64.06
+   ]
+  },
+  "hayhook": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    70.04,
+    65.6
+   ]
+  },
+  "scared-bear": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    72.85,
+    71.17
+   ]
+  },
+  "sunnyside": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a green circle on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    55.16,
+    71.76
+   ]
+  },
+  "broadway": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a green circle on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    49.18,
+    73.42
+   ]
+  },
+  "huggins-flat": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a green circle on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    58.93,
+    73.42
+   ]
+  },
+  "moose-meadows": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a blue square on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    88.32,
+    74.84
+   ]
+  },
+  "the-meadow": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a green circle on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    58.74,
+    84.19
+   ]
+  },
+  "outback": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name beside a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T20:48:49.000Z",
+   "by": "claude",
+   "labelAt": [
+    51.43,
+    87.74
+   ]
+  }
+ }
+}

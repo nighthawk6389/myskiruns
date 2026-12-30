@@ -1,0 +1,13 @@
+// Great Divide's 2026-27 trail map (skigd.com/trail-map: one flattened
+// 6880x3096 JPEG; no PDF, no interactive map, no trail report). Every name
+// and symbol was read on zoomed crops (names.py), and each run's line routed
+// along the drawn one. A run printed along the slope with no line of its own
+// is the stretch from its symbol along its name; a name printed level beside
+// its symbol, on an open slope or in the trees, is a marker. Ratings are the
+// printed symbols: green circle, blue square, black diamond; the red-edged
+// diamond with a "!" (the legend's Special Conditions) is a double diamond
+// here. The orange pills are the terrain parks. Areas are the lifts' faces:
+// Rawhide Gulch, Mount Belmont, Good Luck and Meadow Mountain, Wild West.
+// Left out: Tall Timbers (future expansion, not patrolled), the Backyard
+// Learning Slope (its rope tow's sign) and the cat roads with no name.
+// x/y/baseY/width are unused layout fields.
