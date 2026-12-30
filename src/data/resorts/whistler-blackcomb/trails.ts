@@ -1,13 +1,13 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Whistler Blackcomb's 2025-26 trail map PDF from whistlerblackcomb.com's
-// trail-maps page, in three panels: the main map (Blackcomb on the left,
-// Whistler on the right) and its two insets, the Symphony Amphitheatre and
-// the Blackcomb Glacier, each with its own overlay. Trail lines are vector
-// strokes in the difficulty colours (purple: the family areas' adventure
-// trails; orange: the terrain parks; glades are black lines under white
-// dashes). Names are outlined glyphs in the run's colour on a white halo
-// (each glyph shape read once, then decoded:
+// Whistler Blackcomb's 2026-27 trail map PDF (skimap.org map 49838, a later
+// export of whistlerblackcomb.com's), in three panels: the main map
+// (Blackcomb on the left, Whistler on the right) and its two insets, the
+// Symphony Amphitheatre and the Blackcomb Glacier, each with its own overlay.
+// Trail lines are vector strokes in the difficulty colours (purple: the
+// family areas' adventure trails; orange: the terrain parks; glades are black
+// lines under white dashes). Names are outlined glyphs in the run's colour on
+// a white halo (each glyph shape read once, then decoded:
 // tools/trailmap/resorts/whistler-blackcomb/), the symbol before the name,
 // printed in a gap of the run's line or along it. Each line piece takes the
 // name that runs into it or along it; the rest was settled on zoomed crops
@@ -16,20 +16,24 @@ import type { Trail, PeakData } from '../../../types';
 // decided which run a line between two labels belongs to (Sunset Boulevard
 // below Sunnyside Up, Camel Humps beside the Harmony Express, White Light
 // under Straight Shot's label, Big Easy below Over Easy, Bobcat and Coyote
-// starting on Green Acres), and two links the map doesn't name (the
-// resort's Peak Traverse and Pig Alley) have no overlay. Names are as
-// printed (Greenline is printed GREENLINE and GREEN LINE). Seppo's and
-// Mainline are printed twice with two symbols: two runs each, named as the
-// resort's trail report names them; a blue symbol printed alone at Crystal
-// Road starts Straight Shot - Lower, the report's blue part of Straight
-// Shot. Expressway is a run on each mountain (the report lists both): two
-// trails, both shown as Expressway. The Glades is a groomed run (drawn as
-// one), not a glade. Difficulty: the symbol printed by the name (Big Easy's
-// square and Harmony Horseshoes' single diamond as printed, though the
-// report rates them green and double black); a name with none takes its
-// line's colour or the report's rating (Showcase Bowl and Brownlie Basin
-// black; Magic Castle, Tree Fort and Kid Trail green; Enchanted Forest and
-// School Yard blue; the terrain parks blue, the default). Flute Bowl and
+// starting on Green Acres), and two links the map doesn't name (the resort's
+// Peak Traverse and Pig Alley) have no overlay. Pumpkin Way, new this season,
+// is the wide loop its name is printed on, past the Showcase Quad's foot;
+// Crystal Traverse the line back under the Glacier Express and on down, as
+// OpenStreetMap and the ArcGIS lines have it (no other source has Pumpkin Way
+// yet). The runs in the area the map marks closed for 2027 (Whistler Bowl,
+// West Cirque) are kept. Names are as printed (Greenline is printed GREENLINE
+// and GREEN LINE). Seppo's and Mainline are printed twice with two symbols:
+// two runs each, named as the resort's trail report names them; a blue symbol
+// printed alone at Crystal Road starts Straight Shot - Lower, the report's
+// blue part of Straight Shot. Expressway is a run on each mountain (the
+// report lists both): two trails, both shown as Expressway. The Glades is a
+// groomed run (drawn as one), not a glade. Difficulty: the symbol printed by
+// the name (Big Easy's square and Harmony Horseshoes' single diamond as
+// printed, though the report rates them green and double black); a name with
+// none takes its line's colour or the report's rating (Showcase Bowl and
+// Brownlie Basin black; Magic Castle and Tree Fort green; Enchanted Forest
+// and School Yard blue; the terrain parks blue, the default). Flute Bowl and
 // North Flute Bowl print a diamond and a double diamond, and Glacier Road a
 // square on the main map and a diamond on the glacier inset: as the report
 // rates them (black, black, blue). Names printed with no line of their own
@@ -50,7 +54,6 @@ export const trails: Trail[] = [
   { id: 'big-easy', name: 'Big Easy', difficulty: 'blue', peak: 'blackcomb' },
   { id: 'black-magic', name: 'Black Magic', difficulty: 'black', peak: 'blackcomb' },
   { id: 'blackcomb-glacier', name: 'Blackcomb Glacier', difficulty: 'black', peak: 'blackcomb' },
-  { id: 'blow-hole', name: 'Blow Hole', difficulty: 'double-black', peak: 'blackcomb' },
   { id: 'blowdown', name: 'Blowdown', difficulty: 'black', peak: 'blackcomb' },
   { id: 'blueline', name: 'Blueline', difficulty: 'blue', peak: 'blackcomb' },
   { id: 'brownlie-basin', name: 'Brownlie Basin', difficulty: 'black', peak: 'blackcomb' },
@@ -59,7 +62,7 @@ export const trails: Trail[] = [
   { id: 'catskinner-traverse', name: 'Catskinner Traverse', difficulty: 'green', peak: 'blackcomb' },
   { id: 'choker-park', name: 'Choker Park', difficulty: 'blue', peak: 'blackcomb', isTerrainPark: true },
   { id: 'cloud-nine', name: 'Cloud Nine', difficulty: 'blue', peak: 'blackcomb' },
-  { id: 'come-a-long', name: 'Come-A-Long', difficulty: 'green', peak: 'blackcomb' },
+  { id: 'come-a-long', name: 'Come-a-long', difficulty: 'green', peak: 'blackcomb' },
   { id: 'cougar-chute', name: 'Cougar Chute', difficulty: 'double-black', peak: 'blackcomb' },
   { id: 'cougar-milk', name: 'Cougar Milk', difficulty: 'blue', peak: 'blackcomb' },
   { id: 'countdown', name: 'Countdown', difficulty: 'blue', peak: 'blackcomb' },
@@ -77,8 +80,8 @@ export const trails: Trail[] = [
   { id: 'diamond-bowl', name: 'Diamond Bowl', difficulty: 'double-black', peak: 'blackcomb' },
   { id: 'download-road', name: 'Download Road', difficulty: 'green', peak: 'blackcomb' },
   { id: 'easy-out', name: 'Easy Out', difficulty: 'green', peak: 'blackcomb' },
-  { id: 'entrance-to-blackcomb-glacier', name: 'Entrance To Blackcomb Glacier', difficulty: 'black', peak: 'blackcomb' },
-  { id: 'entrance-to-grey-zone', name: 'Entrance To Grey Zone', difficulty: 'black', peak: 'blackcomb' },
+  { id: 'entrance-to-blackcomb-glacier', name: 'Entrance to Blackcomb Glacier', difficulty: 'black', peak: 'blackcomb' },
+  { id: 'entrance-to-grey-zone', name: 'Entrance to Grey Zone', difficulty: 'black', peak: 'blackcomb' },
   { id: 'espresso', name: 'Espresso', difficulty: 'blue', peak: 'blackcomb' },
   { id: 'everglades', name: 'Everglades', difficulty: 'black', peak: 'blackcomb', isGlade: true },
   { id: 'expressway', name: 'Expressway', difficulty: 'green', peak: 'blackcomb' },
@@ -100,7 +103,6 @@ export const trails: Trail[] = [
   { id: 'jersey-cream', name: 'Jersey Cream', difficulty: 'blue', peak: 'blackcomb' },
   { id: 'jersey-cream-bowl', name: 'Jersey Cream Bowl', difficulty: 'double-black', peak: 'blackcomb' },
   { id: 'jersey-cream-wall', name: 'Jersey Cream Wall', difficulty: 'black', peak: 'blackcomb' },
-  { id: 'kid-trail', name: 'Kid Trail', difficulty: 'green', peak: 'blackcomb' },
   { id: 'lakeside-bowl', name: 'Lakeside Bowl', difficulty: 'black', peak: 'blackcomb' },
   { id: 'last-resort', name: 'Last Resort', difficulty: 'green', peak: 'blackcomb' },
   { id: 'little-cub', name: 'Little Cub', difficulty: 'black', peak: 'blackcomb', isGlade: true },
@@ -114,6 +116,7 @@ export const trails: Trail[] = [
   { id: 'overbite', name: 'Overbite', difficulty: 'black', peak: 'blackcomb' },
   { id: 'pakalolo', name: 'Pakalolo', difficulty: 'double-black', peak: 'blackcomb' },
   { id: 'panorama', name: 'Panorama', difficulty: 'blue', peak: 'blackcomb' },
+  { id: 'pumpkin-way', name: 'Pumpkin Way', difficulty: 'blue', peak: 'blackcomb' },
   { id: 'quasar', name: 'Quasar', difficulty: 'black', peak: 'blackcomb' },
   { id: 'racer-alley', name: 'Racer Alley', difficulty: 'blue', peak: 'blackcomb' },
   { id: 'raptors-ride', name: "Raptor's Ride", difficulty: 'black', peak: 'blackcomb', isGlade: true },
@@ -173,7 +176,7 @@ export const trails: Trail[] = [
   { id: 'bernies-bumps', name: "Bernie's Bumps", difficulty: 'black', peak: 'whistler' },
   { id: 'blue-road', name: 'Blue Road', difficulty: 'blue', peak: 'whistler' },
   { id: 'bobcat', name: 'Bobcat', difficulty: 'blue', peak: 'whistler' },
-  { id: 'bobcat-and-chipmunk-park', name: 'Bobcat And Chipmunk Park', difficulty: 'blue', peak: 'whistler', isTerrainPark: true },
+  { id: 'bobcat-and-chipmunk-park', name: 'Bobcat and Chipmunk Park', difficulty: 'blue', peak: 'whistler', isTerrainPark: true },
   { id: 'boomer-bowl', name: 'Boomer Bowl', difficulty: 'black', peak: 'whistler' },
   { id: 'burnt-stew-trail', name: 'Burnt Stew Trail', difficulty: 'green', peak: 'whistler' },
   { id: 'camel-humps', name: 'Camel Humps', difficulty: 'black', peak: 'whistler' },
@@ -214,7 +217,7 @@ export const trails: Trail[] = [
   { id: 'harveys', name: "Harvey's", difficulty: 'black', peak: 'whistler' },
   { id: 'headwall', name: 'Headwall', difficulty: 'blue', peak: 'whistler' },
   { id: 'highway-86', name: 'Highway 86', difficulty: 'blue', peak: 'whistler' },
-  { id: 'jeffs-ode-to-joy', name: "Jeff's Ode To Joy", difficulty: 'blue', peak: 'whistler' },
+  { id: 'jeffs-ode-to-joy', name: "Jeff's Ode to Joy", difficulty: 'blue', peak: 'whistler' },
   { id: 'jimmys-joker', name: "Jimmy's Joker", difficulty: 'black', peak: 'whistler' },
   { id: 'jolly-green-giant', name: 'Jolly Green Giant', difficulty: 'blue', peak: 'whistler' },
   { id: 'kadenwood-trail', name: 'Kadenwood Trail', difficulty: 'blue', peak: 'whistler' },
@@ -228,7 +231,7 @@ export const trails: Trail[] = [
   { id: 'lower-whiskey-jack', name: 'Lower Whiskey Jack', difficulty: 'green', peak: 'whistler' },
   { id: 'marmot', name: 'Marmot', difficulty: 'green', peak: 'whistler' },
   { id: 'mathews-traverse', name: 'Mathews Traverse', difficulty: 'green', peak: 'whistler' },
-  { id: 'mcconkeys', name: "Mcconkey's", difficulty: 'black', peak: 'whistler' },
+  { id: 'mcconkeys', name: "McConkey's", difficulty: 'black', peak: 'whistler' },
   { id: 'mondays', name: "Monday's", difficulty: 'double-black', peak: 'whistler' },
   { id: 'north-flute-bowl', name: 'North Flute Bowl', difficulty: 'black', peak: 'whistler' },
   { id: 'northern-lights', name: 'Northern Lights', difficulty: 'blue', peak: 'whistler' },
@@ -237,8 +240,8 @@ export const trails: Trail[] = [
   { id: 'orange-peel', name: 'Orange Peel', difficulty: 'blue', peak: 'whistler' },
   { id: 'pale-face', name: 'Pale Face', difficulty: 'black', peak: 'whistler' },
   { id: 'papoose', name: 'Papoose', difficulty: 'green', peak: 'whistler' },
-  { id: 'peak-to-creek', name: 'Peak To Creek', difficulty: 'blue', peak: 'whistler' },
-  { id: 'peak-to-creek-upper', name: 'Peak To Creek - Upper', difficulty: 'blue', peak: 'whistler' },
+  { id: 'peak-to-creek', name: 'Peak to Creek', difficulty: 'blue', peak: 'whistler' },
+  { id: 'peak-to-creek-upper', name: 'Peak to Creek - Upper', difficulty: 'blue', peak: 'whistler' },
   { id: 'pikas-traverse', name: "Pika's Traverse", difficulty: 'green', peak: 'whistler' },
   { id: 'pony-trail', name: 'Pony Trail', difficulty: 'green', peak: 'whistler' },
   { id: 'porcupine', name: 'Porcupine', difficulty: 'green', peak: 'whistler' },

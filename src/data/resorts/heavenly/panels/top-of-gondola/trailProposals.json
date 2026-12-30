@@ -3,7 +3,7 @@
  "trails": {
   "big-easy": {
    "polylines": [
-    6
+    5
    ],
    "confidence": "high",
    "mapName": "BIG EASY",
@@ -11,24 +11,30 @@
   },
   "easy-street": {
    "polylines": [
-    7,
-    10
+    6,
+    9
    ],
    "confidence": "high",
    "mapName": "EASY STREET",
    "note": "end of Easy Street | along its printed name"
   },
-  "von-schmidt": {
+  "von-schmidt-lower": {
    "polylines": [
     0,
     1,
-    2,
-    3,
-    9
+    8
    ],
    "confidence": "high",
-   "mapName": "VON SCHMIDT",
-   "note": "checked on a crop | end of Von Schmidt | along its printed name"
+   "mapName": "VON SCHMIDT LOWER",
+   "note": "checked on a crop | along its printed name"
+  },
+  "von-schmidt": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "VON SCHMIDT UPPER",
+   "note": "checked on a crop"
   }
  }
 }

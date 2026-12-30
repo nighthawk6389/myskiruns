@@ -1,4 +1,4 @@
-"""Mammoth Mountain's 2025-26 trail map (skimap.org 42347: the resort's PDF; page 2 is the map): the whole mountain,
+"""Mammoth Mountain's 2026-27 trail map (skimap.org 45030: the resort's PDF; page 2 is the map): the whole mountain,
 and in its lower right corner an inset of the back side (Chairs 13 and 14). Its names are text and its symbols
 fills, over a painting with no trail lines drawn: the lines are the resort's interactive maps'
 (resorts-interactive.com maps 1812 and 1819). Read by tools/trailmap/pdf_resort.py, panel by panel
@@ -40,9 +40,10 @@ def is_name(label):
 # names drawn as outlined glyphs, not text (prepare.py): the first glyph's drawing order on the page -> the name, as
 # read on a crop (work/mammoth glyph runs: every other run of outlined glyphs is the ski area boundary's or a
 # notice's)
-OUTLINED = {1443: 'LOWER ROAD RUNNER', 1545: 'ANTIN ALLEY / CHICKADEE'}
+OUTLINED = {1452: 'LOWER ROAD RUNNER', 1554: 'ANTIN ALLEY / CHICKADEE'}
 # the interactive maps' group names the report spells otherwise; LOWER SHAFT, in no group, as a name
-RENAME = {'LOWER SHAFT': 'Lower Shaft', 'Arriba Lower': 'Arriba (Lower)', 'Arriba Upper': 'Arriba (Upper)', 'Starr Chute': 'Starr Chutes',
+RENAME = {'LOWER SHAFT': 'Lower Shaft', 'SNOWFLAKES / FASCINATION': 'The Snowflakes / Fascination',
+          'Arriba Lower': 'Arriba (Lower)', 'Arriba Upper': 'Arriba (Upper)', 'Starr Chute': 'Starr Chutes',
           'White Bark Ridge': 'Whitebark Ridge'}
 # the terrain parks and halfpipes (the report's), and the Hemlocks' terrain features
 PARKS = {n for n, _a, r in REPORT if r in ('TerrainPark', 'Halfpipe')}

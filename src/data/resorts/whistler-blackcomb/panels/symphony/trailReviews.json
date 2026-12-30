@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-06T17:33:19.000Z",
+   "at": "2026-12-30T14:31:18.000Z",
    "by": "claude",
    "labelAt": [
     38.5,
-    18.69
+    16.05
    ]
   },
   "flute-bowl": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-06T17:33:19.000Z",
+   "at": "2026-12-30T14:31:18.000Z",
    "by": "claude",
    "labelAt": [
     18.25,
-    22.31
+    19.67
    ]
   },
   "north-flute-bowl": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-06T17:33:19.000Z",
+   "at": "2026-12-30T14:31:18.000Z",
    "by": "claude",
    "labelAt": [
     10.62,
-    28.96
+    26.32
    ]
   }
  }

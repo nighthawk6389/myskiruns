@@ -1,6 +1,6 @@
 # Mammoth Mountain: rebuild
 
-Mammoth's 2025-26 trail map (the resort's PDF, kept by skimap.org) prints its names as text and its symbols as fills
+Mammoth's 2026-27 trail map (the resort's PDF, kept by skimap.org) prints its names as text and its symbols as fills
 over a painting, and draws no trail lines; the resort's interactive maps (resorts-interactive.com maps 1812 and
 1819) draw every run's line over the same paintings, grouped by name. The app data, two panels (the whole mountain
 and the back-side inset), is built from the two, the map's reading (`resort.py`, `panels/<panel>/resort.py`) and
@@ -23,7 +23,7 @@ when nothing changed. Never edit the generated files: change `resort.py` or `dec
 | `prepare.py` | the extraction, per panel: the map image, the SVG's lines on it (`vicomap.py parse`), the names (`pdf_labels.py`, plus the two outlined ones) spelled as the groups, the symbols from the fills |
 | `resort.py` | what both panels share: the panels, the areas, the report's names and areas, the outlined names, the renames, the parks |
 | `panels/<panel>/resort.py` | each panel's clip, scale and registration (`VICOMAP_AFFINE`) and the settings `pdf_resort.py` reads |
-| `panels/<panel>/decisions.py` | what the crops settled: where the interactive map's line is another run's (cut and named) or runs on too far (trimmed) |
+| `panels/<panel>/decisions.py` | what the crops settled: where the interactive map's line is another run's (cut and named) or runs on too far (trimmed, last season) |
 | `report.json` | the trail report: the mtnpowder feed (resort 60, `tools/trailmap/reports/feed_trails.py`) |
 | `header.txt` | the comment at the top of `trails.ts`: sources, method, decisions, ratings |
 

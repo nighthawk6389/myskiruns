@@ -11,20 +11,18 @@ TRIMS    [((x, y), (x, y))]: the piece through the first point runs on too far: 
 CHECKED = [
     # mm/f1/crop_780_1000.png: the interactive map ends Back for More (Upper) in the middle of its second UPPER BACK FOR
     # MORE label; the label, with its blue diamond at its lower end, is printed on Upper's stretch (see CUTS)
-    ((931, 1112), 'Back for More (Upper)'),
+    ((1121, 1209), 'Back for More (Upper)'),
     # mm/f2/crop_2380_300.png: the interactive map's Skyline runs on from the ridge down the face along both SCOTTY'S
     # labels to St. Anton: that descent is Scotty's (the back-side inset draws Skyline ending on the ridge and
     # Scotty's going down; this panel's interactive map has no Scotty's line) (see CUTS)
-    ((2578, 569), "Scotty's"),
+    ((2768, 666), "Scotty's"),
 ]
 UNNAMED = []
 CUTS = [
-    ((931, 1112), (882, 1134)),  # Back for More: Upper down to its label's diamond, Lower below
-    ((2578, 560), (2565, 452)),  # Skyline on the ridge, Scotty's from its first label down
+    ((1121, 1209), (1072, 1231)),  # Back for More: Upper down to its label's diamond, Lower below
+    ((2768, 657), (2755, 549)),  # Skyline on the ridge, Scotty's from its first label down
 ]
 TRACED = []
-TRIMS = [
-    # mm/mt_plain.png: the printed dotted traverse ends by Dry Creek's diamond; the interactive map's Main Traverse
-    # runs on through the closed area's hatching and the CHINA BOWL label to the gondola
-    ((1809, 613), (1879, 643)),
-]
+# (2025-26: Main Traverse was cut at Dry Creek's diamond, where the printed dots ended; the 2026-27 map prints them on
+# through the closed area to the gondola, along the interactive map's whole line)
+TRIMS = []

@@ -9,23 +9,22 @@ TRACED   [(NAME, [(x, y), ...])]: a stretch drawn along the map's own line where
 """
 CHECKED = [
     # gl_all.png: Glacier Road leaves the glacier's foot at its label
-    ((832, 973), 'GLACIER ROAD'),
+    ((796, 937), 'GLACIER ROAD'),
     # gl_all.png, gl_bowls.png, gl_tr.png: the glacier's line beside its name; each bowl's fall lines below or into its label; the line down to the ladder
-    ((367, 547), 'BLACKCOMB GLACIER'),
-    ((663, 673), 'SAPPHIRE BOWL'),
-    ((781, 588), 'GARNET BOWL'),
-    ((833, 576), 'DIAMOND BOWL'),
-    ((696, 712), 'DIAMOND BOWL'),
-    ((700, 809), 'DIAMOND BOWL'),
-    ((866, 565), 'RUBY BOWL'),
-    ((940, 525), 'RUBY BOWL'),
-    ((907, 731), 'RUBY BOWL'),
-    ((988, 368), 'SPANKY’S LADDER'),
+    ((331, 511), 'BLACKCOMB GLACIER'),
+    ((627, 637), 'SAPPHIRE BOWL'),
+    ((745, 552), 'GARNET BOWL'),
+    ((797, 540), 'DIAMOND BOWL'),
+    ((660, 676), 'DIAMOND BOWL'),
+    ((664, 773), 'DIAMOND BOWL'),
+    ((830, 529), 'RUBY BOWL'),
+    ((904, 489), 'RUBY BOWL'),
+    ((871, 695), 'RUBY BOWL'),
+    ((952, 332), 'SPANKY’S LADDER'),
 ]
 UNNAMED = [
-    # gl_all.png, gl_tr.png
-    ((559, 287), 'the arrow pointing at Blow Hole'),
-    ((1012, 333), 'the line from the Horstman Hut toward the Glacier Express, with no name on this inset'),
+    # gl_all.png
+    ((976, 297), 'the line from the Horstman Hut toward the Glacier Express, with no name on this inset'),
 ]
 CUTS = [
 ]

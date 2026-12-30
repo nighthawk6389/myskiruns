@@ -20,7 +20,7 @@
   },
   "crescendo": {
    "polylines": [
-    22
+    21
    ],
    "confidence": "high",
    "mapName": "CRESCENDO",
@@ -32,11 +32,11 @@
    ],
    "confidence": "high",
    "mapName": "ENCORE RIDGE",
-   "note": "end of ENCORE RIDGE"
+   "note": "along ENCORE RIDGE"
   },
   "glissando": {
    "polylines": [
-    23
+    22
    ],
    "confidence": "high",
    "mapName": "GLISSANDO",
@@ -46,7 +46,7 @@
    "noLine": true,
    "label": [
     36.15,
-    70.45
+    67.81
    ],
    "confidence": "high"
   },
@@ -72,7 +72,7 @@
     9,
     10,
     11,
-    24
+    23
    ],
    "confidence": "high",
    "mapName": "JEFF\u2019S ODE TO JOY",
@@ -131,7 +131,7 @@
    "noLine": true,
    "label": [
     39.67,
-    48.92
+    46.28
    ],
    "confidence": "high"
   },

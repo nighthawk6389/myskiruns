@@ -1,5 +1,5 @@
 """Whistler Blackcomb: the map images, line pieces, printed names and symbols of its three panels, from the
-2025-26 trail-map PDF (the "Mountain Atlas"), for tools/trailmap/pdf_resort.py.
+2026-27 trail-map PDF (the "Mountain Atlas"), for tools/trailmap/pdf_resort.py.
 
     python3 tools/trailmap/resorts/whistler-blackcomb/prepare.py      # regen.sh runs it
 
@@ -42,20 +42,20 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
 T = os.path.join(REPO, 'tools/trailmap')
 ROOT = os.path.abspath(os.environ.get('WHISTLER_BLACKCOMB_WORK', os.path.join(REPO, 'work/whistler-blackcomb')))
-PDF = os.path.join(ROOT, 'whistler.pdf')
+PDF = os.path.join(ROOT, 'whistler_2026-27.pdf')
 LETTERS = os.path.join(HERE, 'letters.json')
 PAGE_W, PAGE_H = 1728, 1215
 
-GREEN, GREEN2, BLUE = (0, 0.65, 0.32), (0, 0.63, 0.34), (0, 0.58, 0.85)
-BLACK, NAVY_BLACK, PURPLE = (0.14, 0.12, 0.13), (0, 0, 0.08), (0.64, 0.14, 0.56)
-ORANGE = (0.97, 0.58, 0.12)  # the terrain parks' lines
+GREEN, GREEN2, BLUE = (0, 0.65, 0.32), (0.05, 0.63, 0.34), (0, 0.58, 0.85)
+BLACK, NAVY_BLACK, PURPLE = (0.14, 0.12, 0.12), (0, 0, 0.07), (0.64, 0.14, 0.56)
+ORANGE = (0.97, 0.58, 0.11)  # the terrain parks' lines
 WHITE_DASHES = [(1.0, 1.0, 1.0), (0.96, 0.98, 1.0)]  # the dashes over glades and the easiest way down
 TEXT_FONTS = ('Interstate-Bold', 'InterstateCondensed-Bold', 'TradeGothicLTStd-Bold', 'DIN2014-Bold')
-TEXT_COLORS = {GREEN: 'green', GREEN2: 'green', BLUE: 'blue', BLACK: 'black', PURPLE: 'purple'}
+TEXT_COLORS = {GREEN: 'green', (0, 0.65, 0.31): 'green', GREEN2: 'green', BLUE: 'blue', BLACK: 'black', PURPLE: 'purple'}
 
 SETUP = {
     'main': {
-        'page': 1, 'xref': 197,
+        'page': 1, 'xref': 294,
         # the legend, the stats box and the fold-up note printed over the map
         'exclude': [(0, 571, 290, 845), (289, 664, 406, 845), (1441, 805, 1728, 845)],
         'lines': {'green': [GREEN, GREEN2], 'blue': [BLUE], 'black': [BLACK, NAVY_BLACK], 'purple': [PURPLE]},
@@ -64,13 +64,13 @@ SETUP = {
         'glyphs': {'black': BLACK, 'blue': BLUE, 'green': GREEN, 'park': NAVY_BLACK, 'purple': PURPLE},
     },
     'symphony': {
-        'page': 0, 'xref': 577, 'exclude': [],
+        'page': 0, 'xref': 684, 'exclude': [],
         'lines': {'green': [GREEN], 'blue': [BLUE], 'black': [BLACK]},
         'widths': [(0.7, 0.85)],
         'glyphs': {'black': BLACK, 'blue': BLUE, 'green': GREEN},
     },
     'glacier': {
-        'page': 0, 'xref': 580, 'exclude': [],
+        'page': 0, 'xref': 686, 'exclude': [],
         'lines': {'black': [BLACK]},
         'widths': [(0.55, 0.65)],
         'glyphs': {'black': BLACK},

@@ -1,9 +1,8 @@
 #!/bin/bash
 # Heavenly: rebuild the app data (src/data/resorts/heavenly/: one trail list, and per map panel in panels/<panel>/
-# its pieces, proposals, reviews and overlays) from the 2024-25 map image and the 2022-23 PDF of the same artwork,
-# the map's reading (resort.py, report.json, panels/<panel>/resort.py) and the naming decisions
-# (panels/<panel>/decisions.py). Run from anywhere; working files go to $HEAVENLY_WORK (default work/heavenly,
-# git-ignored).
+# its pieces, proposals, reviews and overlays) from the 2026-27 trail map PDF, the map's reading (resort.py,
+# report.json, letters.json, panels/<panel>/resort.py) and the naming decisions (panels/<panel>/decisions.py). Run
+# from anywhere; working files go to $HEAVENLY_WORK (default work/heavenly, git-ignored).
 #
 #   tools/trailmap/resorts/heavenly/regen.sh            # data only
 #   IMAGES=1 tools/trailmap/resorts/heavenly/regen.sh   # also rewrite public/maps/heavenly-*.jpg
@@ -11,17 +10,15 @@
 #
 # A person's reviews in trailReviews.json are kept; Claude's ("by": "claude") are rebuilt, keeping their
 # timestamps when nothing changed.
-set -e
+set -eo pipefail
 cd "$(dirname "$0")/../../../.."
 T=tools/trailmap
 export HEAVENLY_WORK=${HEAVENLY_WORK:-$PWD/work/heavenly}; W=$HEAVENLY_WORK
 mkdir -p "$W"
 
-# 1. sources: the 2024-25 map as skiheavenly.com shows it, from Vail Resorts' CDN (plain curl works there), and the
-#    2022-23 PDF of the same artwork, whose lines, names and symbols are vector (skimap.org map 23043)
-[ -f "$W/scene7.png" ] || curl -sSf -o "$W/scene7.png" \
-  "https://scene7.vailresorts.com/is/image/vailresorts/20241105_HV_winter-trail_map_001?fmt=png-alpha&wid=3652&qlt=100"
-[ -f "$W/heavenly_2022.pdf" ] || curl -sSfL -o "$W/heavenly_2022.pdf" https://files.skimap.org/dw0w5c12z2d8tkpabt7s2hvjhfzg.pdf
+# 1. the source: the 2026-27 map as a PDF (skimap.org map 51080, plain curl; skiheavenly.com shows it as an image and
+#    links no winter PDF)
+[ -f "$W/heavenly_2026-27.pdf" ] || curl -sSfL -o "$W/heavenly_2026-27.pdf" https://skimap.org/skimaps/view/51080
 
 # the files this data was built from: another file (a new edition) stops the rebuild until its decisions are
 # checked (docs/trail-map-playbook.md, "A new season's map"); FORCE=1 runs on it anyway
@@ -31,11 +28,10 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/scene7.png" 0fd24afcc31fb9612cf255a510b12b52071763421bc5aa1af86f9713f41704f2  # 33991393 bytes
-check "$W/heavenly_2022.pdf" 22af0dae9ce0c50292a5d21b4ce7920edb8d865a194703f3d4ddeff1c7fcc02e  # 5443336 bytes
+check "$W/heavenly_2026-27.pdf" 91730399f51b06d9541604b93a6a3b28df99098ebde67bccbeabd01ef4cf8f91  # 14141262 bytes
 
-# 2. per panel: the map image (its part of the scene7 image), line pieces, names and symbols, on the image's grid
-python3 $T/resorts/heavenly/prepare.py
+# 2. per panel: the map image (its part of the page), line pieces, names and symbols
+python3 $T/resorts/heavenly/prepare.py | sed "s#$W/##"
 if [ -n "$IMAGES" ]; then
   for p in main top-of-gondola; do
     python3 -c "from PIL import Image; Image.open('$W/$p/map.png').convert('RGB').save('public/maps/heavenly-$p.jpg', quality=82, optimize=True, progressive=True)"

@@ -1,5 +1,5 @@
 {
- "_source": "Heavenly's trail report: the trail feed (FR.TerrainStatusFeed) of skiheavenly.com's terrain and lift status page (/the-mountain/mountain-conditions/terrain-and-lift-status.aspx) as Common Crawl captured it: name, area (California, Nevada, Top of Gondola) and difficulty (Green, Blue, Black, DoubleBlack, Extreme; terrain parks TerrainPark), in the feed's order. trails: 2026-01-12 (CC-MAIN-2026-04), the 2025-26 season; trails_2024_25: 2024-12-13 (CC-MAIN-2024-51), the season the map was drawn for",
+ "_source": "Heavenly's trail report: the trail feed (FR.TerrainStatusFeed) of skiheavenly.com's terrain and lift status page (/the-mountain/mountain-conditions/terrain-and-lift-status.aspx) as Common Crawl captured it: name, area (California, Nevada, Top of Gondola) and difficulty (Green, Blue, Black, DoubleBlack, Extreme; terrain parks TerrainPark), in the feed's order. trails: 2026-01-12 (CC-MAIN-2026-04), the 2025-26 season; trails_2024_25: 2024-12-13 (CC-MAIN-2024-51), the season of the app's map until 2026-27",
  "trails": [
   ["California Trail Lower", "California", "Blue"],
   ["Canyonland Left", "California", "Blue"],

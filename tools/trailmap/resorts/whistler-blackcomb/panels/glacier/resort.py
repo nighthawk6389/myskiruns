@@ -4,7 +4,7 @@ symbols. Read by tools/trailmap/pdf_resort.py; ../../prepare.py extracts it."""
 
 CLIP = (1449.5, 963, 1728, 1215)  # PDF points: the inset's frame (it runs off the page on the right)
 SCALE = 4  # map px per PDF point
-SOURCE = ('Whistler Blackcomb 2025-26 trail map PDF (whistlerblackcomb.com, the Mountain Atlas), Blackcomb Glacier '
+SOURCE = ('Whistler Blackcomb 2026-27 trail map PDF (whistlerblackcomb.com, the Mountain Atlas), Blackcomb Glacier '
           'inset: 0.6 pt black strokes, tools/trailmap/resorts/whistler-blackcomb/prepare.py; percent of the map image')
 SYMBOL_REACH = 8
 END_REACH = 5

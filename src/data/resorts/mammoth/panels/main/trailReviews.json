@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T14:12:31.000Z",
+   "at": "2026-12-30T14:37:10.000Z",
    "by": "claude",
    "labelAt": [
-    67.6,
-    41.45
+    65.89,
+    43.38
    ]
   },
   "woollys-woods": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T14:12:31.000Z",
+   "at": "2026-12-30T14:37:10.000Z",
    "by": "claude",
    "labelAt": [
-    81.82,
-    56.54
+    78.79,
+    57.7
    ]
   },
   "twilight-zone": {
@@ -32,11 +32,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T14:12:31.000Z",
+   "at": "2026-12-30T14:37:10.000Z",
    "by": "claude",
    "labelAt": [
-    67.18,
-    59.19
+    65.52,
+    60.16
    ]
   },
   "snake-run": {
@@ -45,11 +45,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T14:29:49.000Z",
+   "at": "2026-12-30T14:37:10.000Z",
    "by": "claude",
    "labelAt": [
-    49.72,
-    62.93
+    49.73,
+    63.69
    ]
   },
   "hucks-drop": {
@@ -58,11 +58,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T14:12:31.000Z",
+   "at": "2026-12-30T14:37:10.000Z",
    "by": "claude",
    "labelAt": [
-    40.25,
-    70.5
+    41.15,
+    70.85
    ]
   },
   "goldies-flight": {
@@ -71,11 +71,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-09T14:12:31.000Z",
+   "at": "2026-12-30T14:37:10.000Z",
    "by": "claude",
    "labelAt": [
-    16.35,
-    78.7
+    19.57,
+    78.61
    ]
   }
  }

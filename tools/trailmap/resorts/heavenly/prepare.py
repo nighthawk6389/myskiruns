@@ -2,35 +2,34 @@
 
     python3 tools/trailmap/resorts/heavenly/prepare.py      # regen.sh runs it
 
-Sources (resort.py): the 2024-25 map as an image (scene7.png, 3652 x 4990 px) and the 2022-23 PDF of the same
-artwork (heavenly_2022.pdf), whose page is registered on each of the image's two paintings (resort.AFFINE).
+Source: the 2026-27 trail map PDF (heavenly_2026-27.pdf, one page).
 
-Panels (resort.py PANELS and BOX; each one's settings in panels/<panel>/resort.py, its files in work/.../<panel>/):
-- main: the California and Nevada sides, the image down to the blue band under the painting.
+Panels (resort.py PANELS and PAGE; each one's settings in panels/<panel>/resort.py, its files in work/.../<panel>/):
+- main: the California and Nevada sides, the page down to the blue band under the painting.
 - top-of-gondola: the Top of Gondola inset below it.
 
-- Images: the panel's part of the image, as it is.
+- Images: the panel's part of the page, rendered at resort.SCALE px per pt (the paintings have 4.2 and 3.9).
 - Lines: the PDF draws every line as a filled outline (the artwork's strokes outlined): the trail routes in blue,
-  green and dark (Ellie's, Rim Trail), solid or dashed (one outline per dash). Each outline narrower than the panel's
-  lines (SETUP: the main map's are 0.83 pt wide, the inset's 2.7) is read by its centre line (split at its two ends,
-  each point of one side paired with the nearest of the other); a dashed line's dashes, drawn one after another in one
-  fill, are chained into one piece. Squares, circles and diamonds are wider, arrowheads have a shape of their own (two
-  curved sides and a notched back), an outline shorter than the panel's shortest line is a mark (a stray dash), and a
-  dark outline is a line only if it is long (the names' letters are dark outlines too; the inset has no dark line). A
-  blue or green outline with more area than one line of its length has (two lines drawn as one, or an arrowhead merged
-  into its line) is read by its skeleton instead, one piece per branch. A piece lying along a longer one of its colour
-  is a copy of it and is dropped.
+  green and dark (Ellie's, Milky Way, Rim Trail), solid or dashed (one outline per dash). Each outline narrower than
+  the panel's lines (SETUP: the main map's are 0.83 pt wide, the inset's 2.7) is read by its centre line (split at its
+  two ends, each point of one side paired with the nearest of the other); a dashed line's dashes, drawn one after
+  another in one fill, are chained into one piece. Squares, circles and diamonds are wider, arrowheads have a shape of
+  their own (two curved sides and a notched back), an outline shorter than the panel's shortest line is a mark (a stray
+  dash), and a dark outline is a line only if it is long (the names' letters are dark outlines too; the inset has no
+  dark line). A blue or green outline with more area than one line of its length has (two lines drawn as one, or an
+  arrowhead merged into its line), or that hooks back (its ends not its farthest-apart points: Skyline Trail's), is
+  read by its skeleton instead, one piece per branch. A piece lying along a longer one of its colour is a copy of it
+  and is dropped, and so are the green circles' own rings (GREEN_MIN).
 - Names: dark outlined glyphs (tools/trailmap/pdf_glyphs.py; each shape's letter, read once on its contact sheets,
-  is in letters.json here). M and W are one shape turned over (--turned WM), and O and zero match each other: a word
-  with letters in it takes O, a number zero. Word gaps (pt) per panel: the inset's letters are larger.
+  is in letters.json here), and those this edition adds or changes as live text (tools/trailmap/pdf_labels.py). M and
+  W are one shape turned over (--turned WM), and O and zero match each other: a word with letters in it takes O, a
+  number zero. Word gaps (pt) per panel: the inset's letters are larger.
 - Symbols: blue squares, green circles (drawn with 16 curves), black diamonds; two diamonds one above the other
   (6 to 6.6 pt apart, a diamond 4.9 pt across) are a double diamond.
-- What the 2024 image no longer prints where the 2022 page has it (resort.GONE, every changed area checked on the
-  image) is left out, and so are the 2022 page's navigation box at its top right (gone from the 2024 map), its
-  legend and a sponsor's logo.
+- Left out: the legend, the boxes beside the inset, the lodges' boxes and the logo (EXCLUDE).
 
 Writes, per panel in $HEAVENLY_WORK/<panel> (default work/heavenly): map.png, pieces.json, printed.json ({labels,
-symbols}, PDF points); and glyphs.json in $HEAVENLY_WORK.
+symbols}, PDF points); and glyphs.json and text.json in $HEAVENLY_WORK.
 """
 import importlib.util
 import json
@@ -45,8 +44,6 @@ import pymupdf
 from PIL import Image, ImageDraw
 from skimage.morphology import skeletonize
 
-Image.MAX_IMAGE_PIXELS = None
-
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
 T = os.path.join(REPO, 'tools/trailmap')
@@ -54,23 +51,23 @@ ROOT = os.path.abspath(os.environ.get('HEAVENLY_WORK', os.path.join(REPO, 'work/
 LETTERS = os.path.join(HERE, 'letters.json')
 sys.path.insert(0, T)
 import raster_lines as RL  # noqa: E402
-PDF = os.path.join(ROOT, 'heavenly_2022.pdf')
-IMAGE = os.path.join(ROOT, 'scene7.png')
+PDF = os.path.join(ROOT, 'heavenly_2026-27.pdf')
 
 BLUE, GREEN, DARK = (0.0, 0.36, 0.67), (0.0, 0.61, 0.4), (0.14, 0.12, 0.13)
 LINES = {'blue': BLUE, 'green': GREEN, 'black': DARK}
 DARK_MIN = 25  # pt: a dark outline shorter than this is a letter, not a line
+GREEN_MIN = 6  # pt: a green outline shorter than this is a circle's, not a line
 DASH = 5  # pt: an outline shorter than this is a dash (2.8 to 3.6 pt long)
-# the 2022 page's navigation box (top right), legend (under the inset, and right of it) and Observation Deck box
-# (a sponsor's logo outlined in the names' dark colour): not the map
-EXCLUDE = [(820, 0, 1171, 252), (0, 1322, 1171, 1711), (760, 960, 1171, 1711), (655, 585, 725, 665)]
-# per panel: the part of the page it shows (pt); its lines' widest outline and shortest solid line (pt: the inset
-# draws its lines 2.7 pt wide, and its arrowheads, narrower than that, are short); the word gap of its names (pt);
-# its line colours (the inset has no dark line: its dark outlines are letters)
-SETUP = {'main': {'page': (0, 0, 1171, 958), 'width': 1.3, 'min': 3, 'space': 1.2,
-                  'lines': ('blue', 'green', 'black')},
-         'top-of-gondola': {'page': (0, 968, 761, 1323), 'width': 3.0, 'min': 18, 'space': 2.0,
-                            'lines': ('blue', 'green')}}
+# the logo (top left), the legend (under the inset), the boxes right of the inset, and the lodges' boxes, whose logos
+# are outlined in the lines' and the names' colours: not the map
+EXCLUDE = [(0, 0, 215, 75), (0, 1314, 1153, 1585), (752, 949, 1153, 1585), (65, 805, 151, 879), (317, 856, 411, 946),
+           (522, 535, 629, 673), (429, 589, 519, 640), (631, 586, 719, 652), (701, 535, 785, 586), (747, 586, 857, 639),
+           (826, 642, 917, 705), (844, 754, 945, 852), (1044, 772, 1140, 899)]
+# per panel: its lines' widest outline and shortest solid line (pt: the inset draws its lines 2.7 pt wide, and its
+# arrowheads, narrower than that, are short); the word gap of its names (pt); its line colours (the inset has no dark
+# line: its dark outlines are letters)
+SETUP = {'main': {'width': 1.3, 'min': 3, 'space': 1.2, 'lines': ('blue', 'green', 'black')},
+         'top-of-gondola': {'width': 3.0, 'min': 18, 'space': 2.0, 'lines': ('blue', 'green')}}
 
 
 def run(*cmd):
@@ -91,17 +88,11 @@ def inside(p, r):
     return r[0] <= p[0] <= r[2] and r[1] <= p[1] <= r[3]
 
 
-def to_px(A, box, p):
-    """PDF points -> px of the panel's image."""
-    a, b, c, d, e, f = A
-    return (a * p[0] + b * p[1] + c - box[0], d * p[0] + e * p[1] + f - box[1])
-
-
-def image(panel, box, W):
+def image(page, R, panel, W):
     out = os.path.join(W, 'map.png')
     if os.path.exists(out) and not os.environ.get('IMAGES'):
         return
-    Image.open(IMAGE).convert('RGB').crop(box).save(out)
+    page.get_pixmap(matrix=pymupdf.Matrix(R.SCALE, R.SCALE), clip=pymupdf.Rect(*R.PAGE[panel]), alpha=False).save(out)
 
 
 # ---- lines ---------------------------------------------------------------------------------------------------
@@ -182,24 +173,24 @@ def length(pts):
 
 
 def centre(items):
-    """An outline's centre line and its median width (pt): the outline split at its two farthest-apart points into
-    two sides, each point of one side paired with the nearest point of the other."""
+    """An outline's centre line, its median width and its widest (pt): the outline split at its two farthest-apart
+    points into two sides, each point of one side paired with the nearest point of the other."""
     o = dense(outline(items), 0.25)
     if len(o) > 1 and math.dist(o[0], o[-1]) < 1e-6:
         o = o[:-1]
     n = len(o)
     if n < 4:
-        return None, None
+        return None, None, None
     step = max(1, n // 400)
     i, j = max(((i, j) for i in range(0, n, step) for j in range(i + 1, n, step)),
                key=lambda ij: math.dist(o[ij[0]], o[ij[1]]))
     a, b = o[i:j + 1], (o[j:] + o[:i + 1])[::-1]
     if len(a) < 2 or len(b) < 2:
-        return None, None
+        return None, None, None
     pairs = [(p, min(b, key=lambda q: (p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2))
              for p in resample(a, max(8, int(length(a) / 0.5)))]
     ws = sorted(math.dist(p, q) for p, q in pairs)
-    return [((p[0] + q[0]) / 2, (p[1] + q[1]) / 2) for p, q in pairs], ws[len(ws) // 2]
+    return [((p[0] + q[0]) / 2, (p[1] + q[1]) / 2) for p, q in pairs], ws[len(ws) // 2], ws[-1]
 
 
 def area(poly):
@@ -265,7 +256,7 @@ def chained(segs):
     return out
 
 
-def line_outlines(page, S):
+def line_outlines(page, S, box):
     """Every line on the panel's part of the page: (class, drawing order, centre line in pt, its length)."""
     lines = []
     for d in page.get_drawings():
@@ -274,28 +265,33 @@ def line_outlines(page, S):
         r = d['rect']
         if k not in S['lines'] or any(e[0] <= r.x0 and r.x1 <= e[2] and e[1] <= r.y0 and r.y1 <= e[3] for e in EXCLUDE):
             continue
-        if not inside(((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2), S['page']):
+        if not inside(((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2), box):
             continue
         segs = []
         for sp in subpaths(d):
             if ''.join(it[0] for it in sp) == 'cllc':
                 continue  # an arrowhead (two curved sides, a notch at the back)
-            c, w = centre(sp)
+            c, w, widest = centre(sp)
             if c and w <= S['width'] and length(c) >= max(1.5, 2.5 * w):
-                if k != 'black' and length(c) >= DASH and area(outline(sp)) > 1.15 * length(c) * w:
-                    segs += [b for b in skeleton(sp) if length(b) >= 1.5]  # more outline than one line has: branched
+                # more outline than one line has: branched; far wider in one place: a line hooking back, whose
+                # farthest-apart points are not its ends (Skyline Trail's)
+                if (k != 'black' and length(c) >= DASH
+                        and (area(outline(sp)) > 1.15 * length(c) * w or widest > 4 * w)):
+                    segs += [b for b in skeleton(sp) if length(b) >= 1.5]
                 else:
                     segs.append(c)
         for ch in chained(segs):
             L = length(ch['pts'])
             if (k == 'black' and L < DARK_MIN) or (len(ch['parts']) == 1 and L < S['min']):
                 continue  # a letter, a lone dash or an arrowhead
+            if k == 'green' and L < GREEN_MIN and len(ch['parts']) == 1:
+                continue  # a learning area's circle, drawn as a thin ring
             lines.append((k, d['seqno'], ch['pts'], L))
     return lines
 
 
-def lines(panel, S, A, box, W, page):
-    L = line_outlines(page, S)
+def lines(panel, S, box, scale, W, page):
+    L = line_outlines(page, S, box)
     # a piece lying along a longer piece of its colour (within 0.5 pt) is a copy of it
     kept, copies = [], 0
     for cls, seq, pts, n in sorted(L, key=lambda l: -l[3]):
@@ -305,14 +301,14 @@ def lines(panel, S, A, box, W, page):
             continue
         kept.append((cls, seq, pts, n))
     kept.sort(key=lambda l: (l[1], l[2][0]))  # in drawing order
-    w, h = box[2] - box[0], box[3] - box[1]
+    w, h = (box[2] - box[0]) * scale, (box[3] - box[1]) * scale
     P = []
     for cls, seq, pts, n in kept:
-        px = simplify([to_px(A, box, p) for p in pts], 0.3)
+        px = simplify([((x - box[0]) * scale, (y - box[1]) * scale) for x, y in pts], 0.3)
         P.append({'id': len(P), 'cls': cls, 'lengthPx': round(length(px)),
                   'points': [[round(100 * x / w, 3), round(100 * y / h, 3)] for x, y in px]})
-    json.dump({'_source': 'outlined lines of the 2022-23 PDF, registered on the 2024-25 image '
-                          '(tools/trailmap/resorts/heavenly/prepare.py)', 'polylines': P},
+    json.dump({'_source': 'outlined lines of the 2026-27 PDF (tools/trailmap/resorts/heavenly/prepare.py)',
+               'polylines': P},
               open(os.path.join(W, 'pieces.json'), 'w'))
     print(f'  {panel}: {len(P)} pieces ({copies} copies dropped)')
 
@@ -327,7 +323,7 @@ def word(w):
     return w
 
 
-def labels(panel, S, R, A, box, W):
+def labels(panel, S, box, W):
     G = os.path.join(ROOT, 'glyphs.json')
     f = os.path.join(W, 'glyph_labels.json')
     print(' ', panel, run('python3', f'{T}/pdf_glyphs.py', 'labels', PDF, '--glyphs', G, '--letters', LETTERS,
@@ -336,14 +332,12 @@ def labels(panel, S, R, A, box, W):
                           ).strip().replace('\n', '\n  '))
     d = json.load(open(f))
     os.remove(f)
-    labs = [{**lab, 'text': ' '.join(word(w) for w in lab['text'].split(' ')), 'font': 'glyph'}
-            for lab in d['labels'] if inside(lab['c'], S['page'])]
-    syms = [s for s in d['symbols'] if inside(s['c'], S['page'])]
-    # what the 2024 image no longer prints where the 2022 page has it (resort.GONE)
-    gone = R.GONE.get(panel, {})
-    labs = [lab for lab in labs if not any(t == lab['text'] and math.dist(to_px(A, box, lab['c']), q) < 20
-                                           for t, q in gone.get('labels', ()))]
-    syms = [s for s in syms if not any(math.dist(to_px(A, box, s['c']), q) < 10 for q in gone.get('symbols', ()))]
+    labs = [{**lab, 'text': ' '.join(word(w) for w in lab['text'].split(' ')), 'font': 'glyph'} for lab in d['labels']]
+    # the names set as live text, each drawn three times: a white fill and a white stroke (its halo), then the letters
+    labs += [lab for lab in json.load(open(os.path.join(ROOT, 'text.json')))
+             if max(abs(a - b) for a, b in zip(lab['color'], DARK)) < 0.02 and len(lab['color']) == 3]
+    labs = [lab for lab in labs if inside(lab['c'], box) and not any(inside(lab['c'], e) for e in EXCLUDE)]
+    syms = [s for s in d['symbols'] if inside(s['c'], box)]
     json.dump({'labels': labs, 'symbols': syms}, open(os.path.join(W, 'printed.json'), 'w'), indent=0)
     print(f'  {panel}: {len(labs)} labels, {len(syms)} symbols')
 
@@ -361,9 +355,10 @@ if __name__ == '__main__':
     R = top()
     page = pymupdf.open(PDF)[0]
     glyphs()
+    run('python3', '-I', f'{T}/pdf_labels.py', PDF, '--out', os.path.join(ROOT, 'text.json'))
     for panel, S in SETUP.items():
         W = os.path.join(ROOT, panel)
         os.makedirs(W, exist_ok=True)
-        image(panel, R.BOX[panel], W)
-        lines(panel, S, R.AFFINE[panel], R.BOX[panel], W, page)
-        labels(panel, S, R, R.AFFINE[panel], R.BOX[panel], W)
+        image(page, R, panel, W)
+        lines(panel, S, R.PAGE[panel], R.SCALE, W, page)
+        labels(panel, S, R.PAGE[panel], W)

@@ -1,7 +1,7 @@
 # Whistler Blackcomb: rebuild
 
-Whistler Blackcomb's app data is built from the 2025-26 PDF, read as three panels, the map's reading (`resort.py`) and the decisions settled on crops
-(`decisions.py`), by `tools/trailmap/pdf_resort.py`. Its source, the quirks of its map and how it was checked are
+Whistler Blackcomb's app data is built from its 2026-27 map PDF, read as three panels, the map's reading (`resort.py`) and
+the decisions settled on crops (`decisions.py`), by `tools/trailmap/pdf_resort.py`. Its source, the quirks of its map and how it was checked are
 in [docs/trail-map-playbook.md, "Whistler Blackcomb"](../../../../docs/trail-map-playbook.md#whistler-blackcomb).
 
 ```bash

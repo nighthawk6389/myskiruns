@@ -1,30 +1,50 @@
 {
  "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
  "trails": {
+  "california-trail-lower": {
+   "polylines": [
+    26,
+    27,
+    147
+   ],
+   "confidence": "high",
+   "mapName": "CALIFORNIA TRAIL LOWER",
+   "note": "end of California Trail Lower | checked on a crop | traced along the drawn line"
+  },
+  "canyonland-left": {
+   "polylines": [
+    14,
+    16,
+    87
+   ],
+   "confidence": "high",
+   "mapName": "CANYONLAND LEFT",
+   "note": "end of Canyonland Left | symbol of Canyonland Left | along its printed name"
+  },
   "canyonland": {
    "polylines": [
     13,
-    14,
-    71
+    15,
+    86
    ],
    "confidence": "high",
-   "mapName": "CANYONLAND",
-   "note": "end of Canyonland | symbol of Canyonland | along its printed name"
+   "mapName": "CANYONLAND RIGHT",
+   "note": "checked on a crop | symbol of Canyonland Right | along its printed name"
   },
   "double-down": {
    "polylines": [
-    19,
-    91
+    21,
+    104
    ],
    "confidence": "high",
    "mapName": "DOUBLE DOWN",
-   "note": "end of Double Down | along its printed name"
+   "note": "checked on a crop | along its printed name"
   },
   "east-bowl-woods": {
    "noLine": true,
    "label": [
-    81.11,
-    63.74
+    81.65,
+    63.54
    ],
    "confidence": "high"
   },
@@ -32,7 +52,7 @@
    "polylines": [
     0,
     1,
-    67
+    84
    ],
    "confidence": "high",
    "mapName": "ELLIE'S",
@@ -40,65 +60,71 @@
   },
   "ellies-swing": {
    "polylines": [
-    64
+    82
    ],
    "confidence": "high",
    "mapName": "ELLIE'S SWING",
    "note": "along its printed name"
   },
-  "express-line": {
-   "polylines": [
-    70
-   ],
-   "confidence": "high",
-   "mapName": "EXPRESS LINE",
-   "note": "along its printed name"
-  },
   "fall-line": {
    "polylines": [
-    109
+    116
    ],
    "confidence": "high",
    "mapName": "FALL LINE",
    "note": "along its printed name"
   },
-  "gunbarrel": {
+  "gunbarrel-lower": {
    "polylines": [
-    136
+    140
    ],
    "confidence": "high",
-   "mapName": "GUNBARREL",
+   "mapName": "GUNBARREL LOWER",
+   "note": "along its printed name"
+  },
+  "gunbarrel": {
+   "polylines": [
+    135
+   ],
+   "confidence": "high",
+   "mapName": "GUNBARREL UPPER",
    "note": "along its printed name"
   },
   "high-five": {
    "polylines": [
-    16,
     18,
-    65
+    20
    ],
    "confidence": "high",
    "mapName": "HIGH FIVE",
-   "note": "along High Five | checked on a crop | along its printed name"
+   "note": "along High Five | checked on a crop"
+  },
+  "lizs-lower": {
+   "polylines": [
+    19,
+    90
+   ],
+   "confidence": "high",
+   "mapName": "LIZ'S LOWER",
+   "note": "end of Liz's Lower | along its printed name"
   },
   "lizs": {
    "polylines": [
     11,
     12,
-    17,
-    62,
-    76
+    81
    ],
    "confidence": "high",
-   "mapName": "LIZ'S",
-   "note": "symbol of Liz's | end of Liz's | along its printed name"
+   "mapName": "LIZ'S UPPER",
+   "note": "symbol of Liz's Upper | end of Liz's Upper | along its printed name"
   },
   "maggies": {
    "polylines": [
-    45,
-    46,
-    47,
-    102,
-    124
+    48,
+    49,
+    50,
+    109,
+    128
    ],
    "confidence": "high",
    "mapName": "MAGGIE'S",
@@ -106,30 +132,36 @@
   },
   "mombo": {
    "polylines": [
-    20,
-    21,
     22,
-    93,
-    99,
-    114
+    24,
+    25,
+    102
    ],
    "confidence": "high",
    "mapName": "MOMBO",
-   "note": "checked on a crop | symbol of Mombo | end of Mombo | along its printed name"
+   "note": "checked on a crop | end of Mombo | along its printed name"
   },
-  "mombo-upper": {
+  "mombo-lower": {
    "polylines": [
-    96
+    23,
+    78,
+    107
    ],
    "confidence": "high",
-   "mapName": "MOMBO UPPER",
-   "note": "along its printed name"
+   "mapName": "MOMBO LOWER",
+   "note": "symbol of Mombo Lower | checked on a crop | along its printed name"
+  },
+  "pinnacle-glades": {
+   "noLine": true,
+   "label": [
+    38.52,
+    27.9
+   ],
+   "confidence": "high"
   },
   "pinnacles": {
    "polylines": [
-    66,
-    74,
-    81
+    83
    ],
    "confidence": "high",
    "mapName": "PINNACLES",
@@ -137,7 +169,7 @@
   },
   "pistol": {
    "polylines": [
-    135
+    138
    ],
    "confidence": "high",
    "mapName": "PISTOL",
@@ -145,7 +177,7 @@
   },
   "powder-line": {
    "polylines": [
-    112
+    120
    ],
    "confidence": "high",
    "mapName": "POWDER LINE",
@@ -153,41 +185,50 @@
   },
   "powderbowl-run": {
    "polylines": [
-    142
+    144
    ],
    "confidence": "high",
    "mapName": "POWDERBOWL RUN",
    "note": "traced along the drawn line"
   },
-  "powderbowl-upper": {
-   "polylines": [
-    141
-   ],
-   "confidence": "high",
-   "mapName": "POWDERBOWL UPPER",
-   "note": "traced along the drawn line"
-  },
   "powderbowl-woods": {
    "noLine": true,
    "label": [
-    79.65,
-    42.76
+    80.18,
+    42.41
    ],
    "confidence": "high"
   },
-  "ridge-run": {
+  "ridge-run-lower": {
    "polylines": [
-    49
+    77
    ],
    "confidence": "high",
-   "mapName": "RIDGE RUN",
-   "note": "along Ridge Run"
+   "mapName": "RIDGE RUN LOWER",
+   "note": "checked on a crop"
+  },
+  "ridge-run": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE RUN UPPER",
+   "note": "along Ridge Run Upper"
+  },
+  "ridge-way": {
+   "polylines": [
+    17,
+    93
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE WAY",
+   "note": "checked on a crop | along its printed name"
   },
   "round-a-bout": {
    "polylines": [
     2,
     3,
-    115
+    121
    ],
    "confidence": "high",
    "mapName": "ROUND-A-BOUT",
@@ -196,14 +237,14 @@
   "ski-way-glades": {
    "noLine": true,
    "label": [
-    49.15,
-    22.02
+    49.25,
+    21.55
    ],
    "confidence": "high"
   },
   "sky-canyon": {
    "polylines": [
-    86
+    100
    ],
    "confidence": "high",
    "mapName": "SKY CANYON",
@@ -211,28 +252,41 @@
   },
   "sky-chute": {
    "polylines": [
-    48
+    51
    ],
    "confidence": "high",
    "mapName": "SKY CHUTE",
    "note": "along Sky Chute"
   },
+  "sky-chute-2": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "SKY CHUTE 2",
+   "note": "checked on a crop"
+  },
+  "express-line": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "SKY EXPRESS LINE",
+   "note": "along its printed name"
+  },
   "skyline-trail": {
    "polylines": [
-    8,
     9,
     10,
-    61,
-    63,
-    72
+    80
    ],
    "confidence": "high",
    "mapName": "SKYLINE TRAIL",
-   "note": "symbol of Skyline trail | checked on a crop | along its printed name"
+   "note": "checked on a crop | along its printed name"
   },
   "steins-way": {
    "polylines": [
-    120
+    125
    ],
    "confidence": "high",
    "mapName": "STEIN'S WAY",
@@ -240,7 +294,7 @@
   },
   "swing-trail": {
    "polylines": [
-    107
+    114
    ],
    "confidence": "high",
    "mapName": "SWING TRAIL",
@@ -248,7 +302,7 @@
   },
   "waterfall": {
    "polylines": [
-    111
+    118
    ],
    "confidence": "high",
    "mapName": "WATERFALL",
@@ -256,7 +310,7 @@
   },
   "world-cup": {
    "polylines": [
-    138
+    141
    ],
    "confidence": "high",
    "mapName": "WORLD CUP",
@@ -264,7 +318,7 @@
   },
   "100-saddle": {
    "polylines": [
-    128
+    132
    ],
    "confidence": "high",
    "mapName": "$100 SADDLE",
@@ -272,7 +326,7 @@
   },
   "aries": {
    "polylines": [
-    79
+    95
    ],
    "confidence": "high",
    "mapName": "ARIES",
@@ -281,18 +335,18 @@
   "aries-woods": {
    "noLine": true,
    "label": [
-    31.41,
-    43.9
+    31.27,
+    43.57
    ],
    "confidence": "high"
   },
   "big-dipper": {
    "polylines": [
     4,
-    6,
     7,
-    75,
-    83
+    8,
+    91,
+    97
    ],
    "confidence": "high",
    "mapName": "BIG DIPPER",
@@ -300,9 +354,9 @@
   },
   "bonanza": {
    "polylines": [
-    32,
     34,
-    110
+    36,
+    117
    ],
    "confidence": "high",
    "mapName": "BONANZA",
@@ -310,7 +364,7 @@
   },
   "boulder-chute": {
    "polylines": [
-    137
+    139
    ],
    "confidence": "high",
    "mapName": "BOULDER CHUTE",
@@ -318,7 +372,7 @@
   },
   "cloud-nine": {
    "polylines": [
-    122
+    126
    ],
    "confidence": "high",
    "mapName": "CLOUD NINE",
@@ -326,29 +380,37 @@
   },
   "comet": {
    "polylines": [
-    29,
     30,
     31,
-    84,
-    105
+    32,
+    33,
+    98,
+    113
    ],
    "confidence": "high",
    "mapName": "COMET",
    "note": "checked on a crop | symbol of Comet | along its printed name"
   },
-  "comstock": {
+  "comstock-lower": {
    "polylines": [
-    58,
-    59,
-    129
+    61
    ],
    "confidence": "high",
-   "mapName": "COMSTOCK",
-   "note": "checked on a crop | symbol of Comstock | along its printed name"
+   "mapName": "COMSTOCK LOWER",
+   "note": "checked on a crop"
+  },
+  "comstock": {
+   "polylines": [
+    62,
+    152
+   ],
+   "confidence": "high",
+   "mapName": "COMSTOCK UPPER",
+   "note": "checked on a crop | traced along the drawn line"
   },
   "cosmic-wave": {
    "polylines": [
-    53
+    56
    ],
    "confidence": "high",
    "mapName": "COSMIC WAVE",
@@ -356,18 +418,17 @@
   },
   "crossover": {
    "polylines": [
-    37,
-    41,
-    90,
-    117
+    39,
+    43,
+    122
    ],
    "confidence": "high",
    "mapName": "CROSSOVER",
-   "note": "symbol of Crossover | checked on a crop | along its printed name"
+   "note": "end of Crossover | checked on a crop | along its printed name"
   },
   "dipper-line": {
    "polylines": [
-    68
+    85
    ],
    "confidence": "high",
    "mapName": "DIPPER LINE",
@@ -376,7 +437,7 @@
   "dipper-return-lower": {
    "polylines": [
     5,
-    108
+    115
    ],
    "confidence": "high",
    "mapName": "DIPPER RETURN LOWER",
@@ -384,7 +445,7 @@
   },
   "dipper-return-upper": {
    "polylines": [
-    104
+    112
    ],
    "confidence": "high",
    "mapName": "DIPPER RETURN UPPER",
@@ -393,14 +454,14 @@
   "dipper-woods": {
    "noLine": true,
    "label": [
-    22.92,
-    32.21
+    22.68,
+    31.82
    ],
    "confidence": "high"
   },
   "emilys-run": {
    "polylines": [
-    133
+    137
    ],
    "confidence": "high",
    "mapName": "EMILY'S RUN",
@@ -408,24 +469,27 @@
   },
   "galaxy": {
    "polylines": [
-    123,
-    132
+    69,
+    71,
+    72,
+    127,
+    136
    ],
    "confidence": "high",
    "mapName": "GALAXY",
-   "note": "along its printed name"
+   "note": "checked on a crop | along its printed name"
   },
-  "galaxy-line": {
-   "polylines": [
-    116
+  "galaxy-woods": {
+   "noLine": true,
+   "label": [
+    15.01,
+    55.51
    ],
-   "confidence": "high",
-   "mapName": "GALAXY LINE",
-   "note": "along its printed name"
+   "confidence": "high"
   },
   "jacks": {
    "polylines": [
-    97
+    106
    ],
    "confidence": "high",
    "mapName": "JACK'S",
@@ -433,7 +497,7 @@
   },
   "little-dipper": {
    "polylines": [
-    82
+    96
    ],
    "confidence": "high",
    "mapName": "LITTLE DIPPER",
@@ -441,7 +505,7 @@
   },
   "meteor": {
    "polylines": [
-    77
+    92
    ],
    "confidence": "high",
    "mapName": "METEOR",
@@ -449,40 +513,52 @@
   },
   "milky-way": {
    "polylines": [
-    73
+    66,
+    67,
+    68,
+    89
    ],
    "confidence": "high",
    "mapName": "MILKY WAY",
-   "note": "along its printed name"
+   "note": "end of Milky Way | symbol of Milky Way | checked on a crop | along its printed name"
+  },
+  "mineshaft-lower": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "MINESHAFT LOWER",
+   "note": "checked on a crop"
   },
   "mineshaft": {
    "polylines": [
-    57,
-    126
+    130
    ],
    "confidence": "high",
-   "mapName": "MINESHAFT",
-   "note": "symbol of Mineshaft | along its printed name"
+   "mapName": "MINESHAFT UPPER",
+   "note": "along its printed name"
   },
   "nevada-trail": {
    "polylines": [
-    50
+    6,
+    53,
+    73
    ],
    "confidence": "high",
    "mapName": "NEVADA TRAIL",
-   "note": "along Nevada Trail"
+   "note": "checked on a crop | along Nevada Trail"
   },
   "nevada-woods": {
    "noLine": true,
    "label": [
-    32.97,
-    70.91
+    32.86,
+    70.73
    ],
    "confidence": "high"
   },
   "north-bowl-upper": {
    "polylines": [
-    143
+    145
    ],
    "confidence": "high",
    "mapName": "NORTH BOWL UPPER",
@@ -490,55 +566,56 @@
   },
   "nova": {
    "polylines": [
-    51,
-    94
+    54,
+    105
    ],
    "confidence": "high",
    "mapName": "NOVA",
    "note": "checked on a crop | along its printed name"
   },
-  "olympic-downhill": {
+  "olympic-downhill-lower": {
    "polylines": [
-    38,
-    39,
-    40,
+    41,
     42,
-    121,
-    134
+    151
    ],
    "confidence": "high",
-   "mapName": "OLYMPIC DOWNHILL",
-   "note": "checked on a crop | symbol of Olympic Downhill | along its printed name"
+   "mapName": "OLYMPIC DOWN HILL LOWER",
+   "note": "checked on a crop | traced along the drawn line"
+  },
+  "olympic-downhill": {
+   "polylines": [
+    40,
+    79,
+    150
+   ],
+   "confidence": "high",
+   "mapName": "OLYMPIC DOWN HILL UPPER",
+   "note": "checked on a crop | traced along the drawn line"
   },
   "orion": {
    "polylines": [
-    52
+    55
    ],
    "confidence": "high",
    "mapName": "ORION",
    "note": "along Orion"
   },
-  "orions-belt": {
-   "polylines": [
-    88
-   ],
-   "confidence": "high",
-   "mapName": "ORION'S BELT",
-   "note": "along its printed name"
-  },
   "outlaw": {
    "polylines": [
-    127
+    74,
+    75,
+    131
    ],
    "confidence": "high",
    "mapName": "OUTLAW",
-   "note": "along its printed name"
+   "note": "end of Outlaw | checked on a crop | along its printed name"
   },
   "pepis": {
    "polylines": [
-    35,
-    36,
-    125
+    37,
+    38,
+    129
    ],
    "confidence": "high",
    "mapName": "PEPI'S",
@@ -546,24 +623,18 @@
   },
   "perimeter": {
    "polylines": [
-    119
+    70,
+    76,
+    124
    ],
    "confidence": "high",
    "mapName": "PERIMETER",
-   "note": "along its printed name"
-  },
-  "perimeter-upper": {
-   "polylines": [
-    92
-   ],
-   "confidence": "high",
-   "mapName": "PERIMETER UPPER",
-   "note": "along its printed name"
+   "note": "checked on a crop | along its printed name"
   },
   "ponderosa": {
    "polylines": [
-    33,
-    113
+    35,
+    119
    ],
    "confidence": "high",
    "mapName": "PONDEROSA",
@@ -571,32 +642,16 @@
   },
   "rim-trail": {
    "polylines": [
-    56,
-    118
+    59,
+    123
    ],
    "confidence": "high",
    "mapName": "RIM TRAIL",
    "note": "end of Rim Trail | along its printed name"
   },
-  "sand-dunes": {
-   "polylines": [
-    28
-   ],
-   "confidence": "high",
-   "mapName": "SAND DUNES",
-   "note": "symbol of Sand Dunes"
-  },
-  "stagecoach": {
-   "polylines": [
-    131
-   ],
-   "confidence": "high",
-   "mapName": "STAGECOACH",
-   "note": "along its printed name"
-  },
   "stagecoach-lower": {
    "polylines": [
-    139
+    142
    ],
    "confidence": "high",
    "mapName": "STAGECOACH LOWER",
@@ -604,23 +659,31 @@
   },
   "stagecoach-return": {
    "polylines": [
-    140
+    143
    ],
    "confidence": "high",
    "mapName": "STAGECOACH RETURN",
    "note": "along its printed name"
   },
+  "stagecoach": {
+   "polylines": [
+    134
+   ],
+   "confidence": "high",
+   "mapName": "STAGECOACH UPPER",
+   "note": "along its printed name"
+  },
   "stagecoach-woods": {
    "noLine": true,
    "label": [
-    24.89,
-    62.2
+    24.68,
+    61.96
    ],
    "confidence": "high"
   },
   "the-pines": {
    "polylines": [
-    130
+    133
    ],
    "confidence": "high",
    "mapName": "THE PINES",
@@ -628,7 +691,7 @@
   },
   "49er": {
    "polylines": [
-    85
+    99
    ],
    "confidence": "high",
    "mapName": "49ER",
@@ -636,7 +699,7 @@
   },
   "big-easy": {
    "polylines": [
-    101
+    111
    ],
    "confidence": "high",
    "mapName": "BIG EASY",
@@ -644,22 +707,17 @@
   },
   "california-trail": {
    "polylines": [
-    23,
-    24,
-    25,
-    26,
-    27,
-    69,
-    80,
-    98
+    28,
+    29,
+    146
    ],
    "confidence": "high",
-   "mapName": "CALIFORNIA TRAIL",
-   "note": "end of California Trail | checked on a crop | symbol of California Trail | along its printed name"
+   "mapName": "CALIFORNIA TRAIL UPPER",
+   "note": "checked on a crop | traced along the drawn line"
   },
   "cascade": {
    "polylines": [
-    78
+    94
    ],
    "confidence": "high",
    "mapName": "CASCADE",
@@ -667,7 +725,7 @@
   },
   "easy-street": {
    "polylines": [
-    100
+    108
    ],
    "confidence": "high",
    "mapName": "EASY STREET",
@@ -675,7 +733,7 @@
   },
   "sams-dream": {
    "polylines": [
-    87
+    101
    ],
    "confidence": "high",
    "mapName": "SAM'S DREAM",
@@ -683,8 +741,8 @@
   },
   "silver-spur": {
    "polylines": [
-    60,
-    103
+    63,
+    110
    ],
    "confidence": "high",
    "mapName": "SILVER SPUR",
@@ -692,22 +750,31 @@
   },
   "tamarack-return": {
    "polylines": [
-    89
+    103
    ],
    "confidence": "high",
    "mapName": "TAMARACK RETURN",
    "note": "along its printed name"
   },
-  "von-schmidt": {
+  "von-schmidt-lower": {
    "polylines": [
-    43,
-    44,
-    95,
-    106
+    46,
+    47,
+    149
    ],
    "confidence": "high",
-   "mapName": "VON SCHMIDT",
-   "note": "checked on a crop | end of Von Schmidt | along its printed name"
+   "mapName": "VON SCHMIDT LOWER",
+   "note": "checked on a crop | traced along the drawn line"
+  },
+  "von-schmidt": {
+   "polylines": [
+    44,
+    45,
+    148
+   ],
+   "confidence": "high",
+   "mapName": "VON SCHMIDT UPPER",
+   "note": "checked on a crop | traced along the drawn line"
   }
  }
 }

@@ -63,7 +63,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
 |---|---|---|---|
 | trail lines as vector strokes, names as text | `extract_pdf_vectors.py` for the pieces, `pdf_labels.py` for the names; `pdf_resort.py` matches each name to the line it is printed along or at the end of; settle the rest on crops | Whiteface, Winter Park (text with no Unicode map), Breckenridge, Hunter Mountain, Big Sky (three PDFs, three panels), Crystal Mountain (rounded symbols; its Northway inset image a panel read on crops, Telluride's way), Mount Snow (recipe D: one older export's strokes, another's text; rated by the names' colours), Stratton (recipe D: an export five seasons older, its changes read on crops), Snowmass (two panels; rated by the colour of each name's pill, the expert runs' cased lines filled outlines, `pdf_outline_lines.py`), Aspen Mountain (the same kind, three panels), Buttermilk (one panel) and Snowbasin (symbols on the lines; four lines drawn as filled outlines, read along their middle), Sun Peaks (two panels; each run's line goes on whole under its name: named by the letters over it) | Hunter, Big Sky; Snowmass for a map rated by colour; Sun Peaks and Banff Sunshine for lines that run on under the names |
 | vector strokes, names as outlined glyphs | `extract_pdf_vectors.py`; `pdf_glyphs.py` decodes the names (each glyph shape read once on a contact sheet) | Keystone, Sunday River, Sugarloaf, Smugglers' Notch, Whistler Blackcomb (three panels), Park City, Palisades Tahoe (three PDFs, three panels), Alta (rounded symbols, `pdf_symbols.py --rounded --max-square`), Arapahoe Basin (one page of two paintings, two panels; most runs a name with no line: the stretch along it, `LABEL_LINE`), Telluride (names in the runs' colours, the EX double black; its hike-to terrain on two inset images read on crops, Whitefish's way), Brighton (a font of its own; long strokes each carrying a run and the next, cut where the next one's symbol or name starts), Mt. Hood Meadows (the painting vectors too; double diamonds one fill of two overlapping, `--overlapped-doubles`; the resort's trail list as an API, the lifts read on the map as areas), Stevens Pass (one page of two paintings, two panels; a symbol farther from its name on the larger-scale panel: `SYMBOL_REACH` per panel), Sun Valley (recipe D on two image-only panels; the least difficult way down's dots the cat tracks' lines, `WAY_DOWN_WIDTH`), Grand Targhee (each name in a gap of its line) | Sunday River, Park City; Alta or Arapahoe Basin for rounded symbols |
-| lines as filled outlines, names as outlined glyphs | rasterise the outlines and thin them to centre lines (Copper Mountain), or read each outline's centre line from its path (`pdf_outline_lines.py`, Heavenly's method); `pdf_glyphs.py` | Copper Mountain, Heavenly (an older export of the current image's artwork), Mt. Bachelor, Northstar (white names haloed in the line's colour: the halo is the colour, and is dropped from the lines; one united outline for the runs that meet, cut at each junction), Crested Butte (dashed black runs a fill per dash, linked; the boundary's dots never chained; its extreme terrain and an inset of numbered runs markers) | Mt. Bachelor; Northstar for united outlines; Crested Butte for dashed lines |
+| lines as filled outlines, names as outlined glyphs | rasterise the outlines and thin them to centre lines (Copper Mountain), or read each outline's centre line from its path (`pdf_outline_lines.py`, Heavenly's method); `pdf_glyphs.py` | Copper Mountain, Heavenly (its newest names as text), Mt. Bachelor, Northstar (white names haloed in the line's colour: the halo is the colour, and is dropped from the lines; one united outline for the runs that meet, cut at each junction), Crested Butte (dashed black runs a fill per dash, linked; the boundary's dots never chained; its extreme terrain and an inset of numbered runs markers) | Mt. Bachelor; Northstar for united outlines; Crested Butte for dashed lines |
 | vector strokes, names you can't extract | numbered tiles named by parallel AI readers (Part 4) | Stowe, Okemo, Sugarbush | Okemo, Sugarbush |
 | a painting with no lines, names as text | every run traced along its painted cut by trace readers (Part 4) | Jay Peak | Jay Peak |
 | only raster images, but an interactive map whose SVG draws the same artwork (Alterra's resorts-interactive.com) | `vicomap.py parse --detail`: its lines, letters and symbols grouped by trail; registered on the image, each line routed onto the image's own line, named by its group (`GROUPED`); the print's redrawn spots traced (`trace_ink.py`) | Steamboat, Solitude (its PDF one flattened image; the lines lie on the print's within a pixel: kept as they are, not routed; the runs rated by their colour, `COLOR_SYMBOL`), Snowshoe (the print's inset registered apart, `WT_AFFINE`; the parks and glades in no group, `EXTRA`), Loon (an image whose painting draws no lines, each run a cut through the trees: the lines kept as they are, Solitude's `prepare.py` with `ROUTE` off; the symbols are the interactive map's own fills, equal-sided, `symbol_shape()`) | Steamboat |
@@ -84,7 +84,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
   same name in this season's map and that this season prints no other, then take the strokes, text and symbols
   from the old export (Wildcat). Where the current map is only an image, the same works against the image: find
   every place it differs from the old page, leave out what it no longer prints and trace what it prints anew
-  (Heavenly; Beaver Creek in 2025-26, when its site had only its CDN image, from skimap.org's 2023 export; Mount Snow, from two
+  (Heavenly until 2026-27; Beaver Creek in 2025-26, when its site had only its CDN image, from skimap.org's 2023 export; Mount Snow, from two
   exports: one PDF's lines, another's names as text).
 - **Ask for the layered file:** a resort's own Illustrator or PDF export with live layers removes most of the
   work (Killington's metadata shows a flattened Illustrator file).
@@ -198,7 +198,7 @@ outside their clip (last season's names left in the file: drop them), names on l
    it the symbol printed by it (`SYMBOL_OF`).
 3. Then A's steps 5-7. Expect more pieces to settle on crops: centre lines fork at junctions.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly, Mount Snow, Stratton, Sun Valley, Gore; Deer Valley's web export on its print)
+### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore; Deer Valley's web export on its print)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -324,7 +324,7 @@ names really are paint:
 | the whole label is the run's line; no stretch along a name (or one label of it: `(name, (x, y))`) | `LABEL_LINE`; `NO_STRETCH` | Hunter, Heavenly, Beaver Creek |
 | areas | `AREAS`, `area(c)`, `AREA_OF` (from the report) | Big Sky |
 | several panels | `PANELS` here, a `panels/<panel>/resort.py` each | Whistler Blackcomb |
-| an older export on this season's image | `AFFINE`, `GONE` | Heavenly |
+| an older export on this season's image | `AFFINE`, `GONE` | Mount Snow, Stratton |
 
 `decisions.py` holds what the crops settled: `CHECKED` (a point on the piece → its name), `UNNAMED` (→ why it is no
 trail), `CUTS`, `TRACED` and `TRIMS` (a line drawn on under another stops where it meets it).
@@ -381,7 +381,7 @@ What the fifty-five resorts settled, so the next ones come out alike:
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
   Jay Peak's "Lower Lift Linee"). A run the report has renamed since the map was drawn keeps the map's name
-  (Heavenly's Express Line). Ids stay put when a name changes (skied history is kept by id).
+  (Heavenly's Express Line, until its next map caught up). Ids stay put when a name changes (skied history is kept by id).
 - **Ratings.** The symbol printed by the name. A name with no symbol: the symbol on its line, else its line's
   colour, else the default of its kind: glades and bowls black (Sugarbush's wooded areas, Vail's bowls), parks
   blue, learning areas green, chutes in an expert area that area's double black (Heavenly's canyons, Sugarloaf's
@@ -389,7 +389,7 @@ What the fifty-five resorts settled, so the next ones come out alike:
   draws its runs as black lines (Winter Park's blue square holding a diamond: black); EX, expert and
   high-exposure are double black. A run printed twice with two ratings: the report's rating, else the majority,
   the harder on a tie. Where the map's symbol and the report differ, the map's is kept and the difference noted
-  in the resort's header (Whistler Blackcomb's Big Easy, Heavenly's Hogsback). A map that prints no symbols but
+  in the resort's header (Whistler Blackcomb's Big Easy). A map that prints no symbols but
   sets each name on a pill in its run's colour: the pill's colour, double black where the legend marks the expert
   runs another way (Snowmass: a yellow-cased line, an EX mark by the name).
 - **What is a trail.** Every run the map names. Bowls, faces, chutes, glades, parks, learning and kids' areas are
@@ -399,7 +399,8 @@ What the fifty-five resorts settled, so the next ones come out alike:
   the resort doesn't publish is left out (Palisades Tahoe).
 - **One line, two runs:** where one stroke carries an upper and a lower run (the second's name or symbol printed
   partway), cut it where the second starts (`CUTS`). **One run, two parts:** a run the report splits into upper
-  and lower but the map prints once is one trail (Heavenly). **One name, two runs:** printed twice with two
+  and lower but the map prints once is one trail (Heavenly's 2024-25 map; its 2026-27 one prints both parts: two
+  trails, the upper keeping the id). **One name, two runs:** printed twice with two
   symbols, two trails as the report lists them (Whistler Blackcomb's Seppo's); printed twice with the same symbol,
   one (Greenline). **The same name on two mountains:** two trails, shown alike (Expressway, Rock Garden).
 - **A route drawn over the runs** (Sun Valley's "least difficult way down", a line of dots): no trail itself, but
@@ -456,7 +457,7 @@ Each settles a question only together with a crop of the map: a decision says wh
    - **A run renamed:** `KEEP_ID = {"New Name": 'old-id'}` in `resort.py`, so people's marks and votes stay with it
      (Buttermilk's Alex's Alley, before Jacob's Ladder).
    What went wrong on the 2026-27 maps, to look for: a line colour that rounds to another key (0.896 before, 0.894 now), so
-   a whole style is missed; a decision's point exactly on a junction, now nearest to the other line; a name's text object
+   a whole style is missed (Whistler's every black line and name: compare the counts of pieces, names and symbols with the last edition's first); a decision's point exactly on a junction, now nearest to the other line; a name's text object
    set backwards (`RENAME` it); a sponsor's logo in the lines' colours; one path drawn twice, solid and faded (compare
    lines by distance, not by vertices); lines running on hidden past an inset's frame; signs faded where an area is closed, read as no names (`EXTRA`); names turned into outlines (take last season's text: Big Sky's South Face, Breckenridge); a name drawn once more in white as its halo (skip white: Winter Park); outlined letters taken for symbols; a new inset or sign giving extra pieces; a painting embedded at a lower resolution than last season's (put the old one back: Winter Park's `align.py`), or under another `--xref`; `map.png` left in the work folder from the old edition; two sections of one run bridged across woods by `trails:apply` (`lines.apart`: Vail).
    - **A map a person has reviewed** (Killington): their review goes over with `carry_review.py`: `save` before the new data
@@ -726,7 +727,7 @@ give the same.
 | [Park City](#park-city) | strokes, glyph names, an inset | `pdf_resort.py`, drawing order, OSM | `regen.sh` | names in ovals, a redrawn inset |
 | [Palisades Tahoe](#palisades-tahoe) | three PDFs | `pdf_resort.py` | `regen.sh` | several PDFs |
 | [Big Sky](#big-sky) | three PDFs of strokes and text | `pdf_resort.py`, report spellings | `regen.sh` | names spelled by the report |
-| [Heavenly](#heavenly) | current image + older PDF | registration, filled outlines | `regen.sh` | an image-only current map |
+| [Heavenly](#heavenly) | PDF: lines and names as filled outlines, new names as text | `prepare.py` (outlines), glyph names, `pdf_resort.py` | `regen.sh` | runs with no line, named along the cut |
 | [Deer Valley](#deer-valley) | the print as one image + the web map's vector PDF; an interactive map | registration, glyph names, ink check, interactive-map check | `regen.sh` | an Alterra resort (resorts-interactive.com) |
 | [Mt. Bachelor](#mt-bachelor) | lines and names as filled outlines | `pdf_outline_lines.py`, glyph names | `regen.sh` | lines as filled outlines |
 | [Steamboat](#steamboat) | an image; the interactive map's SVG | `vicomap.py`, lines routed onto the image's, `GROUPED` | `regen.sh` | an image-only map with an interactive map |
@@ -1190,15 +1191,15 @@ and text** (`resort.py`, `decisions.py`, `header.txt`, `regen.sh`, all run by `p
 
 ## Whistler Blackcomb
 
-232 trails (209 + 23) · British Columbia · three panels: Both mountains, Symphony, Glacier · areas Whistler,
+231 trails (209 + 22) · British Columbia · three panels: Both mountains, Symphony, Glacier · areas Whistler,
 Blackcomb · `tools/trailmap/resorts/whistler-blackcomb/` (`PANELS` in `resort.py`, each panel's settings and
 decisions in `panels/<panel>/`).
 
-- **Source:**
-  `https://www.whistlerblackcomb.com/-/aemasset/sitecore/whistler-blackcomb/maps/winter-2025-2026/20251023_WB_winter-trail_map_001.pdf`
-  (`fetch_pdf.cjs`): both mountains on page 2, and on page 1 two insets that draw terrain the main map leaves out
-  (the Symphony Amphitheatre, the Blackcomb Glacier); a third inset repeats 7th Heaven and is left out. The images
-  are the vector layers matted over upscales of the low-resolution paintings.
+- **Source:** the 2026-27 "Mountain Atlas" PDF, as skimap.org keeps it (map 49838, exported 2026-11-26;
+  whistlerblackcomb.com's trail-maps page has `20261123_WB_winter-trail_map_001.pdf`, three days older, its closed area
+  on Whistler Bowl drawn wider): both mountains on page 2, and on page 1 two insets that draw terrain the main map
+  leaves out (the Symphony Amphitheatre, the Blackcomb Glacier); a third inset repeats 7th Heaven and is left out. The
+  images are the vector layers matted over upscales of the low-resolution paintings.
 - **Route:** `prepare.py` (1.07 and 1.6 pt strokes in two greens, blue, black and purple, 0.8 and 0.6 pt on the
   insets; the parks' solid orange lines with `--solid`, since the same orange dashed is an access route, the boundary
   or cliff hatching; a stroke drawn twice gives one piece; a stroke past an inset's frame is cut at it; closed
@@ -1222,11 +1223,17 @@ decisions in `panels/<panel>/`).
   Big Easy (map blue, report green) and Harmony Horseshoes (map single, report double) kept as printed; Flute Bowl,
   North Flute Bowl and Glacier Road print two ratings: the report's. Defaults: Showcase Bowl and Brownlie Basin
   black; Magic Castle, Tree Fort and Kid Trail green; Enchanted Forest and School Yard blue; the parks blue.
-- **Decisions:** 228 pieces named by the name at their end or along them, 147 settled on crops, 23 not trails, 13
-  cuts.
+- **2026-27:** the same artwork, its main map in place, the insets' art slid inside their frames (Symphony's 9 pt up,
+  the Glacier's 9 pt up and left: their points moved with `convert_points.py`). The black, orange and one green ink
+  each a hundredth off, enough to lose every black line and name until their keys in `prepare.py` followed. The
+  Showcase T-bar is a quad: Showcase, Glacier Drive, Crystal Traverse and Rock Alley redrawn around it, and Pumpkin
+  Way new, the loop past the quad's foot (in no other source yet: told from Crystal Traverse by OpenStreetMap's and
+  the GIS's line for that one). Kid Trail and Blow Hole are no longer printed. Whistler Bowl and West Cirque lie in an
+  area marked closed for 2027: kept.
+- **Decisions:** 379 pieces named by the name at their end or along them or on crops, 22 not trails, 16 cuts.
 - **Checked:** every overlay on its own crop, one cell per trail (it found the parks' own lines, Dave's Day Off's
   top, the Symphony summit loop as Jeff's Ode to Joy's, the two Expressways); every diamond on the symbol sheets;
-  hover 614/614 on the main map, 56/56 on Symphony, 22/22 on the Glacier.
+  hover 614/614 on the main map, 56/56 on Symphony, 21/21 on the Glacier.
 
 ## Park City
 
@@ -1329,44 +1336,43 @@ areas Lone Mountain, Andesite Mountain, the Spanish Peaks · `tools/trailmap/res
 
 ## Heavenly
 
-120 trails (73 + 47) · California and Nevada · two panels: California and Nevada, Top of Gondola · areas the report's
+134 trails (79 + 55) · California and Nevada · two panels: California and Nevada, Top of Gondola · areas the report's
 California, Nevada, Top of Gondola · `tools/trailmap/resorts/heavenly/`.
 
-- **Source:** skiheavenly.com shows its 2024-25 map (still current) only as a CDN image (scene7
-  `20241105_HV_winter-trail_map_001`, 3652x4990) and links no winter PDF; skimap.org has the 2022-23 PDF of the same
-  artwork (map 23043). Its page registers on the image's two paintings (`register_pages.py`: 5837 inliers on the main
-  painting, median residual 0.10 px; 0.25 px on the inset), fixed in `resort.py` (`AFFINE`) so a rebuild doesn't
-  depend on feature matching.
-- **Route:** every place the editions differ was found (the warped page against the image, each region side by
-  side; each line piece and label checked against the image's ink) and is recorded: what the image no longer prints
-  is left out (`GONE`: Widow Maker, now Lone Wolf; two moved labels and their squares), what it prints anew is
-  `EXTRA` (Lakeview Park, Lone Wolf), and a moved label's stretch is traced where the image prints it. Lines are
-  **filled outlines**: `prepare.py` reads each by its centre line (split at its two farthest-apart points, each point
-  of one side paired with the nearest of the other), chains a dashed line's outlines (one fill, one outline per dash)
-  in drawing order, skips arrowheads (two curves and a notch), and skeletonises an outline with more area than one
-  line of its length (two lines drawn as one). The names' letters are dark outlines too: a dark outline is a line
-  only if it is long. Names: `pdf_glyphs.py` (M and W one shape turned over, `--turned WM`; O and zero alike, a word
-  with letters takes O; circles drawn with 16 curves, `--circle-curves 16`; a double diamond is two diamonds one above
-  the other, `--double-dist`).
-- **Rebuild:** `tools/trailmap/resorts/heavenly/regen.sh` (56 s).
+- **Source:** the 2026-27 map PDF, as skimap.org keeps it (map 51080, one page; skiheavenly.com shows the map only as
+  an image and links no winter PDF). Its two paintings are the two panels, each its part of the page. (Until 2026-27:
+  the site's 2024-25 image, with the lines and names of the 2022-23 PDF, map 23043, registered on it: recipe D.)
+- **Route:** lines are **filled outlines**: `prepare.py` reads each by its centre line (split at its two farthest-apart
+  points, each point of one side paired with the nearest of the other), chains a dashed line's outlines (one fill, one
+  outline per dash) in drawing order, skips arrowheads (two curves and a notch), and skeletonises an outline with more
+  area than one line of its length (two lines drawn as one) or one that hooks back (Skyline Trail's end: its
+  farthest-apart points aren't its ends, so the pairs came out far too wide). The names' letters are dark outlines
+  too: a dark outline is a line only if it is long. The green circles' rings are outlines as well, shorter than any
+  line. Names: `pdf_glyphs.py` (M and W one shape turned over, `--turned WM`; O and zero alike, a word with letters
+  takes O; circles drawn with 16 curves, `--circle-curves 16`; a double diamond is two diamonds one above the other,
+  `--double-dist`), and live text for the names this edition adds or changes (`pdf_labels.py`).
+- **Rebuild:** `tools/trailmap/resorts/heavenly/regen.sh`.
 - **The map:** **most runs have no line**: the name is printed along the painted cut, the symbol before it, and
   the stretch along the name from its symbol is the run's overlay (`LABEL_LINE`); a name on two lines gets a traced
   stretch instead. Bowls, faces, woods (glades), Mott and Killebrew Canyons' 21 named chutes (no symbol: the
   canyons' double diamond, `DEFAULT_SYMBOL`), the parks and the learning areas are markers. `JOIN` picks a name's
-  parts by where they are printed (UPPER and MOMBO either side of a lift, another MOMBO below).
-- **Truth:** the trail report (`report.json`: two Common Crawl captures of the terrain feed, this season's and
-  2024-25's, the season the map was drawn for; `tools/trailmap/reports/feed_trails.py` rebuilds both). Names take
-  this season's spelling, else 2024-25's; a renamed run keeps the map's name (Express Line, now Sky Express Line); a
-  run the report splits into upper and lower but the map prints once is one trail. Every rating agrees with the
-  report but Hogsback's (a diamond on the map, double black on this season's report: the map's kept). The lines at
-  the top of the gondola were settled with OpenStreetMap's one-way runs and an older edition's navigation map ("Nevada
-  to the Top of Gondola: Comet, then the Von Schmidt traverse"), against the automatic match, which had given the
-  hairpin into Von Schmidt's label to the name ending at its foot.
-- **Decisions:** 45 pieces named by the name at their end or along them, 19 settled on crops, 6 not trails, 3
-  traced stretches. The Top of Gondola area's elevation is the Tamarack Express top, 9,725 ft.
-- **Checked:** every overlay on crops, every symbol against its overlay (Sand Dunes' symbol 13 px off its overlay's
-  end, accepted); hover 265/266 (the miss: Silver Spur's overlay along the stretch of Von Schmidt's label it
-  shares) and 9/9 on Top of Gondola.
+  parts by where they are printed (GALAXY is printed for the run and for its woods). A name printed on both panels as a
+  marker gets it on the first one: dropped there when the inset prints it larger (Black Bear, Red Fir).
+- **2026-27:** ten runs are divided into an upper and a lower part, each with its own name, as the report has them:
+  the upper part keeps the whole run's id (`KEEP_ID`). Where a line carries both, it is cut at the lower part's
+  square, a lift's foot or the crossing between the two labels (`CUTS`). Renamed: Express Line is Sky Express Line.
+  New: Ridge Way (a line with no name last season), Sky Chute 2, Galaxy Woods, Pinnacle Glades, Groove Trail, Pioneer
+  Trail, The Meadow, Boulder Carpet Run, Black Bear Hollow, Red Fir, Canyonland Left. Upper Perimeter's line is now
+  Nevada Trail's, Sand Dunes' Comet's; Upper Mombo, Upper Powderbowl, Galaxy Line and Orion's Belt are gone.
+- **Truth:** the trail report (`report.json`: two Common Crawl captures of the terrain feed, 2025-26's and 2024-25's;
+  `tools/trailmap/reports/feed_trails.py` rebuilds both), which already listed the runs in their two parts. Every
+  rating and name agrees with it; only the tubing hill is left out. The lines at the top of the gondola were settled
+  with OpenStreetMap's one-way runs.
+- **Decisions:** 82 pieces named by the name at their end or along them or on crops, 6 not trails (arrows and ways
+  with no run name), 9 traced stretches under names on two lines, 2 gaps left open (`GAPS`: Silver Spur's under Upper
+  Von Schmidt's name). The Top of Gondola area's elevation is the Tamarack Express top, 9,725 ft.
+- **Checked:** every overlay on crops, every symbol against its overlay (Nevada Trail's upper square and Sky Chute 2's
+  circle are printed 28 and 25 px beside their lines); hover 290/290 and 14/14 on Top of Gondola.
 
 ## Deer Valley
 
@@ -1505,13 +1511,19 @@ California, Nevada, Top of Gondola · `tools/trailmap/resorts/heavenly/`.
 trail report's three base lodges · `tools/trailmap/resorts/mammoth/`.
 
 - **Source:** mammothmountain.com shows its trail map only in season (in October its pages were in summer mode);
-  skimap.org keeps the resort's 2025-26 PDF (map 42347: two pages, the second the map). It prints every name as
+  skimap.org keeps the resort's 2026-27 PDF (map 45030: two pages, the second the map). It prints every name as
   text (TradeGothic Bold, near-black, on a white halo, turned along its run) and every symbol as a fill, over a 100
   dpi painting, and draws **no trail lines**: the runs are the painting's. The lines are the resort's interactive
   maps' (resorts-interactive.com map 1812, the whole mountain, and 1819, the back side): their SVGs draw every run's
   line over the same paintings, grouped under the run's name (the trail report's names: Solitude (Lower), Road
   Runner Lower (Top Half)).
-- **Route:** `prepare.py`, per panel: the page rendered at 2.5 px/pt with both paintings upscaled
+- **2026-27:** the same artwork, the whole mountain printed at 0.9048 of its size and shifted (142 names' positions give the
+  affine, median 0.05 pt; the painting agrees within 0.1 px): the panel's scale is 2.5 / 0.9048, so the map kept its size and
+  every point moved by (190.3, 97.0) px (`convert_points.py`); the inset is in place. The interactive maps are the same files.
+  Matching every drawing of the two PDFs under that affine lists what the edition changed: Chair 14's line, the China
+  Bowl label, Main Traverse's dots drawn on to the gondola (last season's trim dropped), and the back side's LOWER ROAD
+  RUNNER, moved and now green. The outlined names' drawing orders (`OUTLINED`) shift by nine.
+- **Route:** `prepare.py`, per panel: the page rendered at 2.5 px/pt (the main panel 2.76) with both paintings upscaled
   (`matte_pdf_layer.py --resample`); each SVG's lines put on its panel by `VICOMAP_AFFINE` (`register_pages.py --ref`
   on the SVG's painting, its offset in the SVG folded in: 106 and 1019 inliers, median 0.27 and 0.33 px; the lifts
   land on the printed lifts), kept as they are, cut where they leave the panel (the main panel less the inset), the
@@ -1531,7 +1543,8 @@ trail report's three base lodges · `tools/trailmap/resorts/mammoth/`.
   Santiago, Outpost Glades) and the back side's draws them; a trail drawn on one panel gets no marker on the other.
   They disagree on Road Runner's lower half: the main map's top half comes from Kiwi Flats along Chair 14 to The
   Outpost and down the boundary, the back side's by another way to Chair 12; each panel keeps its own. The main
-  map prints a green circle on the top half's LOWER ROAD RUNNER, the back side blue squares (the report: blue).
+  map and the back side print a green circle on the top half's LOWER ROAD RUNNER: green (the report: blue; until 2025-26 the
+  back side printed a blue square).
 - **Truth:** the trail report (`report.json`, the mtnpowder feed, resort 60: `feed_trails.py`); its uphill routes
   (skinning routes, white names on the map) are no runs and left out, its adventure zones (a purple star: Twilight
   Zone, Woolly's Woods, Huck's Drop, Goldie's Flight) are green (`DEFAULT_SYMBOL`), its halfpipes and Jibs & More
@@ -1541,13 +1554,13 @@ trail report's three base lodges · `tools/trailmap/resorts/mammoth/`.
 - **Where the interactive map is not the print** (`overlay_audit.py`, every cell read): its Skyline runs on from the
   ridge down the face along both SCOTTY'S labels (that descent is Scotty's: cut, `CHECKED`); Back for More's split
   falls in the middle of the second UPPER BACK FOR MORE label (moved to its diamond); Main Traverse runs on past the
-  printed dotted traverse through the closed area to the gondola (`TRIMS`); Antin Alley / Chickadee's line stops at
+  printed dotted traverse through the closed area to the gondola (cut until 2025-26; the 2026-27 map draws it); Antin Alley / Chickadee's line stops at
   its label's start and Lower Shaft has none (stretches along their names, `LABEL_LINE`). Left as the interactive
   map draws them, where the painting doesn't tell: China Bowl and Christmas Bowl's parallel lines, Rusty's and
   Ralphie's either side of the Broadway Express, Carousel's line from the top of Lost in the Woods, the back side's
   Dropout Chutes right of Chair 23 and The Hemlocks' V, a few lines that start below the top of their face (Shaft,
   Grizzly (Upper), Top of the World) or end in it (Santiago Bowl, Wipeout Chutes).
-- **Decisions:** 196 pieces named by their group, 2 cuts with the part settled on a crop, 1 trim, 2 stretches
+- **Decisions:** 196 pieces named by their group, 2 cuts with the part settled on a crop, 2 stretches
   along names; 7 markers (Glades, Gravy Chute, Snake Run, the four adventure zones).
 - **Checked:** every overlay on crops (`overlay_audit.py`, 51 sheets: five readers, every flag looked at again on
   `grid_crop.py` crops); every symbol against its overlay (`symbol_audit.py --mode off`: 43 symbols 15-80 px from

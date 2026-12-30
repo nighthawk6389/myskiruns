@@ -8,7 +8,15 @@ CUTS     [((x, y), (x, y))]: the piece through the first point carries two trail
 TRACED   [(NAME, [(x, y), ...])]: a stretch drawn along the map's own line where no piece runs
 """
 CHECKED = [
-    # wb/fl/kid.png (an auditor's flag): the green line on below Yellow Brick Road's label, ending by the KID TRAIL label (Kid Trail is the purple line from the Magic Chair)
+    # wb1.png, wbp.png (2026-27): Crystal Traverse from the Glacier Express top east, back under the lift and down past
+    # Rock Alley's end, as OpenStreetMap and the resort's ArcGIS layer have it; the new loop on past the Showcase
+    # Quad's foot is Pumpkin Way (its name printed on it; in no other source yet); Rock Alley the short way down
+    ((620, 443), 'CRYSTAL TRAVERSE'),
+    ((638, 468), 'CRYSTAL TRAVERSE'),
+    ((543, 513), 'CRYSTAL TRAVERSE'),
+    ((681, 491), 'PUMPKIN WAY'),
+    ((574, 465), 'ROCK ALLEY'),
+    # wb/fl/kid.png (an auditor's flag): the green line on below Yellow Brick Road's label, ending beside the kids' purple loop from the Magic Chair
     ((1745, 1974), 'YELLOW BRICK ROAD'),
     # r2/sbc.png, r2/ob.png, gistopo.py (where two trails' lines meet on the map, the resort's ArcGIS run lines should
     # meet too): the blue Cruiser line from Wishbone runs under both CRUISER labels down to Cruiser - Lower's symbol;
@@ -37,7 +45,7 @@ CHECKED = [
     ((567, 950), 'RIDER’S REVENGE'),
     ((626, 1023), 'RIDER’S REVENGE'),
     # r2/sc.png, r2/sy.png, r2/sch.png, r2/sb_top.png: Showcase's line beside its name from the top of the T-bar; Showcase Traverse's from the 7th Heaven top into its label; Sylvain's from its name's end to Saudan Couloir; Cougar Chute's printed across by its name; Jersey Cream Bowl's running into its name; the line from Secret Bowl down to Glacier Drive (the resort's ArcGIS run lines have Secret Bowl joining Glacier Drive - Upper; Secret Chute, beside it, has no line)
-    ((753, 367), 'SHOWCASE'),
+    ((718, 405), 'SHOWCASE'),
     ((853, 433), 'SHOWCASE TRAVERSE'),
     ((934, 553), 'SYLVAIN'),
     ((894, 710), 'COUGAR CHUTE'),
@@ -169,6 +177,8 @@ CHECKED = [
     ((134, 915), 'GLACIER ROAD'),
 ]
 UNNAMED = [
+    # wb2.png (2026-27)
+    ((1758, 1927), 'the purple loop by the Magic Chair: Kid Trail until last season, its name no longer printed'),
     # r2/loops.png, r2/cm_pdf.png: a purple family-area outline (now extracted whole: closed outlines used to collapse to a point)
     ((1008, 832), 'the outline of a family area round the Cougar Milk label, with no name on this map'),
     # r2/rh.png, gistopo.py: the green loop from the Roundhouse east and back to Pony Trail at Porcupine's symbol is
@@ -206,6 +216,12 @@ UNNAMED = [
     ((2785, 790), 'a link from the Emerald Express base to Ego Bowl, not named on this map (the resort calls it Pig Alley)'),
 ]
 CUTS = [
+    # wb1.png, wbp.png (2026-27): the traverse's line runs on from the Glacier Express top along the new wide loop past
+    # the Showcase Quad's foot, PUMPKIN WAY beside it: that run from where the line back under the lift leaves it to
+    # where that one rejoins it; and the line back, one stroke with Rock Alley's, cut where Rock Alley comes in
+    ((640, 440), (665, 434)),
+    ((681, 491), (575, 552)),
+    ((638, 468), (594, 496)),
     # r2/oe.png: Over Easy's green line from Easy Out, under its name and on down to Sunnyside Up: cut where Big Easy's
     # blue line joins it (the resort's ArcGIS run lines end Over Easy there and go on as Big Easy - Lower)
     ((1431, 993), (1515, 1028)),

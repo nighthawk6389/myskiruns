@@ -10,19 +10,17 @@ TRIMS    [((x, y), (x, y))]: the piece through the first point runs on under ano
          second and drop the part beyond
 """
 CHECKED = [
-    # hv/reg/inset_top.png, hv/reg/main_tam.png: Von Schmidt's line across the top of the inset, from the west into
-    # its square and on east past its label (direction arrows on it) to the panel's edge, as on the main map, where
-    # it runs on to California Trail's square
-    ((159, 157), 'Von Schmidt'),
-    ((1609, 53), 'Von Schmidt'),
-    ((2104, 94), 'Von Schmidt'),
+    # Von Schmidt's line across the top of the inset: the upper one's end, blue, into the lower one's circle; the lower
+    # one's from its label to the Tamarack Express, green, and on, blue, to the panel's edge, as on the main map, where
+    # it ends in an arrow at Lower California Trail's square
+    ((200, 187), 'Von Schmidt Upper'),
+    ((1190, 150), 'Von Schmidt Lower'),
+    ((2034, 67), 'Von Schmidt Lower'),
 ]
 UNNAMED = [
-    # hv/inset/crop_1150_0.png
-    ((2044, 116), 'the way from Tamarack Lodge to the California side, labelled TO CALIFORNIA (no run name)'),
-    ((1818, 358), 'the arrow from Tamarack Lodge up to the TO CALIFORNIA way'),
-    # hv/inset/crop_0_0.png
-    ((88, 274), 'an arrow pointing to the Nevada side, labelled TO NEVADA (no run name)'),
+    ((2590, 148), 'the way from Tamarack Lodge to the California side, labelled TO CALIFORNIA (no run name)'),
+    ((2286, 480), 'the arrow from Tamarack Lodge up to the TO CALIFORNIA way'),
+    ((113, 353), 'an arrow pointing to the Nevada side, labelled TO NEVADA (no run name)'),
 ]
 CUTS = []
 TRACED = []

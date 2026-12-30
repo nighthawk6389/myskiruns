@@ -78,9 +78,8 @@ the already-assigned path (that is circular).
   runs; its painting swapped for an older PDF's sharper copy), Crystal Mountain (a PDF and its Northway
   inset image, its `names.py` read on crops), Sun Valley (two images, each with an older export registered
   on it), and Jackson Hole and Snowbird (no vector PDF: their `names.py`
-  is the map read on crops, as Whitefish's); Heavenly's PDF is an older
-  export of its map's artwork, registered on the current image, and Deer
-  Valley's the web map's PDF registered on the print (one flattened image), and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
+  is the map read on crops, as Whitefish's); Deer
+  Valley's PDF is the web map's, registered on the print (one flattened image), and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
   names) on its CDN image, and Stratton's 2020-21 export on its 2026-27 PDF (its lines and names outlined), and Gore's 2022-23 one on its,
   and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Sun Valley's
   2023-24 exports on this season's two images (their least-difficult-way-down dots the cat tracks' lines); Steamboat

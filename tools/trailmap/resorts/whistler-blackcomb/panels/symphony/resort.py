@@ -4,7 +4,7 @@ tools/trailmap/pdf_resort.py; ../../prepare.py extracts it."""
 
 CLIP = (292, 874.5, 860, 1215)  # PDF points: the inset's frame
 SCALE = 3  # map px per PDF point
-SOURCE = ('Whistler Blackcomb 2025-26 trail map PDF (whistlerblackcomb.com, the Mountain Atlas), Symphony '
+SOURCE = ('Whistler Blackcomb 2026-27 trail map PDF (whistlerblackcomb.com, the Mountain Atlas), Symphony '
           'Amphitheatre inset: 0.77 pt green, blue and black strokes, tools/trailmap/resorts/whistler-blackcomb/'
           'prepare.py; percent of the map image')
 SYMBOL_REACH = 8
@@ -31,7 +31,7 @@ EXTRA = []
 SYMBOL_FIX = []
 # Flute Bowl and North Flute Bowl print a diamond and a double diamond: the resort's trail report rates them black
 RATING = {'FLUTE BOWL': 'diamond', 'NORTH FLUTE BOWL': 'diamond'}
-DISPLAY = {}
+DISPLAY = {'JEFF’S ODE TO JOY': "Jeff's Ode to Joy"}
 GLADES = set()
 NOT_GLADES = {'THE GLADES'}  # a groomed blue run, drawn as one (the map's glades have white dashes)
 PARKS = set()

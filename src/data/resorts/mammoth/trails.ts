@@ -1,6 +1,6 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Mammoth Mountain's 2025-26 trail map (skimap.org 42347: the resort's PDF;
+// Mammoth Mountain's 2026-27 trail map (skimap.org 45030: the resort's PDF;
 // page 2 is the map), drawn as two panels: the whole mountain, and the inset
 // of the back side (Chairs 13 and 14). The map prints its names as text and
 // its symbols as fills over a painting, and draws no trail lines: each run's
@@ -13,17 +13,18 @@ import type { Trail, PeakData } from '../../../types';
 // Symbols: green circle, blue square (Slightly Difficult), blue diamond
 // (Difficult: advanced intermediate, blue), black diamond, double black
 // diamond. Two names are outlined glyphs, read on a crop (LOWER ROAD RUNNER,
-// ANTIN ALLEY / CHICKADEE). Lower Shaft, printed under Shaft with a diamond of
-// its own, is the interactive map's and not the report's; Starr Chutes is
-// printed with a double diamond (the report: a single). The uphill routes are
-// left out; the adventure zones (a purple star) are green. Where the
-// interactive map isn't the print (decisions.py): its Skyline runs on down
-// the face along Scotty's labels (that part is Scotty's), Back for More's
-// split moves to the second Upper label's diamond, Main Traverse ends where
-// the printed traverse does; Antin Alley / Chickadee and Lower Shaft run along
-// their names. Names with no line (Glades, Gravy Chute, the park Snake Run,
-// the adventure zones): markers at the label. Areas: the report's three base
-// lodges, at their printed elevations.
+// ANTIN ALLEY / CHICKADEE). Lower Shaft, printed under Shaft with a diamond
+// of its own, is the interactive map's and not the report's; Starr Chutes is
+// printed with a double diamond (the report: a single), and Lower Road Runner
+// with a green circle on both panels (the report: its top half blue). The
+// uphill routes are left out; the adventure zones (a purple star) are green.
+// Where the interactive map isn't the print (decisions.py): its Skyline runs
+// on down the face along Scotty's labels (that part is Scotty's), Back for
+// More's split moves to the second Upper label's diamond; Antin Alley /
+// Chickadee and Lower Shaft run along their names. Names with no line
+// (Glades, Gravy Chute, the park Snake Run, the adventure zones): markers at
+// the label. Areas: the report's three base lodges, at their printed
+// elevations.
 // x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'main-lodge', name: 'Main Lodge', elevation: 8909, x: 0, y: 0, baseY: 0, width: 0 },
@@ -93,7 +94,7 @@ export const trails: Trail[] = [
   { id: 'road-runner-middle', name: 'Road Runner (Middle)', difficulty: 'blue', peak: 'main-lodge' },
   { id: 'road-runner-upper', name: 'Road Runner (Upper)', difficulty: 'blue', peak: 'main-lodge' },
   { id: 'road-runner-lower-bottom-half', name: 'Road Runner Lower (Bottom Half)', difficulty: 'green', peak: 'main-lodge' },
-  { id: 'road-runner-lower-top-half', name: 'Road Runner Lower (Top Half)', difficulty: 'blue', peak: 'main-lodge' },
+  { id: 'road-runner-lower-top-half', name: 'Road Runner Lower (Top Half)', difficulty: 'green', peak: 'main-lodge' },
   { id: 'rogers-ridge', name: "Rogers' Ridge", difficulty: 'black', peak: 'main-lodge' },
   { id: 'rooster-tail', name: 'Rooster Tail', difficulty: 'black', peak: 'main-lodge' },
   { id: 'rustys', name: "Rusty's", difficulty: 'blue', peak: 'main-lodge' },

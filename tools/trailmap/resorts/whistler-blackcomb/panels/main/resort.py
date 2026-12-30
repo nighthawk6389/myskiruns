@@ -6,7 +6,7 @@ import re
 
 CLIP = (0, 0, 1728, 841)  # PDF points: the map above the info bands
 SCALE = 2.5  # map px per PDF point
-SOURCE = ('Whistler Blackcomb 2025-26 trail map PDF (whistlerblackcomb.com, the Mountain Atlas), main map: 1.07 and '
+SOURCE = ('Whistler Blackcomb 2026-27 trail map PDF (whistlerblackcomb.com, the Mountain Atlas), main map: 1.07 and '
           '1.6 pt green, blue, black and purple strokes, tools/trailmap/resorts/whistler-blackcomb/prepare.py; '
           'percent of the map image')
 SYMBOL_REACH = 8  # pt from a name's first or last character to its symbol
@@ -47,7 +47,7 @@ JOIN = [('ENTRANCE TO', 'GARNET, DIAMOND,', 'RUBY & SAPPHIRE', 'BOWLS'), ('ENTRA
         ('BARK', 'SANDWICH'), ('DAVIES', 'DERVISH'), ('LOG', 'JAM'), ('RIDER’S', 'REVENGE'), ('GNARLY', 'KNOTS'),
         ('TREE', 'FORT'), ('UPPER', 'WHISKEY', 'JACK'), ('LOWER', 'RATFINK'), ('CROSS', 'ROADS'),
         ('LITTLE', 'WHISTLER'), ('HORSTMAN', 'FACE'), ('ROCK', 'ALLEY'), ('T-BAR', 'BOWL'),
-        ('SHOWCASE', 'BOWL'), ('PALE', 'FACE'), ('KID', 'TRAIL'), ('DAVE MURRAY DOWNHILL', '-', 'LOWER')]
+        ('SHOWCASE', 'BOWL'), ('PALE', 'FACE'), ('PUMPKIN', 'WAY'), ('DAVE MURRAY DOWNHILL', '-', 'LOWER')]
 # two names drawn as one run of glyphs: Glacier Drive (reading down) ends where The Bite (reading up) starts
 SPLIT = {'GLACIER DRIVE THE BITE': ('GLACIER DRIVE', 'THE BITE')}
 TWO_LINE = set()
@@ -71,15 +71,20 @@ SYMBOL_FIX = []
 # ((x, y), NAME): a symbol printed beside its name but out of SYMBOL_REACH: Bernie's Bumps' diamond above it, Cougar
 # Chute's double diamond a little before it; and Green Acres' square, as close to the end of the Bobcat and Chipmunk
 # Park pill before it (a park's pill carries no symbol)
-SYMBOL_OF = [((4071, 479), 'BERNIE’S BUMPS'), ((865, 708), 'COUGAR CHUTE'), ((2586, 760), 'GREEN ACRES')]
+SYMBOL_OF = [((4085, 479), 'BERNIE’S BUMPS'), ((865, 708), 'COUGAR CHUTE'), ((2586, 760), 'GREEN ACRES')]
 LOOSE_SYMBOLS = ('the symbols of the pointer labels To Sun Bowl and Access to Flute Bowl, of Flute Bowl (named on '
                  'the Symphony panel) and a small double diamond by the top of the Peak chair, with no name')
 # names printed with no symbol and no line to colour them (seed_roster.py would make them blue), as the resort's own
 # trail report rates them: Showcase Bowl and Brownlie Basin black; the family areas Magic Castle and Tree Fort green;
-# the kids' trail at the Blackcomb base green; the adventure trails Enchanted Forest and School Yard blue
-DEFAULT_SYMBOL = {'SHOWCASE BOWL': 'diamond', 'BROWNLIE BASIN': 'diamond', 'MAGIC CASTLE': 'circle', 'TREE FORT': 'circle', 'KID TRAIL': 'circle',
+# the adventure trails Enchanted Forest and School Yard blue
+DEFAULT_SYMBOL = {'SHOWCASE BOWL': 'diamond', 'BROWNLIE BASIN': 'diamond', 'MAGIC CASTLE': 'circle', 'TREE FORT': 'circle',
                   'ENCHANTED FOREST': 'square', 'SCHOOL YARD': 'square'}
-DISPLAY = {'EXPRESSWAY (WHISTLER)': 'Expressway'}
+DISPLAY = {'EXPRESSWAY (WHISTLER)': 'Expressway',
+           # small words and the c in Mc as the trail report writes them
+           'COME-A-LONG': 'Come-a-long', 'ENTRANCE TO BLACKCOMB GLACIER': 'Entrance to Blackcomb Glacier',
+           'ENTRANCE TO GREY ZONE': 'Entrance to Grey Zone', 'BOBCAT AND CHIPMUNK PARK': 'Bobcat and Chipmunk Park',
+           'PEAK TO CREEK': 'Peak to Creek', 'PEAK TO CREEK - UPPER': 'Peak to Creek - Upper',
+           'McCONKEY’S': "McConkey's"}
 GLADES = set()
 NOT_GLADES = {'THE GLADES'}  # a groomed blue run, drawn as one (the map's glades have white dashes)
 PARKS = {'HIGHEST LEVEL', 'GREY LINE', 'CHOKER PARK', 'SNOW CROSS', 'BOBCAT AND CHIPMUNK PARK'}

@@ -1,7 +1,7 @@
 # Heavenly: rebuild
 
-Heavenly's app data is built from the current map as an image, with the lines, names and symbols of an older PDF of its artwork, the map's reading (`resort.py`) and the decisions settled on crops
-(`decisions.py`), by `tools/trailmap/pdf_resort.py`. Its source, the quirks of its map and how it was checked are
+Heavenly's app data is built from its 2026-27 map PDF, the map's reading (`resort.py`) and the decisions settled on
+crops (`decisions.py`), by `tools/trailmap/pdf_resort.py`. Its source, the quirks of its map and how it was checked are
 in [docs/trail-map-playbook.md, "Heavenly"](../../../../docs/trail-map-playbook.md#heavenly).
 
 ```bash

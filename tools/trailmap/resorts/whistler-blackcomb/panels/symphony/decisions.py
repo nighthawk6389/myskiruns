@@ -9,24 +9,23 @@ TRACED   [(NAME, [(x, y), ...])]: a stretch drawn along the map's own line where
 """
 CHECKED = [
     # sy_bottom.png, sy_top.png, sy_glades.png: the fan of lines below Jeff's Ode to Joy's second label, Crescendo printed on its line, The Glades' line leaving Harmony Ridge's end into its symbol
-    ((1092, 870), 'JEFF’S ODE TO JOY'),
-    ((1128, 874), 'JEFF’S ODE TO JOY'),
-    ((1157, 895), 'JEFF’S ODE TO JOY'),
-    ((1107, 365), 'CRESCENDO'),
-    ((1435, 667), 'THE GLADES'),
+    ((1092, 843), 'JEFF’S ODE TO JOY'),
+    ((1128, 847), 'JEFF’S ODE TO JOY'),
+    ((1157, 868), 'JEFF’S ODE TO JOY'),
+    ((1107, 338), 'CRESCENDO'),
+    ((1435, 640), 'THE GLADES'),
     # r3/ady.png (the audit): the loop from the summit to the fork above Jeff's Ode to Joy's label (CUTS)
-    ((843, 80), 'JEFF’S ODE TO JOY'),
+    ((843, 53), 'JEFF’S ODE TO JOY'),
 ]
 UNNAMED = [
     # sy_top.png
-    ((995, 470), 'a blue link from the Symphony Express lift line to Burnt Stew Trail, unnamed'),
-    ((926, 112), 'a short black line under the summit with no name'),
+    ((995, 443), 'a blue link from the Symphony Express lift line to Burnt Stew Trail, unnamed'),
 ]
 CUTS = [
     # r3/ady.png (the audit): one blue stroke from Adagio's label up to the fork above Jeff's Ode to Joy's label, then
     # round a loop from the summit and back to the fork: cut at the fork (the loop's two sides are Jeff's Ode to Joy -
     # Upper's two routes from the top, in the resort's ArcGIS run lines, and Adagio - Upper starts on it there)
-    ((747, 359), (805, 177)),
+    ((747, 332), (805, 150)),
 ]
 TRACED = [
 ]

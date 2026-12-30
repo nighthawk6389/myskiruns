@@ -1,3 +1,30 @@
 {
- "reviews": {}
+ "reviews": {
+  "red-fir": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T14:20:32.000Z",
+   "by": "claude",
+   "labelAt": [
+    33.95,
+    28.33
+   ]
+  },
+  "black-bear-hollow": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T14:20:32.000Z",
+   "by": "claude",
+   "labelAt": [
+    43.48,
+    29.82
+   ]
+  }
+ }
 }

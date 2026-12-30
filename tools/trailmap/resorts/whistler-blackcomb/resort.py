@@ -1,4 +1,4 @@
-"""Whistler Blackcomb's 2025-26 trail map (whistlerblackcomb.com, the "Mountain Atlas" PDF): both mountains on
+"""Whistler Blackcomb's 2026-27 trail map (whistlerblackcomb.com, the "Mountain Atlas" PDF): both mountains on
 one vector page over a painting, and two insets on the other page that draw terrain the main map leaves out. Read
 by tools/trailmap/pdf_resort.py, panel by panel (panels/<panel>/resort.py and decisions.py); prepare.py extracts
 them."""

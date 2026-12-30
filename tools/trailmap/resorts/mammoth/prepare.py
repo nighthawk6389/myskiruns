@@ -3,7 +3,7 @@ tools/trailmap/pdf_resort.py.
 
     python3 tools/trailmap/resorts/mammoth/prepare.py      # regen.sh runs it
 
-The 2025-26 trail map (skimap.org 42347: the resort's two-page PDF; page 2 is the map) prints every name as text
+The 2026-27 trail map (skimap.org 45030: the resort's two-page PDF; page 2 is the map) prints every name as text
 and every symbol as a fill over a 100 dpi painting, and draws no trail lines: the runs are the painting's. The
 lines come from the resort's interactive maps (resorts-interactive.com map 1812, the whole mountain, and 1819, the
 back side), whose SVGs draw each run's line over the same paintings, grouped under the run's name
@@ -50,9 +50,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
 T = os.path.join(REPO, 'tools/trailmap')
 ROOT = os.path.abspath(os.environ.get('MAMMOTH_WORK', os.path.join(REPO, 'work/mammoth')))
-PDF = os.path.join(ROOT, 'mammoth_2025-26.pdf')
+PDF = os.path.join(ROOT, 'mammoth_2026-27.pdf')
 PAGE = 1
-PAINTINGS = (230, 581)  # the main painting's and the inset's image xrefs (both 100 dpi)
+PAINTINGS = (237, 588)  # the main painting's and the inset's image xrefs (both 100 dpi)
 INSET = (1148, 797, 1728, 1183.5)  # pt: the back-side inset
 SVG = {'main': 'vicomap', 'back-side': 'vicomap_back'}
 
