@@ -1,0 +1,95 @@
+{
+ "reviews": {
+  "shoulder": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    44.91,
+    17.71
+   ]
+  },
+  "mini-bowls": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    17.18,
+    18.93
+   ]
+  },
+  "maggies-farm": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:13:34.000Z",
+   "by": "claude",
+   "labelAt": [
+    21.85,
+    39.68
+   ]
+  },
+  "powder-fields": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    49.67,
+    43.42
+   ]
+  },
+  "the-orchards": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    51.17,
+    52.83
+   ]
+  },
+  "hans-run": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    46.16,
+    54.86
+   ]
+  },
+  "ledges": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    37.49,
+    56.48
+   ]
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-one resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy resorts settled, so the next ones come out alike:
+What the seventy-one resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -776,6 +776,7 @@ give the same.
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
 | [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
+| [Red Mountain](#red-mountain) | a PDF of three flattened paintings that show the same mountain from the front, the south and the north; a third of the runs on more than one | SilverStar's reading and routing; a run has its line on every painting that draws it, and a marker on one that only names it | `prepare.py` (`XREF`), `MARK_ON_EACH`, `MARK_DRAWN`, `check_lines.py` (`KINK`) | a map whose insets show the main map's runs again |
 | [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
@@ -3135,6 +3136,43 @@ Creek), Alder Point · areas: the trail report's sectors (Comet, Attridge, Silve
 - **Checked:** every overlay, on 4x tiles of the three maps (`overlay_tiles.py`); `check_lines.py`: no routed stretch off
   its ink but short ones where a lift, a sign or another line covers it, each looked at on a crop; hover 461/461; the app
   check; a rebuild from an empty work folder, byte for byte.
+
+## Red Mountain
+
+105 trails (78 on the front, 39 on the south, 34 on the north; 36 of them on more than one) · British Columbia · three
+panels: Front Side, Granite South & Paradise, Granite North · areas: the mountains, and the Paradise and Topping Creek
+lifts' · `tools/trailmap/resorts/red-mountain/`.
+
+- **Source:** the 2024-25 PDF, from skimap.org (map 30096; redresort.com refuses automated visitors, and it was left
+  alone). One page of flattened, lossless paintings: `XREF` 8 is the front, 10 and 11 the insets A and B, 9 an overview
+  that names only lifts and shows the two insets' areas. SHA-256 checked. The 2025-26 edition (map 36741) has the same
+  paintings and runs in smaller, lossy JPEGs.
+- **Which inset is which side:** by OpenStreetMap's runs: the named runs on A lie south of the Motherlode lift's top,
+  B's north of it.
+- **Route (SilverStar's), on a copy enlarged twice.** Inks green, blue and black. A list of points is joined straight
+  (under a name, a lift or a symbol) and makes the run a printed label; a list of one point only holds the way and makes
+  none, so a line that merely passes under another run's name doesn't get a second label.
+- **A run named on a painting that doesn't draw it** (Beer Belly and Jumbo on the front, Shoulder on the south: a symbol
+  and a level name there, a line on another painting) gets a marker there too: `MARK_DRAWN`. A name with no line on any
+  painting has one wherever it is printed (`MARK_ON_EACH`).
+- **Truth:** no trail report could be read, and the map has no list. OpenStreetMap (`osm_check.py`) agrees with every
+  rating it has; Papoose Bowl has none there. Only there: Eureka!, Jumbo Trees, Molly's, White Riot, Powder Fields
+  Traverse's upper part; only here: Chipotle's, Pale Face, Roots Meadows, T-Bar Slope. The legend counts 119 marked runs;
+  105 names are printed.
+- **Names:** as printed, but Topping Street for "Topping St.". `ELSEWHERE` has OpenStreetMap's other names (Indian Flats
+  for Huckleberry Flats).
+- **Ratings that differ along a run:** Back Trail's last stretch by the T-Bar is green on the front and blue on both
+  insets; its symbol is a blue square everywhere.
+- **Where one run ends and the next begins:** `names.py` lists each decision (Easy Street and Southside Road, Golden Dawn
+  and Topping Traverse, the long blue traverse that is all Get Up Stand Up, ...).
+- **Kept apart** (`GAPS`): Powder Fields Traverse's two arms. **Not runs:** the Kirkup cat road, the service road,
+  Millennial Loop, Black Jack's cross-country trails. The legend's terrain park is an orange area without a name.
+- **Heights:** the four peaks' as printed; the tops of the Paradise and Topping Creek lifts on the elevation model
+  (`lift_tops.py`, SRTM 30 m).
+- **Rebuild:** `tools/trailmap/resorts/red-mountain/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on 3x to 5x tiles of the three maps (`overlay_tiles.py`); `check_lines.py`: off the ink only
+  under lifts, names and symbols, no `KINK` but the hairpin the map draws; hover 206/206, 101/101 and 84/84; the app check; a rebuild from an
+  empty work folder, byte for byte.
 
 ## Panorama
 

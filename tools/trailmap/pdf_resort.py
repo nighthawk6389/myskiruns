@@ -19,7 +19,8 @@ The resort's folder holds
                 name: an interactive map's groups, Steamboat; symbols numbered as in the map's key, Banff Sunshine),
                 WHOLE_LINES (every run's line is drawn whole: trails:apply joins only ends that touch), KEEP_ID (a run
                 the resort renamed keeps its id, and with it people's marks: {new name: id}); in a map in
-                panels' top resort.py, MARK_ON_EACH (a name with no line gets its marker on every panel printing it)
+                panels' top resort.py, MARK_ON_EACH (a name with no line gets its marker on every panel printing it),
+                MARK_DRAWN (and so does one whose line only another panel draws)
   decisions.py  CHECKED / UNNAMED / CUTS / TRACED (and TRIMS, GAPS), all keyed by points in map px (see its docstring)
   header.txt    the comment at the top of trails.ts
   regen.sh      the extraction, then this
@@ -901,7 +902,8 @@ def pipeline(r):
 def pipeline_panels(rid, top):
     """A resort drawn on several map panels (its resort.py's PANELS, each panel's resort.py and decisions.py in
     panels/<panel>/): each panel's reading, markers only for names no panel draws (on the first panel printing
-    them, or with the resort.py's MARK_ON_EACH on every one), one trail list from every panel's reading (AREAS and
+    them, or with the resort.py's MARK_ON_EACH on every one; MARK_DRAWN: also for a name whose line only another panel
+    draws), one trail list from every panel's reading (AREAS and
     header.txt from the resort's folder), then per panel its data in src/data/resorts/<resort>/panels/<panel>/ with
     only that panel's label positions."""
     rs = [Resort(f'{rid}/{p}') for p, _name in top.PANELS]
@@ -911,7 +913,7 @@ def pipeline_panels(rid, top):
     drawn = set().union(*(r.drawn for r in rs))
     before = set()
     for r in rs:
-        r.markers(drawn, before)
+        r.markers(r.drawn if getattr(top, 'MARK_DRAWN', False) else drawn, before)
         if not getattr(top, 'MARK_ON_EACH', False):
             before |= {L['mapName'] for L in r.labels}
     root = work_root(rid)

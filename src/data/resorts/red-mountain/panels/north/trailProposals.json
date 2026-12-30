@@ -1,0 +1,213 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "3rd-slide": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "3RD SLIDE",
+   "note": "its group"
+  },
+  "beer-belly": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "BEER BELLY",
+   "note": "its group"
+  },
+  "bootys-run": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BOOTY'S RUN",
+   "note": "its group"
+  },
+  "buffalo-ridge": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO RIDGE",
+   "note": "its group"
+  },
+  "captain-jacks-trees": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "CAPTAIN JACK'S TREES",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "huckleberry-flats": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY FLATS",
+   "note": "its group"
+  },
+  "main-run": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "MAIN RUN",
+   "note": "its group"
+  },
+  "northern-belle": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN BELLE",
+   "note": "its group"
+  },
+  "ridge-road": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE ROAD",
+   "note": "its group"
+  },
+  "rinos-run": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "RINO'S RUN",
+   "note": "its group"
+  },
+  "slides-traverse": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SLIDES TRAVERSE",
+   "note": "its group"
+  },
+  "southside-road": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHSIDE ROAD",
+   "note": "its group"
+  },
+  "stagger-by": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "STAGGER BY",
+   "note": "its group"
+  },
+  "turkey-alley": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "TURKEY ALLEY",
+   "note": "its group"
+  },
+  "silver-sheep": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SILVER SHEEP",
+   "note": "its group"
+  },
+  "back-trail": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "BACK TRAIL",
+   "note": "its group"
+  },
+  "dales-trail": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "DALE'S TRAIL",
+   "note": "its group"
+  },
+  "face-of-red": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "FACE OF RED",
+   "note": "its group"
+  },
+  "lower-war-eagle": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WAR EAGLE",
+   "note": "its group"
+  },
+  "red-towers": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "RED TOWERS",
+   "note": "its group"
+  },
+  "steilhang": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "STEILHANG",
+   "note": "its group"
+  },
+  "the-cliff": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "THE CLIFF",
+   "note": "its group"
+  },
+  "war-eagle": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "WAR EAGLE",
+   "note": "its group"
+  },
+  "war-eagle-trees": {
+   "noLine": true,
+   "label": [
+    15.37,
+    26.97
+   ],
+   "confidence": "high"
+  },
+  "topping-traverse": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "TOPPING TRAVERSE",
+   "note": "its group"
+  }
+ }
+}

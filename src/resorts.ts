@@ -254,6 +254,11 @@ export const RESORTS: ResortEntry[] = [
     { id: 'back-side', name: 'Back Side', paths: () => import('./data/resorts/silverstar/panels/back-side/trailPaths.json') },
     { id: 'alder-point', name: 'Alder Point', paths: () => import('./data/resorts/silverstar/panels/alder-point/trailPaths.json') },
   ], ['SilverStar Mountain Resort', 'Silver Star', 'Vernon', 'Okanagan', 'Vance Creek', 'Putnam Creek', 'Silver Woods', 'Attridge', 'Comet', 'Canada', 'BC']),
+  panels('red-mountain', 'Red Mountain', 'British Columbia', () => import('./data/resorts/red-mountain/trails'), [
+    { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/red-mountain/panels/front/trailPaths.json') },
+    { id: 'south', name: 'Granite South & Paradise', paths: () => import('./data/resorts/red-mountain/panels/south/trailPaths.json') },
+    { id: 'north', name: 'Granite North', paths: () => import('./data/resorts/red-mountain/panels/north/trailPaths.json') },
+  ], ['RED Mountain Resort', 'RED Resort', 'Rossland', 'Granite Mountain', 'Grey Mountain', 'Mount Kirkup', 'Topping Creek', 'Paradise', 'Monashees', 'Kootenays', 'Canada', 'BC']),
   panels('panorama', 'Panorama', 'British Columbia', () => import('./data/resorts/panorama/trails'), [
     { id: 'main', name: 'Full map', paths: () => import('./data/resorts/panorama/panels/main/trailPaths.json') },
     { id: 'taynton-bowl', name: 'Taynton Bowl', paths: () => import('./data/resorts/panorama/panels/taynton-bowl/trailPaths.json') },

@@ -1,0 +1,262 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "alder-gully": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "ALDER GULLY",
+   "note": "its group"
+  },
+  "bombshack-trees": {
+   "noLine": true,
+   "label": [
+    38.07,
+    25.91
+   ],
+   "confidence": "high"
+  },
+  "buffalo-ridge": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO RIDGE",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "huckleberry-flats": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY FLATS",
+   "note": "its group"
+  },
+  "jumbo": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "JUMBO",
+   "note": "its group"
+  },
+  "jumbo-gully": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "JUMBO GULLY",
+   "note": "its group"
+  },
+  "jumbo-traverse": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "JUMBO TRAVERSE",
+   "note": "its group"
+  },
+  "main-run": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "MAIN RUN",
+   "note": "its group"
+  },
+  "northern-belle": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN BELLE",
+   "note": "its group"
+  },
+  "powder-fields-traverse": {
+   "polylines": [
+    21,
+    22
+   ],
+   "confidence": "high",
+   "mapName": "POWDER FIELDS TRAVERSE",
+   "note": "its group"
+  },
+  "ridge-road": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE ROAD",
+   "note": "its group"
+  },
+  "rinos-run": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "RINO'S RUN",
+   "note": "its group"
+  },
+  "shortcuts": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SHORTCUTS",
+   "note": "its group"
+  },
+  "slides-traverse": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SLIDES TRAVERSE",
+   "note": "its group"
+  },
+  "southside-road": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHSIDE ROAD",
+   "note": "its group"
+  },
+  "stagger-by": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "STAGGER BY",
+   "note": "its group"
+  },
+  "boardwalk": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BOARDWALK",
+   "note": "its group"
+  },
+  "buckeye": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "BUCKEYE",
+   "note": "its group"
+  },
+  "gambler": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GAMBLER",
+   "note": "its group"
+  },
+  "gambler-towers": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "GAMBLER TOWERS",
+   "note": "its group"
+  },
+  "inagadadavida": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "INAGADADAVIDA",
+   "note": "its group"
+  },
+  "ledges-traverse": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "LEDGES TRAVERSE",
+   "note": "its group"
+  },
+  "ruby-monday": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "RUBY MONDAY",
+   "note": "its group"
+  },
+  "ruby-tuesday": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "RUBY TUESDAY",
+   "note": "its group"
+  },
+  "silver-sheep": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SILVER SHEEP",
+   "note": "its group"
+  },
+  "sourdough-alley": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SOURDOUGH ALLEY",
+   "note": "its group"
+  },
+  "southern-belle": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHERN BELLE",
+   "note": "its group"
+  },
+  "southern-comfort": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHERN COMFORT",
+   "note": "its group"
+  },
+  "upper-belle": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BELLE",
+   "note": "its group"
+  },
+  "vaseline-alley": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "VASELINE ALLEY",
+   "note": "its group"
+  },
+  "back-trail": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "BACK TRAIL",
+   "note": "its group"
+  }
+ }
+}

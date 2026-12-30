@@ -861,6 +861,22 @@ const RESORT_ADS = {
       'mountain bike', 'hiking', 'summer', 'tubing', 'skating', 'nordic', 'cross country', 'webcam', 'hotel', 'condo',
       'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
   },
+  'red-mountain': {
+    short: 'Red Mountain',
+    path: 'Red-Mountain',
+    area: 'Granite, Grey & Paradise',
+    // bare "red mountain" is also a park in Alabama and in Arizona, a pass in Colorado and a spa resort in Utah: only with
+    // skiing or Rossland
+    names: ['red mountain ski resort', 'red mountain rossland', 'red mountain bc'],
+    keywords: [
+      ['red mountain ski map', 'phrase'],
+      ['rossland ski map', 'phrase'],
+    ],
+    // the other Red Mountains, the summer (Rossland's bike trails), the cross-country club, lodging, the webcams
+    negatives: ['alabama', 'birmingham', 'arizona', 'mesa', 'utah', 'st george', 'ivins', 'spa', 'colorado', 'pass',
+      'mountain bike', 'hiking', 'summer', 'seven summits', 'nordic', 'cross country', 'webcam', 'hotel', 'condo',
+      'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
+  },
   panorama: {
     short: 'Panorama',
     path: 'Panorama',

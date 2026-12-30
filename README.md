@@ -5,13 +5,13 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Seventy resorts so far, 9,360 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Seventy-one resorts so far, 9,465 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Sunday River,
 Sugarloaf, Snowshoe, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Taos, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Palisades Tahoe, Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt.
-Hood Meadows, Crystal Mountain, Stevens Pass, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar,
+Hood Meadows, Crystal Mountain, Stevens Pass, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar, Red Mountain,
 Panorama, Kicking Horse, Fernie, Banff Sunshine, Lake Louise, Mont-Tremblant and Bromont.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
@@ -145,6 +145,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Revelstoke | British Columbia | 88 (69 + 19) | 2 | a vector PDF of strokes and text over a painting, the lines drawn on whole under their names; the North Bowl inset a panel of its own, its painting from last season's sharper copy | `tools/trailmap/resorts/revelstoke/regen.sh` |
 | Big White | British Columbia | 112 | 1 | a vector PDF whose lines are filled outlines drawn whole under their names, the names outlined glyphs | `tools/trailmap/resorts/big-white/regen.sh` |
 | SilverStar | British Columbia | 136 (122 + 14) | 3 | a PDF of three flattened paintings, the front, the back and an inset: every name read on crops against the resort's trail report, each line routed along the painted one | `tools/trailmap/resorts/silverstar/regen.sh` |
+| Red Mountain | British Columbia | 105 (78 + 21 + 6) | 3 | a PDF of three flattened paintings, the resort from the front and Granite Mountain's south and north sides: every name read on crops, each line routed along the painted one | `tools/trailmap/resorts/red-mountain/regen.sh` |
 | Panorama | British Columbia | 140 (131 + 9) | 2 | a vector PDF of strokes and text over two paintings, the lines drawn on whole under their names; the Taynton Bowl from its other side a panel of its own | `tools/trailmap/resorts/panorama/regen.sh` |
 | Kicking Horse | British Columbia | 149 | 2 | a vector PDF of whole strokes named only by the numbers in their symbols and a key; its eight ridge photographs, chutes drawn on, a panel of their own; an older PDF's sharper painting | `tools/trailmap/resorts/kicking-horse/regen.sh` |
 | Fernie | British Columbia | 153 | 3 | an image, its lines from last season's PDF of the same artwork (every line a filled outline), runs named only by the numbers in their symbols and a key; the Cedar Bowl and Polar Peak insets panels of their own | `tools/trailmap/resorts/fernie/regen.sh` |
@@ -421,7 +422,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 26,409 of 26,414 points (2026-12-30, all 70 resorts). The five misses are points where
+3. The hover check passes 26,800 of 26,805 points (2026-12-30, all 71 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

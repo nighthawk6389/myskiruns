@@ -1,0 +1,535 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "1st-slide": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "1ST SLIDE",
+   "note": "its group"
+  },
+  "2nd-slide": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "2ND SLIDE",
+   "note": "its group"
+  },
+  "3rd-slide": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "3RD SLIDE",
+   "note": "its group"
+  },
+  "aladars-alley": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "ALADAR'S ALLEY",
+   "note": "its group"
+  },
+  "blue-bird": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "BLUE BIRD",
+   "note": "its group"
+  },
+  "buffalo-ridge": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO RIDGE",
+   "note": "its group"
+  },
+  "captain-jacks-trees": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "CAPTAIN JACK'S TREES",
+   "note": "its group"
+  },
+  "centre-star": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "CENTRE STAR",
+   "note": "its group"
+  },
+  "corkys-field": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CORKY'S FIELD",
+   "note": "its group"
+  },
+  "corkys-road": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "CORKY'S ROAD",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "granite-towers": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "GRANITE TOWERS",
+   "note": "its group"
+  },
+  "huckleberry-flats": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY FLATS",
+   "note": "its group"
+  },
+  "links-line": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LINK'S LINE",
+   "note": "its group"
+  },
+  "main-run": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MAIN RUN",
+   "note": "its group"
+  },
+  "nest-egg": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "NEST EGG",
+   "note": "its group"
+  },
+  "northern-belle": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN BELLE",
+   "note": "its group"
+  },
+  "panhandle": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "PANHANDLE",
+   "note": "its group"
+  },
+  "powder-fields-traverse": {
+   "polylines": [
+    22,
+    23
+   ],
+   "confidence": "high",
+   "mapName": "POWDER FIELDS TRAVERSE",
+   "note": "its group"
+  },
+  "red-eagle": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "RED EAGLE",
+   "note": "its group"
+  },
+  "rinos-run": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "RINO'S RUN",
+   "note": "its group"
+  },
+  "shortcuts": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "SHORTCUTS",
+   "note": "its group"
+  },
+  "shoulder": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "SHOULDER",
+   "note": "its group"
+  },
+  "slides-traverse": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SLIDES TRAVERSE",
+   "note": "its group"
+  },
+  "southside-road": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHSIDE ROAD",
+   "note": "its group"
+  },
+  "stagger-by": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "STAGGER BY",
+   "note": "its group"
+  },
+  "toms-run": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "TOM'S RUN",
+   "note": "its group"
+  },
+  "turkey-alley": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "TURKEY ALLEY",
+   "note": "its group"
+  },
+  "dr-feel-good": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "DR. FEEL GOOD",
+   "note": "its group"
+  },
+  "free-as-a-bird": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "FREE AS A BIRD",
+   "note": "its group"
+  },
+  "search-and-destroy": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "SEARCH AND DESTROY",
+   "note": "its group"
+  },
+  "chipotles": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "CHIPOTLE'S",
+   "note": "its group"
+  },
+  "corduroy": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "CORDUROY",
+   "note": "its group"
+  },
+  "corys-run": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "CORY'S RUN",
+   "note": "its group"
+  },
+  "ez-ryder": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "EZ RYDER",
+   "note": "its group"
+  },
+  "get-up-stand-up": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "GET UP STAND UP",
+   "note": "its group"
+  },
+  "juiced": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "JUICED",
+   "note": "its group"
+  },
+  "little-bones": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE BONES",
+   "note": "its group"
+  },
+  "long-may-you-run": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "LONG MAY YOU RUN",
+   "note": "its group"
+  },
+  "schulz-trees": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "SCHULZ TREES",
+   "note": "its group"
+  },
+  "taz": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "TAZ",
+   "note": "its group"
+  },
+  "the-chute-show": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "THE CHUTE SHOW",
+   "note": "its group"
+  },
+  "toba-trees": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "TOBA TREES",
+   "note": "its group"
+  },
+  "topping-street": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "TOPPING STREET",
+   "note": "its group"
+  },
+  "unknown-legend": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "UNKNOWN LEGEND",
+   "note": "its group"
+  },
+  "boardwalk": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "BOARDWALK",
+   "note": "its group"
+  },
+  "back-trail": {
+   "polylines": [
+    9,
+    10
+   ],
+   "confidence": "high",
+   "mapName": "BACK TRAIL",
+   "note": "its group"
+  },
+  "dales-trail": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "DALE'S TRAIL",
+   "note": "its group"
+  },
+  "face-of-red": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "FACE OF RED",
+   "note": "its group"
+  },
+  "hole-in-the-wall": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "HOLE IN THE WALL",
+   "note": "its group"
+  },
+  "lower-war-eagle": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WAR EAGLE",
+   "note": "its group"
+  },
+  "poochies-trees": {
+   "noLine": true,
+   "label": [
+    14.45,
+    60.04
+   ],
+   "confidence": "high"
+  },
+  "red-towers": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "RED TOWERS",
+   "note": "its group"
+  },
+  "sallys-alley": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SALLY'S ALLEY",
+   "note": "its group"
+  },
+  "steilhang": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "STEILHANG",
+   "note": "its group"
+  },
+  "the-cliff": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "THE CLIFF",
+   "note": "its group"
+  },
+  "war-eagle": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "WAR EAGLE",
+   "note": "its group"
+  },
+  "war-eagle-trees": {
+   "noLine": true,
+   "label": [
+    15.57,
+    66.06
+   ],
+   "confidence": "high"
+  },
+  "ardis-way": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "ARDIS' WAY",
+   "note": "its group"
+  },
+  "crackerjack": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "CRACKERJACK",
+   "note": "its group"
+  },
+  "faceplant": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "FACEPLANT",
+   "note": "its group"
+  },
+  "golden-dawn": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN DAWN",
+   "note": "its group"
+  },
+  "madhouse": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "MADHOUSE",
+   "note": "its group"
+  },
+  "surprise": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "SURPRISE",
+   "note": "its group"
+  },
+  "topping-towers": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "TOPPING TOWERS",
+   "note": "its group"
+  },
+  "topping-traverse": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "TOPPING TRAVERSE",
+   "note": "its group"
+  }
+ }
+}

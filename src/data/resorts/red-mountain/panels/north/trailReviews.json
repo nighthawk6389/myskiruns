@@ -1,0 +1,108 @@
+{
+ "reviews": {
+  "saras-chute": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    56.87,
+    46.46
+   ]
+  },
+  "coolers": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    71.65,
+    46.67
+   ]
+  },
+  "high-spirits": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    50.68,
+    52.0
+   ]
+  },
+  "dougs-run": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    71.97,
+    61.03
+   ]
+  },
+  "oil-can": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    83.76,
+    65.74
+   ]
+  },
+  "cambodia": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    27.32,
+    66.97
+   ]
+  },
+  "needles": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    30.53,
+    71.28
+   ]
+  },
+  "roots": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T23:10:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    20.53,
+    75.49
+   ]
+  }
+ }
+}

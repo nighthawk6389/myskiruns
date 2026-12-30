@@ -1,0 +1,12 @@
+// RED Mountain Resort (Rossland, BC), from its 2024-25 trail map PDF (skimap.org),
+// whose three paintings hold every line and name: the whole resort from the front,
+// and insets A and B, Granite Mountain's south side (Paradise) and north side. The
+// 2025-26 edition has the same paintings and runs. Every line was read on zoomed
+// crops (names.py) and routed along the drawn one. Names are as the map prints
+// them, but for "Topping St.", spelled out. Ratings are the printed symbols: a
+// circle beginner, a square intermediate, a diamond advanced, two diamonds expert.
+// A run with only its name written down the slope is that stretch; one with a
+// symbol and a level name is a marker. Mount Kirkup's three runs are reached by the
+// cat from Grey Mountain's top. Areas are the mountains, their tops as printed;
+// Paradise's and Topping Creek's tops are their lifts', from OpenStreetMap's lines
+// on the 30 m SRTM elevation model. x/y/baseY/width are unused layout fields.
