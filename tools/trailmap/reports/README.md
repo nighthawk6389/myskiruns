@@ -268,3 +268,17 @@ python3 -I tools/trailmap/reports/feed_trails.py work/mount-snow/cc/feeds/feed_0
 
 86 rows in four areas (Main Face, North Face, Sunbrook, Carinthia); Ledge is listed twice (blue and black), the
 parks as TerrainPark.
+
+## Killington (and Pico)
+
+`https://killington.com/lifts-and-trails-status` (plain curl) has a row for every trail under the heading of its lift:
+name, rating, type (glade, park) and status, out of season too.
+
+```bash
+curl -sSL -A Mozilla/5.0 https://killington.com/lifts-and-trails-status -o work/killington/report/status.html
+python3 -I tools/trailmap/reports/killington_status.py work/killington/report/status.html \
+  --out tools/trailmap/resorts/killington/report.json --source "killington.com/lifts-and-trails-status, 2026-12-30"
+```
+
+179 rows (Pico's too). It lists the parts of a run by name (Cascade Headwall, Cascade, Cascade Runout; Upper, Middle
+and Lower Skyeburst), where the map prints the bare name by each part.

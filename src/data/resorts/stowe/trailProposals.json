@@ -4,8 +4,8 @@
   "birch-glades": {
    "noLine": true,
    "label": [
-    20.21,
-    40.89
+    20.09,
+    41.16
    ],
    "confidence": "high"
   },
@@ -36,8 +36,8 @@
   "christie-glades": {
    "noLine": true,
    "label": [
-    30.75,
-    35.68
+    30.64,
+    35.92
    ],
    "confidence": "high"
   },
@@ -219,8 +219,8 @@
   "lookout-glades": {
    "noLine": true,
    "label": [
-    42.66,
-    31.69
+    42.57,
+    31.9
    ],
    "confidence": "high"
   },
@@ -439,8 +439,8 @@
   "mary-mason-glades": {
    "noLine": true,
    "label": [
-    51.61,
-    41.95
+    51.53,
+    42.23
    ],
    "confidence": "high"
   },
@@ -493,8 +493,8 @@
   "nosedive-glades": {
    "noLine": true,
    "label": [
-    52.53,
-    27.38
+    52.45,
+    27.56
    ],
    "confidence": "high"
   },
@@ -549,8 +549,8 @@
   "s-53-glades": {
    "noLine": true,
    "label": [
-    44.83,
-    31.45
+    44.74,
+    31.66
    ],
    "confidence": "high"
   },
@@ -598,8 +598,8 @@
   "sunrise-glades": {
    "noLine": true,
    "label": [
-    24.9,
-    36.82
+    24.79,
+    37.07
    ],
    "confidence": "high"
   },
@@ -652,8 +652,8 @@
   "tres-amigos-glades": {
    "noLine": true,
    "label": [
-    38.73,
-    33.45
+    38.63,
+    33.67
    ],
    "confidence": "high"
   },
@@ -749,8 +749,8 @@
   "whitewater-glades": {
    "noLine": true,
    "label": [
-    65.43,
-    34.78
+    65.36,
+    35.01
    ],
    "confidence": "high"
   },
@@ -882,16 +882,16 @@
   "meadows-east-glades": {
    "noLine": true,
    "label": [
-    74.94,
-    53.94
+    74.89,
+    54.3
    ],
    "confidence": "high"
   },
   "ridge-glades": {
    "noLine": true,
    "label": [
-    78.27,
-    45.2
+    78.22,
+    45.5
    ],
    "confidence": "high"
   },
@@ -1005,6 +1005,16 @@
    "confidence": "high",
    "mapName": "WHIRLAWAY",
    "note": "through Whirlaway diamond down to the Sterling junction"
+  },
+  "midway-park": {
+   "noLine": true,
+   "label": [
+    54.91,
+    48.9
+   ],
+   "confidence": "high",
+   "mapName": "MIDWAY PARK",
+   "note": "an orange freestyle area by the gondola, \"Midway Hike Terrain Park\" on the status page"
   }
  }
 }

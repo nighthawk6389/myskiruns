@@ -184,7 +184,7 @@ export function ImageMap({
   // the first panel on screen has loaded: time to cache the others
   const [firstMapLoaded, setFirstMapLoaded] = useState(false);
   // true aspect of the loaded map image; the overlay viewBox follows it
-  const [aspect, setAspect] = useState(4572 / 2704);
+  const [aspect, setAspect] = useState(4571 / 2724);
   // null until the user moves the map: the default view for the screen size
   const [view, setView] = useState<View | null>(null);
   // animate programmatic moves (buttons, locate), not direct manipulation

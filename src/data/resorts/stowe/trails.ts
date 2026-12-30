@@ -1,8 +1,9 @@
 import type { Trail, PeakData } from '../../../types';
 
-// Seeded from the printed labels by tools/trailmap/seed_roster.py; names and
-// difficulties are as printed on the 2025-26 map (symbols), glades from the
-// glade icon. x/y/baseY/width are unused layout fields.
+// Seeded from the printed labels by tools/trailmap/seed_roster.py, hand-kept since; names and difficulties as printed
+// on the 2026-27 map (symbols), glades from the glade icon (no symbol: black, where the status page rates some green or
+// blue). Spelled as the status page does (report.json): Nosedive, Ridgeview, Mountain Glen. S-53 and Phil's Zuggy print
+// one diamond (the page: double black). x/y/baseY/width are unused layout fields.
 export const peaks: PeakData[] = [
   { id: 'mansfield', name: 'Mount Mansfield', elevation: 4395, x: 0, y: 0, baseY: 0, width: 0 },
   { id: 'spruce-peak', name: 'Spruce Peak', elevation: 3390, x: 0, y: 0, baseY: 0, width: 0 },
@@ -64,15 +65,16 @@ export const trails: Trail[] = [
   { id: 'maiden-lane', name: 'Maiden Lane', difficulty: 'black', peak: 'mansfield' },
   { id: 'mary-mason-glades', name: 'Mary Mason Glades', difficulty: 'black', peak: 'mansfield', isGlade: true },
   { id: 'midway', name: 'Midway', difficulty: 'black', peak: 'mansfield' },
-  { id: 'mtn-glen', name: 'Mtn. Glen', difficulty: 'green', peak: 'mansfield' },
+  { id: 'midway-park', name: 'Midway Park', difficulty: 'blue', peak: 'mansfield', isTerrainPark: true },
+  { id: 'mtn-glen', name: 'Mountain Glen', difficulty: 'green', peak: 'mansfield' },
   { id: 'national', name: 'National', difficulty: 'double-black', peak: 'mansfield' },
   { id: 'national-drop-in', name: 'National Drop-In', difficulty: 'double-black', peak: 'mansfield' },
   { id: 'north-slope', name: 'North Slope', difficulty: 'blue', peak: 'mansfield' },
-  { id: 'nose-dive', name: 'Nose Dive', difficulty: 'blue', peak: 'mansfield' },
+  { id: 'nose-dive', name: 'Nosedive', difficulty: 'blue', peak: 'mansfield' },
   { id: 'nosedive-glades', name: 'Nosedive Glades', difficulty: 'black', peak: 'mansfield', isGlade: true },
   { id: 'perry-merrill', name: 'Perry Merrill', difficulty: 'blue', peak: 'mansfield' },
   { id: 'phils-zuggy', name: "Phil's Zuggy", difficulty: 'black', peak: 'mansfield' },
-  { id: 'ridge-view', name: 'Ridge View', difficulty: 'blue', peak: 'mansfield' },
+  { id: 'ridge-view', name: 'Ridgeview', difficulty: 'blue', peak: 'mansfield' },
   { id: 'rimrock', name: 'Rimrock', difficulty: 'blue', peak: 'mansfield' },
   { id: 'ryans-folly', name: "Ryan's Folly", difficulty: 'green', peak: 'mansfield' },
   { id: 's-53', name: 'S-53', difficulty: 'black', peak: 'mansfield' },

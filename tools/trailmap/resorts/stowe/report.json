@@ -1,0 +1,655 @@
+{
+ "_source": "www.stowe.com terrain and lift status, 2026-12-30",
+ "trails": [
+  [
+   "Birch Glades",
+   "Mt. Mansfield - FourRunner",
+   "Green"
+  ],
+  [
+   "Chapel Lane",
+   "Mt. Mansfield - FourRunner",
+   "Green"
+  ],
+  [
+   "Crossover",
+   "Mt. Mansfield - FourRunner",
+   "Green"
+  ],
+  [
+   "Jake's Ride",
+   "Mt. Mansfield - FourRunner",
+   "Green"
+  ],
+  [
+   "Lower Lord",
+   "Mt. Mansfield - FourRunner",
+   "Green"
+  ],
+  [
+   "Lower Tyro",
+   "Mt. Mansfield - FourRunner",
+   "Green"
+  ],
+  [
+   "Christiana",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Christie Glades",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Dalton",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Duck Walk",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Glades Return",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Gulch",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Hayride Loop",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Houghton's",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lookout Loop",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lord",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lord Loop",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Gulch",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Hayride",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Liftline",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Lookout",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower National",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower North Slope",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Nosedive",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Ridgeview",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Rimrock",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Standard",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower Starr",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Lower T-Line",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Mary Mason Glades",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "North Slope",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Nosedive",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Ridgeview",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Rimrock",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Sepp's Run",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Standard",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Sunrise",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "T-Line",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Tyro",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Upper Lord",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Upper T-Line",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Upper Toll Road",
+   "Mt. Mansfield - FourRunner",
+   "Blue"
+  ],
+  [
+   "Centerline",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Flagg's Ride",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Hayride",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Maiden Lane",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Midway",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Nosedive Glades",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Shftr's Shot",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Upper Hayride",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Upper Nosedive",
+   "Mt. Mansfield - FourRunner",
+   "Black"
+  ],
+  [
+   "Bypass",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Goat",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Hackett's Highway",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Haychute",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Liftline",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Lookout",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Lookout Glades",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Lower Goat",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "National",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "National Drop-In",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Phil's Zuggy",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "S-53",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Starr",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Tres Amigos Glades",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Upper Goat",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Upper Liftline",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Upper National",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Upper Starr",
+   "Mt. Mansfield - FourRunner",
+   "DoubleBlack"
+  ],
+  [
+   "Chin Clip Runout",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Cliff Trail",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Gondolier",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "High Road",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Last Exit",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Lower Cliff Trail",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Lower Gondolier",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Lower Perry Merrill",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Lower Switchback",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Perry Merrill",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Switchback",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Upper Gondolier",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Upper Perry Merrill",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Whitewater Glades",
+   "Mt. Mansfield - Gondola",
+   "Blue"
+  ],
+  [
+   "Chin Clip",
+   "Mt. Mansfield - Gondola",
+   "Black"
+  ],
+  [
+   "Waterfall",
+   "Mt. Mansfield - Gondola",
+   "Black"
+  ],
+  [
+   "Easy Mile",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Home Run",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Lower Toll Road",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Mountain Glen",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Ryan's Folly",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Stowe Derby Trail",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Toll Road",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Tollhouse",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Townhouse",
+   "Mt. Mansfield - Toll House",
+   "Green"
+  ],
+  [
+   "Carpet Learning Area",
+   "Spruce Peak",
+   "Green"
+  ],
+  [
+   "Catwalk",
+   "Spruce Peak",
+   "Green"
+  ],
+  [
+   "Easy Street",
+   "Spruce Peak",
+   "Green"
+  ],
+  [
+   "Inspiration",
+   "Spruce Peak",
+   "Green"
+  ],
+  [
+   "Meadows",
+   "Spruce Peak",
+   "Green"
+  ],
+  [
+   "Base Camp Road",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Competition Hill",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "East Run",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Football Fields",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Jug Handle",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Lower Main Street",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Lower Smugglers",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Lower Sterling",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Lower West Run",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Meadows East Glades",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Ridge Glades",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Ridge Run",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Side Street",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Slalom Hill",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Sterling",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Upper Meadows",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Upper Sterling",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "West Run",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "West Slope",
+   "Spruce Peak",
+   "Blue"
+  ],
+  [
+   "Freddie's Chute",
+   "Spruce Peak",
+   "Black"
+  ],
+  [
+   "Main St. Headwall",
+   "Spruce Peak",
+   "Black"
+  ],
+  [
+   "Main Street Race",
+   "Spruce Peak",
+   "Black"
+  ],
+  [
+   "Smugglers",
+   "Spruce Peak",
+   "Black"
+  ],
+  [
+   "Upper Main Street",
+   "Spruce Peak",
+   "Black"
+  ],
+  [
+   "Upper Smugglers",
+   "Spruce Peak",
+   "Black"
+  ],
+  [
+   "West Smugglers",
+   "Spruce Peak",
+   "Black"
+  ],
+  [
+   "Whirlaway",
+   "Spruce Peak",
+   "Black"
+  ],
+  [
+   "Spruce Line",
+   "Spruce Peak",
+   "DoubleBlack"
+  ],
+  [
+   "Lower Gulch Terrain Park",
+   "Terrain Parks",
+   "TerrainPark"
+  ],
+  [
+   "Midway Hike Terrain Park",
+   "Terrain Parks",
+   "TerrainPark"
+  ],
+  [
+   "Standard Terrain Park",
+   "Terrain Parks",
+   "TerrainPark"
+  ]
+ ]
+}

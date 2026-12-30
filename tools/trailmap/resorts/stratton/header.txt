@@ -1,9 +1,10 @@
-// Stratton's 2025-26 trail map (James Niehues's painting): the resort's PDF
-// is flattened, the whole page one image, the map image. Its lines, names
-// and symbols come from the 2020-21 export of the same artwork (skimap.org
-// map 20146: every run a 1 pt dashed stroke, the names live text, the
-// symbols fills), registered on this season's image; what this season
-// prints otherwise was read on crops of it: the lower mountain's parks
+// Stratton's 2026-27 trail map (James Niehues's painting): the resort's PDF
+// (skimap.org map 48769) prints its dashes, names and symbols as outlines;
+// the map image is its page rendered. Its lines, names and symbols come
+// from the 2020-21 export of the same artwork (skimap.org map 20146: every
+// run a 1 pt dashed stroke, the names live text, the symbols fills),
+// registered on this season's image; what this season prints otherwise was
+// read on crops of it: the lower mountain's parks
 // redrawn (the Progression Park gone; Beeline, Betwixt, Suntanner,
 // Tyrolienne and East Byrnes Side now pills or names with their lines
 // moved), Suntanner's, Spillway's, Yodeler's, Shortcut Big Ben's, Village
@@ -11,7 +12,7 @@
 // or shortened. Names are spelled as the resort's trail report spells them
 // (report.json: the conditions feed, mtnpowder); ratings are the printed
 // symbols, and they all agree with it; the names printed with no symbol
-// (Beeline, Betwixt, Big Ben and the parks) take the report's. Not printed:
+// (Betwixt, Big Ben and the parks) take the report's. Not printed:
 // Stevek (a race venue in the legend's note) and the uphill routes. Lines
 // are named by the name printed along them or settled on crops
 // (decisions.py). Glades print no line: markers at their names, as Mike's

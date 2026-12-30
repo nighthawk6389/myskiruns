@@ -349,7 +349,9 @@ class Resort:
                     names[j]['sym'] = syms[i]
         for q, name in getattr(self.R, 'SYMBOL_OF', []):  # a symbol printed beside its name but out of reach
             i = min(range(len(syms)), key=lambda i: math.dist(syms[i]['c'], q))
-            j = next((j for j, n in enumerate(names) if n['name'] == name), None)
+            # (of several labels of that name, the nearest: Killington's Great Northern)
+            j = min((j for j, n in enumerate(names) if n['name'] == name),
+                    key=lambda j: min(math.dist(syms[i]['c'], p) for p in names[j]['pts']), default=None)
             if j is None or math.dist(syms[i]['c'], q) > 20:
                 print('  SYMBOL_OF: no symbol or no name', q, name)
                 continue

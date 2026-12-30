@@ -1,11 +1,13 @@
 # Killington: the original pipeline and its history
 
-Killington was the first resort, and the only one whose source is a flattened raster (one JPEG-2000 image in its
-PDF, no vector layers). Its overlays came from a line detector, OCR of the labels, parallel AI readers on numbered
-tiles and a person's review on the Trail Check page; the later resorts' routes (docs/trail-map-playbook.md) grew out
-of what this taught. Read this before changing anything in Killington's pipeline (`scripts/`, `src/detection/`):
-the detector's ground truth, the OCR anchors and the review decisions all depend on it. Its map's legend is in
-`CLAUDE.md` ("Killington's map").
+Killington was the first resort, and its 2025-26 map a flattened raster (one JPEG-2000 image in its PDF, no vector
+layers). Its overlays came from a line detector, OCR of the labels, parallel AI readers on numbered tiles and a
+person's review on the Trail Check page; the later resorts' routes (docs/trail-map-playbook.md) grew out of what this
+taught. **Since December 2026 the app shows the 2026-27 map**, whose PDF has every line and name as vectors:
+`tools/trailmap/resorts/killington/regen.sh` builds it, with that review carried over (the playbook's Killington
+section). What follows is the record of the first pipeline, on the 2025-26 image, kept as
+`src/detection/killington-2025-26.jpg` for the detector's ground truth (`npm run lines:eval`, `detect:eval`). The OCR
+scripts and their anchors are in `tools/archive/killington/`.
 
 ## What was built (detection, OCR, paths)
 
@@ -28,8 +30,8 @@ recall green 29/29, blue 23/24, black 17/19. Docs and methodology:
 `src/detection/LINES.md`.
 
 ### 3. Label OCR + roster reconciliation
-`scripts/extractLabels.mjs` OCRs the rotated trail-name labels (103 labels
-in pass 1, 125 after the verified pass 2). `scripts/reconcileTrails.mjs` matches them to the
+`tools/archive/killington/extractLabels.mjs` OCRs the rotated trail-name labels (103 labels
+in pass 1, 125 after the verified pass 2). `tools/archive/killington/reconcileTrails.mjs` matches them to the
 roster: 54 trails gained name anchors; **11 trails that were missing from
 `src/data/resorts/killington/trails.ts` were added** (Blue Heaven, Helter Skelter, Full House,
 Frolic, The Jug, Shorty, Bearly, Killink, Gateway, Highlander, Sassafras) and
@@ -44,7 +46,7 @@ labeled / labeled incorrectly" at the data source.
 - `scripts/tracePolylines.mjs` vectorizes the detection skeletons into 393
   polylines (skeleton graph, junction resolution by straightest continuation,
   Douglas-Peucker).
-- `scripts/enrichAnchors.mjs` second-pass OCR with dictionary-constrained
+- `tools/archive/killington/enrichAnchors.mjs` second-pass OCR with dictionary-constrained
   matching grew name anchors to 76/130 trails.
 - A first fully automatic assigner (nearest-first label→line matching;
   removed, see git history) placed only ~40% of trails correctly — see the
@@ -159,22 +161,19 @@ per-trail ground truth for the actual goal.
 
 Note: `TrailMapForWeb-compressed.pdf` (commit `4d4a326`) is a flattened
 raster (one JPEG-2000 image, authored in Illustrator, no vector layers). Its
-image is sharper than `public/maps/killington.jpg`, which was resampled
+image is sharper than the app's JPEG of it (now `src/detection/killington-2025-26.jpg`), which was resampled
 and re-encoded with 4:2:0 chroma subsampling — prefer it as pipeline input.
 
-## Regenerating Killington's data (order matters)
+## How the 2025-26 data was made (order matters)
 
-From its original pipeline (every other resort but Stowe is rebuilt by its own
-`tools/trailmap/resorts/<id>/regen.sh`: docs/trail-map-playbook.md, "Resort by
-resort"). The readers' raw answers and the review page's export were not kept
-from that session: `trailProposals.json` and `trailReviews.json` (135 reviews, a
-person's) are the record, and `npm run trails:apply` rebuilds `trailPaths.json`
-from them.
+`tools/trailmap/resorts/killington/regen.sh` builds the app's data now. This is what built it from the flattened
+2025-26 image; the readers' raw answers were not kept, and the review (135 trails, a person's) lives on as
+`tools/trailmap/resorts/killington/review.json`. The first three scripts are in `tools/archive/killington/`.
 
 ```bash
-node scripts/extractLabels.mjs        # OCR -> labelAnchors.json (keeps pass-2 labels)
-node scripts/enrichAnchors.mjs        # pass-2 proposals -> /tmp/explore2/enrich; then --commit <ids>
-node scripts/reconcileTrails.mjs      # labels -> trailAnchors.json
+node extractLabels.mjs        # OCR -> labelAnchors.json (keeps pass-2 labels)
+node enrichAnchors.mjs        # pass-2 proposals -> /tmp/explore2/enrich; then --commit <ids>
+node reconcileTrails.mjs      # labels -> trailAnchors.json
 node scripts/tracePolylines.mjs       # detection -> linePolylines.json
 # naming: tiles + readers produce trailProposals.json; review page -> trailReviews.json
 npm run trails:apply                  # -> trailPaths.json (what the app draws)

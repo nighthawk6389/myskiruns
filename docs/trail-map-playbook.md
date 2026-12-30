@@ -68,7 +68,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
 | a painting with no lines, names as text | every run traced along its painted cut by trace readers (Part 4) | Jay Peak | Jay Peak |
 | only raster images, but an interactive map whose SVG draws the same artwork (Alterra's resorts-interactive.com) | `vicomap.py parse --detail`: its lines, letters and symbols grouped by trail; registered on the image, each line routed onto the image's own line, named by its group (`GROUPED`); the print's redrawn spots traced (`trace_ink.py`) | Steamboat, Solitude (its PDF one flattened image; the lines lie on the print's within a pixel: kept as they are, not routed; the runs rated by their colour, `COLOR_SYMBOL`), Snowshoe (the print's inset registered apart, `WT_AFFINE`; the parks and glades in no group, `EXTRA`), Loon (an image whose painting draws no lines, each run a cut through the trees: the lines kept as they are, Solitude's `prepare.py` with `ROUTE` off; the symbols are the interactive map's own fills, equal-sided, `symbol_shape()`) | Steamboat |
 | a PDF with names as text and symbols as fills over a painting, but no trail lines drawn; an interactive map of the same painting | `vicomap.py parse`: its lines, registered on the painting and kept as they are (nothing printed to route them onto), named by their group (`GROUPED`); `pdf_labels.py` names spelled as the groups; symbols from the fills by colour | Mammoth (two panels, two interactive maps) | Mammoth |
-| only raster images | `raster_lines.py` + `raster_symbols.py` (or `lineDetector.mjs`), pieces named on review tiles or by readers | Vail (three panels), Killington | Vail |
+| only raster images | `raster_lines.py` + `raster_symbols.py` (or `lineDetector.mjs`), pieces named on review tiles or by readers | Vail (three panels), Killington's 2025-26 map | Vail |
 | only images, runs painted as slopes with no line (names along them), and an interactive map whose SVG groups each run's letters and symbol | the groups' letters and symbols registered on the print (`register_pages.py --ref`), what they lack read on crops (`names.py`); each run's overlay the stretch along its printed name (`LABEL_LINE`), the few drawn lines routed on the print | Schweitzer (two panels) | Schweitzer; Heavenly for a map whose runs have no line |
 | only images, one print drawing each run's line and the others painting runs with no line, and an interactive map per panel whose groups hold each run's symbols and an older line (no letters) | each SVG registered on its print (`register_pages.py --ref`), the groups' symbols placed on it, a label at each; where the print draws lines, its own (colour masks, `raster_lines.py`'s clean and skeleton pieces; the black kept only near an interactive-map black line, the trees left out), named by the symbol at each run's top; where it draws none, the groups' lines as they are (Mammoth's), with the stretch along the printed name (`LABEL_LINE`) for a run in no group or with a stub of a line; what the groups lack read on crops (`names.py`) | Big Bear (three panels: Snow Summit drawn, Bear Mountain and Snow Valley painted) | Big Bear; Mammoth, Schweitzer |
 | only small web JPEGs, lines blurred into the painting or in casings; or one good image whose lines are too thin and faint for detection | the map read on zoomed crops: each name, its symbol, its run's line as waypoints (`names.py`), each line routed along the painted one (`route_trace.py`), the pieces named by the reading (`GROUPED`) | Whitefish Mountain (three panels), Jackson Hole (one PNG, rated by the names' colours), Snowbird (one JPEG, its PDF the same image) | Whitefish; Jackson Hole for a map rated by colour |
@@ -458,6 +458,12 @@ Each settles a question only together with a crop of the map: a decision says wh
    a whole style is missed; a decision's point exactly on a junction, now nearest to the other line; a name's text object
    set backwards (`RENAME` it); a sponsor's logo in the lines' colours; one path drawn twice, solid and faded (compare
    lines by distance, not by vertices); lines running on hidden past an inset's frame; signs faded where an area is closed, read as no names (`EXTRA`); names turned into outlines (take last season's text: Big Sky's South Face, Breckenridge); a name drawn once more in white as its halo (skip white: Winter Park); outlined letters taken for symbols; a new inset or sign giving extra pieces; a painting embedded at a lower resolution than last season's (put the old one back: Winter Park's `align.py`), or under another `--xref`; `map.png` left in the work folder from the old edition; two sections of one run bridged across woods by `trails:apply` (`lines.apart`: Vail).
+   - **A map a person has reviewed** (Killington): their review goes over with `carry_review.py`: `save` before the new data
+     replaces the old (the overlays they confirmed, in px of the new image: `--matrix` from `editions_diff.py`), `names`
+     for the pieces each reviewed trail lies along, `clear` and `apply` around `pdf_resort.py` in `regen.sh`. Look at every
+     trail `apply` lists on `review_diff.py`'s sheets (the reviewed line under the new one): a wrong piece is a decision
+     to fix, a line this edition prints otherwise goes into `"changed"` with why, so that nobody's confirmation stands
+     for a line they never saw.
 4. **New artwork:** redo the resort from step 5 of the process, using its folder as the template; a person's reviews
    of trails that are unchanged carry over (their ids stay), Claude's decisions do not.
 5. Fetch the trail report again: a run added or renamed shows there too. Then the audits and checks as for a new resort,
@@ -657,6 +663,8 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/convert_points.py` | Rewrites the hand-read points of a `resort.py`, `decisions.py` or `names.py` onto a new edition's image by an affine (`--box`: only one view of the map; without `--write` it only lists them) |
 | `tools/trailmap/carry_routes.py` | A read map's routed lines, already checked, moved onto a new edition's image as `routes.json`, instead of routing them again |
 | `tools/trailmap/map_pages.json` | Each resort's area on skimap.org (`skimap.org/skiareas/view/<id>`), to look for a new season's map |
+| `tools/trailmap/carry_review.py`, `review_diff.py` | A person's review of last season's map laid on a new edition's lines, and sheets of the reviewed line under the new overlay for each trail that differs (Killington) |
+| `tools/trailmap/trail_gaps.py` | Gaps between the parts of each trail's overlay, longest first: names and bridges to trace, stray pieces |
 | `tools/trailmap/region_audit.py` | Every overlay tagged with its name over zoomed regions: the whole map at a glance |
 | `tools/trailmap/symbol_audit.py` | Every named symbol against its trail's overlay: off it (`--mode off`), at its end (`ends`), every diamond on one sheet (`diamonds`) |
 | `tools/trailmap/pdf_overlaps.py` | Overlays lying along another trail's line (a line drawn on under another, two runs on one stroke) |
@@ -684,7 +692,7 @@ a record and not maintained: `tools/archive/` (its README indexes every script).
 
 # Part 3. Resort by resort
 
-In the order they were built: each one's method grew out of the ones before. Every resort but Killington and Stowe
+In the order they were built: each one's method grew out of the ones before. Every resort
 is rebuilt from its sources by `tools/trailmap/resorts/<id>/regen.sh`, byte for byte, into `src/data/resorts/<id>/`
 (`IMAGES=1` also rewrites `public/maps/<id>[-<panel>].jpg`; working files go to `work/<id>/` or `$<ID>_WORK`); the
 folders built before Hunter Mountain have a README with each step's command, and the others read `resort.py`
@@ -695,8 +703,8 @@ give the same.
 
 | resort | source | route | rebuild | start from it for |
 |---|---|---|---|---|
-| [Killington](#killington) | flattened raster PDF | line detector, readers, review page | `trails:apply` from the record | a raster map with a person to review |
-| [Stowe](#stowe) | PDF strokes, outlined names | readers, review page | `trails:apply` from the record | |
+| [Killington](#killington) | PDF strokes, outlined names | `pdf_resort.py`; a person's review of the last edition carried over (`carry_review.py`) | `regen.sh` | a new edition of a map a person has reviewed |
+| [Stowe](#stowe) | PDF strokes, outlined names | readers, review page; the 2026-27 map laid on last season's record | `regen.sh` | a new edition of the same artwork on a map a person reviewed |
 | [Okemo](#okemo) | PDF strokes, outlined names | readers, trace pass, review of 23 | `regen.sh` (archived readings) | a map whose names can't be extracted, with a review |
 | [Sugarbush](#sugarbush) | PDF strokes, outlined labels | readers | `regen.sh` (archived readings) | the same, checked on crops |
 | [Jay Peak](#jay-peak) | painting, names as text | trace pass | `regen.sh` (archived traces) | a map with no lines |
@@ -737,7 +745,7 @@ give the same.
 | [Crested Butte](#crested-butte) | PDF lines as filled outlines (the black runs dashed, a fill per dash), outlined names, a 72 dpi painting; an inset of numbered runs | `pdf_outline_lines.py` (`--linked`, `--undashed`), the 2022-23 PDF's painting swapped in (`--replace`), glyph sheets, every piece on per-piece crops | `regen.sh` | dashed outlined lines; a painting sharper in an older PDF |
 | [Mount Snow](#mount-snow) | this season's map an image only (its PDF flattened at 72 dpi; the CDN's PNG); a 2023-24 export's strokes, a 2024-25 uphill map's text; an inset | two exports registered on the image (the inset on its own), names rated by their colour (`COLOR_SYMBOL`), the inset's names placed on crops (`EXTRA`) | `regen.sh` | lines and names from two older exports |
 | [Crystal Mountain](#crystal-mountain) | a vector PDF (the painting vector art) of 1.5 pt strokes, text and rounded symbols; the Northway inset image; an interactive map | `pdf_resort.py`, the interactive map's lines settling choices; the inset read on crops (`names.py`, `route_trace.py` on its black ink) | `regen.sh` | a PDF plus one image inset; a site behind a bot check |
-| [Stratton](#stratton) | this season's PDF flattened (one image); the 2020-21 export of the artwork with live strokes, text and fills | registration, the changes since read on crops (`GONE`, `MOVED`, traced lines) | `regen.sh` | an export several seasons older than the map |
+| [Stratton](#stratton) | this season's PDF, its lines and names outlined (its page rendered); the 2020-21 export of the artwork with live strokes, text and fills | registration, the changes since read on crops (`GONE`, `MOVED`, traced lines) | `regen.sh` | an export several seasons older than the map |
 | [Brighton](#brighton) | PDF strokes (one stroke often two runs), outlined names in a font of its own, symbols on the lines | `pdf_resort.py`, glyph sheets, cuts where the next run's symbol or name starts | `regen.sh` | strokes that carry several runs each |
 | [Solitude](#solitude) | its PDF one flattened image; the interactive map's SVG; the runs print no symbol | Steamboat's `prepare.py` without the routing (the SVG's lines lie on the print's), `GROUPED`, the rating from the line's colour (`COLOR_SYMBOL`) | `regen.sh` | an Alterra map whose PDF is flattened |
 | [Snowshoe](#snowshoe) | an image only; the interactive map's SVG, drawing the inset elsewhere | Steamboat's `prepare.py`, two registrations, `GROUPED`; the parks, glades and stubbed runs read on crops | `regen.sh` | an Alterra map whose inset the interactive map places apart |
@@ -753,47 +761,65 @@ give the same.
 
 ## Killington
 
-135 trails (113 on lines, 22 markers) · Vermont · one map · areas: its seven peaks.
+139 trails (117 on lines, 22 markers) · Vermont · one map · areas: its seven peaks ·
+`tools/trailmap/resorts/killington/`.
 
-- **Source:** the resort's 2025-26 map PDF, a flattened raster (one JPEG-2000 image made in Illustrator, no vector
-  layers; commit `4d4a326`). Prefer that image to `public/maps/killington.jpg`, a resampled 4:2:0 copy.
-- **Route:** the colour-line detector (`scripts/lib/lineDetector.mjs`, 98.6% precision and 95.8% recall on 283
-  hand-labelled points), its skeleton traced into 393 pieces (`scripts/tracePolylines.mjs`), 6 readers on 37 tiles
-  naming them (`prompts/1-name-lines.md`), a person's review on the Trail Check page (all 166 trails in 35
-  minutes), then a second reader pass for symbols and unplaced trails and a whole-map search before removing 29
-  names the map doesn't print.
-- **Rebuild:** the readers' answers and the review export weren't kept from that session: `trailProposals.json`
-  and `trailReviews.json` (135 reviews, a person's) are the record, and `npm run trails:apply` rebuilds the
-  overlays. The detector and OCR scripts are in `scripts/` (order in `docs/killington.md`).
+- **Source:** the resort's 2026-27 map PDF, as skimap.org keeps it (map 46352): one painting with every run, name
+  and symbol as vectors on top, the names outlined. The 2025-26 PDF was one flattened image; its map went through the
+  line detector, OCR, tile readers and a person's review (`docs/killington.md`).
+- **Route:** `prepare.py` (3 pt strokes; two nearly equal blacks print the names, so both are passed to the glyph
+  reader; `--max-size 17` for the 16 pt double diamonds), `letters.json`, then `pdf_resort.py`. The names on the
+  lines are first a person's: `carry_review.py save` took the 135 reviews of the 2025-26 map and their overlays into
+  px of the new image, `names` put each on the pieces lying along it (182 of 311), and `apply` lays the reviews on the
+  new pieces and lists what differs. What the review leaves open, `decisions.py` settles.
+- **Rebuild:** `regen.sh` (7 s): last season's reviews are taken out, the pieces named, the reviews laid on again. A
+  review made on this map (`reviews:import`) has another time, stays, and outranks the one carried over.
 - **The map:** difficulty is the line colour (green, blue, black with diamonds on it); maroon lines with a black
   outline are lifts; yellow dots the boundary; magenta bands highlight corridors, not a rating; orange pills
-  park features; a red tree icon a glade, often with no line. Names are black text on a white halo along their
-  line.
-- **Decisions:** the printed symbol rates every trail (34 ratings changed from the old list, each checked on a
-  crop); SKYELARK, EAST FALL, HOME STRETCH, SKYEBURST and WILDFIRE are printed twice, each section starting at its
-  own symbol: Upper/Lower trails; Treezy and Lil' Stash are glades with no line.
-- **Checked:** the review page; hover 359/361 (the misses, Great Eastern showing Home Stretch and Pipe Dream showing
-  South Ridge Link, are stretches two trails share).
+  park features; a red tree icon a glade, often with no line. Names are black text on a white halo in a gap of their
+  line, with the symbol at the name's upper end: the line above a symbol belongs to the name below it.
+- **What the edition changed:** Cascade Headwall, Downdraft Headwall and Cascade Runout are printed as runs of their
+  own; Cascade now runs into Cascade Runout, and Spillway is the short run by the Canyon Quad. Lower Ridge Run and
+  Middle Skyeburst were printed before too, but the list had left them out; Sunrise Connector was on neither map.
+- **Decisions:** the printed symbol rates every trail, agreeing with the resort's status page (`report.json`) on all;
+  a run printed with two ratings (Bear Trax, Great Northern, The Jug, Royal Flush...) keeps the one the review
+  confirmed. SKYELARK, EAST FALL, HOME STRETCH, SKYEBURST, RIDGE RUN and WILDFIRE are printed for each part, each
+  starting at its own symbol: Upper, Middle and Lower trails, as the status page lists them. Great Bear, Catwalk and
+  Northbrook Trail include the blue part the map draws without a name (also the status page's). Peaks follow the page's
+  lifts. OpenStreetMap (`osm_check.py topo`) settled the junctions. The Stash is marked as having no line, as reviewed,
+  though the map draws a blue one through the park with its symbol.
+- **To review again** (`"changed"` in `review.json`, with why): 19 trails whose line this edition prints otherwise.
+- **Checked:** every overlay on 1.9x crops against last season's reviewed lines (`review_diff.py`); every symbol; hover
+  373/373.
 - **History:** everything tried before this worked, and why it failed, is in `docs/killington.md`.
 
 ## Stowe
 
-125 trails (114 + 11) · Vermont · one map · areas Mount Mansfield, Spruce Peak.
+126 trails (114 + 12) · Vermont · one map · areas Mount Mansfield, Spruce Peak · `tools/trailmap/resorts/stowe/`.
 
-- **Source:** the resort's 2025-26 map PDF: one painting with every trail line, label and symbol as vectors
-  on top, the labels outlined (no text).
-- **Route:** `extract_pdf_vectors.py` (165 pieces; the orange freestyle lines added with `--append`), 6 readers on
-  25 tiles with `prompts/0-new-map.md` (about 15 minutes, 620k tokens), which also read every label's symbol,
-  glade icon and area, so `seed_roster.py` built the trail list from the map; 7 pieces cut where they run into a
-  differently named trail (`split_pieces.py`); a person's review of every trail (`runs/stowe-readers.json`,
+- **Source:** the resort's 2026-27 map PDF, `https://skimap.org/skimaps/view/49172`, page 1: one painting with every
+  trail line, label and symbol as vectors on top, the labels outlined (no text). The names and the review were made on
+  the 2025-26 one, the same artwork under a lower sky.
+- **Route (2025-26):** `extract_pdf_vectors.py` (165 pieces; the orange freestyle lines added with `--append`), 6
+  readers on 25 tiles with `prompts/0-new-map.md` (about 15 minutes, 620k tokens), which also read every label's
+  symbol, glade icon and area, so `seed_roster.py` built the trail list from the map; 7 pieces cut where they run into
+  a differently named trail (`split_pieces.py`); a person's review of every trail (`runs/stowe-readers.json`,
   `runs/stowe-trace.json` are the workflow arguments).
-- **Rebuild:** built in an earlier session, before pipelines were kept: `trailProposals.json` and
-  `trailReviews.json` (125 reviews, a person's) are the record; `npm run trails:apply -- --resort stowe`.
-- **The map:** glades print no symbol (black by default); Lower Gulch and Lower Standard are freestyle lines;
-  five short connectors print no name (`_unnamed`). The review showed what to automate next: every unanimous
-  proposal and glade was accepted unchanged, and the reviewer's time went to unlabelled short trails and runs
-  that share pieces (Crossover, Jake's Ride): hence auto-accept and the trace pass (Part 4).
-- **Checked:** the review page; hover 351/353 (Jake's Ride / Crossover share a stretch).
+- **2026-27:** the page rendered at the scale and corner that put its lines on last season's within 1 px
+  (`editions_diff.py`'s affine), so the record moves over whole: `build.py` gives each of the PDF's strokes last
+  season's id and cuts, shifts the proposals and the 125 reviews 6 px, and stops on a line that is new, gone or
+  elsewhere (one is: the unnamed green spur by the gondola, `MOVED`). The rest of the changes are lodges, signs and the
+  key. New: Midway Park, an orange freestyle area with no line (`ADDED`).
+- **Rebuild:** `regen.sh`, from the PDF and `last_season.json` (last season's pieces, proposals and reviews, as they
+  were). A person's review made on this map since is kept. `trails.ts` is hand-kept.
+- **The map:** glades print no symbol (black by default; the status page, `report.json`, rates Birch Glades green,
+  Christie, Mary Mason, Meadows East, Ridge and Whitewater blue, Lookout and Tres Amigos double black); Lower Gulch and
+  Lower Standard are freestyle lines; five short connectors print no name (`_unnamed`). On the page and not printed:
+  Flagg's Ride, Jug Handle, Upper Toll Road (the map: Toll Road), the carpet. The review showed what to automate next:
+  every unanimous proposal and glade was accepted unchanged, and the reviewer's time went to unlabelled short trails
+  and runs that share pieces (Crossover, Jake's Ride): hence auto-accept and the trace pass (Part 4).
+- **Checked:** the review page, on last season's map; every overlay within 4 px of the reviewed one, and all of them on
+  crops of the new; hover 352/354 (Jake's Ride / Crossover share a stretch).
 
 ## Okemo
 
@@ -2250,12 +2276,15 @@ Side, Back Side, North Face, High Lift, Ten Peaks, Learning Area) · `tools/trai
 
 ## Stratton
 
-116 trails (98 + 18) · Vermont · one panel · areas: the report's (Upper Mountain, Lower Mountain, Sun Bowl, Glades,
+116 trails (97 + 19) · Vermont · one panel · areas: the report's (Upper Mountain, Lower Mountain, Sun Bowl, Glades,
 Learning Areas) · `tools/trailmap/resorts/stratton/`.
 
-- **Source:** the 2025-26 trail map PDF on stratton.com's interactive-trail-map page (`251021_wintermap.pdf`, plain
-  curl; the trail-maps page is a 404): James Niehues's painting flattened, the whole page one 3024 x 2880 image (168
-  dpi), the map image (the painting above the legend). Its interactive map (resorts-interactive.com 1822) is the
+- **Source:** the 2026-27 trail map PDF ("Map issued October 1, 2026", skimap.org map 48769): James Niehues's painting
+  with the runs' dashes, the names and the symbols as outlines, one shape a dash; the map image is its page at 300 dpi,
+  above the legend. (The 2025-26 PDF on stratton.com's interactive-trail-map page, `251021_wintermap.pdf`, was one
+  flattened 3024 x 2880 image.) `editions_diff.py` finds one change in the runs: Beeline, a park's pill last season, has
+  a blue square again. The new map is laid on the old by it (1700 inliers, 0.12 px; `AFFINE` composed), the points read
+  by hand moved with `convert_points.py`. Its interactive map (resorts-interactive.com 1822) is the
   summer one only. skimap.org's 2025 and 2023 PDFs are flattened too; its 2022 one draws the lines as fills at
   another scale; the 2020-21 trail map PDF (map 20146) is the same artwork with its layers live: every run a 1 pt
   dashed stroke in green, blue or black, the names Brandon Grotesque Bold 6.5 pt text (black; the lifts' white), the
@@ -2275,13 +2304,16 @@ Learning Areas) · `tools/trailmap/resorts/stratton/`.
 - **Truth:** the trail report (`report.json`): the conditions widget's mtnpowder feed (resort 1, its mtnfeed config
   `stratton.json`), fetched out of season on 2026-10-11, 123 rows; its six uphill routes are no runs. Spellings are the
   report's (The Chute for CHUTE, Upper and Lower Grizzly Bear, Janeway Junction, Liftline Cut Through, Number 6, Old
-  Number 8). Every printed symbol agrees with it; Beeline, Betwixt and Big Ben print none (`DEFAULT_SYMBOL`: the
+  Number 8). Every printed symbol agrees with it; Betwixt and Big Ben print none (`DEFAULT_SYMBOL`: the
   report's), the parks blue. Not printed: Stevek (a race venue named only in the legend's note). Areas' elevations:
   the Summit Gondola's top for the Upper Mountain and the glades, the others their highest lift's top (OpenStreetMap
   on the USGS's 10 m model, `tools/trailmap/lift_tops.py`).
 - **Decisions** (`decisions.py`): Lower Kidderbrook up to the uphill route and down the boundary to the base; Free
-  Fall and Free Fall Gully beside their names (drawn double this season, as Bear Down and Upper Grizzly Bear: the old
-  single line between the two); Way Home, Lower West Meadow (through the family zone), Grizzly Access, Big D (beside
+  Fall and Bear Down beside their names and on down (drawn double now, as Upper Grizzly Bear: the old single line
+  between the two), Bear Down's past Shooter to Churchill Downs, as OpenStreetMap has it (the 2025-26 data gave that
+  stretch to Free Fall Gully, a glade named in the trees beside it); 91 from its circle by 91 Extension's top down to
+  where its line goes on west, Solstice Way below; Lower Slalom Glade through its symbol and name (both had been joined
+  by a straight line through the trees: `trail_gaps.py` and the comparison of the two seasons found them); Way Home, Lower West Meadow (through the family zone), Grizzly Access, Big D (beside
   its name, from The Chute to Upper Tamarack's diamond). The old strokes this season no longer draws (Beeline's and
   Betwixt's lines, Spillway's and Yodeler's tops drawn again some 10 px off, Village Walk's ends) are left out and the
   new lines traced (Suntanner from the Mid Mountain Lodge to the American Express base, Spillway's and Yodeler's tops,
@@ -2291,7 +2323,9 @@ Learning Areas) · `tools/trailmap/resorts/stratton/`.
   and Upper Down Easter.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 29 sheets, every cell read; Village Walk, Tink's Link,
   Suntanner, Tyrolienne, Lower Wanderer fixed and read again); `compare.py` against the report; hover 312/312; the
-  app check; a rebuild from an empty work folder, byte for byte.
+  app check; a rebuild from an empty work folder, byte for byte. The 2026-27 map: every overlay on crops again
+  (`region_audit.py`), every overlay within 4 px of last season's but the ones changed above, hover 310/310; the app check;
+  a rebuild from an empty folder, byte for byte.
 
 ## Crystal Mountain
 

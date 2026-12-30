@@ -9,44 +9,50 @@ TRIMS    [((x, y), (x, y))]: the piece through the first point runs on along ano
          the second and keep the part the first point is on
 """
 CHECKED = [
-    ((225, 1056), 'Lower Kidderbrook'), ((276, 1018), 'Lower Kidderbrook'),  # on up from its label to the uphill route
-    ((22, 1439), 'Lower Kidderbrook'), ((92, 1695), 'Lower Kidderbrook'),  # from its circle down the boundary to the base
-    ((780, 791), 'Free Fall'),  # below its double diamond, down to Churchill Downs
-    ((1001, 650), 'Free Fall Gully'),  # its line beside its name (double dashes this season)
-    ((1085, 845), 'Way Home'),  # from its square to its name
-    ((2888, 954), 'Lower West Meadow'),  # from its name down through the family zone to Drifter Link's
-    ((1554, 1168), 'Grizzly Access'),  # from its name down across Runaway to Lad's Legacy's
-    ((1608, 440), 'Big D'),
-    ((2945, 952), 'Lower Wanderer'), ((3005, 1144), 'Lower Wanderer'),  # either side of where it leaves the map  # its line beside its name, from The Chute down to Upper Tamarack's diamond
+    ((270, 1177), 'Lower Kidderbrook'), ((331, 1132), 'Lower Kidderbrook'),  # on up from its label to the uphill route
+    ((30, 1631), 'Lower Kidderbrook'), ((113, 1934), 'Lower Kidderbrook'),  # from its circle down the boundary to the base
+    ((927, 864), 'Free Fall'),  # below its double diamond, down to Churchill Downs
+    ((1189, 697), 'Bear Down'),  # below its double diamond, down past Shooter to Churchill Downs (OpenStreetMap's Bear
+    # Down too): Free Fall Gully, named in the trees beside it, is a glade with no line
+    ((1288, 928), 'Way Home'),  # from its square to its name
+    ((3422, 1057), 'Lower West Meadow'),  # from its name down through the family zone to Drifter Link's
+    ((1843, 1310), 'Grizzly Access'),  # from its name down across Runaway to Lad's Legacy's
+    ((1907, 448), 'Big D'),  # its line beside its name, from The Chute down to Upper Tamarack's diamond
+    ((3490, 1054), 'Lower Wanderer'), ((3561, 1282), 'Lower Wanderer'),  # either side of where it leaves the map
+    # from its circle by 91 Extension's top down to where its line goes on west: OpenStreetMap's 91 and Solstice Way
+    ((1100, 1878), '91'),
 ]
 UNNAMED = [
     # the boxes' and names' leaders (black 1 pt strokes)
-    ((1654, 194), "Summit Deck's leader"), ((1788, 219), "Hubert Haus's leader"), ((2591, 506), "the Family Zone's leader"),
-    ((324, 790), "the boundary note's leader"), ((1960, 216), "Mike's Cut Through's leader (no line drawn for it)"),
+    ((1962, 157), "Summit Deck's leader"), ((2120, 187), "Hubert Haus's leader"), ((3071, 526), "the Family Zone's leader"),
+    ((387, 863), "the boundary note's leader"), ((2324, 183), "Mike's Cut Through's leader (no line drawn for it)"),
     # lines the 2020-21 export draws that this season's map does not (its parks redrawn; Beeline and Betwixt now a
     # park's pill and a name, Spillway's and Yodeler's tops drawn again some 10 px off: TRACED)
-    ((2047, 1055), 'no longer drawn'), ((2068, 1127), 'no longer drawn'), ((2187, 1276), 'no longer drawn'),
-    ((1947, 1055), 'no longer drawn'), ((2068, 1543), 'no longer drawn'), ((2204, 1643), 'no longer drawn'), ((1810, 1096), 'drawn again elsewhere'), ((1893, 1188), 'drawn again elsewhere'),
-    ((1903, 1523), 'a link with no name, from Lower Tamarack into the learning zone'),
-    ((1974, 1018), "a lone dash by Tink's Link's name, all this season keeps of a line to the old Beeline"),
+    ((2427, 1176), 'no longer drawn'), ((2452, 1262), 'no longer drawn'), ((2592, 1438), 'no longer drawn'),
+    ((2308, 1176), 'no longer drawn'), ((2452, 1754), 'no longer drawn'), ((2613, 1872), 'no longer drawn'), ((2146, 1225), 'drawn again elsewhere'), ((2244, 1334), 'drawn again elsewhere'),
+    ((2256, 1730), 'a link with no name, from Lower Tamarack into the learning zone'),
+    ((2340, 1132), "a lone dash by Tink's Link's name, all this season keeps of a line to the old Beeline"),
 ]
 # Lower Wanderer's line runs off the image's right edge and back (the 2020-21 page is wider than this season's
 # painting): cut where it comes back, and the part beyond the edge trimmed away (TRIMS); the overlay's two parts are
 # joined along the edge
-CUTS = [((3042, 1060), (3019, 1137))]
+CUTS = [((3604, 1182), (3577, 1273)),
+        ((1100, 1878), (939, 2008))]  # 91 above, Solstice Way below
 # lines this season's map draws where the 2020-21 export has none, read on crops of this season's image
 # (tools/trailmap/trace_ink.py along the line's colour)
 TRACED = [
-    ('Suntanner', [(1838, 1050), (1874, 1063), (1904, 1079), (1935, 1098), (1952, 1109), (1989, 1149), (2013, 1176),
-                   (2038, 1203), (2055, 1222)]),  # from the Mid Mountain Lodge to its square
-    ('Suntanner', [(2140, 1308), (2163, 1337), (2200, 1377), (2250, 1430), (2288, 1470), (2300, 1487), (2333, 1527),
-                   (2367, 1571), (2380, 1590)]),  # on from its name between the two lifts to the base
-    ('Spillway', [(1789, 1080), (1836, 1130), (1847, 1143)]),  # from the lodge to its square
-    ('Yodeler', [(1847, 1143), (1855, 1149), (1888, 1179), (1923, 1211), (1937, 1222)]),  # on to its square
-    ('Shortcut Big Ben', [(1292, 1016), (1269, 1041), (1256, 1056)]),  # from Shortcut Gentle Ben's name to its own
-    ('Shortcut Big Ben', [(1186, 1236), (1179, 1260), (1165, 1286), (1158, 1303), (1147, 1330), (1140, 1360),
-                          (1139, 1423), (1131, 1427)]),  # from its square down to Tree Top Way's top
-    ('Village Walk', [(2164, 1630), (2178, 1637), (2193, 1648), (2214, 1667)]),  # on past its name
-    ('Tyrolienne', [(2242, 1582), (2253, 1593), (2265, 1603), (2312, 1645)]),  # on past its name to the base
+    ('Lower Slalom Glade', [(2949, 842), (2960, 850), (2974, 863), (2985, 877), (3033, 918), (3050, 935), (3085, 972),
+                            (3096, 987), (3115, 1020), (3121, 1041)]),  # through its symbol and its name
+    ('Suntanner', [(2179, 1170), (2222, 1186), (2258, 1205), (2294, 1227), (2314, 1240), (2358, 1288), (2387, 1320),
+                   (2416, 1351), (2436, 1374)]),  # from the Mid Mountain Lodge to its square
+    ('Suntanner', [(2537, 1476), (2564, 1510), (2608, 1557), (2667, 1620), (2712, 1668), (2726, 1688), (2765, 1735),
+                   (2806, 1787), (2821, 1810)]),  # on from its name between the two lifts to the base
+    ('Spillway', [(2121, 1206), (2177, 1265), (2190, 1280)]),  # from the lodge to its square
+    ('Yodeler', [(2190, 1280), (2200, 1288), (2239, 1323), (2280, 1361), (2297, 1374)]),  # on to its square
+    ('Shortcut Big Ben', [(1533, 1130), (1506, 1160), (1491, 1177)]),  # from Shortcut Gentle Ben's name to its own
+    ('Shortcut Big Ben', [(1408, 1390), (1399, 1419), (1383, 1450), (1375, 1470), (1362, 1502), (1353, 1537),
+                          (1352, 1612), (1343, 1617)]),  # from its square down to Tree Top Way's top
+    ('Village Walk', [(2565, 1857), (2582, 1865), (2600, 1878), (2624, 1901)]),  # on past its name
+    ('Tyrolienne', [(2555, 1721), (2609, 1762), (2658, 1800), (2671, 1813), (2685, 1825), (2740, 1875)]),  # from its circle, along its name to the base
 ]
-TRIMS = [((2945, 952), (3022, 1018))]  # Lower Wanderer: the part beyond the map's right edge
+TRIMS = [((3490, 1054), (3581, 1133))]  # Lower Wanderer: the part beyond the map's right edge

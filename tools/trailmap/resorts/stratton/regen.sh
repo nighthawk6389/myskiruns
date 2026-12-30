@@ -1,6 +1,6 @@
 #!/bin/bash
 # Stratton: rebuild the app data (src/data/resorts/stratton/: trails.ts, linePolylines, trailProposals, trailReviews,
-# trailPaths) from this season's flattened trail map PDF, the 2020-21 export of the same artwork (its lines, names and
+# trailPaths) from this season's trail map PDF (its page rendered), the 2020-21 export of the same artwork (its lines, names and
 # symbols), the map's reading (resort.py, report.json) and the naming decisions (decisions.py). Run from anywhere;
 # working files go to $STRATTON_WORK (default work/stratton, git-ignored).
 #
@@ -16,10 +16,10 @@ T=tools/trailmap
 export STRATTON_WORK=${STRATTON_WORK:-$PWD/work/stratton}; W=$STRATTON_WORK
 mkdir -p "$W"
 
-# 1. the sources (plain curl): the 2025-26 trail map PDF (stratton.com's trail maps page: the whole page one image)
-#    and the 2020-21 trail map PDF (skimap.org map 20146: its lines, names and symbols live)
-[ -f "$W/stratton_2025-26.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/stratton_2025-26.pdf" \
-  'https://www.stratton.com/-/media/stratton/pdfs/maps/251021_wintermap.pdf'
+# 1. the sources (plain curl): the 2026-27 trail map PDF (skimap.org map 48769, "Map issued October 1, 2026")
+#    and the 2020-21 one (map 20146: its lines, names and symbols live)
+[ -f "$W/stratton_2026-27.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/stratton_2026-27.pdf" \
+  https://skimap.org/skimaps/view/48769
 [ -f "$W/stratton_2020-21.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/stratton_2020-21.pdf" \
   https://skimap.org/skimaps/view/20146
 
@@ -31,7 +31,7 @@ check() {
     "checked first (docs/trail-map-playbook.md, \"A new season's map\"); FORCE=1 runs on it anyway." >&2
   [ -n "$FORCE" ] || exit 1
 }
-check "$W/stratton_2025-26.pdf" 9e8e6ee27da6794201a341827f8dfb29b4d5ecd70f108b09fe8b64ae601aa81f  # 17682321 bytes
+check "$W/stratton_2026-27.pdf" 93930c22d2ab843156c33b860238007df13f760afddf6874f754aee1e6d209c0  # 6704628 bytes
 check "$W/stratton_2020-21.pdf" a2dff79d17994d11551613986d06c353f3a4fdbd2ba1ad1cfacf658adeebb656  # 11674750 bytes
 
 # 2. the map image, the line pieces, the names and the symbols (prepare.py)

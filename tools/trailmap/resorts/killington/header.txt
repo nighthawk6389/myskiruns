@@ -1,0 +1,12 @@
+// Killington's 2026-27 trail map (one PDF page: a painting under vectors).
+// Runs are 3 pt strokes in their colours, each name in a gap of its own line
+// in outlined glyphs, its symbol on the line at the name's upper end. The
+// names on the lines are first those a person confirmed, trail by trail, on
+// last season's map (tools/trailmap/carry_review.py), then the printed ones.
+// New this season: Cascade Headwall, Downdraft Headwall and Cascade Runout,
+// printed as runs of their own. Lower Ridge Run and Middle Skyeburst print
+// their run's bare name with their own symbol; the resort's status page tells
+// them apart so. A run printed with two ratings (Bear Trax, Great Northern,
+// The Jug...) keeps the one the review confirmed. Great Bear, Catwalk and
+// Northbrook Trail include the blue upper or lower part the map draws with no
+// name (the status page's). x/y/baseY/width are unused layout fields.

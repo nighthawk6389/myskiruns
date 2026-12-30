@@ -1,5 +1,8 @@
 # Trail-LINE detection (v2)
 
+(On Killington's 2025-26 map, a flattened image, kept here as `killington-2025-26.jpg`: the ground truth's points are
+its. The app's 2026-27 map has its lines as vectors and doesn't use the detector.)
+
 The first detector (see `README.md`) finds the white *snow surface* of open
 runs. That is not what identifies a **trail**: on this map every named trail is
 traced by a colored **line** — green / blue / black strokes following the run,
@@ -108,13 +111,13 @@ wrong:
 
 ## Label OCR and per-name placement
 
-`scripts/extractLabels.mjs` OCRs the map's trail-name labels: dark-glyph
+`tools/archive/killington/extractLabels.mjs` OCRs the map's trail-name labels: dark-glyph
 detection → word clustering → PCA baseline angle → counter-rotated crops →
 tesseract.js (local langdata; the CDN is proxy-blocked). Result: **103 labels in pass 1
 (mean confidence 90.4), 125 after the verified pass 2** (`enrichAnchors.mjs`), positions verified 16/16 on zoomed spot-checks
 (`src/data/resorts/killington/labelAnchors.json`).
 
-`scripts/reconcileTrails.mjs` fuzzy-matches labels to the roster (Levenshtein
+`tools/archive/killington/reconcileTrails.mjs` fuzzy-matches labels to the roster (Levenshtein
 plus containment, because OCR truncates words that touch trail lines):
 
 - **54 trails matched to name anchors** in pass 1 (76 after pass 2) (`src/data/resorts/killington/trailAnchors.json`);

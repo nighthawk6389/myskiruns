@@ -2,12 +2,11 @@
 
     python3 tools/trailmap/resorts/stratton/prepare.py      # regen.sh runs it
 
-- Image: the 2025-26 PDF's one image (the whole page, flattened: tools/trailmap/extract_pdf_image.py), cropped to the
-  painting above the legend (resort.BOX).
+- Image: the 2026-27 PDF's page rendered at resort.DPI, cropped to the painting above the legend (resort.BOX).
 - Lines: the 2020-21 export's 1 pt strokes in the runs' colours, green, blue and black (dashed: one stroke per line),
   on the image's grid (resort.CLIP and SCALE come from the registration, resort.AFFINE), its legend and uphill box
-  left out. The lines this season no longer draws, and those it draws anew, are decisions (decisions.py).
-- Names: the 2020-21 export's text in the names' style (resort.is_name), less what this season no longer prints
+  left out. The lines this map no longer draws, and those it draws anew, are decisions (decisions.py).
+- Names: the 2020-21 export's text in the names' style (resort.is_name), less what this map no longer prints
   (resort.GONE), the labels it prints elsewhere or shorter moved there (resort.MOVED: the old label's characters
   spaced along the new label's line), and the new ones (resort.NEW_LABELS).
 - Symbols: the 2020-21 export's fills (tools/trailmap/pdf_symbols.py: green circles, blue squares, black diamonds,
@@ -23,7 +22,7 @@ import os
 import subprocess
 import sys
 
-from PIL import Image
+import pymupdf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../../../..'))
@@ -31,9 +30,8 @@ T = os.path.join(REPO, 'tools/trailmap')
 sys.path.insert(0, HERE)
 import resort as R  # noqa: E402
 
-Image.MAX_IMAGE_PIXELS = None
 W = os.path.abspath(os.environ.get('STRATTON_WORK', os.path.join(REPO, 'work/stratton')))
-PDF = os.path.join(W, 'stratton_2025-26.pdf')
+PDF = os.path.join(W, 'stratton_2026-27.pdf')
 OLD = os.path.join(W, 'stratton_2020-21.pdf')
 LINES = {'green': (0.05, 0.49, 0.25), 'blue': (0.08, 0.46, 0.74), 'black': (0.14, 0.12, 0.13)}
 SYMBOLS = {'circle': (0.05, 0.49, 0.25), 'square': (0.08, 0.46, 0.74), 'diamond': (0.01, 0.02, 0.02)}
@@ -72,9 +70,9 @@ def pt(q):
 def image():
     out = os.path.join(W, 'map.png')
     if not os.path.exists(out) or os.environ.get('IMAGES'):
-        full = os.path.join(W, 'page2025.png')
-        run('python3', '-I', f'{T}/extract_pdf_image.py', PDF, full)
-        Image.open(full).convert('RGB').crop(R.BOX).save(out)
+        s = R.DPI / 72
+        pymupdf.open(PDF)[0].get_pixmap(matrix=pymupdf.Matrix(s, s), clip=pymupdf.Rect(*(v / s for v in R.BOX)),
+                                        alpha=False).save(out)
     return out
 
 

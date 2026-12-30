@@ -5,7 +5,7 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Fifty-five resorts so far, 7,472 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Fifty-five resorts so far, 7,477 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Sunday River, Sugarloaf, Snowshoe, Vail,
 Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat, Snowmass, Aspen
 Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird, Brighton,
@@ -81,14 +81,14 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 
 | resort | region | trails (lines + markers) | map | source and route | rebuild |
 |---|---|---|---|---|---|
-| Killington | Vermont | 135 (113 + 22) | 1 | flattened raster PDF; line detector, readers, a person's review | `npm run trails:apply -- --resort killington` ([history](docs/killington.md)) |
-| Stowe | Vermont | 125 (114 + 11) | 1 | PDF strokes, outlined names; readers, a person's review | `npm run trails:apply -- --resort stowe` |
+| Killington | Vermont | 139 (117 + 22) | 1 | PDF strokes, outlined names; a person's review of the 2025-26 map, carried over | `tools/trailmap/resorts/killington/regen.sh` ([history](docs/killington.md)) |
+| Stowe | Vermont | 126 (114 + 12) | 1 | PDF strokes, outlined names; readers, a person's review | [`regen.sh`](tools/trailmap/resorts/stowe/regen.sh) |
 | Okemo | Vermont | 128 (124 + 4) | 1 | PDF strokes, outlined names; readers, trace pass, a person's review of 23 | `tools/trailmap/resorts/okemo/regen.sh` |
 | Sugarbush | Vermont | 138 (111 + 27) | 1 | PDF strokes, outlined labels; readers | `tools/trailmap/resorts/sugarbush/regen.sh` |
 | Jay Peak | Vermont | 88 (65 + 23) | 1 | a painting with no lines, names as text; trace pass | `tools/trailmap/resorts/jay-peak/regen.sh` |
 | Smugglers' Notch | Vermont | 82 (68 + 14) | 1 | PDF strokes, outlined names on label boxes | `tools/trailmap/resorts/smugglers-notch/regen.sh` |
 | Mount Snow | Vermont | 85 (78 + 7) | 1 | this season's map an image only; the 2023-24 export's strokes and the 2024-25 uphill map's names as text registered on it, each run rated by its name's colour | `tools/trailmap/resorts/mount-snow/regen.sh` |
-| Stratton | Vermont | 116 (98 + 18) | 1 | this season's PDF flattened; the 2020-21 export's strokes, text and symbols registered on it, this season's changes read on crops | `tools/trailmap/resorts/stratton/regen.sh` |
+| Stratton | Vermont | 116 (97 + 19) | 1 | the 2026-27 PDF's page rendered (its lines and names outlined); the 2020-21 export's strokes, text and symbols registered on it, the changes since read on crops | `tools/trailmap/resorts/stratton/regen.sh` |
 | Whiteface | New York | 98 (95 + 3) | 1 | PDF strokes and text (skimap.org) | `tools/trailmap/resorts/whiteface/regen.sh` |
 | Gore Mountain | New York | 108 | 1 | this season's PDF flattened; the 2022-23 export's strokes, outlined names and symbols registered on it, the runs drawn as slopes with no line traced down their middle on the export's bare painting | `tools/trailmap/resorts/gore/regen.sh` |
 | Hunter Mountain | New York | 70 (66 + 4) | 1 | PDF strokes and text over a vector painting | `tools/trailmap/resorts/hunter/regen.sh` |
@@ -140,9 +140,8 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 "Lines" are trails drawn on their own line (or along their printed name, where the map draws no line), "markers"
 are trails with no line (bowls, glades, chutes, parks) shown as a clickable marker at their name. `IMAGES=1` before
 a `regen.sh` also rewrites the resort's map image; every `regen.sh` downloads its sources into `work/<id>/`
-(git-ignored) and rebuilds the resort's committed files byte for byte. Killington and Stowe were built before the
-pipelines were kept: their proposals and a person's reviews are the record, and `trails:apply` rebuilds their
-overlays from them. The playbook's [Part 3](docs/trail-map-playbook.md#part-3-resort-by-resort) has each resort's source, scripts and
+(git-ignored) and rebuilds the resort's committed files byte for byte. Stowe's starts from
+last season's record (its readers' names and a person's reviews), laid on the new map's lines. The playbook's [Part 3](docs/trail-map-playbook.md#part-3-resort-by-resort) has each resort's source, scripts and
 quirks.
 
 Each resort's files:
@@ -197,7 +196,7 @@ api/                     Vercel functions: conditions votes, season tallies, pro
 middleware.ts            sends link-preview bots to api/preview.ts
 supabase/migrations/     the accounts table
 tests/                   npm test: trip merge and sync, resort search
-scripts/                 Node pipeline scripts: trails:apply, reviews:import, Killington's detector and OCR;
+scripts/                 Node pipeline scripts: trails:apply, reviews:import, Killington's line detector;
                          landingPages.ts, the resorts' search landing pages (written by the build)
 tools/
   trailmap/              the trail-map pipeline (Python and Node): extraction, matching, checks
@@ -393,7 +392,7 @@ paused): an ad group per resort plus general run-tracker searches. `npm run ads:
 
 ## History
 
-The app started on Killington's flattened raster map, where a line detector (97% F1 on line pixels) and OCR
+The app started on Killington's 2025-26 map, a flattened raster, where a line detector (97% F1 on line pixels) and OCR
 still put only about 40% of trails on the right line. Reading numbered tiles with AI readers and a person's review
 fixed that, and from the fourth resort on, the resorts' own PDFs gave exact lines and names. The detector, the OCR,
 the audits and the attempts on other branches are in [docs/killington.md](docs/killington.md); the lessons are in

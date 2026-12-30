@@ -1,7 +1,7 @@
 # Trail detection
 
 This module finds the **white/groomed snow trail surface** (open ski runs) on the
-Killington trail-map image and provides a way to *measure* how well it does.
+Killington trail-map image (2025-26: `killington-2025-26.jpg`) and provides a way to *measure* how well it does.
 
 It is exercised by:
 

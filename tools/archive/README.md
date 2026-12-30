@@ -269,6 +269,23 @@ before the audit.
 | `jackson-hole/gen_names.py` | gen_names.py <folder>: `reading/labels.txt` and `lines.txt` as names.py's READING entries (the report's names for the parts printed UPPER, LOWER or once each) |
 | `jackson-hole/reading/` | labels.txt, lines.txt: the map as read on the crops, one line per label and per line |
 
+## killington
+
+The OCR and roster scripts of the first pipeline, for the 2025-26 map (`src/detection/killington-2025-26.jpg`), with the
+anchors they wrote (`docs/killington.md`; they ran from `scripts/`), and the helpers used to carry that map's review
+over to the 2026-27 one (now `tools/trailmap/carry_review.py`, `review_diff.py`).
+
+| file | what it did |
+|---|---|
+| `extractLabels.mjs` | OCR of the rotated trail names at 24 angles -> `labelAnchors.json` |
+| `enrichAnchors.mjs` | A second OCR pass matched against the trail list's words, its proposals checked by eye, added to `labelAnchors.json` |
+| `reconcileTrails.mjs` | Labels matched to the trail list and the detected lines -> `trailAnchors.json`; found 11 missing trails |
+| `peakRegions.ts` | Where each peak's runs lie on that map, in percent, for the first automatic assignment |
+| `crop_pair.sh` | A crop of the 2026-27 map above the same crop with its pieces and names |
+| `two_seasons.py` | The 2025-26 and 2026-27 maps of one place side by side |
+| `reviewed_lines.py` | A trail's reviewed line on last season's map, in px of the new one |
+| `split_by_review.py` | A piece the review gave to several trails, split where one ends and the next begins |
+
 ## mammoth
 
 Mammoth's checks of its reading: each printed name's symbol against the trail report (`symbols_vs_report.py`), and a

@@ -6,11 +6,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T04:00:42.000Z",
+   "at": "2026-12-30T13:37:51.000Z",
    "by": "claude",
    "labelAt": [
-    65.81,
-    8.25
+    65.56,
+    5.87
    ]
   },
   "upper-down-easter": {
@@ -19,11 +19,11 @@
    "drawn": [],
    "mapDifficulty": null,
    "note": "Named on the map with no line drawn: marker at its name",
-   "at": "2026-10-11T04:00:42.000Z",
+   "at": "2026-12-30T13:37:51.000Z",
    "by": "claude",
    "labelAt": [
-    37.14,
-    34.55
+    37.03,
+    35.05
    ]
   }
  }

@@ -7,7 +7,7 @@ such as Vail's). Read `docs/trail-map-playbook.md` before labeling another
 trail map (Part 1, "Doing a resort": the triage and the recipe for the map's
 type, then the closest resort's section in Part 3) or changing a resort's data
 (its section in Part 3). Read
-`docs/killington.md` before changing Killington's original pipeline.
+`docs/killington.md` before changing Killington's original line detector.
 
 ## Definition of done for trail overlays
 For every trail in each resort's `src/data/resorts/<id>/trails.ts`: its overlay
@@ -26,8 +26,11 @@ the already-assigned path (that is circular).
   Magenta bands = highlight corridors, not a difficulty. Orange pills =
   terrain-park features. Red tree icon = glade (often no line at all).
 - Trail names are black text on a white halo, rotated along the line.
-- The source PDF (commit `4d4a326`) is one flattened JPEG-2000 image, with no
-  vector layers. It is sharper than the repo JPG (which is resampled, 4:2:0).
+- A symbol sits at the upper end of its name, on the line: the line above a
+  symbol belongs to the name below it.
+- The 2026-27 PDF draws the runs, names and symbols as vectors over a painting.
+  (The 2025-26 one, commit `4d4a326`, was one flattened image: the detector's
+  and `docs/killington.md`'s map, kept as `src/detection/killington-2025-26.jpg`.)
 - The other maps' legends and quirks are in the playbook (Part 3, resort by resort).
 
 ## What works / what doesn't
@@ -62,8 +65,7 @@ the already-assigned path (that is circular).
   `trailProposals.json` + `trailReviews.json`; never hand-edit it. Human
   review decisions in `trailReviews.json` (entries without `"by": "claude"`)
   outrank every automatic source, and a regeneration must keep them.
-- Every resort's data but Killington's and Stowe's (their proposals and a
-  person's reviews are the record) is rebuilt byte for byte by
+- Every resort's data is rebuilt byte for byte by
   `tools/trailmap/resorts/<id>/regen.sh` from its sources and its folder's
   readings and decisions: Vail's from `names.py` + `decisions.py`; Hunter's and
   every PDF resort after it from `resort.py` + `decisions.py` through
@@ -79,7 +81,7 @@ the already-assigned path (that is circular).
   is the map read on crops, as Whitefish's); Heavenly's PDF is an older
   export of its map's artwork, registered on the current image, and Deer
   Valley's an earlier one registered on the later flattened image, and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
-  names) on its CDN image, and Stratton's 2020-21 export on its flattened 2025-26 PDF, and Gore's 2022-23 one on its,
+  names) on its CDN image, and Stratton's 2020-21 export on its 2026-27 PDF (its lines and names outlined), and Gore's 2022-23 one on its,
   and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Sun Valley's
   2023-24 exports on this season's two images (their least-difficult-way-down dots the cat tracks' lines); Steamboat
   has no PDF: its interactive map's SVG is the vector layer, and so are Snowshoe's (an image only), Solitude's (a flattened PDF) and Loon's (an image that draws no lines); Mammoth's PDF draws
@@ -87,6 +89,10 @@ the already-assigned path (that is circular).
   Buttermilk's are drawn like Snowmass's); Whiteface's,
   Winter Park's (its 2026-27 PDF laid on the 2025-26 one's frame, whose painting it keeps), Breckenridge's,
   Copper Mountain's and Keystone's by their own scripts; Okemo's, Sugarbush's and Jay Peak's from their archived readings.
+  Stowe's lays last season's record (`last_season.json`: the readers' names, a person's 125 reviews) on its 2026-27 PDF's
+  strokes (`build.py`). Killington's reads a person's review of its 2025-26 map too, carried over to the new one by
+  `tools/trailmap/carry_review.py` (`review.json`: the reviewed lines; `"changed"` there: the trails this
+  edition redraws, which stay Claude's until reviewed again).
   Change those, not the generated files. Build with `pip install "pymupdf<2"`: 2.3 moves the
   stretches along names. A new resort gets such a folder too,
   and `tools/trailmap/regen_all.sh` must show no change to the others after a
