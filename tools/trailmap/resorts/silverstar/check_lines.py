@@ -1,0 +1,78 @@
+"""SilverStar: check the reading and the routed lines, after prepare.py.
+
+    python3 tools/trailmap/resorts/silverstar/check_lines.py
+
+OFF     a routed stretch (not a name's, not across a None) with no ink of the run's colour within 3 px: under a lift
+        or another run's name, or a wrong route.
+EMPTY   a run of the built data (trailPaths.json) with neither a line nor a marker.
+REPORT  the resort's status page (report.json) against names.py: runs only there, other ratings.
+OSM     the names OpenStreetMap has (work/silverstar/osm.json: osm_check.py fetch silverstar --bbox
+        50.33,-119.12,50.42,-118.98) and the map doesn't, and the other way round.
+Places in px of the PDF's whole images, as in names.py. Look at each on a crop.
+"""
+import json
+import os
+import re
+import sys
+
+import cv2
+import numpy as np
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import names  # noqa: E402
+import prepare as P  # noqa: E402
+import resort  # noqa: E402
+
+INKED = 75  # colour distance from the ink up to which a pixel counts as its line
+for panel, (x0, y0, x1, y1) in resort.BOX.items():
+    w, h = x1 - x0, y1 - y0
+    W = os.path.join(P.ROOT, panel)
+    R = P.Router(os.path.join(W, 'map.png'), 'vail')
+    far = {c: cv2.distanceTransform((P.distance(R, ink) > INKED).astype(np.uint8), cv2.DIST_L2, 5) for c, ink in P.INK[panel].items()}
+    lines = iter(json.load(open(os.path.join(W, 'pieces.json')))['polylines'])
+    for nm, rating, runs in names.READING[panel]:
+        for ln in runs:
+            if names.is_marker(ln):
+                continue
+            line = next(lines)
+            assert line['name'] == nm, (line['name'], nm)
+            pts = np.array([(x * w / 100, y * h / 100) for x, y in line['points']])
+            straight = np.zeros((h, w), np.uint8)  # the names and gaps, joined straight
+            for i, p in enumerate(ln):
+                if p is None or isinstance(p, list):
+                    ends = [ln[j] for j in (i - 1, i + 1) if 0 <= j < len(ln)]
+                    ends = [q if isinstance(q, tuple) else q[-1 if k == 0 else 0] for k, q in enumerate(ends) if q]
+                    q = np.array(ends[:1] * (i > 0) + list(p or ()) + ends[-1:]) - (x0, y0)
+                    cv2.polylines(straight, [q.astype(np.int32)], False, 1, 17)
+            s = np.r_[0, np.cumsum(np.hypot(*np.diff(pts, axis=0).T))]
+            t = np.arange(0, s[-1], 2)
+            q = [(min(w - 1, round(x)), round(y)) for x, y in zip(np.interp(t, s, pts[:, 0]), np.interp(t, s, pts[:, 1]))]
+            bad = [(x + x0, y + y0) for x, y in q if far[P.CLS[rating]][y, x] > 3 and not straight[y, x]]
+            if bad:
+                print('OFF', panel, nm, f'{2 * len(bad)} px:', bad[0], bad[-1])
+data = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../src/data/resorts/silverstar/panels')
+for panel in resort.BOX:
+    for k, v in json.load(open(os.path.join(data, panel, 'trailPaths.json')))['trails'].items():
+        if 'label' not in v and not any(len(s) > 1 for s in v['segments']):
+            print('EMPTY', panel, k)
+rated = {}
+for rows in names.READING.values():
+    for nm, r, _l in rows:
+        if rated.setdefault(nm, r) != r:
+            print('RATING differs between panels:', nm, r, rated[nm])
+row = {n: {'black-': 'expert'}.get(i, i) for n, i, _a in resort._ROWS}
+for n in sorted(row.keys() - {resort.ELSEWHERE.get(nm, nm) for nm in rated}):
+    print('REPORT only there:', n, row[n])
+for nm, r in rated.items():
+    r = {'park': 'green', 'race': 'blue'}.get(r, r)
+    if row[resort.ELSEWHERE.get(nm, nm)] != r:
+        print('REPORT', nm, row[resort.ELSEWHERE.get(nm, nm)], '- on the map:', r)
+osm = os.path.join(P.ROOT, 'osm.json')
+if os.path.exists(osm):
+    def key(t):
+        return re.sub(r'[^a-z0-9]', '', t.lower())
+    there = {key(e['tags']['name']): e['tags']['name'] for e in json.load(open(osm))['elements']
+             if e['tags'].get('name') and 'aerialway' not in e['tags']}
+    here = {key(nm): nm for nm in rated}
+    print('OSM  only there:', ', '.join(sorted(there[k] for k in there.keys() - here.keys())))
+    print('     only here:', ', '.join(sorted(here[k] for k in here.keys() - there.keys())))

@@ -1,0 +1,17 @@
+// SilverStar's trail map (skisilverstar.com's winter maps page links it: the
+// 2025-26 edition, still the resort's current one), one PDF of three flattened
+// paintings: the front side, the back side (Putnam Creek) and the Alder Point
+// inset, which shows the back side's right end larger. Every line was read on
+// zoomed crops (names.py) and routed along the drawn one. The map's spelling is
+// kept where the resort's trail report spells a run otherwise (Fast Back, Sore
+// Back, Bus Back, Abbot's Gulch, Spruce Meadow, Broncos Pitch); the Race
+// Centre's purple band is Cloud 9, as on the report. Ratings are the printed
+// symbols, and the report agrees with every one; the three parks, which have a
+// park sign alone, are green on it. Areas are the report's sectors, each park in
+// the one it lies in. A run with only its name written down the slope is that
+// stretch, and one with a level name by its symbol a marker. The yellow dashes
+// along Criss Cross are the uphill route, and the dashed red line past Alder
+// Point its access traverse: no runs. The green line from the Silver Woods chair
+// to the village has no name on the map. Comet has the summit's printed top
+// (6283 ft), the other areas the top of their highest lift (SRTM elevation
+// model). x/y/baseY/width are unused layout fields.

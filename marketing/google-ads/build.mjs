@@ -819,6 +819,23 @@ const RESORT_ADS = {
     negatives: ['shark', 'paint', 'dress', 'shirt', 'tubing', 'skating', 'mountain bike', 'bike park', 'hiking',
       'summer', 'webcam', 'hotel', 'condo', 'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
   },
+  silverstar: {
+    short: 'SilverStar',
+    path: 'SilverStar',
+    area: 'Comet & Putnam Creek',
+    // bare "silver star" is a medal, a casino and a car dealer: only with skiing or the mountain
+    names: ['silver star ski resort', 'silverstar mountain resort', 'silver star vernon'],
+    keywords: [
+      ['silverstar trail map', 'exact'],
+      ['silver star ski map', 'phrase'],
+      ['silver star piste map', 'phrase'],
+      ['putnam creek trail map', 'phrase'],
+    ],
+    // the medal, the casino, the car dealers and the jewellery, the bike park and the summer, tubing, lodging, the webcams
+    negatives: ['medal', 'casino', 'mercedes', 'jewelry', 'jewellery', 'earrings', 'necklace', 'bike park',
+      'mountain bike', 'hiking', 'summer', 'tubing', 'skating', 'nordic', 'cross country', 'webcam', 'hotel', 'condo',
+      'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
+  },
   'kicking-horse': {
     short: 'Kicking Horse',
     path: 'Kicking-Horse',

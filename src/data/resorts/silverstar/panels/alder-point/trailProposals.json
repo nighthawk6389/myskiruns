@@ -1,0 +1,174 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "25-north": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "25 NORTH",
+   "note": "its group"
+  },
+  "alder-point": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "ALDER POINT",
+   "note": "its group"
+  },
+  "black-bear": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAR",
+   "note": "its group"
+  },
+  "black-pine": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "BLACK PINE",
+   "note": "its group"
+  },
+  "bon-diablo": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BON DIABLO",
+   "note": "its group"
+  },
+  "eldorado": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ELDORADO",
+   "note": "its group"
+  },
+  "eldorado-bumps": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "ELDORADO BUMPS",
+   "note": "its group"
+  },
+  "free-fall": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "FREE FALL",
+   "note": "its group"
+  },
+  "heres-joe": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "HERE'S JOE",
+   "note": "its group"
+  },
+  "holy-smokes": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "HOLY SMOKES",
+   "note": "its group"
+  },
+  "kirkenheimer": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "KIRKENHEIMER",
+   "note": "its group"
+  },
+  "larch": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "LARCH",
+   "note": "its group"
+  },
+  "minerva": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MINERVA",
+   "note": "its group"
+  },
+  "robilliards-rush": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "ROBILLIARD'S RUSH",
+   "note": "its group"
+  },
+  "spirit-bowl": {
+   "polylines": [
+    13,
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SPIRIT BOWL",
+   "note": "its group"
+  },
+  "stardust": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "STARDUST",
+   "note": "its group"
+  },
+  "sunny-high": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY HIGH",
+   "note": "its group"
+  },
+  "sunny-ridge": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY RIDGE",
+   "note": "its group"
+  },
+  "wheres-bob": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "WHERE'S BOB",
+   "note": "its group"
+  },
+  "white-elephant": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "WHITE ELEPHANT",
+   "note": "its group"
+  },
+  "zypper": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "ZYPPER",
+   "note": "its group"
+  }
+ }
+}

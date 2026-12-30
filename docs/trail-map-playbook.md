@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-six resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-seven resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-six resorts settled, so the next ones come out alike:
+What the sixty-seven resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -609,7 +609,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/split_pieces.py` | Cuts a piece at a point where it runs into a differently named trail |
 | `tools/trailmap/snap_trace.py` | A few rough points read off a grid crop snapped onto the painted line: a stretch the extraction missed |
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
-| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods, Powder Mountain, Great Divide, Lake Louise) |
+| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods, Powder Mountain, Great Divide, Lake Louise, SilverStar) |
 | `tools/trailmap/slope_trace.py` | The counterpart for a run painted as a slope with no line: the middle of the white cut between a few points, as a module (`Slopes(image).trace(points)`) or alone with `--show` (Gore). Give it the painting without its overprint: names and lift lines are obstacles to it |
 | `tools/trailmap/show_slopes.py` | Check crops of a resort's `slopes.py`: its points and traced lines on the bare painting, or on the map (`--map`), with a grid to read new points off (Gore, Kirkwood) |
 | `tools/trailmap/osm_overlay.py` | OpenStreetMap's named runs laid over a map: tied at the lifts' ends (`resort.LIFT_ENDS`) by a thin-plate spline, for which painted cut is whose and where one run becomes the next. Good to a cut's width near a lift, worse far from one (Kirkwood) |
@@ -773,6 +773,7 @@ give the same.
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
 | [Revelstoke](#revelstoke) | PDF strokes and text, each line drawn on whole under its name; an inset of the North Bowl, its painting sharper in last season's PDF; the resort's grooming report | Sun Peaks' settings, no `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends | `regen.sh` | an inset printed coarser than an older edition has it, runs named in parts |
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
+| [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
@@ -3019,6 +3020,42 @@ grooming report lists its runs under, and the North Bowl · `tools/trailmap/reso
 - **Checked:** every overlay on crops (`overlay_audit.py`, 112 cells); every symbol on its own overlay (`symbol_audit.py`:
   one off, Home Run's, printed beside its line with an arrow to it); hover 300/300; the app check; a rebuild from an empty
   work folder, byte for byte.
+
+## SilverStar
+
+136 trails (122 + 14; three of them terrain parks) · British Columbia · three panels: Front Side, Back Side (Putnam
+Creek), Alder Point · areas: the trail report's sectors (Comet, Attridge, Silver Woods, Putnam Creek, Silver Queen) ·
+`tools/trailmap/resorts/silverstar/`.
+
+- **Source:** the 2025-26 PDF the resort's winter maps page links (plain curl, 5.8 MB; skimap.org's map 36748), still its
+  current one on 2026-12-30. SHA-256 checked. It embeds three flattened JPEGs (2848x1801, 2790x2035 and 885x801 px)
+  with every line, symbol and name painted in, under a few vectors (titles, notes, the uphill route): the images are
+  taken out as they are and cut to their maps (`resort.BOX`), so nothing is resampled.
+- **Route (Powder Mountain's, recipe G, step 5):** the lines are solid, about 5 px wide, in inks the painting has too
+  (black trees, blue shade), so colour alone doesn't find them. Points were read on ruled crops at 4x, each is moved at
+  most 4 px onto its line (`snap`), and the way between two is routed on the distance from the ink, never more than 8 px
+  from the straight way. A name stands in a gap of its line: symbol and name are joined straight, unless the line shows
+  beside the name (Wee Willie, Uncle Buck, Minerva and a few more): then the points are the line's and the label's place
+  is in `BESIDE`. A point read close beside a black name can snap to one of its letters: a straight gap (`None`)
+  past the name is the cure.
+- **Truth:** the lift and trail status page (`report.json`: 138 rows; `status_report.py`). Every rating agrees with
+  the printed symbol. The map's spelling is kept where the report has another (`ELSEWHERE`: Fast Back, Sore Back, Bus Back,
+  Abbot's Gulch and others); Big Dipper's two halves there are one run here, and the uphill track is no run.
+- **Shared stretches** are the runs' OpenStreetMap has them on: Shooting Star has the top it shares with North Star.
+- **No line:** eleven glades and Abbott's Gulch are markers at their symbols, Start Park and Bannister Park at their
+  signs; Sunny Glades, Spruce Meadows and Gopher Glades are the stretch along the name written down their slope.
+- **Three panels, one list:** the inset draws the back side's right end larger, so its 21 runs have an overlay on both; the
+  six ways round from the summit are on the front and the back.
+- **Not runs:** the red dashed access traverse at Alder Point, the yellow uphill route, the beginner zone's carpet, the
+  short black link between Where's Bob and Stardust, and the green line from the Silver Woods chair to the village, which
+  has no name on the map (OpenStreetMap: Silverwoods Skiway).
+- **A line that closes on itself** (SilverStar Terrain Park's loop) must not end on its first point: the simplifier makes a
+  point of it and the run has no overlay. Its ends stay 3 px apart; `check_lines.py` lists such runs (`EMPTY`).
+- **Heights:** Comet's top is the printed summit; the others' are their highest lift's (`lift_tops.py`, SRTM).
+- **Rebuild:** `tools/trailmap/resorts/silverstar/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay, on 4x tiles of the three maps (`overlay_tiles.py`); `check_lines.py`: no routed stretch off
+  its ink but short ones where a lift, a sign or another line covers it, each looked at on a crop; hover 461/461; the app
+  check; a rebuild from an empty work folder, byte for byte.
 
 ## Kicking Horse
 

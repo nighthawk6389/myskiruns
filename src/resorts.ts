@@ -240,6 +240,11 @@ export const RESORTS: ResortEntry[] = [
   ], ['Revelstoke Mountain Resort', 'RMR', 'Mount Mackenzie', 'Mt. Mackenzie', 'North Bowl', 'Greely Bowl', 'Selkirks', 'Canada', 'BC']),
   oneMap('big-white', 'Big White', 'British Columbia', () => import('./data/resorts/big-white/trails'),
     () => import('./data/resorts/big-white/trailPaths.json'), ['Big White Ski Resort', 'BWSR', 'Kelowna', 'Okanagan', 'Gem Lake', 'Happy Valley', 'Canada', 'BC']),
+  panels('silverstar', 'SilverStar', 'British Columbia', () => import('./data/resorts/silverstar/trails'), [
+    { id: 'front-side', name: 'Front Side', paths: () => import('./data/resorts/silverstar/panels/front-side/trailPaths.json') },
+    { id: 'back-side', name: 'Back Side', paths: () => import('./data/resorts/silverstar/panels/back-side/trailPaths.json') },
+    { id: 'alder-point', name: 'Alder Point', paths: () => import('./data/resorts/silverstar/panels/alder-point/trailPaths.json') },
+  ], ['SilverStar Mountain Resort', 'Silver Star', 'Vernon', 'Okanagan', 'Vance Creek', 'Putnam Creek', 'Silver Woods', 'Attridge', 'Comet', 'Canada', 'BC']),
   panels('kicking-horse', 'Kicking Horse', 'British Columbia', () => import('./data/resorts/kicking-horse/trails'), [
     { id: 'main', name: 'Full map', paths: () => import('./data/resorts/kicking-horse/panels/main/trailPaths.json') },
     { id: 'ridges', name: 'Ridges & Chutes', paths: () => import('./data/resorts/kicking-horse/panels/ridges/trailPaths.json') },

@@ -360,6 +360,18 @@ python3 -I tools/trailmap/reports/bigwhite_grooming.py work/big-white/report/pag
 
 118 rows under twelve lifts. Runs in upper and lower parts are listed once per part.
 
+## SilverStar
+
+The lift and trail status page fills its tables by script, a panel per sector and one for the terrain parks, a row per
+trail with its rating's icon (`black-` is the double diamond): saved from headless Chromium, read by the resort's own
+script, which shows what a later page changes.
+
+```bash
+node tools/trailmap/reports/fetch_page.cjs \
+  https://www.skisilverstar.com/the-mountain/weather-conditions/lift-trail-status/ work/silverstar/status_net
+python3 -I tools/trailmap/resorts/silverstar/status_report.py work/silverstar/status_net/page.html --date 2026-12-30
+```
+
 ## Revelstoke
 
 `https://www.revelstokemountainresort.com/mountain/conditions/lifts-grooming/` (plain curl) has a table of runs per lift

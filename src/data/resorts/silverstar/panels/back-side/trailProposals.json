@@ -1,0 +1,502 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "25-north": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "25 NORTH",
+   "note": "its group"
+  },
+  "aabye-road": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "AABYE ROAD",
+   "note": "its group"
+  },
+  "alder-point": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "ALDER POINT",
+   "note": "its group"
+  },
+  "aunt-gladys": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "AUNT GLADYS",
+   "note": "its group"
+  },
+  "bergerstrasse": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "BERGERSTRASSE",
+   "note": "its group"
+  },
+  "black-bear": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAR",
+   "note": "its group"
+  },
+  "black-pine": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "BLACK PINE",
+   "note": "its group"
+  },
+  "blue-moon": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "BLUE MOON",
+   "note": "its group"
+  },
+  "bon-diablo": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "BON DIABLO",
+   "note": "its group"
+  },
+  "broncos-pitch": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "BRONCO'S PITCH",
+   "note": "its group"
+  },
+  "caliper-ridge": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "CALIPER RIDGE",
+   "note": "its group"
+  },
+  "campbells-loop": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CAMPBELL'S LOOP",
+   "note": "its group"
+  },
+  "canntastic": {
+   "noLine": true,
+   "label": [
+    45.63,
+    35.99
+   ],
+   "confidence": "high"
+  },
+  "cat-man-do": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "CAT MAN DO",
+   "note": "its group"
+  },
+  "chute-5": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE 5",
+   "note": "its group"
+  },
+  "dandy-glades": {
+   "noLine": true,
+   "label": [
+    5.88,
+    64.51
+   ],
+   "confidence": "high"
+  },
+  "davidsons-delight": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "DAVIDSON'S DELIGHT",
+   "note": "its group"
+  },
+  "doognog": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "DOOGNOG",
+   "note": "its group"
+  },
+  "eldorado": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ELDORADO",
+   "note": "its group"
+  },
+  "eldorado-bumps": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "ELDORADO BUMPS",
+   "note": "its group"
+  },
+  "fearn-gully": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "FEARN GULLY",
+   "note": "its group"
+  },
+  "free-fall": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "FREE FALL",
+   "note": "its group"
+  },
+  "gong-show": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "GONG SHOW",
+   "note": "its group"
+  },
+  "gowabunga": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "GOWABUNGA",
+   "note": "its group"
+  },
+  "gypsy-queen": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "GYPSY QUEEN",
+   "note": "its group"
+  },
+  "head-wall": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "HEAD WALL",
+   "note": "its group"
+  },
+  "heres-joe": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "HERE'S JOE",
+   "note": "its group"
+  },
+  "high-lead": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "HIGH LEAD",
+   "note": "its group"
+  },
+  "hinky-heights": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "HINKY HEIGHTS",
+   "note": "its group"
+  },
+  "holy-smokes": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "HOLY SMOKES",
+   "note": "its group"
+  },
+  "hurtzwinkles-delight": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "HURTZWINKLE'S DELIGHT",
+   "note": "its group"
+  },
+  "judds-run": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "JUDD'S RUN",
+   "note": "its group"
+  },
+  "just-dandy": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "JUST DANDY",
+   "note": "its group"
+  },
+  "kassanova": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "KASSANOVA",
+   "note": "its group"
+  },
+  "kirkenheimer": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "KIRKENHEIMER",
+   "note": "its group"
+  },
+  "larch": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LARCH",
+   "note": "its group"
+  },
+  "last-chance": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "its group"
+  },
+  "minerva": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "MINERVA",
+   "note": "its group"
+  },
+  "montes-matrix": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MONTE'S MATRIX",
+   "note": "its group"
+  },
+  "nirvana": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "NIRVANA",
+   "note": "its group"
+  },
+  "no-knees": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "NO KNEES",
+   "note": "its group"
+  },
+  "normania": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "NORMANIA",
+   "note": "its group"
+  },
+  "northern-lights": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN LIGHTS",
+   "note": "its group"
+  },
+  "paradise-glades": {
+   "noLine": true,
+   "label": [
+    29.0,
+    73.41
+   ],
+   "confidence": "high"
+  },
+  "pipeline": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "PIPELINE",
+   "note": "its group"
+  },
+  "quicksilver": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "QUICKSILVER",
+   "note": "its group"
+  },
+  "raven": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "RAVEN",
+   "note": "its group"
+  },
+  "robilliards-rush": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "ROBILLIARD'S RUSH",
+   "note": "its group"
+  },
+  "robson-street": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "ROBSON STREET",
+   "note": "its group"
+  },
+  "russty-whistle": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "RUSSTY WHISTLE",
+   "note": "its group"
+  },
+  "spirit-bowl": {
+   "polylines": [
+    47,
+    48
+   ],
+   "confidence": "high",
+   "mapName": "SPIRIT BOWL",
+   "note": "its group"
+  },
+  "stardust": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "STARDUST",
+   "note": "its group"
+  },
+  "sunny-glades": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY GLADES",
+   "note": "its group"
+  },
+  "sunny-high": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY HIGH",
+   "note": "its group"
+  },
+  "sunny-ridge": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY RIDGE",
+   "note": "its group"
+  },
+  "three-wise-men": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "THREE WISE MEN",
+   "note": "its group"
+  },
+  "u2": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "U2",
+   "note": "its group"
+  },
+  "uncle-buck": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "UNCLE BUCK",
+   "note": "its group"
+  },
+  "wee-willie": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "WEE WILLIE",
+   "note": "its group"
+  },
+  "wheres-bob": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "WHERE'S BOB",
+   "note": "its group"
+  },
+  "white-elephant": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "WHITE ELEPHANT",
+   "note": "its group"
+  },
+  "zypper": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "ZYPPER",
+   "note": "its group"
+  }
+ }
+}
