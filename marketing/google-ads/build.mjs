@@ -735,6 +735,20 @@ const RESORT_ADS = {
     negatives: ['village', 'hotel', 'lodging', 'condo', 'chalet', 'golf', 'hiking', 'randonnee', 'luge',
       'ironman', 'casino', 'parc national', 'national park', 'camping', 'webcam', 'jobs', 'emploi'],
   },
+  gore: {
+    short: 'Gore Mountain',
+    path: 'Gore-Mountain',
+    area: 'Gore to North Creek',
+    // bare "gore" is films and a surname: only with the mountain
+    names: ['gore mountain', 'gore mtn'],
+    keywords: [
+      ['gore ski map', 'phrase'],
+      ['gore ski trails', 'phrase'],
+    ],
+    // the summer (hiking, the mountain bikes, the fall gondola rides), lodging, the garnet mine
+    negatives: ['hiking', 'mountain bike', 'summer', 'fall', 'foliage', 'hotel', 'lodging', 'cabins', 'rental', 'jobs',
+      'webcam', 'wedding', 'garnet', 'al gore', 'movie'],
+  },
 };
 
 /** Keywords for a resort's names: the first gets the full set. */

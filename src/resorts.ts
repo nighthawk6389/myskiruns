@@ -232,6 +232,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'south', name: 'South Side & Soleil', paths: () => import('./data/resorts/mont-tremblant/panels/south/trailPaths.json') },
     { id: 'north', name: 'North Side & Edge', paths: () => import('./data/resorts/mont-tremblant/panels/north/trailPaths.json') },
   ], ['Tremblant', 'Mont Tremblant', 'Mount Tremblant', 'Versant Sud', 'Versant Nord', 'Versant Soleil', 'Le Edge', 'The Edge', 'Laurentians', 'Laurentides', 'Québec', 'Canada', 'QC']),
+  oneMap('gore', 'Gore Mountain', 'New York', () => import('./data/resorts/gore/trails'), () => import('./data/resorts/gore/trailPaths.json'),
+    ['Gore', 'North Creek Ski Bowl', 'Little Gore Mountain', 'Burnt Ridge Mountain', 'Bear Mountain', 'Topridge', 'North Creek', 'Adirondacks', 'ORDA', 'NY']),
 ];
 
 export const DEFAULT_RESORT = RESORTS[0];

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Ski-run tracker for fifty-four resorts (React 19 + TS + Vite). The hard part is
+Ski-run tracker for fifty-five resorts (React 19 + TS + Vite). The hard part is
 putting a clickable, correctly *named* overlay on each trail of each resort's
 map (`public/maps/<id>.jpg`, or `<id>-<panel>.jpg` for a map in several panels
 such as Vail's). Read `docs/trail-map-playbook.md` before labeling another
@@ -43,7 +43,8 @@ the already-assigned path (that is circular).
   for detection, the map read on crops and each line routed along the painted
   one (`route_trace.py`, Whitefish, Jackson Hole, Snowbird); with
   runs painted as slopes with no line, the stretch along each printed name
-  (Heavenly, Schweitzer: its names from its interactive maps' groups). The
+  (Heavenly, Schweitzer: its names from its interactive maps' groups), or
+  the middle of each slope where the painting comes without its overprint (`slope_trace.py`, Gore). The
   printed symbol is the difficulty.
 - Works: naming the pieces by reading them. Either numbered-tile readers
   (Claude sub-agents) or Claude itself on review tiles, recording each
@@ -79,7 +80,7 @@ the already-assigned path (that is circular).
   export of its map's artwork, registered on the current image, and Deer
   Valley's an earlier one registered on the later flattened image, and Beaver Creek's 2023 export on this season's
   CDN image, and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
-  names) on its CDN image, and Stratton's 2020-21 export on its flattened 2025-26 PDF, and Sun Valley's
+  names) on its CDN image, and Stratton's 2020-21 export on its flattened 2025-26 PDF, and Gore's 2022-23 one on its, and Sun Valley's
   2023-24 exports on this season's two images (their least-difficult-way-down dots the cat tracks' lines); Steamboat
   has no PDF: its interactive map's SVG is the vector layer, and so are Snowshoe's (an image only), Solitude's (a flattened PDF) and Loon's (an image that draws no lines); Mammoth's PDF draws
   no trail lines: its interactive maps' SVGs give them; Aspen Mountain's and

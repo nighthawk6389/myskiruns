@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's fifty-four resorts got their overlays, written so the next resort (or the next season of one of
+How the app's fifty-five resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -198,7 +198,7 @@ outside their clip (last season's names left in the file: drop them), names on l
    it the symbol printed by it (`SYMBOL_OF`).
 3. Then A's steps 5-7. Expect more pieces to settle on crops: centre lines fork at junctions.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly, Beaver Creek, Mount Snow, Stratton, Sun Valley; Deer Valley the other way round)
+### D. An older export registered on this season's map (Wildcat, Heavenly, Beaver Creek, Mount Snow, Stratton, Sun Valley, Gore; Deer Valley the other way round)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -227,6 +227,10 @@ image's run-coloured pixels the old page has none of (`new_lines.py`). Then, in 
 moved or shortened (`MOVED`: the old label's characters spaced along the new label's line), new (`NEW_LABELS`,
 `NEW_SYMBOLS`); in `decisions.py`, the old strokes no longer drawn (`UNNAMED`) and the lines drawn anew (`TRACED`,
 `trace_ink.py` along the line's colour). A line that runs past the new image's edge is trimmed to it (`TRIMS`).
+
+An export may hold the painting as an image of its own, without lines, names or symbols (Gore, 2022-23). Take it out
+too: on it a run painted as a white slope with no line can be traced down its middle (`slope_trace.py`, a few points
+read on crops per run), where names and lift lines on the finished map would push the path aside.
 
 ### E. Names you can't extract (start from Okemo; Sugarbush)
 
@@ -291,6 +295,7 @@ names really are paint:
 | a gap in the print, but the stroke runs on whole under the name (its white halo hides it: a piece's points lie inside the name's box) | `MATCH_ENDS = False` with `ALONG_FIRST`, `ALONG_NEAREST`, `ALONG_SHORT` and `SYMBOL_ON_LINE`: the line under the letters is the name's; matching by line ends here names a run after its neighbour. Add `WHOLE_LINES` so `trails:apply` joins only ends that touch: it otherwise bridges the tops of two branches | Sun Peaks, Banff Sunshine |
 | symbols holding the run's number, some beside another run's name | `symbols.json` with each symbol's `group` (the number looked up in the map's key) and `GROUPED = True`: a symbol rates its own run, not the nearest name | Banff Sunshine |
 | overlays a constant step off the lines, or every line and name listed twice: the page places its artwork twice, each time cropped to another part, and the PDF lists both in full | `--seq A,B` (`extract_pdf_vectors.py`, `pdf_glyphs.py collect`) and the labels' `seq`: each panel from its own placing. Test it: line points against the render's colour | Mont-Tremblant |
+| runs painted as white slopes between trees, with no line, and the painting to be had without its overprint | `slope_trace.py` down each slope from a few points; the paths go in as pieces with their run's `name` and `GROUPED = True`; a slope as wide as it is long takes the points themselves | Gore |
 | names printed beside their line as well as in gaps | `NO_STRETCH_BESIDE = True` | Park City, Big Sky |
 | names between parallel lines | `ALONG_NEAREST = True` | Sunday River's inset |
 | the name's own line is the one it runs along, symbol at one end | `ALONG_FIRST = True` | Big Sky, Heavenly |
@@ -369,7 +374,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the fifty-four resorts settled, so the next ones come out alike:
+What the fifty-five resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -430,6 +435,11 @@ Each settles a question only together with a crop of the map: a decision says wh
 2. New artwork: redo the resort from step 5 of the process, using its folder as the template; a person's reviews
    of trails that are unchanged carry over (their ids stay), Claude's decisions do not.
 3. Then the audits and checks as for a new resort, and the header's "as of" notes (report date, edition).
+
+**Waiting for this** (found 2026-12-30, when every resort was rebuilt from its site; the app's data is unaffected, only a
+rebuild from an empty work folder stops): Loon (its PDF is a 404 now), Crystal Mountain (a 2026-27 map is out; the
+Northway inset re-encoded), Big Bear (Snow Summit's image), Steamboat (the 2026-27 image) and Schweitzer (Schweitzer
+Bowl's image).
 
 ## To fix one trail
 
@@ -549,6 +559,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/snap_trace.py` | A few rough points read off a grid crop snapped onto the painted line: a stretch the extraction missed |
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
 | `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Whitefish, Jackson Hole) |
+| `tools/trailmap/slope_trace.py` | The counterpart for a run painted as a slope with no line: the middle of the white cut between a few points, as a module (`Slopes(image).trace(points)`) or alone with `--show` (Gore). Give it the painting without its overprint: names and lift lines are obstacles to it |
 | `scripts/lib/lineDetector.mjs`, `scripts/tracePolylines.mjs`, `scripts/evaluateLines.mjs` | Killington's colour-line detector, its vectorisation into pieces, and its ground-truth score (`npm run lines:eval`) |
 
 **Names and symbols**
@@ -691,6 +702,7 @@ give the same.
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
+| [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
 
 ## Killington
 
@@ -2658,6 +2670,37 @@ map) · `tools/trailmap/resorts/mt-hood-meadows/`.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 60 and 51 cells); symbols on their overlays but Nansen Bas'
   and La Carriole's, printed beside their lines (`symbol_audit.py`); hover on both panels; the app check; a rebuild from
   an empty work folder, byte for byte.
+
+## Gore
+
+108 trails (81 + 27 glades) · New York · one map · areas: the map's seven (Straight Brook, High Peaks, Topridge,
+Northwoods, North Side, Burnt Ridge Mountain, North Creek Ski Bowl) · `tools/trailmap/resorts/gore/`.
+
+- **Source:** skimap.org's archive (plain curl; SHA-256s checked): goremountain.com answers scripts with a challenge
+  page and was left alone. The 2025-26 PDF (map 36591) is flattened, its second page one image: the map image at 3.4
+  px/pt. The 2022-23 one (map 23116) is the same VistaMap painting with live strokes, names in outlined letters
+  (`letters.json`), symbols, and the painting without any of them as an image of its own (xref 18, 5410 x 3164).
+- **Route (recipe D):** the 2022-23 page registered on this season's image (`AFFINE`: 1361 inliers, median 0.54 px).
+  Its 0.8 to 2.05 pt strokes give about half the runs a line; the other half are white slopes between trees with none.
+  `slopes.py` has a few points down each of these, read on crops, and `slope_trace.py` runs the middle of the slope
+  through them on the bare painting: 51 slopes, pieces with their run's name (`GROUPED`). Two wide open ones (The
+  Arena, Village Slopes) take the points themselves (`OPEN`).
+- **What this season prints otherwise** (`GONE`, `NEW_LABELS`, `NEW_SYMBOLS`, `TRACED`): Bear Cub Run's line and name
+  drawn anew, Half 'n' Half a run and no longer a glade, Otter Slide Glades, The Trench and Forever Wild moved or longer,
+  the parks' sizes (SM/MD, L/XL) replaced by orange pills, 2B without its line, the Ski Bowl's freestyle course gone.
+- **Symbols:** a double diamond is one black fill of 8 lines, and so is a letter T: told apart by the ratio of its sides
+  (`prepare.py`), or 71 T's come out as double diamonds. A run with a park prints a pill and its square.
+- **Truth:** the legend of the 2024-25 map (map 29926), live text with every run and its symbol: `legend.py` checks
+  `resort.LIST` against it (108 runs, no difference). The counts agree with the area badges on this season's map, and
+  every printed symbol with the list.
+- **Decisions** (`decisions.py`): 26 pieces settled on crops, three cuts where one stroke carries two runs (Sunway and
+  Lower Sunway at Otter Slide's top, Wild Air and Pot Luck below the cross course, 3B and Quicksilver where they meet),
+  all as OpenStreetMap has them; the stroke on from the cross course has no name there and is taken as Wild Air's.
+- **Glades:** no line printed: markers at their names.
+- **Rebuild:** `tools/trailmap/resorts/gore/regen.sh`; `show_slopes.py` draws the slopes' check crops.
+- **Checked:** every overlay on crops (`overlay_audit.py`, 108 cells); symbols on their overlays but The Loop's and Half
+  'n' Half's, printed 10 and 12 px beside theirs (`symbol_audit.py`); hover; the app check; a rebuild from an empty work
+  folder, byte for byte.
 
 # Part 4. Methods in detail
 

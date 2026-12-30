@@ -1,0 +1,933 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "chatiemac": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "CHATIEMAC",
+   "note": "its group"
+  },
+  "chatiemac-glades": {
+   "noLine": true,
+   "label": [
+    5.93,
+    24.24
+   ],
+   "confidence": "high"
+  },
+  "dell": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "DELL",
+   "note": "its group"
+  },
+  "double-barrel": {
+   "noLine": true,
+   "label": [
+    11.46,
+    15.3
+   ],
+   "confidence": "high"
+  },
+  "hawkeye": {
+   "polylines": [
+    19,
+    20,
+    63,
+    123
+   ],
+   "confidence": "high",
+   "mapName": "HAWKEYE",
+   "note": "end of Hawkeye | checked on a crop | symbol of Hawkeye | along its printed name"
+  },
+  "headwaters": {
+   "polylines": [
+    23,
+    24,
+    124
+   ],
+   "confidence": "high",
+   "mapName": "HEADWATERS",
+   "note": "checked on a crop | end of Headwaters | along its printed name"
+  },
+  "lies": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "LIES",
+   "note": "its group"
+  },
+  "mica": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "MICA",
+   "note": "its group"
+  },
+  "mineshaft-glades": {
+   "noLine": true,
+   "label": [
+    18.16,
+    15.93
+   ],
+   "confidence": "high"
+  },
+  "open-pit": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "OPEN PIT",
+   "note": "checked on a crop"
+  },
+  "straight-brook-glades": {
+   "noLine": true,
+   "label": [
+    9.11,
+    20.0
+   ],
+   "confidence": "high"
+  },
+  "the-glen": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "THE GLEN",
+   "note": "its group"
+  },
+  "the-narrows": {
+   "noLine": true,
+   "label": [
+    14.32,
+    22.12
+   ],
+   "confidence": "high"
+  },
+  "the-rumor": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "THE RUMOR",
+   "note": "its group"
+  },
+  "upper-darby": {
+   "polylines": [
+    29,
+    30
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DARBY",
+   "note": "end of Upper Darby | symbol of Upper Darby"
+  },
+  "birch-bark-alley": {
+   "noLine": true,
+   "label": [
+    25.25,
+    23.56
+   ],
+   "confidence": "high"
+  },
+  "cloud": {
+   "polylines": [
+    12,
+    13,
+    122
+   ],
+   "confidence": "high",
+   "mapName": "CLOUD",
+   "note": "end of Cloud | symbol of Cloud | along its printed name"
+  },
+  "darby-woods": {
+   "noLine": true,
+   "label": [
+    22.71,
+    18.56
+   ],
+   "confidence": "high"
+  },
+  "dark-side-glades": {
+   "noLine": true,
+   "label": [
+    25.08,
+    17.12
+   ],
+   "confidence": "high"
+  },
+  "hullabaloo": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "HULLABALOO",
+   "note": "its group"
+  },
+  "little-cloud": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE CLOUD",
+   "note": "its group"
+  },
+  "lower-cloud-traverse": {
+   "polylines": [
+    10,
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CLOUD TRAVERSE",
+   "note": "checked on a crop"
+  },
+  "lower-darby": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DARBY",
+   "note": "checked on a crop"
+  },
+  "lower-steilhang": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LOWER STEILHANG",
+   "note": "checked on a crop"
+  },
+  "lower-wood-in-traverse": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WOOD IN TRAVERSE",
+   "note": "checked on a crop"
+  },
+  "macintyre-glades": {
+   "noLine": true,
+   "label": [
+    19.05,
+    11.1
+   ],
+   "confidence": "high"
+  },
+  "santanoni": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "SANTANONI",
+   "note": "its group"
+  },
+  "upper-steilhang": {
+   "polylines": [
+    21,
+    22,
+    121
+   ],
+   "confidence": "high",
+   "mapName": "UPPER STEILHANG",
+   "note": "checked on a crop | symbol of Upper Steilhang | along its printed name"
+  },
+  "wood-lot-north": {
+   "polylines": [
+    27,
+    76
+   ],
+   "confidence": "high",
+   "mapName": "WOOD LOT NORTH",
+   "note": "continuation | its group"
+  },
+  "wood-lot-south": {
+   "polylines": [
+    16,
+    17,
+    125
+   ],
+   "confidence": "high",
+   "mapName": "WOOD LOT SOUTH",
+   "note": "checked on a crop | symbol of Wood Lot South | along its printed name"
+  },
+  "woodchuck": {
+   "polylines": [
+    18,
+    28,
+    126
+   ],
+   "confidence": "high",
+   "mapName": "WOODCHUCK",
+   "note": "symbol of Woodchuck | end of Woodchuck | along its printed name"
+  },
+  "cave-glades": {
+   "noLine": true,
+   "label": [
+    15.71,
+    24.41
+   ],
+   "confidence": "high"
+  },
+  "high-pines-glades": {
+   "noLine": true,
+   "label": [
+    15.88,
+    35.59
+   ],
+   "confidence": "high"
+  },
+  "kill-kare-glades": {
+   "noLine": true,
+   "label": [
+    15.95,
+    27.46
+   ],
+   "confidence": "high"
+  },
+  "lower-uncas": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "LOWER UNCAS",
+   "note": "its group"
+  },
+  "pine-knot": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "PINE KNOT",
+   "note": "its group"
+  },
+  "pinebrook-glades": {
+   "noLine": true,
+   "label": [
+    15.33,
+    25.68
+   ],
+   "confidence": "high"
+  },
+  "tannery": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "TANNERY",
+   "note": "its group"
+  },
+  "topridge": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "TOPRIDGE",
+   "note": "its group"
+  },
+  "uncas": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "UNCAS",
+   "note": "its group"
+  },
+  "1a": {
+   "polylines": [
+    100
+   ],
+   "confidence": "high",
+   "mapName": "1A",
+   "note": "its group"
+  },
+  "2b": {
+   "polylines": [
+    102
+   ],
+   "confidence": "high",
+   "mapName": "2B",
+   "note": "its group"
+  },
+  "3b": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "3B",
+   "note": "checked on a crop"
+  },
+  "bear-cub-run": {
+   "polylines": [
+    142,
+    144,
+    145,
+    146
+   ],
+   "confidence": "high",
+   "mapName": "BEAR CUB RUN",
+   "note": "along its printed name | traced along the drawn line"
+  },
+  "chatterbox-glades": {
+   "noLine": true,
+   "label": [
+    26.17,
+    54.03
+   ],
+   "confidence": "high"
+  },
+  "crystal": {
+   "polylines": [
+    0,
+    105
+   ],
+   "confidence": "high",
+   "mapName": "CRYSTAL",
+   "note": "symbol of Crystal | its group"
+  },
+  "fairview": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "FAIRVIEW",
+   "note": "its group"
+  },
+  "forever-wild": {
+   "noLine": true,
+   "label": [
+    31.55,
+    58.77
+   ],
+   "confidence": "high"
+  },
+  "foxlair": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "FOXLAIR",
+   "note": "its group"
+  },
+  "jamboree": {
+   "polylines": [
+    49,
+    50,
+    140
+   ],
+   "confidence": "high",
+   "mapName": "JAMBOREE",
+   "note": "end of Jamboree | symbol of Jamboree | along its printed name"
+  },
+  "jibland": {
+   "polylines": [
+    3,
+    4
+   ],
+   "confidence": "high",
+   "mapName": "JIBLAND",
+   "note": "symbol of Jibland | checked on a crop"
+  },
+  "jug-handle": {
+   "polylines": [
+    99
+   ],
+   "confidence": "high",
+   "mapName": "JUG HANDLE",
+   "note": "its group"
+  },
+  "little-dipper": {
+   "polylines": [
+    97
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DIPPER",
+   "note": "its group"
+  },
+  "lower-sleighride": {
+   "polylines": [
+    56,
+    57,
+    133
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SLEIGHRIDE",
+   "note": "checked on a crop | along its printed name"
+  },
+  "lower-sunway": {
+   "polylines": [
+    32,
+    118,
+    141
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SUNWAY",
+   "note": "checked on a crop | symbol of Lower Sunway | along its printed name"
+  },
+  "otter-slide": {
+   "polylines": [
+    94
+   ],
+   "confidence": "high",
+   "mapName": "OTTER SLIDE",
+   "note": "its group"
+  },
+  "otter-slide-glades": {
+   "noLine": true,
+   "label": [
+    17.13,
+    60.72
+   ],
+   "confidence": "high"
+  },
+  "petes-paradise": {
+   "polylines": [
+    95
+   ],
+   "confidence": "high",
+   "mapName": "PETE'S PARADISE",
+   "note": "its group"
+  },
+  "pot-luck": {
+   "polylines": [
+    62,
+    119,
+    136
+   ],
+   "confidence": "high",
+   "mapName": "POT LUCK",
+   "note": "end of Pot Luck | checked on a crop | along its printed name"
+  },
+  "quicksilver": {
+   "polylines": [
+    93,
+    120
+   ],
+   "confidence": "high",
+   "mapName": "QUICKSILVER",
+   "note": "its group | checked on a crop"
+  },
+  "ruby-run": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "RUBY RUN",
+   "note": "its group"
+  },
+  "showcase": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "SHOWCASE",
+   "note": "its group"
+  },
+  "starting-gate": {
+   "polylines": [
+    5,
+    6,
+    143
+   ],
+   "confidence": "high",
+   "mapName": "STARTING GATE",
+   "note": "symbol of Starting Gate | checked on a crop | along its printed name"
+  },
+  "sunway": {
+   "polylines": [
+    33,
+    34,
+    132
+   ],
+   "confidence": "high",
+   "mapName": "SUNWAY",
+   "note": "end of Sunway | checked on a crop | along its printed name"
+  },
+  "the-arena": {
+   "polylines": [
+    103
+   ],
+   "confidence": "high",
+   "mapName": "THE ARENA",
+   "note": "its group"
+  },
+  "the-trench": {
+   "noLine": true,
+   "label": [
+    28.69,
+    38.81
+   ],
+   "confidence": "high"
+  },
+  "tower-6": {
+   "polylines": [
+    101
+   ],
+   "confidence": "high",
+   "mapName": "TOWER 6",
+   "note": "its group"
+  },
+  "twin-fawns": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "TWIN FAWNS",
+   "note": "its group"
+  },
+  "twister": {
+   "polylines": [
+    25,
+    26,
+    128
+   ],
+   "confidence": "high",
+   "mapName": "TWISTER",
+   "note": "end of Twister | symbol of Twister | along its printed name"
+  },
+  "twister-glades": {
+   "noLine": true,
+   "label": [
+    36.47,
+    50.47
+   ],
+   "confidence": "high"
+  },
+  "upper-sleighride": {
+   "polylines": [
+    54,
+    55,
+    129
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SLEIGHRIDE",
+   "note": "symbol of Upper Sleighride | end of Upper Sleighride | along its printed name"
+  },
+  "ward-hill": {
+   "polylines": [
+    96
+   ],
+   "confidence": "high",
+   "mapName": "WARD HILL",
+   "note": "its group"
+  },
+  "wild-air": {
+   "polylines": [
+    58,
+    59,
+    60,
+    134
+   ],
+   "confidence": "high",
+   "mapName": "WILD AIR",
+   "note": "symbol of Wild Air | checked on a crop | end of Wild Air | along its printed name"
+  },
+  "hedges": {
+   "polylines": [
+    11,
+    14,
+    51,
+    130,
+    131
+   ],
+   "confidence": "high",
+   "mapName": "HEDGES",
+   "note": "symbol of Hedges | end of Hedges | along its printed name"
+  },
+  "north-star": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "NORTH STAR",
+   "note": "its group"
+  },
+  "pete-gay": {
+   "polylines": [
+    9,
+    36,
+    127
+   ],
+   "confidence": "high",
+   "mapName": "PETE GAY",
+   "note": "checked on a crop | end of Pete Gay | along its printed name"
+  },
+  "powder-pass": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "POWDER PASS",
+   "note": "its group"
+  },
+  "rabbit-run": {
+   "noLine": true,
+   "label": [
+    35.2,
+    37.84
+   ],
+   "confidence": "high"
+  },
+  "sleeping-bear": {
+   "polylines": [
+    90
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPING BEAR",
+   "note": "its group"
+  },
+  "tahawus": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "TAHAWUS",
+   "note": "its group"
+  },
+  "tahawus-glades": {
+   "noLine": true,
+   "label": [
+    41.21,
+    40.13
+   ],
+   "confidence": "high"
+  },
+  "the-loop": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "THE LOOP",
+   "note": "its group"
+  },
+  "upper-wood-in": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WOOD IN",
+   "note": "its group"
+  },
+  "wood-out": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "WOOD OUT",
+   "note": "its group"
+  },
+  "abenaki-glades": {
+   "noLine": true,
+   "label": [
+    55.05,
+    41.95
+   ],
+   "confidence": "high"
+  },
+  "backwoods": {
+   "polylines": [
+    112
+   ],
+   "confidence": "high",
+   "mapName": "BACKWOODS",
+   "note": "its group"
+  },
+  "barkeater-glades": {
+   "noLine": true,
+   "label": [
+    55.48,
+    44.53
+   ],
+   "confidence": "high"
+  },
+  "boreas-glades": {
+   "noLine": true,
+   "label": [
+    54.69,
+    46.95
+   ],
+   "confidence": "high"
+  },
+  "cedars-traverse": {
+   "polylines": [
+    44,
+    45,
+    109
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR'S TRAVERSE",
+   "note": "symbol of Cedar's Traverse | continuation | its group"
+  },
+  "cirque-glades": {
+   "noLine": true,
+   "label": [
+    50.55,
+    54.87
+   ],
+   "confidence": "high"
+  },
+  "eagles-nest-crossover": {
+   "polylines": [
+    7,
+    40,
+    43,
+    108
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE'S NEST CROSSOVER",
+   "note": "checked on a crop | symbol of Eagle's Nest Crossover | continuation | its group"
+  },
+  "echo": {
+   "polylines": [
+    106
+   ],
+   "confidence": "high",
+   "mapName": "ECHO",
+   "note": "its group"
+  },
+  "paradox": {
+   "polylines": [
+    41,
+    42,
+    110
+   ],
+   "confidence": "high",
+   "mapName": "PARADOX",
+   "note": "continuation | symbol of Paradox | its group"
+  },
+  "sagamore": {
+   "polylines": [
+    111
+   ],
+   "confidence": "high",
+   "mapName": "SAGAMORE",
+   "note": "its group"
+  },
+  "sagamore-glades": {
+   "noLine": true,
+   "label": [
+    55.6,
+    62.58
+   ],
+   "confidence": "high"
+  },
+  "the-gully": {
+   "polylines": [
+    107
+   ],
+   "confidence": "high",
+   "mapName": "THE GULLY",
+   "note": "its group"
+  },
+  "twisters-little-sister": {
+   "polylines": [
+    104
+   ],
+   "confidence": "high",
+   "mapName": "TWISTER'S LITTLE SISTER",
+   "note": "its group"
+  },
+  "46er": {
+   "polylines": [
+    52,
+    53,
+    138
+   ],
+   "confidence": "high",
+   "mapName": "46ER",
+   "note": "symbol of 46er | end of 46er | along its printed name"
+  },
+  "half-n-half": {
+   "polylines": [
+    115
+   ],
+   "confidence": "high",
+   "mapName": "HALF 'N' HALF",
+   "note": "its group"
+  },
+  "hudson": {
+   "polylines": [
+    116
+   ],
+   "confidence": "high",
+   "mapName": "HUDSON",
+   "note": "its group"
+  },
+  "jjs-glades": {
+   "noLine": true,
+   "label": [
+    78.88,
+    63.86
+   ],
+   "confidence": "high"
+  },
+  "moxham": {
+   "polylines": [
+    1,
+    2,
+    139
+   ],
+   "confidence": "high",
+   "mapName": "MOXHAM",
+   "note": "symbol of Moxham | end of Moxham | along its printed name"
+  },
+  "peaceful-valley": {
+   "polylines": [
+    8,
+    46,
+    47,
+    135,
+    137
+   ],
+   "confidence": "high",
+   "mapName": "PEACEFUL VALLEY",
+   "note": "symbol of Peaceful Valley | checked on a crop | end of Peaceful Valley | along its printed name"
+  },
+  "pipeline-traverse": {
+   "polylines": [
+    37,
+    38,
+    39
+   ],
+   "confidence": "high",
+   "mapName": "PIPELINE TRAVERSE",
+   "note": "checked on a crop"
+  },
+  "ski-bowl-glades": {
+   "noLine": true,
+   "label": [
+    84.33,
+    61.23
+   ],
+   "confidence": "high"
+  },
+  "the-oak-ridge-trail": {
+   "polylines": [
+    114
+   ],
+   "confidence": "high",
+   "mapName": "THE OAK RIDGE TRAIL",
+   "note": "its group"
+  },
+  "the-peace-pipe": {
+   "polylines": [
+    113
+   ],
+   "confidence": "high",
+   "mapName": "THE PEACE PIPE",
+   "note": "its group"
+  },
+  "village-slopes": {
+   "polylines": [
+    117
+   ],
+   "confidence": "high",
+   "mapName": "VILLAGE SLOPES",
+   "note": "its group"
+  }
+ }
+}

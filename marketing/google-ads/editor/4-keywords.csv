@@ -741,6 +741,18 @@ Trail Maps - East,Mont-Tremblant,mount tremblant trail map,Phrase,Enabled
 Trail Maps - East,Mont-Tremblant,mount tremblant ski map,Phrase,Enabled
 Trail Maps - East,Mont-Tremblant,carte des pistes tremblant,Phrase,Enabled
 Trail Maps - East,Mont-Tremblant,tremblant north side map,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore mountain trail map,Exact,Enabled
+Trail Maps - East,Gore Mountain,gore mountain ski map,Exact,Enabled
+Trail Maps - East,Gore Mountain,gore mountain trail map,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore mountain ski map,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore mountain ski trails,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore mountain trail list,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore mountain run map,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore mtn trail map,Exact,Enabled
+Trail Maps - East,Gore Mountain,gore mtn trail map,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore mtn ski map,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore ski map,Phrase,Enabled
+Trail Maps - East,Gore Mountain,gore ski trails,Phrase,Enabled
 Ski Run Tracker,Ski Run Tracker,ski run tracker,Exact,Enabled
 Ski Run Tracker,Ski Run Tracker,ski trail tracker,Exact,Enabled
 Ski Run Tracker,Ski Run Tracker,track ski runs,Exact,Enabled

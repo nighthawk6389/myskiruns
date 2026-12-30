@@ -15,7 +15,7 @@ The resort's folder holds
                 where they apply (the other resort folders use them): JOIN_GAP, MATCH_ENDS, ALONG_SHORT,
                 ALONG_NEAREST, SYMBOL_CENTRE, CUT_AT_SYMBOLS, SYMBOL_OFF_LINE, LOOSE_SYMBOLS, ON_CIRCLE, SYMBOL_OF,
                 DEFAULT_SYMBOL, RATING, COLOR_SYMBOL, AS_PRINTED, AREA_OF, SPLIT, GLADE_LINES, NO_STRETCH_BESIDE,
-                RENAME_AT, NOT_GLADES, NAMES, ALONG_FIRST, GROUPED (pieces and symbols that carry their trail's
+                RENAME_AT, NOT_GLADES, NOT_PARKS, NAMES, ALONG_FIRST, GROUPED (pieces and symbols that carry their trail's
                 name: an interactive map's groups, Steamboat; symbols numbered as in the map's key, Banff Sunshine),
                 WHOLE_LINES (every run's line is drawn whole: trails:apply joins only ends that touch); in a map in
                 panels' top resort.py, MARK_ON_EACH (a name with no line gets its marker on every panel printing it)

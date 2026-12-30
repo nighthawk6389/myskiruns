@@ -1,0 +1,18 @@
+// Gore Mountain's 2025-26 trail map (VistaMap's painting): the resort's PDF
+// is flattened, its second page one image, the map image. Its lines, names
+// and symbols come from the 2022-23 export of the same painting (skimap.org
+// map 23116), registered on this season's image. About half the runs have a
+// drawn line; the others are white slopes with none, and their overlays run
+// down the middle of each slope, traced on the export's bare painting
+// (slopes.py). What this season prints otherwise was read on crops: Bear Cub
+// Run's line and name drawn anew, Half 'n' Half now a run and not a glade,
+// orange pills in place of the parks' sizes, 2B with no line. Names and
+// ratings are the legend's of the 2024-25 map (81 trails and 27 glades, the
+// counts on this map's area badges), and every printed symbol agrees with
+// it. Where one line carries two runs, or a run goes on past a junction,
+// OpenStreetMap's runs settled it (decisions.py). Glades print no line:
+// markers at their names. The runs with an orange park pill keep their
+// rating and are marked as terrain parks. Area elevations are the ones
+// printed on the map (Gore 3600, Bear 3200, Burnt Ridge 2735, Little Gore
+// 1900 feet); the North Side's is the top of its quad.
+// x/y/baseY/width are unused layout fields.
