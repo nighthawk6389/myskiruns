@@ -22,7 +22,9 @@ mkdir -p "$W"
 PAGE=https://www.crystalmountainresort.com/the-mountain/trail-maps
 MEDIA=https://www.crystalmountainresort.com/-/media/crystal
 export PLAYWRIGHT_PATH=${PLAYWRIGHT_PATH:-$(npm root -g)/playwright}
-[ -f "$W/crystal_2025-26.pdf" ] || node $T/fetch_pdf.cjs $PAGE \
+# (since the 2026-27 map replaced it on the site, the PDF is a 404 there: skimap.org keeps the same file, tried first)
+[ -f "$W/crystal_2025-26.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/crystal_2025-26.pdf" \
+  https://skimap.org/skimaps/view/45729 || node $T/fetch_pdf.cjs $PAGE \
   "$MEDIA/pdf-files/trail-maps/2025-trail-maps/crystal-winter-2425-trail-map-with-key-and-partner-bar-(2).pdf?rev=416881ea32124e0da980b6c6951ca34a" \
   "$W/crystal_2025-26.pdf"
 [ -f "$W/northway_2425.webp" ] || node $T/fetch_pdf.cjs $PAGE \

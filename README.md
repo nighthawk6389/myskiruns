@@ -5,11 +5,11 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Fifty resorts so far, 6,868 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Fifty-one resorts so far, 6,961 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Hunter Mountain, Wildcat Mountain, Loon Mountain, Sunday River, Sugarloaf, Snowshoe, Vail,
 Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat, Snowmass, Aspen
 Mountain, Buttermilk, Telluride, Crested Butte, Park City, Deer Valley, Snowbasin, Alta, Snowbird, Brighton,
-Solitude, Big Sky, Whitefish Mountain, Jackson Hole, Schweitzer, Sun Valley, Palisades Tahoe, Northstar, Heavenly,
+Solitude, Big Sky, Whitefish Mountain, Jackson Hole, Grand Targhee, Schweitzer, Sun Valley, Palisades Tahoe, Northstar, Heavenly,
 Mammoth Mountain, Big Bear, Mt. Bachelor, Mt. Hood Meadows, Crystal Mountain, Stevens Pass and Whistler Blackcomb.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
@@ -118,6 +118,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Big Sky | Montana | 323 (290 + 33) | 3 | three PDFs of strokes and text | `tools/trailmap/resorts/big-sky/regen.sh` |
 | Whitefish Mountain | Montana | 113 (76 + 37) | 3 | three small web JPEGs, no PDF: the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/whitefish/regen.sh` |
 | Jackson Hole | Wyoming | 142 (108 + 34) | 1 | one image, no PDF, thin lines blending into the snow: the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/jackson-hole/regen.sh` |
+| Grand Targhee | Wyoming | 93 (87 + 6) | 1 | PDF strokes and outlined names, each name in a gap of its line | `tools/trailmap/resorts/grand-targhee/regen.sh` |
 | Schweitzer | Idaho | 103 (96 + 7) | 2 | two images, no PDF, runs painted with no line: each run's overlay along its printed name, the names and symbols from the interactive maps, the cat tracks routed on their navy lines | `tools/trailmap/resorts/schweitzer/regen.sh` |
 | Sun Valley | Idaho | 133 (99 + 34) | 2 | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both artworks registered on them, the way down's dots the cat tracks' lines | `tools/trailmap/resorts/sun-valley/regen.sh` |
 | Palisades Tahoe | California | 247 (124 + 123) | 3 | three PDFs of strokes and outlined names | `tools/trailmap/resorts/palisades-tahoe/regen.sh` |

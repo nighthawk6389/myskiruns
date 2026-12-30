@@ -293,7 +293,8 @@ def labels(a):
         w, h = g['rect'][2] - g['rect'][0], g['rect'][3] - g['rect'][1]
         if a.rounded and '|' not in k and 'c' in k and 'l' in k:
             # corners rounded by short curves: the shape is its straight sides (all long; letters have short ones)
-            sides = [v for c, v in zip(k, s) if c == 'l']
+            # (a speck of line where the outline closes is no side: Grand Targhee's Wachabe Woods diamond)
+            sides = [v for c, v in zip(k, s) if c == 'l' and v > 0.002]
             if len(sides) in (4, 8) and min(sides) > 0.05 and sum(v for c, v in zip(k, s) if c == 'c') < 0.25:
                 k, s = 'l' * len(sides), sides
         if a.rect_squares and k == 'l' and g['col'] in a.square and max(w, h) < a.even * min(w, h):

@@ -1,0 +1,888 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "big-thunder": {
+   "polylines": [
+    24,
+    25,
+    230
+   ],
+   "confidence": "high",
+   "mapName": "BIG THUNDER",
+   "note": "end of Big Thunder | symbol of Big Thunder | along its printed name"
+  },
+  "crazy-horse": {
+   "polylines": [
+    22,
+    23,
+    196
+   ],
+   "confidence": "high",
+   "mapName": "CRAZY HORSE",
+   "note": "end of Crazy Horse | symbol of Crazy Horse | along its printed name"
+  },
+  "crazy-horse-woods": {
+   "polylines": [
+    125,
+    126,
+    225
+   ],
+   "confidence": "high",
+   "mapName": "CRAZY HORSE WOODS",
+   "note": "end of Crazy Horse Woods | symbol of Crazy Horse Woods | along its printed name"
+  },
+  "east-woods": {
+   "polylines": [
+    88,
+    89,
+    217
+   ],
+   "confidence": "high",
+   "mapName": "EAST WOODS",
+   "note": "end of East Woods | symbol of East Woods | along its printed name"
+  },
+  "happy-hunting-grounds": {
+   "polylines": [
+    34,
+    35,
+    269
+   ],
+   "confidence": "high",
+   "mapName": "HAPPY HUNTING GROUNDS",
+   "note": "checked on a crop | symbol of Happy Hunting Grounds | traced along the drawn line"
+  },
+  "headwall": {
+   "polylines": [
+    92,
+    93,
+    194
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALL",
+   "note": "end of Headwall | symbol of Headwall | along its printed name"
+  },
+  "headwall-traverse": {
+   "polylines": [
+    13,
+    14,
+    187
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALL TRAVERSE",
+   "note": "symbol of Headwall Traverse | end of Headwall Traverse | along its printed name"
+  },
+  "instructor-chute": {
+   "polylines": [
+    44,
+    45,
+    215
+   ],
+   "confidence": "high",
+   "mapName": "INSTRUCTOR CHUTE",
+   "note": "end of Instructor Chute | symbol of Instructor Chute | along its printed name"
+  },
+  "ladies-waist": {
+   "polylines": [
+    32,
+    33,
+    223
+   ],
+   "confidence": "high",
+   "mapName": "LADIES WAIST",
+   "note": "end of Ladies Waist | symbol of Ladies Waist | along its printed name"
+  },
+  "lightning-trees": {
+   "polylines": [
+    40,
+    41,
+    204
+   ],
+   "confidence": "high",
+   "mapName": "LIGHTNING TREES",
+   "note": "end of Lightning Trees | symbol of Lightning Trees | along its printed name"
+  },
+  "lost-groomers": {
+   "polylines": [
+    38,
+    39,
+    190
+   ],
+   "confidence": "high",
+   "mapName": "LOST GROOMERS",
+   "note": "end of Lost Groomers | symbol of Lost Groomers | along its printed name"
+  },
+  "midway-traverse": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MIDWAY TRAVERSE",
+   "note": "along Midway Traverse"
+  },
+  "nasty-gash": {
+   "polylines": [
+    46,
+    47,
+    221
+   ],
+   "confidence": "high",
+   "mapName": "NASTY GASH",
+   "note": "end of Nasty Gash | symbol of Nasty Gash | along its printed name"
+  },
+  "painted-pony": {
+   "polylines": [
+    36,
+    37,
+    192
+   ],
+   "confidence": "high",
+   "mapName": "PAINTED PONY",
+   "note": "end of Painted Pony | symbol of Painted Pony | along its printed name"
+  },
+  "patrol-chute": {
+   "polylines": [
+    42,
+    43,
+    199
+   ],
+   "confidence": "high",
+   "mapName": "PATROL CHUTE",
+   "note": "end of Patrol Chute | symbol of Patrol Chute | along its printed name"
+  },
+  "powder-reserve-traverse": {
+   "polylines": [
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    249
+   ],
+   "confidence": "high",
+   "mapName": "POWDER RESERVE TRAVERSE",
+   "note": "end of Powder Reserve Traverse | checked on a crop | symbol of Powder Reserve Traverse | along its printed name"
+  },
+  "rock-garden": {
+   "polylines": [
+    8,
+    9,
+    193
+   ],
+   "confidence": "high",
+   "mapName": "ROCK GARDEN",
+   "note": "end of Rock Garden | symbol of Rock Garden | along its printed name"
+  },
+  "sitting-bull-ridge": {
+   "polylines": [
+    182,
+    183,
+    205
+   ],
+   "confidence": "high",
+   "mapName": "SITTING BULL RIDGE",
+   "note": "end of Sitting Bull Ridge | symbol of Sitting Bull Ridge | along its printed name"
+  },
+  "six-shooter": {
+   "polylines": [
+    30,
+    31,
+    244
+   ],
+   "confidence": "high",
+   "mapName": "SIX SHOOTER",
+   "note": "end of Six Shooter | symbol of Six Shooter | along its printed name"
+  },
+  "slims-shot": {
+   "polylines": [
+    151,
+    152,
+    236
+   ],
+   "confidence": "high",
+   "mapName": "SLIM'S SHOT",
+   "note": "end of Slim's Shot | symbol of Slim's Shot | along its printed name"
+  },
+  "sweetwater": {
+   "polylines": [
+    28,
+    29,
+    234
+   ],
+   "confidence": "high",
+   "mapName": "SWEETWATER",
+   "note": "end of Sweetwater | symbol of Sweetwater | along its printed name"
+  },
+  "teton-vista-traverse": {
+   "polylines": [
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    188,
+    245
+   ],
+   "confidence": "high",
+   "mapName": "TETON VISTA TRAVERSE",
+   "note": "end of Teton Vista Traverse | checked on a crop | symbol of Teton Vista Traverse | along its printed name"
+  },
+  "the-bad": {
+   "polylines": [
+    185,
+    186,
+    208
+   ],
+   "confidence": "high",
+   "mapName": "THE BAD",
+   "note": "end of The Bad | symbol of The Bad | along its printed name"
+  },
+  "the-face": {
+   "polylines": [
+    26,
+    27,
+    189
+   ],
+   "confidence": "high",
+   "mapName": "THE FACE",
+   "note": "end of The Face | symbol of The Face | along its printed name"
+  },
+  "the-good": {
+   "polylines": [
+    94,
+    95,
+    195
+   ],
+   "confidence": "high",
+   "mapName": "THE GOOD",
+   "note": "end of The Good | symbol of The Good | along its printed name"
+  },
+  "the-ugly": {
+   "polylines": [
+    90,
+    91,
+    209
+   ],
+   "confidence": "high",
+   "mapName": "THE UGLY",
+   "note": "end of The Ugly | symbol of The Ugly | along its printed name"
+  },
+  "wandering-moose": {
+   "polylines": [
+    123,
+    124,
+    231
+   ],
+   "confidence": "high",
+   "mapName": "WANDERING MOOSE",
+   "note": "end of Wandering Moose | symbol of Wandering Moose | along its printed name"
+  },
+  "wild-turkey": {
+   "polylines": [
+    6,
+    7,
+    229
+   ],
+   "confidence": "high",
+   "mapName": "WILD TURKEY",
+   "note": "end of Wild Turkey | symbol of Wild Turkey | along its printed name"
+  },
+  "wild-willie": {
+   "polylines": [
+    20,
+    21,
+    202
+   ],
+   "confidence": "high",
+   "mapName": "WILD WILLIE",
+   "note": "end of Wild Willie | symbol of Wild Willie | along its printed name"
+  },
+  "beaver-dicks": {
+   "polylines": [
+    140,
+    141,
+    200
+   ],
+   "confidence": "high",
+   "mapName": "BEAVER DICK'S",
+   "note": "end of Beaver Dick's | symbol of Beaver Dick's | along its printed name"
+  },
+  "bobcat": {
+   "polylines": [
+    143,
+    178,
+    201
+   ],
+   "confidence": "high",
+   "mapName": "BOBCAT",
+   "note": "symbol of Bobcat | checked on a crop | along its printed name"
+  },
+  "cornice-interruptus": {
+   "polylines": [
+    179,
+    180,
+    212
+   ],
+   "confidence": "high",
+   "mapName": "CORNICE INTERRUPTUS",
+   "note": "end of Cornice Interruptus | symbol of Cornice Interruptus | along its printed name"
+  },
+  "das-boat": {
+   "polylines": [
+    148,
+    149,
+    232
+   ],
+   "confidence": "high",
+   "mapName": "DAS BOAT",
+   "note": "end of Das Boat | symbol of Das Boat | along its printed name"
+  },
+  "eleanor": {
+   "polylines": [
+    136,
+    137,
+    210
+   ],
+   "confidence": "high",
+   "mapName": "ELEANOR",
+   "note": "end of Eleanor | symbol of Eleanor | along its printed name"
+  },
+  "ermine": {
+   "polylines": [
+    0,
+    171,
+    259
+   ],
+   "confidence": "high",
+   "mapName": "ERMINE",
+   "note": "end of Ermine | symbol of Ermine | along its printed name"
+  },
+  "goat-path": {
+   "polylines": [
+    172,
+    173,
+    220
+   ],
+   "confidence": "high",
+   "mapName": "GOAT PATH",
+   "note": "end of Goat Path | symbol of Goat Path | along its printed name"
+  },
+  "jack-straw": {
+   "polylines": [
+    54,
+    55,
+    56,
+    203
+   ],
+   "confidence": "high",
+   "mapName": "JACK STRAW",
+   "note": "checked on a crop | end of Jack Straw | symbol of Jack Straw | along its printed name"
+  },
+  "otter-dog": {
+   "polylines": [
+    142,
+    181,
+    213
+   ],
+   "confidence": "high",
+   "mapName": "OTTER DOG",
+   "note": "end of Otter Dog | symbol of Otter Dog | along its printed name"
+  },
+  "paintbrush": {
+   "polylines": [
+    155,
+    156,
+    248
+   ],
+   "confidence": "high",
+   "mapName": "PAINTBRUSH",
+   "note": "end of Paintbrush | symbol of Paintbrush | along its printed name"
+  },
+  "pierres-hole": {
+   "polylines": [
+    138,
+    139,
+    206
+   ],
+   "confidence": "high",
+   "mapName": "PIERRE'S HOLE",
+   "note": "end of Pierre's Hole | symbol of Pierre's Hole | along its printed name"
+  },
+  "poudrerie": {
+   "polylines": [
+    131,
+    132,
+    211
+   ],
+   "confidence": "high",
+   "mapName": "POUDRERIE",
+   "note": "end of Poudrerie | symbol of Poudrerie | along its printed name"
+  },
+  "reliable": {
+   "polylines": [
+    144,
+    145,
+    218
+   ],
+   "confidence": "high",
+   "mapName": "RELIABLE",
+   "note": "end of Reliable | symbol of Reliable | along its printed name"
+  },
+  "rendezvous": {
+   "polylines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    214,
+    237
+   ],
+   "confidence": "high",
+   "mapName": "RENDEZVOUS",
+   "note": "checked on a crop | end of Rendezvous | symbol of Rendezvous | along its printed name"
+  },
+  "rolling-thunder": {
+   "polylines": [
+    133,
+    134,
+    135,
+    197,
+    255
+   ],
+   "confidence": "high",
+   "mapName": "ROLLING THUNDER",
+   "note": "end of Rolling Thunder | symbol of Rolling Thunder | along its printed name"
+  },
+  "silver-jae": {
+   "polylines": [
+    174,
+    175,
+    235
+   ],
+   "confidence": "high",
+   "mapName": "SILVER JAE",
+   "note": "end of Silver Jae | symbol of Silver Jae | along its printed name"
+  },
+  "toilet-bowl": {
+   "polylines": [
+    146,
+    147,
+    228
+   ],
+   "confidence": "high",
+   "mapName": "TOILET BOWL",
+   "note": "end of Toilet Bowl | symbol of Toilet Bowl | along its printed name"
+  },
+  "bird-woman": {
+   "polylines": [
+    60,
+    61,
+    243
+   ],
+   "confidence": "high",
+   "mapName": "BIRD WOMAN",
+   "note": "end of Bird Woman | symbol of Bird Woman | along its printed name"
+  },
+  "dreamweaver": {
+   "polylines": [
+    48,
+    49,
+    240
+   ],
+   "confidence": "high",
+   "mapName": "DREAMWEAVER",
+   "note": "end of Dreamweaver | symbol of Dreamweaver | along its printed name"
+  },
+  "medicine-bowl": {
+   "polylines": [
+    153,
+    154,
+    263
+   ],
+   "confidence": "high",
+   "mapName": "MEDICINE BOWL",
+   "note": "end of Medicine Bowl | symbol of Medicine Bowl | along its printed name"
+  },
+  "mill-creek-traverse": {
+   "polylines": [
+    176,
+    177,
+    266
+   ],
+   "confidence": "high",
+   "mapName": "MILL CREEK TRAVERSE",
+   "note": "end of Mill Creek Traverse | symbol of Mill Creek Traverse | along its printed name"
+  },
+  "northern-lights": {
+   "polylines": [
+    62,
+    63,
+    265
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN LIGHTS",
+   "note": "end of Northern Lights | symbol of Northern Lights | along its printed name"
+  },
+  "powwow": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "POWWOW",
+   "note": "checked on a crop"
+  },
+  "quiver": {
+   "polylines": [
+    76,
+    77,
+    260
+   ],
+   "confidence": "high",
+   "mapName": "QUIVER",
+   "note": "end of Quiver | symbol of Quiver | along its printed name"
+  },
+  "screaming-cheetah": {
+   "polylines": [
+    127,
+    128,
+    257
+   ],
+   "confidence": "high",
+   "mapName": "SCREAMING CHEETAH",
+   "note": "end of Screaming Cheetah | symbol of Screaming Cheetah | along its printed name"
+  },
+  "shadow-woman": {
+   "polylines": [
+    50,
+    51,
+    264
+   ],
+   "confidence": "high",
+   "mapName": "SHADOW WOMAN",
+   "note": "end of Shadow Woman | symbol of Shadow Woman | along its printed name"
+  },
+  "shaman": {
+   "polylines": [
+    129,
+    130,
+    242
+   ],
+   "confidence": "high",
+   "mapName": "SHAMAN",
+   "note": "end of Shaman | symbol of Shaman | along its printed name"
+  },
+  "snowdancer": {
+   "polylines": [
+    57,
+    58,
+    241
+   ],
+   "confidence": "high",
+   "mapName": "SNOWDANCER",
+   "note": "end of Snowdancer | symbol of Snowdancer | along its printed name"
+  },
+  "wachabe-woods": {
+   "polylines": [
+    64,
+    65,
+    267
+   ],
+   "confidence": "high",
+   "mapName": "WACHABE WOODS",
+   "note": "symbol of Wachabe Woods | end of Wachabe Woods | along its printed name"
+  },
+  "wampum": {
+   "polylines": [
+    52,
+    53,
+    252
+   ],
+   "confidence": "high",
+   "mapName": "WAMPUM",
+   "note": "end of Wampum | symbol of Wampum | along its printed name"
+  },
+  "wolverine": {
+   "polylines": [
+    74,
+    75,
+    239
+   ],
+   "confidence": "high",
+   "mapName": "WOLVERINE",
+   "note": "symbol of Wolverine | end of Wolverine | along its printed name"
+  },
+  "arrowhead": {
+   "polylines": [
+    86,
+    87,
+    227
+   ],
+   "confidence": "high",
+   "mapName": "ARROWHEAD",
+   "note": "end of Arrowhead | symbol of Arrowhead | along its printed name"
+  },
+  "blackfoot-traverse": {
+   "polylines": [
+    15,
+    184,
+    198
+   ],
+   "confidence": "high",
+   "mapName": "BLACKFOOT TRAVERSE",
+   "note": "symbol of Blackfoot Traverse | end of Blackfoot Traverse | along its printed name"
+  },
+  "chief-joseph-bowl": {
+   "polylines": [
+    18,
+    19,
+    222
+   ],
+   "confidence": "high",
+   "mapName": "CHIEF JOSEPH BOWL",
+   "note": "end of Chief Joseph Bowl | symbol of Chief Joseph Bowl | along its printed name"
+  },
+  "chief-joseph-traverse": {
+   "polylines": [
+    78,
+    79,
+    270
+   ],
+   "confidence": "high",
+   "mapName": "CHIEF JOSEPH TRAVERSE",
+   "note": "checked on a crop | symbol of Chief Joseph Traverse | traced along the drawn line"
+  },
+  "fallen-timber": {
+   "polylines": [
+    96,
+    97,
+    207
+   ],
+   "confidence": "high",
+   "mapName": "FALLEN TIMBER",
+   "note": "end of Fallen Timber | symbol of Fallen Timber | along its printed name"
+  },
+  "floyds-fantasy": {
+   "polylines": [
+    80,
+    81,
+    216
+   ],
+   "confidence": "high",
+   "mapName": "FLOYD'S FANTASY",
+   "note": "end of Floyd's Fantasy | symbol of Floyd's Fantasy | along its printed name"
+  },
+  "funnel": {
+   "polylines": [
+    10,
+    11,
+    233
+   ],
+   "confidence": "high",
+   "mapName": "FUNNEL",
+   "note": "end of Funnel | symbol of Funnel | along its printed name"
+  },
+  "north-boundary-traverse": {
+   "polylines": [
+    16,
+    17,
+    238
+   ],
+   "confidence": "high",
+   "mapName": "NORTH BOUNDARY TRAVERSE",
+   "note": "symbol of North Boundary Traverse | end of North Boundary Traverse | along its printed name"
+  },
+  "raven-wood": {
+   "polylines": [
+    84,
+    85,
+    226
+   ],
+   "confidence": "high",
+   "mapName": "RAVEN WOOD",
+   "note": "end of Raven Wood | symbol of Raven Wood | along its printed name"
+  },
+  "steamvent": {
+   "polylines": [
+    98,
+    99,
+    224
+   ],
+   "confidence": "high",
+   "mapName": "STEAMVENT",
+   "note": "end of Steamvent | symbol of Steamvent | along its printed name"
+  },
+  "williamson-bowl": {
+   "polylines": [
+    82,
+    83,
+    219
+   ],
+   "confidence": "high",
+   "mapName": "WILLIAMSON BOWL",
+   "note": "end of Williamson Bowl | symbol of Williamson Bowl | along its printed name"
+  },
+  "alley-oop-alley": {
+   "polylines": [
+    121,
+    122,
+    271
+   ],
+   "confidence": "high",
+   "mapName": "ALLEY OOP ALLEY",
+   "note": "checked on a crop | symbol of Alley Oop Alley | traced along the drawn line"
+  },
+  "big-horn": {
+   "polylines": [
+    104,
+    105,
+    246
+   ],
+   "confidence": "high",
+   "mapName": "BIG HORN",
+   "note": "end of Big Horn | symbol of Big Horn | along its printed name"
+  },
+  "bobsled": {
+   "polylines": [
+    109,
+    110,
+    256
+   ],
+   "confidence": "high",
+   "mapName": "BOBSLED",
+   "note": "end of Bobsled | symbol of Bobsled | along its printed name"
+  },
+  "freds-chute": {
+   "polylines": [
+    120,
+    273
+   ],
+   "confidence": "high",
+   "mapName": "FRED'S CHUTE",
+   "note": "end of Fred's Chute | traced along the drawn line"
+  },
+  "huckleberry": {
+   "polylines": [
+    103,
+    261
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY",
+   "note": "end of Huckleberry | along its printed name"
+  },
+  "little-beaver-traverse": {
+   "polylines": [
+    150
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE BEAVER TRAVERSE",
+   "note": "checked on a crop"
+  },
+  "little-big-horn": {
+   "polylines": [
+    113,
+    114,
+    272
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE BIG HORN",
+   "note": "end of Little Big Horn | symbol of Little Big Horn | traced along the drawn line"
+  },
+  "lower-exhibition": {
+   "polylines": [
+    100,
+    262
+   ],
+   "confidence": "high",
+   "mapName": "LOWER EXHIBITION",
+   "note": "end of Lower Exhibition | along its printed name"
+  },
+  "marks-meadow": {
+   "polylines": [
+    118,
+    119,
+    251
+   ],
+   "confidence": "high",
+   "mapName": "MARK'S MEADOW",
+   "note": "end of Mark's Meadow | symbol of Mark's Meadow | along its printed name"
+  },
+  "north-pole-terrain-park": {
+   "polylines": [
+    108,
+    268
+   ],
+   "confidence": "high",
+   "mapName": "NORTH POLE TERRAIN PARK",
+   "note": "checked on a crop | traced along the drawn line"
+  },
+  "outback": {
+   "polylines": [
+    111,
+    112,
+    254
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK",
+   "note": "end of Outback | symbol of Outback | along its printed name"
+  },
+  "palmers-raceway": {
+   "polylines": [
+    106,
+    107,
+    250
+   ],
+   "confidence": "high",
+   "mapName": "PALMER'S RACEWAY",
+   "note": "end of Palmer's Raceway | symbol of Palmer's Raceway | along its printed name"
+  },
+  "pie-highway": {
+   "polylines": [
+    116,
+    117,
+    258
+   ],
+   "confidence": "high",
+   "mapName": "PIE HIGHWAY",
+   "note": "end of Pie Highway | symbol of Pie Highway | along its printed name"
+  },
+  "rainbow-road": {
+   "polylines": [
+    115,
+    253
+   ],
+   "confidence": "high",
+   "mapName": "RAINBOW ROAD",
+   "note": "symbol of Rainbow Road | along its printed name"
+  },
+  "upper-exhibition": {
+   "polylines": [
+    101,
+    102,
+    247
+   ],
+   "confidence": "high",
+   "mapName": "UPPER EXHIBITION",
+   "note": "end of Upper Exhibition | symbol of Upper Exhibition | along its printed name"
+  },
+  "k1": {
+   "polylines": [
+    169,
+    170,
+    191
+   ],
+   "confidence": "high",
+   "mapName": "K1",
+   "note": "end of K1 | symbol of K1 | along its printed name"
+  }
+ }
+}

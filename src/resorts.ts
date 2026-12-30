@@ -217,6 +217,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'bald-mountain', name: 'Bald Mountain', paths: () => import('./data/resorts/sun-valley/panels/bald-mountain/trailPaths.json') },
     { id: 'dollar-mountain', name: 'Dollar Mountain', paths: () => import('./data/resorts/sun-valley/panels/dollar-mountain/trailPaths.json') },
   ], ['Sun Valley Resort', 'Bald Mountain', 'Baldy', 'Dollar Mountain', 'Ketchum']),
+  oneMap('grand-targhee', 'Grand Targhee', 'Wyoming', () => import('./data/resorts/grand-targhee/trails'), () => import('./data/resorts/grand-targhee/trailPaths.json'),
+    ['Grand Targhee Resort', 'Targhee', "Fred's Mountain", 'Peaked Mountain', 'Tetons', 'Alta', 'Driggs', 'Idaho']),
 ];
 
 export const DEFAULT_RESORT = RESORTS[0];

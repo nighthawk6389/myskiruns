@@ -1,0 +1,14 @@
+// Grand Targhee's 2026-27 trail map (grandtarghee.com's trail-maps page, one
+// PDF page: VistaMap's painting under vectors). Runs are 1 pt strokes in
+// their colours, traverses 1.5 pt dashed ones, each name in a gap of its own
+// line in outlined glyphs (pdf_glyphs.py, shapes read on contact sheets:
+// letters.json, Mt. Hood Meadows' font), its symbol on the line at the
+// name's upper end. Names as the resort's lifts & trails report spells them
+// (Lower and Upper Exhibition print L. and U.; Sitting Bull Ridge prints no
+// Ridge); a run the report lists in upper, middle and lower parts is one
+// trail here, as printed. Ratings are the printed symbols: the report agrees
+// but for Screaming Cheetah (a black diamond on the map, intermediate
+// there). Areas are the report's lifts. Lost Warrior, Powder Cache, Middle
+// Earth, Tanglefoot, Thunder Trees and Waterfall print a name and a diamond,
+// no line: markers. North Pole is the park's orange band and the green line
+// into it. x/y/baseY/width are unused layout fields.

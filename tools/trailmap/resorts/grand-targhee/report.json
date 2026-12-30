@@ -1,0 +1,545 @@
+{
+ "_source": "Grand Targhee's Lifts & Trails report (grandtarghee.com/mountain/reports-hours/lifts-trails-report), fetched on 2026-12-30; rows [name, lift, rating]; its Nordic loops and uphill access left out",
+ "trails": [
+  [
+   "Blackfoot Traverse",
+   "Blackfoot",
+   "Intermediate"
+  ],
+  [
+   "Chief Joseph Bowl",
+   "Blackfoot",
+   "Intermediate"
+  ],
+  [
+   "Chief Joseph Traverse",
+   "Blackfoot",
+   "Intermediate"
+  ],
+  [
+   "Floyd's Fantasy",
+   "Blackfoot",
+   "Intermediate"
+  ],
+  [
+   "Funnel",
+   "Blackfoot",
+   "Intermediate"
+  ],
+  [
+   "North Boundary Traverse",
+   "Blackfoot",
+   "Intermediate"
+  ],
+  [
+   "Steamvent",
+   "Blackfoot",
+   "Intermediate"
+  ],
+  [
+   "Williamson Bowl",
+   "Blackfoot",
+   "Intermediate"
+  ],
+  [
+   "Arrowhead",
+   "Blackfoot",
+   "Advanced"
+  ],
+  [
+   "Fallen Timber",
+   "Blackfoot",
+   "Advanced"
+  ],
+  [
+   "Lost Warrior",
+   "Blackfoot",
+   "Advanced"
+  ],
+  [
+   "Powder Cache",
+   "Blackfoot",
+   "Advanced"
+  ],
+  [
+   "Raven Wood",
+   "Blackfoot",
+   "Advanced"
+  ],
+  [
+   "Ermine",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Goat Path",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Jack Straw Lower",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Jack Straw Middle",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Jack Straw Upper",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Paintbrush",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Poudrerie",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Rendezvous Lower",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Rendezvous Middle",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Rendezvous Upper",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Rolling Thunder Lower",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Rolling Thunder Middle",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Rolling Thunder Upper",
+   "Colter",
+   "Intermediate"
+  ],
+  [
+   "Beaver Dick's Lower",
+   "Colter",
+   "Advanced"
+  ],
+  [
+   "Beaver Dick's Upper",
+   "Colter",
+   "Advanced"
+  ],
+  [
+   "Eleanor",
+   "Colter",
+   "Advanced"
+  ],
+  [
+   "Pierre's Hole Lower",
+   "Colter",
+   "Advanced"
+  ],
+  [
+   "Pierre's Hole Upper",
+   "Colter",
+   "Advanced"
+  ],
+  [
+   "Silver Jae Lower",
+   "Colter",
+   "Advanced"
+  ],
+  [
+   "Silver Jae Upper",
+   "Colter",
+   "Advanced"
+  ],
+  [
+   "Tanglefoot",
+   "Colter",
+   "Advanced"
+  ],
+  [
+   "Bobcat",
+   "Colter",
+   "Expert"
+  ],
+  [
+   "Cornice Interruptus",
+   "Colter",
+   "Expert"
+  ],
+  [
+   "Das Boat",
+   "Colter",
+   "Expert"
+  ],
+  [
+   "Otter Dog",
+   "Colter",
+   "Expert"
+  ],
+  [
+   "Reliable",
+   "Colter",
+   "Expert"
+  ],
+  [
+   "Toilet Bowl",
+   "Colter",
+   "Expert"
+  ],
+  [
+   "Teton Vista Traverse",
+   "Dreamcatcher",
+   "Beginner"
+  ],
+  [
+   "Big Thunder",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Crazy Horse",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Headwall Traverse",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Lost Groomers",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Midway Traverse",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Painted Pony",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Powder Reserve Traverse",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Rock Garden",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Sitting Bull Ridge",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Six Shooter",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Slim's Shot",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Sweetwater",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Wandering Moose",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Wild Turkey",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Wild Willie",
+   "Dreamcatcher",
+   "Intermediate"
+  ],
+  [
+   "Blackfoot Traverse Trees",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Crazy Horse Woods",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "East Woods",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Happy Hunting Grounds",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Headwall",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Instructor Chute",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Ladies Waist",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Lightning Trees",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Middle Earth",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Nasty Gash",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Patrol Chute",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "The Bad",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "The Face",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "The Good",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "The Ugly",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Waterfall",
+   "Dreamcatcher",
+   "Advanced"
+  ],
+  [
+   "Sweetwater Terrain Park",
+   "Dreamcatcher",
+   "Terrain Park"
+  ],
+  [
+   "Bird Woman",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Dreamweaver Lower",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Dreamweaver Middle",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Dreamweaver Upper",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Medicine Bowl",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Mill Creek Traverse",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Powwow",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Screaming Cheetah",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Shadow Woman",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Shaman",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Snowdancer Lower",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Snowdancer Upper",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Wampum",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Wolverine",
+   "Sacajawea",
+   "Intermediate"
+  ],
+  [
+   "Northern Lights",
+   "Sacajawea",
+   "Advanced"
+  ],
+  [
+   "Quiver",
+   "Sacajawea",
+   "Advanced"
+  ],
+  [
+   "Wachabe Woods",
+   "Sacajawea",
+   "Advanced"
+  ],
+  [
+   "Alley Oop Alley",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Big Horn",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Bobsled",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Fred's Chute",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Huckleberry",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Little Beaver Traverse",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Little Big Horn",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Lower Exhibition",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Mark's Meadow",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Outback",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Palmer's Raceway",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Pie Highway",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Rainbow Road",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "Upper Exhibition",
+   "Shoshone",
+   "Beginner"
+  ],
+  [
+   "North Pole Terrain Park",
+   "Shoshone",
+   "Terrain Park"
+  ],
+  [
+   "South Beach",
+   "Huckleberry",
+   "Beginner"
+  ],
+  [
+   "K1",
+   "Mary's",
+   "Advanced"
+  ],
+  [
+   "Mary's Nipple",
+   "Mary's",
+   "Advanced"
+  ]
+ ]
+}

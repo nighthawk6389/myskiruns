@@ -1,0 +1,82 @@
+{
+ "reviews": {
+  "middle-earth": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T03:56:23.000Z",
+   "by": "claude",
+   "labelAt": [
+    60.18,
+    38.35
+   ]
+  },
+  "lost-warrior": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T03:56:04.000Z",
+   "by": "claude",
+   "labelAt": [
+    13.55,
+    48.78
+   ]
+  },
+  "powder-cache": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T03:56:04.000Z",
+   "by": "claude",
+   "labelAt": [
+    9.95,
+    49.98
+   ]
+  },
+  "waterfall": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T03:56:04.000Z",
+   "by": "claude",
+   "labelAt": [
+    52.57,
+    55.09
+   ]
+  },
+  "tanglefoot": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T03:56:04.000Z",
+   "by": "claude",
+   "labelAt": [
+    86.93,
+    57.42
+   ]
+  },
+  "thunder-trees": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-30T03:56:04.000Z",
+   "by": "claude",
+   "labelAt": [
+    77.63,
+    72.37
+   ]
+  }
+ }
+}

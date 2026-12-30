@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's fifty resorts got their overlays, written so the next resort (or the next season of one of
+How the app's fifty-one resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -62,7 +62,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
 | the source gives you | route | done this way | start from |
 |---|---|---|---|
 | trail lines as vector strokes, names as text | `extract_pdf_vectors.py` for the pieces, `pdf_labels.py` for the names; `pdf_resort.py` matches each name to the line it is printed along or at the end of; settle the rest on crops | Whiteface, Winter Park (text with no Unicode map), Breckenridge, Hunter Mountain, Big Sky (three PDFs, three panels), Crystal Mountain (rounded symbols; its Northway inset image a panel read on crops, Telluride's way), Mount Snow (recipe D: one older export's strokes, another's text; rated by the names' colours), Stratton (recipe D: an export five seasons older, its changes read on crops), Snowmass (two panels; rated by the colour of each name's pill, the expert runs' cased lines filled outlines, `pdf_outline_lines.py`), Aspen Mountain (the same kind, three panels), Buttermilk (one panel) and Snowbasin (symbols on the lines; four lines drawn as filled outlines, read along their middle) | Hunter, Big Sky; Snowmass for a map rated by colour |
-| vector strokes, names as outlined glyphs | `extract_pdf_vectors.py`; `pdf_glyphs.py` decodes the names (each glyph shape read once on a contact sheet) | Keystone, Sunday River, Sugarloaf, Smugglers' Notch, Whistler Blackcomb (three panels), Park City, Palisades Tahoe (three PDFs, three panels), Alta (rounded symbols, `pdf_symbols.py --rounded --max-square`), Arapahoe Basin (one page of two paintings, two panels; most runs a name with no line: the stretch along it, `LABEL_LINE`), Telluride (names in the runs' colours, the EX double black; its hike-to terrain on two inset images read on crops, Whitefish's way), Brighton (a font of its own; long strokes each carrying a run and the next, cut where the next one's symbol or name starts), Mt. Hood Meadows (the painting vectors too; double diamonds one fill of two overlapping, `--overlapped-doubles`; no trail report, the lifts read on the map as areas), Stevens Pass (one page of two paintings, two panels; a symbol farther from its name on the larger-scale panel: `SYMBOL_REACH` per panel), Sun Valley (recipe D on two image-only panels; the least difficult way down's dots the cat tracks' lines, `WAY_DOWN_WIDTH`) | Sunday River, Park City; Alta or Arapahoe Basin for rounded symbols |
+| vector strokes, names as outlined glyphs | `extract_pdf_vectors.py`; `pdf_glyphs.py` decodes the names (each glyph shape read once on a contact sheet) | Keystone, Sunday River, Sugarloaf, Smugglers' Notch, Whistler Blackcomb (three panels), Park City, Palisades Tahoe (three PDFs, three panels), Alta (rounded symbols, `pdf_symbols.py --rounded --max-square`), Arapahoe Basin (one page of two paintings, two panels; most runs a name with no line: the stretch along it, `LABEL_LINE`), Telluride (names in the runs' colours, the EX double black; its hike-to terrain on two inset images read on crops, Whitefish's way), Brighton (a font of its own; long strokes each carrying a run and the next, cut where the next one's symbol or name starts), Mt. Hood Meadows (the painting vectors too; double diamonds one fill of two overlapping, `--overlapped-doubles`; no trail report, the lifts read on the map as areas), Stevens Pass (one page of two paintings, two panels; a symbol farther from its name on the larger-scale panel: `SYMBOL_REACH` per panel), Sun Valley (recipe D on two image-only panels; the least difficult way down's dots the cat tracks' lines, `WAY_DOWN_WIDTH`), Grand Targhee (each name in a gap of its line) | Sunday River, Park City; Alta or Arapahoe Basin for rounded symbols |
 | lines as filled outlines, names as outlined glyphs | rasterise the outlines and thin them to centre lines (Copper Mountain), or read each outline's centre line from its path (`pdf_outline_lines.py`, Heavenly's method); `pdf_glyphs.py` | Copper Mountain, Heavenly (an older export of the current image's artwork), Mt. Bachelor, Northstar (white names haloed in the line's colour: the halo is the colour, and is dropped from the lines; one united outline for the runs that meet, cut at each junction), Crested Butte (dashed black runs a fill per dash, linked; the boundary's dots never chained; its extreme terrain and an inset of numbered runs markers) | Mt. Bachelor; Northstar for united outlines; Crested Butte for dashed lines |
 | vector strokes, names you can't extract | numbered tiles named by parallel AI readers (Part 4) | Stowe, Okemo, Sugarbush | Okemo, Sugarbush |
 | a painting with no lines, names as text | every run traced along its painted cut by trace readers (Part 4) | Jay Peak | Jay Peak |
@@ -366,7 +366,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the fifty resorts settled, so the next ones come out alike:
+What the fifty-one resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -683,6 +683,7 @@ give the same.
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | a vector PDF (the painting vectors too) of strokes, outlined names and symbols; no trail report | `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names with no trail list to check against |
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
+| [Grand Targhee](#grand-targhee) | PDF strokes and outlined names, each in a gap of its own line; the resort's live report | `pdf_resort.py`, Mt. Hood Meadows' `letters.json` | `regen.sh` | the plainest VistaMap PDF: strokes, glyph names, nothing to register |
 
 ## Killington
 
@@ -2220,7 +2221,9 @@ North, High Campbell, South, Lower Mountain) · `tools/trailmap/resorts/crystal-
   curved ones also as single letters; JACK'S CUT's J in another font), symbols rounded fills (a double diamond one
   fill), the peaks' and basins' names navy. The interactive map (resorts-interactive.com 1809) draws the main map's
   runs only, as a looser drawing (its lines pair with only 501 of 5910 points of the print's). Both files' SHA-256s
-  are checked.
+  are checked. Since then the resort put up a 2026-27 map (skimap.org 49278, not done here yet): the PDF is
+  taken from skimap.org's 45729, the same file, and the inset, re-encoded on the resort's site, stops the check
+  (`FORCE=1` runs on it: its routed lines move by a pixel or so).
 - **Route (recipe A, plus an image panel):** `prepare.py`: the page at 1.5 px/pt above the partners' band, the 1.5 pt
   strokes (`extract_pdf_vectors.py`), `pdf_labels.py`, `pdf_symbols.py --rounded` (diamonds and squares up to 14 pt);
   `pdf_resort.py` with `SYMBOL_REACH` 14, `END_REACH` 10, `ALONG` 6, `ALONG_NEAREST`, `SYMBOL_CENTRE` (the expert
@@ -2484,7 +2487,7 @@ map) · `tools/trailmap/resorts/mt-hood-meadows/`.
 `tools/trailmap/resorts/sun-valley/`.
 
 - **Source:** this season's maps on sunvalley.com's trail-maps page (`2627_SV_Baldy_Map`, `2627_SV_Dollar_Map`, its
-  CMS's `getmedia` links, plain curl): each a PDF holding one picture and nothing else (Bald 4000 x 2257 px, Dollar
+  CMS's `getmedia` links, since dead; skimap.org's 45002 and 45844 are the same files, and `regen.sh` takes those): each a PDF holding one picture and nothing else (Bald 4000 x 2257 px, Dollar
   4723 x 1999), the map images as they are (`extract_pdf_image.py`). skimap.org keeps the 2023-24 exports of both
   artworks as vector PDFs (Bald map 24666, 2926 x 1838 pt; Dollar 24667, 1051 x 406 pt): the runs strokes, the names
   outlined glyphs, the symbols fills, the painting an image under them. All four files' SHA-256s are checked.
@@ -2526,6 +2529,36 @@ map) · `tools/trailmap/resorts/mt-hood-meadows/`.
   dotted cat tracks, Lower College, Sunset Strip, Maiden Lane and I-80 read again after the way down's dots were
   added); `compare.py` against the trail list; hover 283/283 and 46/46; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Grand Targhee
+
+93 trails (87 + 6) · Wyoming · one panel · areas: its lifts, and Mary's Nipple (hiked) ·
+`tools/trailmap/resorts/grand-targhee/`.
+
+- **Source:** the 2026-27 trail map PDF grandtarghee.com's trail-maps page links (plain curl, 10 MB; skimap.org's
+  copy is the same file): one page, 1817 x 997 pt, a 600 dpi painting under vectors. The map image is the page
+  rendered at 2.75 px/pt. Its SHA-256 is checked. The 2025 edition (skimap.org 35938) has its names as live text: it
+  settled one line.
+- **Route:** the runs' 1 pt strokes in green, blue and near-black and the traverses' 1.5 pt dashed ones
+  (`extract_pdf_vectors.py`; the lifts are maroon, the boundary yellow dots, the hiking routes orange). Names:
+  outlined glyphs in the near-black, Mt. Hood Meadows' font (its `letters.json` read two thirds of them, the rest on
+  two contact sheets); every name sits in a gap of its own line, with its symbol on the line at its upper end, so 165
+  of the 187 pieces named themselves. Symbols are fills with rounded corners, the diamonds in pure black, the double
+  ones overlapped; Wachabe Woods' diamond closes with a speck of line, which `pdf_glyphs.py --rounded` now ignores.
+- **Rebuild:** `tools/trailmap/resorts/grand-targhee/regen.sh` (10 s); it checks the PDF's SHA-256.
+- **Truth:** the resort's lifts & trails report (`report.json`: a plain HTML page, 108 rows, each run in its lift's
+  zone with its rating), fetched in season: spellings and areas. It lists long runs in upper, middle and lower parts;
+  the map prints one name, so each is one trail. The ratings agree with the printed symbols but for Screaming Cheetah
+  (black here, intermediate there: the print's). Printed and not listed: Thunder Trees. Listed and not printed:
+  Blackfoot Traverse Trees, South Beach, the Sweetwater park.
+- **Decisions** (`decisions.py`): Rendezvous' and Jack Straw's lines break where Goat Path's crosses and go on below
+  it; the green line and circle from the Shoshone lift's top are North Pole's (this edition stops the line short of
+  the park's orange band, the 2025 one runs it in), the band traced down its middle; the black line under Bobcat's
+  name is Bobcat's, not Middle Earth's beside it; the dashed traverses are drawn in several strokes, all theirs; the
+  gaps of the five names set on two lines are bridged by hand. Lost Warrior, Powder Cache, Middle Earth, Tanglefoot,
+  Thunder Trees and Waterfall print no line: markers.
+- **Checked:** every overlay on crops (`overlay_audit.py`, all 93 cells); every symbol on its own overlay
+  (`symbol_audit.py --mode off`: none off); hover 267/267; the app check; a rebuild from an empty work folder, byte for byte.
 
 # Part 4. Methods in detail
 

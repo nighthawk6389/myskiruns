@@ -656,6 +656,16 @@ const RESORT_ADS = {
     negatives: ['los angeles', 'california', 'nevada', 'reno', 'arizona', 'golf', 'ice show', 'summer',
       'mountain bike', 'hiking', 'lodge', 'inn', 'real estate', 'jobs', 'wedding', 'film festival', 'writers'],
   },
+  'grand-targhee': {
+    short: 'Targhee',
+    path: 'Grand-Targhee',
+    area: "Fred's & Peaked Mountains",
+    names: ['grand targhee', 'grand targhee resort', 'targhee'],
+    keywords: [],
+    // the national forest, the summer (the music festivals, the bike park), lodging
+    negatives: ['national forest', 'caribou', 'bluegrass', 'music festival', 'summer', 'bike park', 'hiking',
+      'camping', 'lodging', 'jobs', 'wedding'],
+  },
 };
 
 /** Keywords for a resort's names: the first gets the full set. */

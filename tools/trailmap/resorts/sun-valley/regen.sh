@@ -16,12 +16,12 @@ T=tools/trailmap
 export SUN_VALLEY_WORK=${SUN_VALLEY_WORK:-$PWD/work/sun-valley}; W=$SUN_VALLEY_WORK
 mkdir -p "$W"
 
-# 1. the sources (plain curl): this season's maps (sunvalley.com's trail-maps page) and the 2023-24 exports
-#    (skimap.org maps 24666, Bald, and 24667, Dollar)
+# 1. the sources (plain curl), all from skimap.org: this season's maps (45002, Bald, and 45844, Dollar: the files
+#    sunvalley.com's trail-maps page linked, since replaced there) and the 2023-24 exports (24666 and 24667)
 [ -f "$W/baldy_2627.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/baldy_2627.pdf" \
-  https://www.sunvalley.com/getmedia/a75ad925-ada1-4ffe-ae8a-7dcf6840b228/2627_SV_Baldy_Map_26-27_2580X1456.pdf
+  https://skimap.org/skimaps/view/45002
 [ -f "$W/dollar_2627.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/dollar_2627.pdf" \
-  https://www.sunvalley.com/getmedia/07905a95-1b12-4af8-9b56-abcdace12d49/2627_SV_Dollar_Map_26-27_5002X2000.pdf
+  https://skimap.org/skimaps/view/45844
 [ -f "$W/baldy_2023.pdf" ] || curl -sSfL -o "$W/baldy_2023.pdf" https://skimap.org/skimaps/view/24666
 [ -f "$W/dollar_2023.pdf" ] || curl -sSfL -o "$W/dollar_2023.pdf" https://skimap.org/skimaps/view/24667
 
