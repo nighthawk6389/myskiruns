@@ -379,6 +379,10 @@ Trail Maps - West,Schweitzer,schweitzer ski resort ski map,Phrase,Enabled
 Trail Maps - West,Schweitzer,schweitzer idaho trail map,Exact,Enabled
 Trail Maps - West,Schweitzer,schweitzer idaho trail map,Phrase,Enabled
 Trail Maps - West,Schweitzer,schweitzer idaho ski map,Phrase,Enabled
+Trail Maps - West,Schweitzer,schweitzer trail map,Exact,Enabled
+Trail Maps - West,Schweitzer,schweitzer ski map,Exact,Enabled
+Trail Maps - West,Schweitzer,schweitzer ski map,Phrase,Enabled
+Trail Maps - West,Schweitzer,schweitzer ski trails,Phrase,Enabled
 Trail Maps - West,Alta,alta ski area trail map,Exact,Enabled
 Trail Maps - West,Alta,alta ski area ski map,Exact,Enabled
 Trail Maps - West,Alta,alta ski area trail map,Phrase,Enabled
@@ -392,6 +396,10 @@ Trail Maps - West,Alta,alta utah skiing ski map,Phrase,Enabled
 Trail Maps - West,Alta,alta ski resort trail map,Exact,Enabled
 Trail Maps - West,Alta,alta ski resort trail map,Phrase,Enabled
 Trail Maps - West,Alta,alta ski resort ski map,Phrase,Enabled
+Trail Maps - West,Alta,alta trail map,Exact,Enabled
+Trail Maps - West,Alta,alta ski map,Exact,Enabled
+Trail Maps - West,Alta,alta ski map,Phrase,Enabled
+Trail Maps - West,Alta,alta ski trails,Phrase,Enabled
 Trail Maps - West,Northstar,northstar california trail map,Exact,Enabled
 Trail Maps - West,Northstar,northstar california ski map,Exact,Enabled
 Trail Maps - West,Northstar,northstar california trail map,Phrase,Enabled
@@ -405,6 +413,10 @@ Trail Maps - West,Northstar,northstar ski resort ski map,Phrase,Enabled
 Trail Maps - West,Northstar,northstar tahoe trail map,Exact,Enabled
 Trail Maps - West,Northstar,northstar tahoe trail map,Phrase,Enabled
 Trail Maps - West,Northstar,northstar tahoe ski map,Phrase,Enabled
+Trail Maps - West,Northstar,northstar trail map,Exact,Enabled
+Trail Maps - West,Northstar,northstar ski map,Exact,Enabled
+Trail Maps - West,Northstar,northstar ski map,Phrase,Enabled
+Trail Maps - West,Northstar,northstar ski trails,Phrase,Enabled
 Trail Maps - West,Beaver Creek,beaver creek colorado trail map,Exact,Enabled
 Trail Maps - West,Beaver Creek,beaver creek colorado ski map,Exact,Enabled
 Trail Maps - West,Beaver Creek,beaver creek colorado trail map,Phrase,Enabled
@@ -418,6 +430,10 @@ Trail Maps - West,Beaver Creek,beaver creek ski resort ski map,Phrase,Enabled
 Trail Maps - West,Beaver Creek,beaver creek resort trail map,Exact,Enabled
 Trail Maps - West,Beaver Creek,beaver creek resort trail map,Phrase,Enabled
 Trail Maps - West,Beaver Creek,beaver creek resort ski map,Phrase,Enabled
+Trail Maps - West,Beaver Creek,beaver creek trail map,Exact,Enabled
+Trail Maps - West,Beaver Creek,beaver creek ski map,Exact,Enabled
+Trail Maps - West,Beaver Creek,beaver creek ski map,Phrase,Enabled
+Trail Maps - West,Beaver Creek,beaver creek ski trails,Phrase,Enabled
 Trail Maps - West,Big Bear,big bear mountain resort trail map,Exact,Enabled
 Trail Maps - West,Big Bear,big bear mountain resort ski map,Exact,Enabled
 Trail Maps - West,Big Bear,big bear mountain resort trail map,Phrase,Enabled
@@ -559,6 +575,7 @@ Trail Maps - West,Crystal Mountain,crystal mountain washington ski map,Phrase,En
 Trail Maps - West,Crystal Mountain,crystal mountain resort trail map,Exact,Enabled
 Trail Maps - West,Crystal Mountain,crystal mountain resort trail map,Phrase,Enabled
 Trail Maps - West,Crystal Mountain,crystal mountain resort ski map,Phrase,Enabled
+Trail Maps - West,Crystal Mountain,crystal mountain ski map,Exact,Enabled
 Trail Maps - West,Crystal Mountain,crystal mountain ski trails,Phrase,Enabled
 Trail Maps - West,Crystal Mountain,crystal mountain trail map,Exact,Enabled
 Trail Maps - West,Brighton,brighton resort trail map,Exact,Enabled
@@ -574,6 +591,9 @@ Trail Maps - West,Brighton,brighton ski resort ski map,Phrase,Enabled
 Trail Maps - West,Brighton,brighton utah skiing trail map,Exact,Enabled
 Trail Maps - West,Brighton,brighton utah skiing trail map,Phrase,Enabled
 Trail Maps - West,Brighton,brighton utah skiing ski map,Phrase,Enabled
+Trail Maps - West,Brighton,brighton trail map,Exact,Enabled
+Trail Maps - West,Brighton,brighton ski map,Exact,Enabled
+Trail Maps - West,Brighton,brighton ski map,Phrase,Enabled
 Trail Maps - West,Brighton,brighton ski trails,Phrase,Enabled
 Trail Maps - West,Brighton,brighton trail map utah,Exact,Enabled
 Trail Maps - West,Solitude,solitude mountain resort trail map,Exact,Enabled
@@ -589,6 +609,9 @@ Trail Maps - West,Solitude,solitude ski resort ski map,Phrase,Enabled
 Trail Maps - West,Solitude,solitude utah skiing trail map,Exact,Enabled
 Trail Maps - West,Solitude,solitude utah skiing trail map,Phrase,Enabled
 Trail Maps - West,Solitude,solitude utah skiing ski map,Phrase,Enabled
+Trail Maps - West,Solitude,solitude trail map,Exact,Enabled
+Trail Maps - West,Solitude,solitude ski map,Exact,Enabled
+Trail Maps - West,Solitude,solitude ski map,Phrase,Enabled
 Trail Maps - West,Solitude,solitude ski trails,Phrase,Enabled
 Trail Maps - West,Solitude,solitude trail map utah,Exact,Enabled
 Trail Maps - East,Snowshoe,snowshoe mountain trail map,Exact,Enabled
@@ -604,6 +627,9 @@ Trail Maps - East,Snowshoe,snowshoe mountain resort ski map,Phrase,Enabled
 Trail Maps - East,Snowshoe,snowshoe wv skiing trail map,Exact,Enabled
 Trail Maps - East,Snowshoe,snowshoe wv skiing trail map,Phrase,Enabled
 Trail Maps - East,Snowshoe,snowshoe wv skiing ski map,Phrase,Enabled
+Trail Maps - East,Snowshoe,snowshoe trail map,Exact,Enabled
+Trail Maps - East,Snowshoe,snowshoe ski map,Exact,Enabled
+Trail Maps - East,Snowshoe,snowshoe ski map,Phrase,Enabled
 Trail Maps - East,Snowshoe,snowshoe ski trails,Phrase,Enabled
 Trail Maps - East,Snowshoe,snowshoe wv trail map,Exact,Enabled
 Trail Maps - West,Mt. Hood Meadows,mt hood meadows trail map,Exact,Enabled

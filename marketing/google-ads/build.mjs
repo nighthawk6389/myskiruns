@@ -30,17 +30,18 @@ const SITE = 'https://www.myskiruns.app/';
 
 const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia']);
 // states and provinces east to west, for lists in ads (others go last)
-const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Colorado', 'Montana', 'Utah',
-  'California', 'Oregon', 'British Columbia'];
+const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Colorado', 'Wyoming',
+  'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'British Columbia'];
 
+// budget: dollars a day. West gets the most: it has over twice East's resorts
 const CAMPAIGNS = [
-  // resort trail-map searches in Vermont, New York, New Hampshire and Maine;
+  // resort trail-map searches in the EAST states;
   // French too: Quebec skiers fill Jay Peak, Stowe and the rest
   { key: 'east', name: 'Trail Maps - East', budget: 5, cpcLimit: 1, languages: 'en;fr' },
-  // Colorado, Montana, Utah, Idaho, California, Oregon, Washington and British Columbia
-  { key: 'west', name: 'Trail Maps - West', budget: 5, cpcLimit: 1, languages: 'en' },
+  // the same everywhere else, British Columbia included
+  { key: 'west', name: 'Trail Maps - West', budget: 8, cpcLimit: 1, languages: 'en' },
   // people looking for a way to track their runs, at any resort
-  { key: 'tracker', name: 'Ski Run Tracker', budget: 5, cpcLimit: 1.5, languages: 'en' },
+  { key: 'tracker', name: 'Ski Run Tracker', budget: 2, cpcLimit: 1.5, languages: 'en' },
 ];
 
 const LOCATIONS = [
@@ -400,7 +401,12 @@ const RESORT_ADS = {
     path: 'Schweitzer',
     area: 'Schweitzer & Outback Bowls',
     names: ['schweitzer mountain', 'schweitzer ski resort', 'schweitzer idaho'],
-    keywords: [],
+    keywords: [
+      ['schweitzer trail map', 'exact'],
+      ['schweitzer ski map', 'exact'],
+      ['schweitzer ski map', 'phrase'],
+      ['schweitzer ski trails', 'phrase'],
+    ],
     // the summer and the bike park, Sandpoint's lake and lodging
     negatives: ['summer', 'mountain bike', 'bike park', 'hiking', 'lake pend oreille', 'real estate', 'condo', 'jobs',
       'engineering', 'wedding'],
@@ -410,9 +416,14 @@ const RESORT_ADS = {
     path: 'Alta',
     area: 'Collins to Supreme',
     names: ['alta ski area', 'alta utah skiing', 'alta ski resort'],
-    keywords: [],
-    // the town, the lodges and the summer, the other Altas (the city, the Norwegian ski area, the car)
-    negatives: ['summer', 'wildflower', 'hiking', 'lodge', 'peruvian', 'jobs', 'real estate', 'norway', 'california',
+    keywords: [
+      ['alta trail map', 'exact'],
+      ['alta ski map', 'exact'],
+      ['alta ski map', 'phrase'],
+      ['alta ski trails', 'phrase'],
+    ],
+    // the town, the lodges and the summer, the other Altas (the city, the Norwegian ski area, Alta Badia in Italy)
+    negatives: ['badia', 'summer', 'wildflower', 'hiking', 'lodge', 'peruvian', 'jobs', 'real estate', 'norway', 'california',
       'loma', 'snowboard'],
   },
   northstar: {
@@ -420,7 +431,12 @@ const RESORT_ADS = {
     path: 'Northstar',
     area: 'Mt. Pluto to Lookout Mountain',
     names: ['northstar california', 'northstar ski resort', 'northstar tahoe'],
-    keywords: [],
+    keywords: [
+      ['northstar trail map', 'exact'],
+      ['northstar ski map', 'exact'],
+      ['northstar ski map', 'phrase'],
+      ['northstar ski trails', 'phrase'],
+    ],
     // the village's shops and the summer, the bike park, the golf course
     negatives: ['summer', 'mountain bike', 'bike park', 'golf', 'hiking', 'real estate', 'condo', 'jobs', 'ritz carlton',
       'ice skating'],
@@ -430,7 +446,12 @@ const RESORT_ADS = {
     path: 'Beaver-Creek',
     area: 'Birds of Prey to Arrowhead',
     names: ['beaver creek colorado', 'beaver creek ski resort', 'beaver creek resort'],
-    keywords: [],
+    keywords: [
+      ['beaver creek trail map', 'exact'],
+      ['beaver creek ski map', 'exact'],
+      ['beaver creek ski map', 'phrase'],
+      ['beaver creek ski trails', 'phrase'],
+    ],
     // the village's lodging and summer, the other Beaver Creeks (the Arizona and Pennsylvania towns, the state parks)
     negatives: ['summer', 'mountain bike', 'golf', 'hiking', 'real estate', 'condo', 'jobs', 'wedding', 'hotel',
       'arizona', 'state park', 'ohio', 'oregon', 'cookie'],
@@ -557,6 +578,7 @@ const RESORT_ADS = {
     // Crystal Mountain is also Michigan's resort and a mine: only with Washington's names or a map
     names: ['crystal mountain wa', 'crystal mountain washington', 'crystal mountain resort'],
     keywords: [
+      ['crystal mountain ski map', 'exact'],
       ['crystal mountain ski trails', 'phrase'],
       ['crystal mountain trail map', 'exact'],
     ],
@@ -571,11 +593,14 @@ const RESORT_ADS = {
     // Brighton is also a city (England, Michigan, Colorado) and a beach: only with the resort's names or a map
     names: ['brighton resort', 'brighton ski resort', 'brighton utah skiing'],
     keywords: [
+      ['brighton trail map', 'exact'],
+      ['brighton ski map', 'exact'],
+      ['brighton ski map', 'phrase'],
       ['brighton ski trails', 'phrase'],
       ['brighton trail map utah', 'exact'],
     ],
-    // the other Brightons, the summer and the lodge, the canyon's other resorts
-    negatives: ['england', 'uk', 'beach', 'pier', 'michigan', 'colorado', 'massachusetts', 'new york', 'summer',
+    // the other Brightons (Mt. Brighton is a Michigan ski area), the summer and the lodge, the canyon's other resorts
+    negatives: ['mt brighton', 'mount brighton', 'england', 'uk', 'beach', 'pier', 'michigan', 'colorado', 'massachusetts', 'new york', 'summer',
       'mountain bike', 'hiking', 'lodge', 'real estate', 'jobs', 'wedding', 'solitude'],
   },
   solitude: {
@@ -585,6 +610,9 @@ const RESORT_ADS = {
     // solitude is also a word (books, songs, quotes): only with the resort's names or a map
     names: ['solitude mountain resort', 'solitude ski resort', 'solitude utah skiing'],
     keywords: [
+      ['solitude trail map', 'exact'],
+      ['solitude ski map', 'exact'],
+      ['solitude ski map', 'phrase'],
       ['solitude ski trails', 'phrase'],
       ['solitude trail map utah', 'exact'],
     ],
@@ -599,6 +627,9 @@ const RESORT_ADS = {
     // snowshoe is also the footwear and snowshoeing: only with the resort's names or a map
     names: ['snowshoe mountain', 'snowshoe mountain resort', 'snowshoe wv skiing'],
     keywords: [
+      ['snowshoe trail map', 'exact'],
+      ['snowshoe ski map', 'exact'],
+      ['snowshoe ski map', 'phrase'],
       ['snowshoe ski trails', 'phrase'],
       ['snowshoe wv trail map', 'exact'],
     ],
@@ -875,6 +906,11 @@ const CALLOUTS = (total, resorts) => [
   'Add to Your Home Screen',
 ];
 
+// Sitelinks per campaign, the resorts with the most runs first. Google shows at
+// most 6 with an ad on a computer (support.google.com/google-ads/answer/2375416),
+// so a longer list adds nothing, and Google Ads may refuse one.
+const MAX_SITELINKS = 20;
+
 // sitelinks of the "Ski Run Tracker" campaign: the best-known resorts
 const TRACKER_SITELINKS = ['killington', 'stowe', 'vail', 'breckenridge', 'park-city', 'whistler-blackcomb'];
 
@@ -1060,7 +1096,7 @@ const sitelinkFor = (r) => ({
 // a campaign's resorts, the most runs first (snippets show 10 at most)
 const inCampaign = (key) => resorts.filter((r) => r.campaign === key).sort((a, b) => b.count - a.count);
 const sitelinks = {
-  east: inCampaign('east').map(sitelinkFor),
+  east: inCampaign('east').map(sitelinkFor).slice(0, MAX_SITELINKS),
   west: inCampaign('west').flatMap((r) => [
     sitelinkFor(r),
     ...(PANEL_SITELINKS[r.id] ?? []).map((p) => ({
@@ -1069,7 +1105,7 @@ const sitelinks = {
       line2: p.line,
       url: resortUrl(r.id, p.panel),
     })),
-  ]),
+  ]).slice(0, MAX_SITELINKS),
   tracker: TRACKER_SITELINKS.map((id) => sitelinkFor(resorts.find((r) => r.id === id))),
 };
 

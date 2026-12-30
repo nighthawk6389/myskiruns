@@ -1,11 +1,12 @@
 # Google Ads campaign
 
 A Google Search campaign for www.myskiruns.app, ready to import into Google
-Ads Editor. It has three campaigns, 26 ad groups (one per resort, plus five
-for people looking for a way to track their runs), 296 keywords and 525
-negative keywords. Each ad group has a responsive search ad, and each
-campaign has sitelinks, callouts and a structured snippet. Everything imports
-**paused**: nothing runs or costs anything until you enable it.
+Ads Editor. It has three campaigns, with one ad group per resort in the app
+plus five for people looking for a way to track their runs
+(`npm run ads:build` prints the current counts). Each ad group has a
+responsive search ad, and each campaign has sitelinks, callouts and a
+structured snippet. Everything imports **paused**: nothing runs or costs
+anything until you enable it.
 
 | file | what |
 |---|---|
@@ -19,8 +20,8 @@ campaign has sitelinks, callouts and a structured snippet. Everything imports
 
 | campaign | ad groups | typical search | where the ad goes |
 |---|---|---|---|
-| **Trail Maps - East** | Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Whiteface, Hunter Mountain, Wildcat Mountain, Sunday River, Sugarloaf | "stowe trail map" | that resort's map: `?resort=stowe` |
-| **Trail Maps - West** | Vail, Breckenridge, Keystone, Copper Mountain, Winter Park, Big Sky, Park City Mountain, Palisades Tahoe, Heavenly, Whistler Blackcomb | "whistler piste map" | `?resort=whistler-blackcomb` |
+| **Trail Maps - East** | one per resort in Vermont, New York, New Hampshire, Maine and West Virginia | "stowe trail map" | that resort's map: `?resort=stowe` |
+| **Trail Maps - West** | one per resort everywhere else, from Colorado to British Columbia | "whistler piste map" | `?resort=whistler-blackcomb` |
 | **Ski Run Tracker** | Ski Run Tracker, Ski Trail Checklist, Ski Trip Log, Interactive Trail Maps, Brand | "app to track ski runs" | the home page |
 
 Most of the budget goes to **resort trail-map searches**, where the site has
@@ -43,7 +44,7 @@ watches, speed or other apps by name are blocked with negative keywords.
   "canyons village", "alpine meadows", "moonlight basin", "whistler piste map").
 - **Ambiguous names** appear on their own only in exact searches ("keystone
   trail map") or next to "ski" ("keystone ski map"). Otherwise they appear
-  only in longer forms ("keystone resort trail map"). They are:
+  only in longer forms ("keystone resort trail map"). For example:
   - Keystone, also a town in South Dakota;
   - Park City, also a summer trail network;
   - Winter Park, also a city in Florida;
@@ -51,7 +52,10 @@ watches, speed or other apps by name are blocked with negative keywords.
   - Big Sky, also a college conference, a TV series and Montana's nickname;
   - Heavenly, also a word for desserts, beds and spas: it appears only next
     to "ski", "lake tahoe" or "tahoe" ("heavenly ski map", "heavenly tahoe
-    trail map"), or exactly as "heavenly trail map".
+    trail map"), or exactly as "heavenly trail map";
+  - Snowshoe, Brighton, Solitude and Beaver Creek, whose exact "trail map"
+    searches can also come from people looking for snowshoe or hiking trails.
+    Check these four first in the search terms report.
 
   Negatives block the other meanings ("south dakota", "deer valley",
   "florida", "maryland", "football", "tv", "country", "hash", "bed").
@@ -95,7 +99,7 @@ callout. Run counts come from each resort's `trails.ts`.
 | locations | United States, Canada | same | same |
 | location option (by hand) | Presence or interest (the default) | same; brings in trip planners from abroad, e.g. the UK and Australia for Whistler | **Presence**: people in the US or Canada |
 | languages | English, French (Quebec skiers) | English | English |
-| budget | $5/day | $5/day | $5/day |
+| budget | $5/day | $8/day (over twice as many resorts) | $2/day |
 | bidding | Maximize clicks, max CPC $1.00 | same | Maximize clicks, max CPC $1.50 |
 | final URL suffix | `utm_source=google&utm_medium=cpc&utm_campaign=trail-maps-east` | `…trail-maps-west` | `…ski-run-tracker` |
 | EU political ads (by hand) | No | No | No |
@@ -111,42 +115,39 @@ keywords or change the bidding without asking.
 
 | dates | what | budget |
 |---|---|---|
-| now to Nov 12 | deploy this branch's landing-page changes (below); verify the advertiser; import everything (paused) | $0 |
-| Fri Nov 13 to Dec 17 | launch as resorts open; learn which resorts and searches work | $15/day ($5 per campaign) |
-| Dec 18 to Mar 14 | peak: Christmas to New Year, MLK weekend (Jan 16-18), Presidents' Day week (Feb 13-21), Quebec's spring break (early March) | up to $30/day if click-through rate holds (move the extra to whichever campaign shows "Limited by budget") |
+| now to about Jan 3 | create the account; verify the advertiser; import everything (paused); wait for ad review | $0 |
+| about Jan 4 to Jan 17 | launch, in peak season; learn which resorts and searches work before MLK weekend (Jan 16-18) | $15/day (West $8, East $5, Tracker $2) |
+| Jan 18 to Mar 14 | peak: Presidents' Day week (Feb 13-21), Quebec's spring break (early March) | $15/day, or up to $30/day if click-through rate holds (give the extra to whichever campaign shows "Limited by budget") |
 | Mar 15 to Apr 18 | spring; pause each resort's ad group when the resort closes | $15/day |
 | late April | pause all three campaigns until next season | $0 |
 
-That's at most about $3,660 for the season with the peak increase, or about
-$2,355 at a flat $15/day. Maximize clicks spends less when there are fewer
+From Jan 4 to Apr 18 that's about $1,575 at a flat $15/day, or at most about
+$2,415 with the peak increase. If ad review finishes sooner, launch sooner:
+each day costs $15. Maximize clicks spends less when there are fewer
 searches. Google can spend up to twice the daily budget on a busy day, but
 never more than 30.4 days' worth in a month. Automated rules (**Tools →
 Rules**) can change the budgets on these dates for you.
 
+Next season, launch in mid-November as resorts open.
+
 ## Launch checklist
 
-1. **Merge and deploy this branch's landing-page changes.** Ad visitors used to
-   see "Killington Trail Tracker" in the browser tab whatever the resort, and
-   nothing on the page said who made the app. Now:
-   - each resort sets its own tab title ("Vail Trail Map · My Ski Runs");
-   - the home page has a title and description, and the installed app's name
-     is My Ski Runs;
-   - the map shows "My Ski Runs is an independent app, not affiliated with
-     Vail". That supports Google's rules for informational sites that use a
-     trademark (the resort's name) in ad text.
+The site's side is done: each resort's page names the resort in its tab
+title, and the map says "My Ski Runs is an independent app, not affiliated
+with Vail". That line supports Google's rules for informational sites that
+use a trademark (the resort's name) in ad text, so keep it.
 
-   Then check that www.myskiruns.app serves the new build.
-2. **Create the Google Ads account** (ads.google.com). If it pushes you into
+1. **Create the Google Ads account** (ads.google.com). If it pushes you into
    its guided "Smart" or Performance Max setup, choose to create the account
    without a campaign, or switch to Expert mode. Add billing. Complete
    **advertiser verification** when Google asks. It sets a deadline, and ads
    stop if it's missed.
-3. **Import** the files (next section) and post them. Everything stays
+2. **Import** the files (next section) and post them. Everything stays
    paused.
-4. **Wait for ad review** (usually about a business day). Fix anything shown
+3. **Wait for ad review** (usually about a business day). Fix anything shown
    as disapproved or limited (Policy notes, below).
-5. **Enable the three campaigns** on launch day.
-6. Optional: add **business name and logo** assets ("My Ski Runs" and
+4. **Enable the three campaigns.**
+5. Optional: add **business name and logo** assets ("My Ski Runs" and
    `public/icon-512.png`) once the advertiser is verified.
 
 ## Importing with Google Ads Editor
@@ -204,8 +205,8 @@ Once you have about 30 conversions a month, switch to Maximize conversions.
 The tag needs your Google Ads conversion ID and a short privacy note on the
 site. The app could load it only when an environment variable is set, the way
 accounts work today. Until then, the final URL suffix tags every ad visit
-with `utm_source=google`, so a privacy-friendly analytics tool such as Vercel
-Web Analytics can tell ad visits from organic ones.
+with `utm_source=google`, and Vercel Web Analytics (already on the site)
+records the tagged address, so ad visits can be told apart from the rest.
 
 ## Policy notes
 
@@ -230,6 +231,7 @@ Web Analytics can tell ad visits from organic ones.
 Everything comes from `build.mjs`:
 
 - `CAMPAIGNS`: budgets, CPC limits, languages.
+- `MAX_SITELINKS`: how many sitelinks a campaign gets, biggest resorts first.
 - `RESORT_ADS`: each resort's short name, terrain headline, keyword names
   and negatives.
 - The shared headlines and descriptions.
