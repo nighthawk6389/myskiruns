@@ -1,0 +1,173 @@
+{
+ "reviews": {
+  "first-gate": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    62.42,
+    34.22
+   ]
+  },
+  "second-gate": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    60.98,
+    36.24
+   ]
+  },
+  "third-gate": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    58.9,
+    37.13
+   ]
+  },
+  "upper-boomerang": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    80.33,
+    38.01
+   ]
+  },
+  "fourth-gate": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    57.36,
+    39.07
+   ]
+  },
+  "boundary-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a double black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    88.54,
+    44.18
+   ]
+  },
+  "paradise-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    43.28,
+    45.33
+   ]
+  },
+  "e-r-3": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a double black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    35.93,
+    47.53
+   ]
+  },
+  "swedes": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a double black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.81,
+    48.24
+   ]
+  },
+  "the-heart": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    37.85,
+    54.67
+   ]
+  },
+  "east-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    28.36,
+    55.47
+   ]
+  },
+  "powder-pockets": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.54,
+    63.4
+   ]
+  },
+  "lower-5": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name under a black diamond on the open slope or in the trees, with no line drawn: marker at the symbol",
+   "at": "2026-12-30T21:05:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    50.53,
+    67.37
+   ]
+  }
+ }
+}

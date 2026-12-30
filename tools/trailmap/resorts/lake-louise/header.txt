@@ -1,0 +1,18 @@
+// Lake Louise's trail maps (skilouise.com's status page links them: the 2025-26
+// edition, still the resort's current one), two JPEGs: the front side with West
+// Bowl and Larch, and the back side. A run is a numbered symbol on its line with
+// its name written along it; the numbers are the resort's own run list's
+// (runs.json), whose names and five areas these are. The map's spelling is kept
+// where OpenStreetMap has it too (Reads' Way, Kiddies' Corner), and its 1st Gate
+// is First Gate here (the list has the area's name, Whitehorn 1). Ratings are the
+// printed symbols; five differ from the list: Sunset Terrace (green there), 30
+// Goats (blue), Egress and Bobcat (black) and Upper Alley (double black). Every
+// line was read on zoomed crops (names.py) and routed along the drawn one; a run
+// with only its name written down the slope is that stretch, and one with a
+// level name under its symbol a marker. Pika and Ski Out run on both panels. On
+// the list but not on the map: Flight Chutes 3 and 4, Prunepickers, Back Pocket,
+// Rexit and the Skoki, Unity and Deception Glades. The three terrain parks are on
+// the map alone, with no rating. The pink dots (the World Cup downhill course)
+// are no run. Areas have Whitehorn Mountain's printed top (8652 ft), Larch and
+// Richardson's Ridge the top of their highest lift (SRTM elevation model).
+// x/y/baseY/width are unused layout fields.

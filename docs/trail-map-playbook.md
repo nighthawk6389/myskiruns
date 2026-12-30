@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-five resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-six resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-five resorts settled, so the next ones come out alike:
+What the sixty-six resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -609,7 +609,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/split_pieces.py` | Cuts a piece at a point where it runs into a differently named trail |
 | `tools/trailmap/snap_trace.py` | A few rough points read off a grid crop snapped onto the painted line: a stretch the extraction missed |
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
-| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods, Powder Mountain, Great Divide) |
+| `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods, Powder Mountain, Great Divide, Lake Louise) |
 | `tools/trailmap/slope_trace.py` | The counterpart for a run painted as a slope with no line: the middle of the white cut between a few points, as a module (`Slopes(image).trace(points)`) or alone with `--show` (Gore). Give it the painting without its overprint: names and lift lines are obstacles to it |
 | `tools/trailmap/show_slopes.py` | Check crops of a resort's `slopes.py`: its points and traced lines on the bare painting, or on the map (`--map`), with a grid to read new points off (Gore, Kirkwood) |
 | `tools/trailmap/osm_overlay.py` | OpenStreetMap's named runs laid over a map: tied at the lifts' ends (`resort.LIFT_ENDS`) by a thin-plate spline, for which painted cut is whose and where one run becomes the next. Good to a cut's width near a lift, worse far from one (Kirkwood) |
@@ -776,6 +776,7 @@ give the same.
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
+| [Lake Louise](#lake-louise) | two JPEGs of about 1,900 px, the front and the back; every run a number in its symbol, and the resort's own numbered run list | the map read on numbered crops (`names.py`), the lines routed; two panels | `regen.sh` | small images with numbered runs and a list to check them against |
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
 | [Bromont](#bromont) | one PDF of two paintings and a summit inset: strokes, names as text, every run numbered in its symbol and in a key; the resort's report | `prepare.py` reads the white numbers in the symbols, `GROUPED`, `ON_CIRCLE`, `MATCH_ENDS`; pointed names kept to check the numbers (`check_lines.py`) | `regen.sh` | runs numbered in their symbols, their names in gaps of their lines or at the end of a pointer |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
@@ -3131,6 +3132,33 @@ map's six bowls and the report's Lower Mountain · `tools/trailmap/resorts/ferni
 - **Checked:** every overlay on crops (`overlay_audit.py`, 72, 63 and 43 cells); every symbol on its own overlay but
   Corral Cut-off's on Standish, printed beside its line (`symbol_audit.py`); hover on the three panels; the app check;
   a rebuild from an empty work folder, byte for byte.
+
+## Lake Louise
+
+171 trails (three of them terrain parks) · Alberta · two panels: Front Side & Larch, Back Side · areas: the five of the
+resort's run list (Front Side, West Bowl, Back Bowls, Larch, Richardson's Ridge) · `tools/trailmap/resorts/lake-louise/`.
+
+- **Source:** the two JPEGs the resort's status page links (plain curl; about 1,900 px wide, 2025-26, still its current
+  edition; SHA-256 checked). No PDF. The interactive map asks its visitors to agree to conditions of use first, so it was
+  left alone. skimap.org has sharper 2022 copies of both paintings: used only to see what a lift's line now hides.
+- **Route (Great Divide's, recipe G, step 5):** each run is a numbered symbol on its line with its name along it, small
+  (a name's letters are 6 px high): read on ruled crops at 4x and written down as points (`names.py`), the drawn parts
+  routed (`route_trace.py`), the symbol and the name joined straight. `None` in a line is a straight gap: under a lift or
+  a sign.
+- **Truth:** the resort's own run list (`runs.json`: number, name, rating, area; `run_list.py` reads it from the feed the
+  status page loads, and shows what a later one changes). Every number read is on it, so a name too
+  small to be sure of was settled by its number. Eight runs are on the list alone (Flight Chutes 3 and 4, Prunepickers,
+  Back Pocket, Rexit, the Skoki, Unity and Deception Glades): not on the map, so not in the app.
+- **Ratings:** the printed symbols'. Five differ from the list: Sunset Terrace, 30 Goats, Egress, Bobcat, Upper Alley.
+- **No line:** 35 runs are a name set level under its symbol, on the open slope or in the trees: a marker at the symbol.
+  The three parks are orange signs: a marker at the sign, blue as other parks with no printed rating.
+- **Pika and Ski Out** are drawn on both panels: one trail with an overlay on each.
+- **Ends kept apart** (`GAPS`): Lynx's two feet; Lookout, which leaves the front map's right edge and comes back lower down.
+- **Not runs:** the pink dots (the World Cup downhill course), the yellow slow zones, the future learning area.
+- **Rebuild:** `tools/trailmap/resorts/lake-louise/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay, on 4x tiles of the two maps (`overlay_tiles.py`); `check_lines.py`: no routed stretch off
+  its ink but where a lift, a sign or a symbol covers it, each looked at on a crop; hover 443 of 443; the app check; a rebuild from an empty work
+  folder, byte for byte.
 
 ## Mont-Tremblant
 

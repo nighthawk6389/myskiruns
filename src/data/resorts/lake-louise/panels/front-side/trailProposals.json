@@ -1,0 +1,567 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bald-eagle": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BALD EAGLE",
+   "note": "its group"
+  },
+  "bearberry": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "BEARBERRY",
+   "note": "its group"
+  },
+  "blueberry": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "BLUEBERRY",
+   "note": "its group"
+  },
+  "buffaloberry": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALOBERRY",
+   "note": "its group"
+  },
+  "bunchberry": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "BUNCHBERRY",
+   "note": "its group"
+  },
+  "camerons-way": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "CAMERON'S WAY",
+   "note": "its group"
+  },
+  "charlies-choice": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CHARLIE'S CHOICE",
+   "note": "its group"
+  },
+  "deer-run": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "DEER RUN",
+   "note": "its group"
+  },
+  "eagle-flight": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE FLIGHT",
+   "note": "its group"
+  },
+  "eagle-meadows": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE MEADOWS",
+   "note": "its group"
+  },
+  "eagle-poma": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE POMA",
+   "note": "its group"
+  },
+  "eagle-trees": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE TREES",
+   "note": "its group"
+  },
+  "eagles-beak": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE'S BEAK",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "flight-chutes-1": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "FLIGHT CHUTES 1",
+   "note": "its group"
+  },
+  "flight-chutes-2": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "FLIGHT CHUTES 2",
+   "note": "its group"
+  },
+  "flight-chutes-cat-track": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "FLIGHT CHUTES CAT TRACK",
+   "note": "its group"
+  },
+  "grizzly-bowl": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY BOWL",
+   "note": "its group"
+  },
+  "grizzly-gully": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY GULLY",
+   "note": "its group"
+  },
+  "headwall": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALL",
+   "note": "its group"
+  },
+  "headwall-bowl": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALL BOWL",
+   "note": "its group"
+  },
+  "helens": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "HELEN'S",
+   "note": "its group"
+  },
+  "home-run": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "its group"
+  },
+  "jerrys-jungle": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "JERRY'S JUNGLE",
+   "note": "its group"
+  },
+  "juniper": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "JUNIPER",
+   "note": "its group"
+  },
+  "juniper-jungle": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "JUNIPER JUNGLE",
+   "note": "its group"
+  },
+  "kernahans": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "KERNAHAN'S",
+   "note": "its group"
+  },
+  "lake-lindsey-way": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LAKE LINDSEY WAY",
+   "note": "its group"
+  },
+  "lower-flight": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FLIGHT",
+   "note": "its group"
+  },
+  "lower-grouse": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GROUSE",
+   "note": "its group"
+  },
+  "lowest-meadowlark": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LOWEST MEADOWLARK",
+   "note": "its group"
+  },
+  "meadowlark": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "MEADOWLARK",
+   "note": "its group"
+  },
+  "mens-downhill": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MEN'S DOWNHILL",
+   "note": "its group"
+  },
+  "middle-limits": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE LIMITS",
+   "note": "its group"
+  },
+  "outer-limits": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "OUTER LIMITS",
+   "note": "its group"
+  },
+  "pika": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "PIKA",
+   "note": "its group"
+  },
+  "pinecone-way": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "PINECONE WAY",
+   "note": "its group"
+  },
+  "race-pitch": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "RACE PITCH",
+   "note": "its group"
+  },
+  "skyline": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SKYLINE",
+   "note": "its group"
+  },
+  "steep-flat": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "STEEP & FLAT",
+   "note": "its group"
+  },
+  "sunny-side": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY SIDE",
+   "note": "its group"
+  },
+  "sunset": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "its group"
+  },
+  "sunset-gully": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET GULLY",
+   "note": "its group"
+  },
+  "sunset-terrace": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET TERRACE",
+   "note": "its group"
+  },
+  "tickety-chutes": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "TICKETY CHUTES",
+   "note": "its group"
+  },
+  "tight-turn": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "TIGHT TURN",
+   "note": "its group"
+  },
+  "upper-grouse": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GROUSE",
+   "note": "its group"
+  },
+  "upper-juniper": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "UPPER JUNIPER",
+   "note": "its group"
+  },
+  "upper-meadowlark": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "UPPER MEADOWLARK",
+   "note": "its group"
+  },
+  "upper-wiwaxy": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WIWAXY",
+   "note": "its group"
+  },
+  "upshoots": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "UPSHOOTS",
+   "note": "its group"
+  },
+  "wapta": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "WAPTA",
+   "note": "its group"
+  },
+  "whitehorn-cat-track": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "WHITEHORN CAT TRACK",
+   "note": "its group"
+  },
+  "wiwaxy": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "WIWAXY",
+   "note": "its group"
+  },
+  "wrong-turn": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "WRONG TURN",
+   "note": "its group"
+  },
+  "egress": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "EGRESS",
+   "note": "its group"
+  },
+  "pipestone-ridge": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "PIPESTONE RIDGE",
+   "note": "its group"
+  },
+  "30-goats": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "30 GOATS",
+   "note": "its group"
+  },
+  "bobcat": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "BOBCAT",
+   "note": "its group"
+  },
+  "larch": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "LARCH",
+   "note": "its group"
+  },
+  "larch-poma": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "LARCH POMA",
+   "note": "its group"
+  },
+  "lipalian-chutes": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "LIPALIAN CHUTES",
+   "note": "its group"
+  },
+  "lookout": {
+   "polylines": [
+    65,
+    66
+   ],
+   "confidence": "high",
+   "mapName": "LOOKOUT",
+   "note": "its group"
+  },
+  "lookout-chutes": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "LOOKOUT CHUTES",
+   "note": "its group"
+  },
+  "lynx": {
+   "polylines": [
+    61,
+    62
+   ],
+   "confidence": "high",
+   "mapName": "LYNX",
+   "note": "its group"
+  },
+  "marmot": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "MARMOT",
+   "note": "its group"
+  },
+  "rock-garden": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "ROCK GARDEN",
+   "note": "its group"
+  },
+  "ski-out": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "SKI OUT",
+   "note": "its group"
+  },
+  "tower-12": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "TOWER 12",
+   "note": "its group"
+  },
+  "wolverine": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "WOLVERINE",
+   "note": "its group"
+  }
+ }
+}

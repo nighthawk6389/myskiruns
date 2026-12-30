@@ -323,6 +323,12 @@ python3 -I tools/trailmap/resorts/sugar-bowl/status_report.py work/sugar-bowl/co
 105 rows [name, lift, rating 1 to 5 (5 a park), number]. It halves Rob's Run, as the map does; it shortens some names
 (Sunset, Station B); three rows are on no map (Parking Return, LP Fingers, Mac Runout).
 
+## Lake Louise
+
+skilouise.com's status page fills its tables from `https://status.skilouise.com/api/ski-data` (plain curl): XML with every
+trail under its area, with its number on the map, its difficulty and whether it is open and groomed.
+`resorts/lake-louise/run_list.py` reads it into `runs.json` (2026-12-30: 176 runs).
+
 ## Kicking Horse and Fernie
 
 `https://kickinghorseresort.com/conditions/grooming-report` fills its tables by script from `refresh/refresh.php`

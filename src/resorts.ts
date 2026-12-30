@@ -254,6 +254,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'lookout', name: 'Lookout', paths: () => import('./data/resorts/banff-sunshine/panels/lookout/trailPaths.json') },
     { id: 'standish', name: 'Mount Standish', paths: () => import('./data/resorts/banff-sunshine/panels/standish/trailPaths.json') },
   ], ['Sunshine Village', 'Banff Sunshine Village', 'Lookout Mountain', "Goat's Eye Mountain", 'Delirium Dive', 'Great Divide', 'Banff', 'SkiBig3', 'Canada', 'AB']),
+  panels('lake-louise', 'Lake Louise', 'Alberta', () => import('./data/resorts/lake-louise/trails'), [
+    { id: 'front-side', name: 'Front Side & Larch', paths: () => import('./data/resorts/lake-louise/panels/front-side/trailPaths.json') },
+    { id: 'back-side', name: 'Back Side', paths: () => import('./data/resorts/lake-louise/panels/back-side/trailPaths.json') },
+  ], ['The Lake Louise Ski Resort', 'Lake Louise Ski Area', 'Whitehorn Mountain', 'West Bowl', 'Back Bowls', 'Larch', 'Ptarmigan', 'Paradise', "Richardson's Ridge", 'Banff', 'SkiBig3', 'Canada', 'AB']),
   panels('mont-tremblant', 'Mont-Tremblant', 'Quebec', () => import('./data/resorts/mont-tremblant/trails'), [
     { id: 'south', name: 'South Side & Soleil', paths: () => import('./data/resorts/mont-tremblant/panels/south/trailPaths.json') },
     { id: 'north', name: 'North Side & Edge', paths: () => import('./data/resorts/mont-tremblant/panels/north/trailPaths.json') },

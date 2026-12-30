@@ -863,6 +863,22 @@ const RESORT_ADS = {
     negatives: ['meadows', 'hiking', 'hike', 'gondola', 'summer', 'parking', 'shuttle', 'lodge', 'hotel', 'webcam',
       'jobs', 'wedding', 'camping'],
   },
+  'lake-louise': {
+    short: 'Lake Louise',
+    path: 'Lake-Louise',
+    area: 'Front Side, Back & Larch',
+    // bare "lake louise" is the lake and its hotel: only with skiing
+    names: ['lake louise ski', 'lake louise ski resort', 'lake louise ski area'],
+    keywords: [
+      ['lake louise trail map', 'exact'],
+      ['lake louise ski map', 'phrase'],
+      ['lake louise piste map', 'phrase'],
+    ],
+    // the lake in summer (hiking, canoes, the gondola, the bears, parking), the hotels, skating and sleighs, the town
+    negatives: ['hiking', 'hike', 'hikes', 'canoe', 'kayak', 'gondola', 'summer', 'parking', 'shuttle', 'moraine lake',
+      'fairmont', 'chateau', 'hotel', 'hostel', 'camping', 'campground', 'skating', 'sleigh', 'tennessee', 'webcam',
+      'weather', 'jobs'],
+  },
   'mont-tremblant': {
     short: 'Mont-Tremblant',
     path: 'Tremblant',

@@ -1,0 +1,557 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "pika": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "PIKA",
+   "note": "its group"
+  },
+  "2-3-shoulder": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "2/3 SHOULDER",
+   "note": "its group"
+  },
+  "4-5-shoulder": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "4/5 SHOULDER",
+   "note": "its group"
+  },
+  "a-gully": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "A GULLY",
+   "note": "its group"
+  },
+  "alley": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "ALLEY",
+   "note": "its group"
+  },
+  "b-gully": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "B GULLY",
+   "note": "its group"
+  },
+  "big-7": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "BIG 7",
+   "note": "its group"
+  },
+  "boomerang": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "its group"
+  },
+  "brown-cow": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "BROWN COW",
+   "note": "its group"
+  },
+  "brown-cow-1st": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "BROWN COW 1ST",
+   "note": "its group"
+  },
+  "brown-cow-main": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "BROWN COW MAIN",
+   "note": "its group"
+  },
+  "c-gully": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "C GULLY",
+   "note": "its group"
+  },
+  "corridor": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "CORRIDOR",
+   "note": "its group"
+  },
+  "couloir": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "COULOIR",
+   "note": "its group"
+  },
+  "cowboy": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "COWBOY",
+   "note": "its group"
+  },
+  "crow-bowl": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "CROW BOWL",
+   "note": "its group"
+  },
+  "d-gully": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "D GULLY",
+   "note": "its group"
+  },
+  "drop-out": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "DROP OUT",
+   "note": "its group"
+  },
+  "e-gully": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "E GULLY",
+   "note": "its group"
+  },
+  "e-r-6": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "E.R. 6",
+   "note": "its group"
+  },
+  "east-bowl-trees": {
+   "noLine": true,
+   "label": [
+    31.88,
+    60.76
+   ],
+   "confidence": "high"
+  },
+  "exhibition": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "its group"
+  },
+  "exhibition-trees": {
+   "noLine": true,
+   "label": [
+    15.19,
+    76.81
+   ],
+   "confidence": "high"
+  },
+  "f-gully": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "F GULLY",
+   "note": "its group"
+  },
+  "fenceline-gully": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "FENCELINE GULLY",
+   "note": "its group"
+  },
+  "g-gully": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "G GULLY",
+   "note": "its group"
+  },
+  "ghostly-gully": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "GHOSTLY GULLY",
+   "note": "its group"
+  },
+  "h-gully": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "H GULLY",
+   "note": "its group"
+  },
+  "hells-kitchen": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "HELL'S KITCHEN",
+   "note": "its group"
+  },
+  "hour-glass": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "HOUR GLASS",
+   "note": "its group"
+  },
+  "i-gully": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "I GULLY",
+   "note": "its group"
+  },
+  "jackpot": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "JACKPOT",
+   "note": "its group"
+  },
+  "kiddies-corner": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "KIDDIES' CORNER",
+   "note": "its group"
+  },
+  "lake-pitch": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LAKE PITCH",
+   "note": "its group"
+  },
+  "lily-pads": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LILY PADS",
+   "note": "its group"
+  },
+  "little-pipestone": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE PIPESTONE",
+   "note": "its group"
+  },
+  "north-cornice": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "NORTH CORNICE",
+   "note": "its group"
+  },
+  "old-ptarmigan": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "OLD PTARMIGAN",
+   "note": "its group"
+  },
+  "paradise-cornice": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE CORNICE",
+   "note": "its group"
+  },
+  "peytos-pitch": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "PEYTO'S PITCH",
+   "note": "its group"
+  },
+  "pika-trees": {
+   "noLine": true,
+   "label": [
+    32.46,
+    72.57
+   ],
+   "confidence": "high"
+  },
+  "pikaboo": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "PIKABOO",
+   "note": "its group"
+  },
+  "ptarmigan": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "PTARMIGAN",
+   "note": "its group"
+  },
+  "ptarmigan-cat-track": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "PTARMIGAN CAT TRACK",
+   "note": "its group"
+  },
+  "ptarmigan-chute-1": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "PTARMIGAN CHUTE 1",
+   "note": "its group"
+  },
+  "ptarmigan-chute-2": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "PTARMIGAN CHUTE 2",
+   "note": "its group"
+  },
+  "ptarmigan-chute-3": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "PTARMIGAN CHUTE 3",
+   "note": "its group"
+  },
+  "ptarmigan-glades": {
+   "noLine": true,
+   "label": [
+    20.42,
+    69.93
+   ],
+   "confidence": "high"
+  },
+  "raven": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "RAVEN",
+   "note": "its group"
+  },
+  "reads-way": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "READS' WAY",
+   "note": "its group"
+  },
+  "ridge-run": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE RUN",
+   "note": "its group"
+  },
+  "rodneys-ridge": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "RODNEY'S RIDGE",
+   "note": "its group"
+  },
+  "saddleback": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SADDLEBACK",
+   "note": "its group"
+  },
+  "saddleback-bowl": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "SADDLEBACK BOWL",
+   "note": "its group"
+  },
+  "shoulder-roll": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SHOULDER ROLL",
+   "note": "its group"
+  },
+  "split-rock": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "SPLIT ROCK",
+   "note": "its group"
+  },
+  "the-beast": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "THE BEAST",
+   "note": "its group"
+  },
+  "unc": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "UNC",
+   "note": "its group"
+  },
+  "upper-alley": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "UPPER ALLEY",
+   "note": "its group"
+  },
+  "vertical-cornice": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "VERTICAL CORNICE",
+   "note": "its group"
+  },
+  "wardens-run": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "WARDEN'S RUN",
+   "note": "its group"
+  },
+  "wild-gully": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "WILD GULLY",
+   "note": "its group"
+  },
+  "wounded-knee": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "WOUNDED KNEE",
+   "note": "its group"
+  },
+  "ski-out": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "SKI OUT",
+   "note": "its group"
+  },
+  "fossil": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "FOSSIL",
+   "note": "its group"
+  },
+  "merlin": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "MERLIN",
+   "note": "its group"
+  },
+  "redoubt": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "REDOUBT",
+   "note": "its group"
+  },
+  "skoki": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "SKOKI",
+   "note": "its group"
+  },
+  "vermillion": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "VERMILLION",
+   "note": "its group"
+  }
+ }
+}
