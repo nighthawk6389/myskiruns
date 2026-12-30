@@ -1,0 +1,15 @@
+// Kicking Horse's 2026-27 trail map (kickinghorseresort.com's resort-map
+// page), its two parts a panel each: the mountain, and the eight
+// photographs of its ridges with their chutes. Runs are drawn with a number
+// in their symbol and named in the map's key; names spelled as the resort's
+// grooming report has them (Crowfoot, Gold Rush, Silver Lining for the
+// key's Crow Foot, Goldrush, Sliver Lining). Ratings are the printed
+// symbols; a run numbered on two lines in two ratings is two runs, Upper
+// and Lower, as the report splits them. The easiest way down is one line
+// for four runs (It's A Ten, Downshift, Little Ben, Mummery), cut where
+// others meet it. 130 to 145 are numbered on the map and named nowhere:
+// they go by their ridge and number. The glades 65 to 74 are printed as one
+// group with no line: markers in their gladed area, in the key's order. Not
+// on the map: Gold Rush (48, in the key only). A run drawn on both parts is
+// one trail here. Areas are the map's bowls and the report's Lower
+// Mountain, each with its top. x/y/baseY/width are unused layout fields.

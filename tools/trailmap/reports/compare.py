@@ -42,7 +42,7 @@ def main():
     ap.add_argument('--key', default='trails')
     a = ap.parse_args()
     f = resort_files(a.resort)
-    rows = json.load(open(a.report or os.path.join(f['tools'], 'report.json')))[a.key]
+    rows = [r[:3] for r in json.load(open(a.report or os.path.join(f['tools'], 'report.json')))[a.key]]
     trails = trail_info(f['trails'])
     rk = {}
     for n, area, rating in rows:

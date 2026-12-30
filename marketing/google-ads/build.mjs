@@ -738,6 +738,22 @@ const RESORT_ADS = {
     negatives: ['shark', 'paint', 'dress', 'shirt', 'tubing', 'skating', 'mountain bike', 'bike park', 'hiking',
       'summer', 'webcam', 'hotel', 'condo', 'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
   },
+  'kicking-horse': {
+    short: 'Kicking Horse',
+    path: 'Kicking-Horse',
+    area: 'CPR Ridge, T1 & Feuz Bowl',
+    // bare "kicking horse" is mostly the coffee (and a pass, a river and a casino): the resort's names only
+    names: ['kicking horse mountain resort', 'kicking horse ski resort', 'kicking horse golden bc'],
+    keywords: [
+      ['kicking horse piste map', 'phrase'],
+      ['kicking horse ski map', 'phrase'],
+      ['kicking horse cpr ridge map', 'phrase'],
+    ],
+    // the coffee, the casino, the river and the pass, the bears, the summer (bikes, via ferrata), lodging, webcams
+    negatives: ['coffee', 'beans', 'espresso', 'casino', 'river', 'rafting', 'pass', 'campground', 'bear', 'boo',
+      'mountain bike', 'bike park', 'via ferrata', 'hiking', 'summer', 'webcam', 'hotel', 'lodge', 'condo',
+      'real estate', 'jobs', 'road conditions', 'weather'],
+  },
   'banff-sunshine': {
     short: 'Banff Sunshine',
     path: 'Banff-Sunshine',

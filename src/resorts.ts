@@ -229,6 +229,10 @@ export const RESORTS: ResortEntry[] = [
   ], ['Revelstoke Mountain Resort', 'RMR', 'Mount Mackenzie', 'Mt. Mackenzie', 'North Bowl', 'Greely Bowl', 'Selkirks', 'Canada', 'BC']),
   oneMap('big-white', 'Big White', 'British Columbia', () => import('./data/resorts/big-white/trails'),
     () => import('./data/resorts/big-white/trailPaths.json'), ['Big White Ski Resort', 'BWSR', 'Kelowna', 'Okanagan', 'Gem Lake', 'Happy Valley', 'Canada', 'BC']),
+  panels('kicking-horse', 'Kicking Horse', 'British Columbia', () => import('./data/resorts/kicking-horse/trails'), [
+    { id: 'main', name: 'Full map', paths: () => import('./data/resorts/kicking-horse/panels/main/trailPaths.json') },
+    { id: 'ridges', name: 'Ridges & Chutes', paths: () => import('./data/resorts/kicking-horse/panels/ridges/trailPaths.json') },
+  ], ['Kicking Horse Mountain Resort', 'KHMR', 'Golden', 'CPR Ridge', 'Super Bowl', 'Feuz Bowl', 'Purcells', 'Canada', 'BC']),
   panels('banff-sunshine', 'Banff Sunshine', 'Alberta', () => import('./data/resorts/banff-sunshine/trails'), [
     { id: 'goats-eye', name: "Goat's Eye", paths: () => import('./data/resorts/banff-sunshine/panels/goats-eye/trailPaths.json') },
     { id: 'lookout', name: 'Lookout', paths: () => import('./data/resorts/banff-sunshine/panels/lookout/trailPaths.json') },

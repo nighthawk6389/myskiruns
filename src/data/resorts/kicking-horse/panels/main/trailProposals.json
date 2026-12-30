@@ -1,0 +1,593 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "crazy-legs": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "CRAZY LEGS",
+   "note": "under the symbol of Crazy Legs"
+  },
+  "double-digits": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "DOUBLE DIGITS",
+   "note": "under the symbol of Double Digits"
+  },
+  "golden-delicious": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN DELICIOUS",
+   "note": "under the symbol of Golden Delicious"
+  },
+  "flying-dutchman": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "FLYING DUTCHMAN",
+   "note": "under the symbol of Flying Dutchman"
+  },
+  "knee-deep": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "KNEE DEEP",
+   "note": "under the symbol of Knee Deep"
+  },
+  "liberty": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "LIBERTY",
+   "note": "under the symbol of Liberty"
+  },
+  "milly-goat-traverse": {
+   "polylines": [
+    0,
+    27,
+    28
+   ],
+   "confidence": "high",
+   "mapName": "MILLY GOAT TRAVERSE",
+   "note": "checked on a crop | under the symbol of Milly Goat Traverse"
+  },
+  "sluiceway": {
+   "polylines": [
+    22,
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SLUICEWAY",
+   "note": "under the symbol of Sluiceway"
+  },
+  "amen": {
+   "noLine": true,
+   "label": [
+    72.26,
+    26.6
+   ],
+   "confidence": "high"
+  },
+  "cloud-nine": {
+   "polylines": [
+    37,
+    50
+   ],
+   "confidence": "high",
+   "mapName": "CLOUD NINE",
+   "note": "under the symbol of Cloud Nine"
+  },
+  "eden": {
+   "noLine": true,
+   "label": [
+    73.5,
+    28.09
+   ],
+   "confidence": "high"
+  },
+  "epiphany": {
+   "noLine": true,
+   "label": [
+    68.57,
+    26.6
+   ],
+   "confidence": "high"
+  },
+  "hallelujah": {
+   "noLine": true,
+   "label": [
+    69.8,
+    28.09
+   ],
+   "confidence": "high"
+  },
+  "huckleberry": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY",
+   "note": "under the symbol of Huckleberry"
+  },
+  "its-a-ten": {
+   "polylines": [
+    68,
+    69,
+    72
+   ],
+   "confidence": "high",
+   "mapName": "IT'S A TEN",
+   "note": "under the symbol of It's A Ten"
+  },
+  "lone-ranger": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "LONE RANGER",
+   "note": "under the symbol of Lone Ranger"
+  },
+  "mcfaddens-way": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "MCFADDEN'S WAY",
+   "note": "under the symbol of McFadden's Way"
+  },
+  "my-blue-heaven": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "MY BLUE HEAVEN",
+   "note": "under the symbol of My Blue Heaven"
+  },
+  "nirvana": {
+   "noLine": true,
+   "label": [
+    73.5,
+    26.6
+   ],
+   "confidence": "high"
+  },
+  "northern-lights": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN LIGHTS",
+   "note": "under the symbol of Northern Lights"
+  },
+  "nose-dive": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "NOSE DIVE",
+   "note": "under the symbol of Nose Dive"
+  },
+  "pearly-gates": {
+   "noLine": true,
+   "label": [
+    68.57,
+    28.09
+   ],
+   "confidence": "high"
+  },
+  "redemption": {
+   "noLine": true,
+   "label": [
+    71.03,
+    28.09
+   ],
+   "confidence": "high"
+  },
+  "redemption-ridge-traverse": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "REDEMPTION RIDGE TRAVERSE",
+   "note": "under the symbol of Redemption Ridge Traverse"
+  },
+  "shangri-la": {
+   "noLine": true,
+   "label": [
+    72.26,
+    28.09
+   ],
+   "confidence": "high"
+  },
+  "silver-lining": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "SILVER LINING",
+   "note": "under the symbol of Silver Lining"
+  },
+  "tail-spin": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "TAIL SPIN",
+   "note": "under the symbol of Tail Spin"
+  },
+  "think-twice": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "THINK TWICE",
+   "note": "under the symbol of Think Twice"
+  },
+  "valhalla": {
+   "noLine": true,
+   "label": [
+    71.03,
+    26.6
+   ],
+   "confidence": "high"
+  },
+  "xanadu": {
+   "noLine": true,
+   "label": [
+    69.8,
+    26.6
+   ],
+   "confidence": "high"
+  },
+  "feuz-ski-out": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "FEUZ SKI-OUT",
+   "note": "under the symbol of Feuz Ski-Out"
+  },
+  "bail-out": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "BAIL OUT",
+   "note": "under the symbol of Bail Out"
+  },
+  "beaver-tail": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BEAVER TAIL",
+   "note": "under the symbol of Beaver Tail"
+  },
+  "big-ben": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "BIG BEN",
+   "note": "under the symbol of Big Ben"
+  },
+  "big-ol-bear": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "BIG OL' BEAR",
+   "note": "under the symbol of Big Ol' Bear"
+  },
+  "blaster": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "BLASTER",
+   "note": "under the symbol of Blaster"
+  },
+  "blow-down": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BLOW DOWN",
+   "note": "under the symbol of Blow Down"
+  },
+  "briggs-brag": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BRIGGS BRAG",
+   "note": "under the symbol of Briggs Brag"
+  },
+  "bubbly": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BUBBLY",
+   "note": "under the symbol of Bubbly"
+  },
+  "buffalo-jump": {
+   "polylines": [
+    38,
+    48,
+    59
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO JUMP",
+   "note": "under the symbol of Buffalo Jump | checked on a crop"
+  },
+  "crowfoot": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "CROWFOOT",
+   "note": "under the symbol of Crowfoot"
+  },
+  "double-header": {
+   "polylines": [
+    20,
+    21
+   ],
+   "confidence": "high",
+   "mapName": "DOUBLE HEADER",
+   "note": "under the symbol of Double Header | under the circle of Double Header"
+  },
+  "downshift": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "DOWNSHIFT",
+   "note": "under the symbol of Downshift"
+  },
+  "euphoria": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "EUPHORIA",
+   "note": "under the symbol of Euphoria"
+  },
+  "gentle-ben": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "GENTLE BEN",
+   "note": "under the symbol of Gentle Ben"
+  },
+  "got-your-goat": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "GOT YOUR GOAT",
+   "note": "under the symbol of Got Your Goat"
+  },
+  "grizzly-paw-lower": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY PAW LOWER",
+   "note": "under the symbol of Grizzly Paw Lower"
+  },
+  "grizzly-paw-upper": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY PAW UPPER",
+   "note": "under the symbol of Grizzly Paw Upper"
+  },
+  "grouse": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "GROUSE",
+   "note": "under the symbol of Grouse"
+  },
+  "home-run": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "under the symbol of Home Run"
+  },
+  "jelly-bean": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "JELLY BEAN",
+   "note": "under the symbol of Jelly Bean"
+  },
+  "kickback": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "KICKBACK",
+   "note": "under the symbol of Kickback"
+  },
+  "kicking-horse-lower": {
+   "polylines": [
+    3,
+    10
+   ],
+   "confidence": "high",
+   "mapName": "KICKING HORSE LOWER",
+   "note": "under the symbol of Kicking Horse Lower | under the circle of Kicking Horse Lower"
+  },
+  "kicking-horse-upper": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "KICKING HORSE UPPER",
+   "note": "under the symbol of Kicking Horse Upper"
+  },
+  "little-ben": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE BEN",
+   "note": "under the symbol of Little Ben"
+  },
+  "lynx": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LYNX",
+   "note": "under the symbol of Lynx"
+  },
+  "mummery": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "MUMMERY",
+   "note": "under the symbol of Mummery"
+  },
+  "pioneer": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "PIONEER",
+   "note": "under the symbol of Pioneer"
+  },
+  "porcupine": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "PORCUPINE",
+   "note": "under the symbol of Porcupine"
+  },
+  "race-place": {
+   "polylines": [
+    6,
+    36
+   ],
+   "confidence": "high",
+   "mapName": "RACE PLACE",
+   "note": "under the symbol of Race Place | checked on a crop"
+  },
+  "run-145": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "RUN 145",
+   "note": "under the symbol of Run 145"
+  },
+  "show-off": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "SHOW OFF",
+   "note": "under the symbol of Show Off"
+  },
+  "snow-goose": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SNOW GOOSE",
+   "note": "under the symbol of Snow Goose"
+  },
+  "stellar-jay": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "STELLAR JAY",
+   "note": "under the symbol of Stellar Jay"
+  },
+  "terminator": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "TERMINATOR",
+   "note": "under the symbol of Terminator"
+  },
+  "wapiti-lower": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "WAPITI LOWER",
+   "note": "under the symbol of Wapiti Lower"
+  },
+  "wapiti-upper": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "WAPITI UPPER",
+   "note": "under the circle of Wapiti Upper"
+  },
+  "west-side": {
+   "polylines": [
+    53,
+    67
+   ],
+   "confidence": "high",
+   "mapName": "WEST SIDE",
+   "note": "checked on a crop | under the symbol of West Side"
+  },
+  "white-tail": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "WHITE TAIL",
+   "note": "under the symbol of White Tail"
+  },
+  "wiley-coyote": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "WILEY COYOTE",
+   "note": "under the symbol of Wiley Coyote"
+  },
+  "wolverine-lower": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "WOLVERINE LOWER",
+   "note": "under the symbol of Wolverine Lower"
+  },
+  "wolverine-upper": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "WOLVERINE UPPER",
+   "note": "under the symbol of Wolverine Upper"
+  }
+ }
+}

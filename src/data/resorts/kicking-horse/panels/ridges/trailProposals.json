@@ -1,0 +1,654 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "stache": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "'STACHE",
+   "note": "under the symbol of 'Stache"
+  },
+  "3rd-down": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "3RD DOWN",
+   "note": "under the symbol of 3rd Down"
+  },
+  "7-1": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "7:1",
+   "note": "under the symbol of 7:1"
+  },
+  "carpe-diem": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "CARPE DIEM",
+   "note": "under the symbol of Carpe Diem"
+  },
+  "crazy-legs": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "CRAZY LEGS",
+   "note": "under the symbol of Crazy Legs"
+  },
+  "double-digits": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "DOUBLE DIGITS",
+   "note": "under the symbol of Double Digits"
+  },
+  "double-dutch": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "DOUBLE DUTCH",
+   "note": "under the symbol of Double Dutch"
+  },
+  "end-zone": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "END ZONE",
+   "note": "under the symbol of End Zone"
+  },
+  "evil-empire": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "EVIL EMPIRE",
+   "note": "under the symbol of Evil Empire"
+  },
+  "golden-delicious": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN DELICIOUS",
+   "note": "under the symbol of Golden Delicious"
+  },
+  "interception": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "INTERCEPTION",
+   "note": "under the symbol of Interception"
+  },
+  "punter": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "PUNTER",
+   "note": "under the symbol of Punter"
+  },
+  "rip-the-world": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "RIP THE WORLD",
+   "note": "under the symbol of Rip The World"
+  },
+  "showcase-showdown": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "SHOWCASE SHOWDOWN",
+   "note": "under the symbol of Showcase Showdown"
+  },
+  "unnecessary-roughness": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "UNNECESSARY ROUGHNESS",
+   "note": "under the symbol of Unnecessary Roughness"
+  },
+  "wild-card": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "WILD CARD",
+   "note": "under the symbol of Wild Card"
+  },
+  "winterland": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "WINTERLAND",
+   "note": "under the symbol of Winterland"
+  },
+  "cpr-south-130": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "CPR SOUTH 130",
+   "note": "under the symbol of CPR South 130"
+  },
+  "cpr-south-131": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "CPR SOUTH 131",
+   "note": "under the symbol of CPR South 131"
+  },
+  "cpr-south-132": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "CPR SOUTH 132",
+   "note": "under the symbol of CPR South 132"
+  },
+  "cpr-south-133": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "CPR SOUTH 133",
+   "note": "under the symbol of CPR South 133"
+  },
+  "cpr-south-134": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "CPR SOUTH 134",
+   "note": "under the symbol of CPR South 134"
+  },
+  "cpr-south-135": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "CPR SOUTH 135",
+   "note": "under the symbol of CPR South 135"
+  },
+  "consequence": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "CONSEQUENCE",
+   "note": "under the symbol of Consequence"
+  },
+  "dare": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "DARE",
+   "note": "under the symbol of Dare"
+  },
+  "glory": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "GLORY",
+   "note": "under the symbol of Glory"
+  },
+  "lessors-leap": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LESSOR'S LEAP",
+   "note": "under the symbol of Lessor's Leap"
+  },
+  "truth": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "TRUTH",
+   "note": "under the symbol of Truth"
+  },
+  "all-aboard": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "ALL ABOARD",
+   "note": "under the symbol of All Aboard"
+  },
+  "boxcar": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BOXCAR",
+   "note": "under the symbol of Boxcar"
+  },
+  "craigellachie": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "CRAIGELLACHIE",
+   "note": "under the symbol of Craigellachie"
+  },
+  "derail": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "DERAIL",
+   "note": "under the symbol of Derail"
+  },
+  "dorchester": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "DORCHESTER",
+   "note": "under the symbol of Dorchester"
+  },
+  "golden-spike": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN SPIKE",
+   "note": "under the symbol of Golden Spike"
+  },
+  "highball": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "HIGHBALL",
+   "note": "under the symbol of Highball"
+  },
+  "iron-horse": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "IRON HORSE",
+   "note": "under the symbol of Iron Horse"
+  },
+  "jubilee": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "JUBILEE",
+   "note": "under the symbol of Jubilee"
+  },
+  "kettle-creek": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "KETTLE CREEK",
+   "note": "under the symbol of Kettle Creek"
+  },
+  "local-motion": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LOCAL MOTION",
+   "note": "under the symbol of Local Motion"
+  },
+  "main-line": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MAIN LINE",
+   "note": "under the symbol of Main Line"
+  },
+  "spurline": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SPURLINE",
+   "note": "under the symbol of Spurline"
+  },
+  "tie-one-on": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "TIE ONE ON",
+   "note": "under the symbol of Tie One On"
+  },
+  "tunnel-vision": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "TUNNEL VISION",
+   "note": "under the symbol of Tunnel Vision"
+  },
+  "whistle-blower": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "WHISTLE BLOWER",
+   "note": "under the symbol of Whistle Blower"
+  },
+  "bareback": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BAREBACK",
+   "note": "under the symbol of Bareback"
+  },
+  "bear-chute": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "BEAR CHUTE",
+   "note": "under the symbol of Bear Chute"
+  },
+  "branded": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "BRANDED",
+   "note": "under the symbol of Branded"
+  },
+  "cattle-prod": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "CATTLE PROD",
+   "note": "under the symbol of Cattle Prod"
+  },
+  "certainty": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "CERTAINTY",
+   "note": "under the symbol of Certainty"
+  },
+  "feuz-ski-out": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "FEUZ SKI-OUT",
+   "note": "checked on a crop"
+  },
+  "gallop": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "GALLOP",
+   "note": "under the symbol of Gallop"
+  },
+  "gift-horse": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "GIFT HORSE",
+   "note": "under the symbol of Gift Horse"
+  },
+  "high-horse": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "HIGH HORSE",
+   "note": "under the symbol of High Horse"
+  },
+  "horse-chute": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "HORSE CHUTE",
+   "note": "under the symbol of Horse Chute"
+  },
+  "horse-fly": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "HORSE FLY",
+   "note": "under the symbol of Horse Fly"
+  },
+  "horse-play": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "HORSE PLAY",
+   "note": "under the symbol of Horse Play"
+  },
+  "horses-mouth": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "HORSE'S MOUTH",
+   "note": "under the symbol of Horse's Mouth"
+  },
+  "horseshoe": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "HORSESHOE",
+   "note": "under the symbol of Horseshoe"
+  },
+  "last-chance": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "under the symbol of Last Chance"
+  },
+  "mustang-sally": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "MUSTANG SALLY",
+   "note": "under the symbol of Mustang Sally"
+  },
+  "one-trick-pony": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "ONE TRICK PONY",
+   "note": "under the symbol of One Trick Pony"
+  },
+  "outlaw": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "OUTLAW",
+   "note": "under the symbol of Outlaw"
+  },
+  "ozone-136": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "OZONE 136",
+   "note": "under the symbol of Ozone 136"
+  },
+  "ozone-137": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "OZONE 137",
+   "note": "under the symbol of Ozone 137"
+  },
+  "ozone-138": {
+   "polylines": [
+    51,
+    52
+   ],
+   "confidence": "high",
+   "mapName": "OZONE 138",
+   "note": "under the circle of Ozone 138"
+  },
+  "prairie-oyster": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "PRAIRIE OYSTER",
+   "note": "under the symbol of Prairie Oyster"
+  },
+  "prosperity": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "PROSPERITY",
+   "note": "under the symbol of Prosperity"
+  },
+  "saddle-sore": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "SADDLE SORE",
+   "note": "under the symbol of Saddle Sore"
+  },
+  "side-saddle": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SIDE SADDLE",
+   "note": "under the symbol of Side Saddle"
+  },
+  "stallion": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "STALLION",
+   "note": "under the circle of Stallion"
+  },
+  "stampede": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "STAMPEDE",
+   "note": "under the symbol of Stampede"
+  },
+  "trigger": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "TRIGGER",
+   "note": "under the symbol of Trigger"
+  },
+  "two-trick-pony": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "TWO TRICK PONY",
+   "note": "under the symbol of Two Trick Pony"
+  },
+  "wild-horse": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "WILD HORSE",
+   "note": "under the symbol of Wild Horse"
+  },
+  "wildfire": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "WILDFIRE",
+   "note": "under the symbol of Wildfire"
+  },
+  "middle-ridge-139": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE RIDGE 139",
+   "note": "under the symbol of Middle Ridge 139"
+  },
+  "middle-ridge-140": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE RIDGE 140",
+   "note": "under the symbol of Middle Ridge 140"
+  },
+  "middle-ridge-141": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE RIDGE 141",
+   "note": "under the symbol of Middle Ridge 141"
+  },
+  "middle-ridge-142": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE RIDGE 142",
+   "note": "under the symbol of Middle Ridge 142"
+  },
+  "middle-ridge-143": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE RIDGE 143",
+   "note": "under the symbol of Middle Ridge 143"
+  },
+  "middle-ridge-144": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE RIDGE 144",
+   "note": "under the symbol of Middle Ridge 144"
+  }
+ }
+}

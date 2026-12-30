@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's fifty-seven resorts got their overlays, written so the next resort (or the next season of one of
+How the app's fifty-eight resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the fifty-seven resorts settled, so the next ones come out alike:
+What the fifty-eight resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -763,6 +763,7 @@ give the same.
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
 | [Revelstoke](#revelstoke) | PDF strokes and text, each line drawn on whole under its name; an inset of the North Bowl, its painting sharper in last season's PDF; the resort's grooming report | Sun Peaks' settings, no `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends | `regen.sh` | an inset printed coarser than an older edition has it, runs named in parts |
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
+| [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
@@ -2847,6 +2848,48 @@ grooming report lists its runs under, and the North Bowl · `tools/trailmap/reso
 - **Checked:** every overlay on crops (`overlay_audit.py`, 112 cells); every symbol on its own overlay (`symbol_audit.py`:
   one off, Home Run's, printed beside its line with an arrow to it); hover 300/300; the app check; a rebuild from an empty
   work folder, byte for byte.
+
+## Kicking Horse
+
+149 trails · British Columbia · two panels: the mountain ("Full map") and its ridge photographs ("Ridges & Chutes") ·
+areas: the map's five bowls and the report's Lower Mountain · `tools/trailmap/resorts/kicking-horse/`.
+
+- **Source:** the 2026-27 folded map PDF kickinghorseresort.com's resort-map page links (plain curl, 3.2 MB), one page:
+  James Niehues's painting under vectors at the right, eight photographs of the ridges with their chutes drawn on at
+  the left, a key of numbers between them. The painting is embedded at 100 dpi; the resort's 2022-23 sign map
+  (peakrankings.com) embeds the same picture six times as wide, swapped in by `matte_pdf_layer.py --replace`. Both
+  SHA-256s are checked. The photographs have no better copy; the warnings printed under them are painted over.
+- **Route:** every run is one stroke from end to end, drawn on under its symbols (`WHOLE_LINES`), and no run is named
+  on the map: its number stands in its symbol, white, in outlined digits (`letters.json`, 29 shapes) or live text.
+  `prepare.py` finds the symbol under each number, so the name comes from `KEY` (`GROUPED`, Banff Sunshine's way).
+- **Photographs:** windows on two wide artworks, placed four times and cropped to another ridge each time, so a
+  photograph's lines and numbers are taken by its drawing steps (`PHOTOS`) and cut at its orange frame. Read by
+  position alone, the other placings' chutes come in too (T1 North's window holds Whitewall's numbers, and 117 to 120
+  lie unseen over the mountain's legend).
+- **Truth:** the resort's grooming report (`report.json`: 128 rows by bowl with numbers;
+  `tools/trailmap/reports/kickinghorse_grooming.py`); it leaves out Super Bowl. Its spellings are used (Crowfoot, Gold
+  Rush, Silver Lining). Six ratings differ, as printed here: Glory (map double black, report black), and Knee Deep,
+  Sluiceway, Show Off, Grizzly Paw Lower and Kicking Horse Lower (map black, report blue). Its 130 and 131, Granter's
+  Glade and Samsquanch, are lower-mountain runs, not the map's 130 and 131.
+- **Two ratings:** Wapiti, Wolverine, Grizzly Paw and Kicking Horse are numbered on two lines in two ratings: Upper and
+  Lower (`KEY_IN`), the report's parts. Buffalo Jump (blue, green, blue) and Race Place (a blue top with no number) are
+  one run each.
+- **Decisions** (`panels/*/decisions.py`): the easiest way down is one line for four runs, cut where others meet it:
+  It's A Ten, Downshift from the fork above the Pioneer chair, Little Ben from the bend at the Catamount's top, It's A
+  Ten again from the mid-station, Mummery from Wiley Coyote's foot. The last two joints are a judgement: no source
+  draws them. Milly Goat Traverse runs on under the T1 zones' tint to Super Bowl; the unnumbered line along
+  Redemption Ridge's foot is the Feuz Ski-Out.
+- **No name:** 130 to 145 are on the map and in no key, report or OpenStreetMap: they go by ridge and number ("CPR
+  South 130", "Ozone 136", "Middle Ridge 139"; 145, by the Pioneer chair, "Run 145").
+- **No line:** the glades 65 to 74 are printed as one group: ten markers in their gladed area, in the key's order, which
+  says nothing of where each is. Gold Rush (48) is in the key and the report and nowhere on the map: left out.
+- **On both panels:** Golden Delicious, Double Digits, Crazy Legs and the Feuz Ski-Out, one trail each.
+- **Heights:** printed on the map (Terminator Peak, Blue Heaven, Ozone); Rudi's Bowl's and the Pioneer chair's top from
+  the ground there (`lift_tops.py --dataset srtm30m`).
+- **Rebuild:** `tools/trailmap/resorts/kicking-horse/regen.sh`.
+- **Checked:** every overlay on crops (`overlay_audit.py`, 72 and 81 cells); every symbol on its own overlay
+  (`symbol_audit.py`); every line on its ink (`ink_check.py`; Milly Goat Traverse's tinted stretch is grey); hover
+  439 of 439; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

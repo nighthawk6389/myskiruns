@@ -283,6 +283,20 @@ python3 -I tools/trailmap/reports/killington_status.py work/killington/report/st
 179 rows (Pico's too). It lists the parts of a run by name (Cascade Headwall, Cascade, Cascade Runout; Upper, Middle
 and Lower Skyeburst), where the map prints the bare name by each part.
 
+## Kicking Horse
+
+`https://kickinghorseresort.com/conditions/grooming-report` fills its tables by script from `refresh/refresh.php`
+(plain curl), which holds every run by bowl with its number on the map and its rating's symbol, groomed or not. The
+resorts of the same company (Fernie, Kimberley, Nakiska) may have the same page.
+
+```bash
+curl -sSL -A Mozilla/5.0 https://kickinghorseresort.com/refresh/refresh.php -o work/kicking-horse/report/refresh.html
+python3 -I tools/trailmap/reports/kickinghorse_grooming.py work/kicking-horse/report/refresh.html \
+  --out tools/trailmap/resorts/kicking-horse/report.json --date 2026-12-30
+```
+
+128 rows under four areas; Super Bowl's runs are not in it. Rows carry a fourth value, the run's number.
+
 ## Big White
 
 `https://www.bigwhite.com/mountain-conditions/grooming-report` (plain curl) lists every run under its lift, groomed or
