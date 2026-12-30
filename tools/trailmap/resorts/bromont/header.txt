@@ -1,0 +1,11 @@
+// Bromont's 2026-27 trail map (bromontmontagne.com's maps page), its three
+// parts a panel each: the front of the mountain with Mont Soleil, the back
+// (Côte Ouest and Midi), and the summit inset. Every run has a number in its
+// symbol and a name in the map's key, by side. Names as printed on the map;
+// ratings are the key's: a circle easy, a square difficult, a diamond very
+// difficult, two extremely difficult (a run drawn in an easier colour lower
+// down keeps its one rating). The two Max Parrot parks go by their numbers.
+// Glades are dotted areas with no line: markers at their numbers, but Forêt
+// des Cantons, whose way through is drawn. A run drawn on several parts is
+// one trail here. Areas are the map's seven sides, each with its lift's top.
+// x/y/baseY/width are unused layout fields.

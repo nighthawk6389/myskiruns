@@ -354,7 +354,7 @@ def main():
     import resort as top
     doc = pymupdf.open(PDF)
     f = os.path.join(ROOT, 'text.json')
-    if not os.path.exists(f):
+    if not os.path.exists(f) or os.path.getmtime(f) < os.path.getmtime(PDF):  # not another edition's
         run('python3', '-I', f'{T}/pdf_labels.py', PDF, '--out', f)
     L = json.load(open(f))
     z = 6  # px per pt of the render the pills are sampled on

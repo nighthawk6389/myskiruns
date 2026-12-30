@@ -1,0 +1,165 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "brome": {
+   "polylines": [
+    19,
+    20,
+    34
+   ],
+   "confidence": "high",
+   "mapName": "BROME",
+   "note": "end of Brome | along its printed name"
+  },
+  "bromont": {
+   "polylines": [
+    27,
+    28,
+    36
+   ],
+   "confidence": "high",
+   "mapName": "BROMONT",
+   "note": "end of Bromont | along its printed name"
+  },
+  "coupe-du-monde": {
+   "polylines": [
+    8,
+    9,
+    38
+   ],
+   "confidence": "high",
+   "mapName": "COUPE DU MONDE",
+   "note": "end of Coupe du Monde | along its printed name"
+  },
+  "cowansville": {
+   "polylines": [
+    12,
+    13,
+    37
+   ],
+   "confidence": "high",
+   "mapName": "COWANSVILLE",
+   "note": "end of Cowansville | along its printed name"
+  },
+  "iron-hill": {
+   "polylines": [
+    17,
+    18,
+    33
+   ],
+   "confidence": "high",
+   "mapName": "IRON HILL",
+   "note": "end of Iron Hill | along its printed name"
+  },
+  "knowlton": {
+   "polylines": [
+    6,
+    7,
+    39
+   ],
+   "confidence": "high",
+   "mapName": "KNOWLTON",
+   "note": "end of Knowlton | along its printed name"
+  },
+  "montreal": {
+   "polylines": [
+    10,
+    11,
+    40
+   ],
+   "confidence": "high",
+   "mapName": "MONTR\u00c9AL",
+   "note": "end of Montr\u00e9al | along its printed name"
+  },
+  "buffalo": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO",
+   "note": "under the circle of Buffalo"
+  },
+  "cleveland": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "CLEVELAND",
+   "note": "under the circle of Cleveland"
+  },
+  "detroit": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "D\u00c9TROIT",
+   "note": "under the circle of D\u00e9troit"
+  },
+  "new-york": {
+   "polylines": [
+    4,
+    5,
+    32
+   ],
+   "confidence": "high",
+   "mapName": "NEW YORK",
+   "note": "end of New York | along its printed name"
+  },
+  "niagara": {
+   "polylines": [
+    21,
+    22,
+    31
+   ],
+   "confidence": "high",
+   "mapName": "NIAGARA",
+   "note": "end of Niagara | along its printed name"
+  },
+  "plattsburgh": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "PLATTSBURGH",
+   "note": "under the circle of Plattsburgh"
+  },
+  "toronto": {
+   "polylines": [
+    0,
+    1,
+    30
+   ],
+   "confidence": "high",
+   "mapName": "TORONTO",
+   "note": "end of Toronto | along its printed name"
+  },
+  "washington": {
+   "polylines": [
+    14,
+    15,
+    35
+   ],
+   "confidence": "high",
+   "mapName": "WASHINGTON",
+   "note": "end of Washington | along its printed name"
+  },
+  "vancouver": {
+   "polylines": [
+    23,
+    24,
+    29
+   ],
+   "confidence": "high",
+   "mapName": "VANCOUVER",
+   "note": "end of Vancouver | along its printed name"
+  },
+  "pebble-beach": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "PEBBLE BEACH",
+   "note": "under the circle of Pebble Beach"
+  }
+ }
+}

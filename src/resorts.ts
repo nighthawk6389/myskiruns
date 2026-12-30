@@ -257,6 +257,11 @@ export const RESORTS: ResortEntry[] = [
     { id: 'south', name: 'South Side & Soleil', paths: () => import('./data/resorts/mont-tremblant/panels/south/trailPaths.json') },
     { id: 'north', name: 'North Side & Edge', paths: () => import('./data/resorts/mont-tremblant/panels/north/trailPaths.json') },
   ], ['Tremblant', 'Mont Tremblant', 'Mount Tremblant', 'Versant Sud', 'Versant Nord', 'Versant Soleil', 'Le Edge', 'The Edge', 'Laurentians', 'Laurentides', 'Québec', 'Canada', 'QC']),
+  panels('bromont', 'Bromont', 'Quebec', () => import('./data/resorts/bromont/trails'), [
+    { id: 'main', name: 'Main map', paths: () => import('./data/resorts/bromont/panels/main/trailPaths.json') },
+    { id: 'west', name: 'Côte Ouest & Midi', paths: () => import('./data/resorts/bromont/panels/west/trailPaths.json') },
+    { id: 'summit', name: 'Summit', paths: () => import('./data/resorts/bromont/panels/summit/trailPaths.json') },
+  ], ['Ski Bromont', "Bromont, montagne d'expériences", 'Mont Brome', 'Mont Soleil', 'Versant du Village', 'Versant du Lac', 'Eastern Townships', "Cantons-de-l'Est", 'Québec', 'Canada', 'QC']),
   oneMap('gore', 'Gore Mountain', 'New York', () => import('./data/resorts/gore/trails'), () => import('./data/resorts/gore/trailPaths.json'),
     ['Gore', 'North Creek Ski Bowl', 'Little Gore Mountain', 'Burnt Ridge Mountain', 'Bear Mountain', 'Topridge', 'North Creek', 'Adirondacks', 'ORDA', 'NY']),
 ];

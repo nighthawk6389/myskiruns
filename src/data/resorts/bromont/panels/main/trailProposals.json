@@ -1,0 +1,918 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bedford": {
+   "polylines": [
+    12,
+    13,
+    14,
+    15,
+    189,
+    213
+   ],
+   "confidence": "high",
+   "mapName": "BEDFORD",
+   "note": "checked on a crop | end of Bedford | along its printed name"
+  },
+  "beloeil": {
+   "polylines": [
+    114,
+    115,
+    218
+   ],
+   "confidence": "high",
+   "mapName": "BELOEIL",
+   "note": "end of Beloeil | along its printed name"
+  },
+  "brome": {
+   "polylines": [
+    110,
+    111,
+    112,
+    171,
+    214
+   ],
+   "confidence": "high",
+   "mapName": "BROME",
+   "note": "end of Brome | along its printed name"
+  },
+  "bromont": {
+   "polylines": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    146,
+    181,
+    202,
+    215
+   ],
+   "confidence": "high",
+   "mapName": "BROMONT",
+   "note": "end of Bromont | checked on a crop | along its printed name"
+  },
+  "chambly": {
+   "noLine": true,
+   "label": [
+    37.1,
+    37.33
+   ],
+   "confidence": "high"
+  },
+  "connex-prk": {
+   "polylines": [
+    105
+   ],
+   "confidence": "high",
+   "mapName": "CONNEX PRK",
+   "note": "under the circle of Connex PRK"
+  },
+  "coupe-du-monde": {
+   "polylines": [
+    0,
+    1,
+    2,
+    198
+   ],
+   "confidence": "high",
+   "mapName": "COUPE DU MONDE",
+   "note": "end of Coupe du Monde | checked on a crop | along its printed name"
+  },
+  "cowansville": {
+   "polylines": [
+    63,
+    64,
+    65,
+    66,
+    176,
+    211
+   ],
+   "confidence": "high",
+   "mapName": "COWANSVILLE",
+   "note": "end of Cowansville | along its printed name"
+  },
+  "evo-prk": {
+   "polylines": [
+    106
+   ],
+   "confidence": "high",
+   "mapName": "EVO PRK",
+   "note": "under the circle of Evo PRK"
+  },
+  "grand-loup": {
+   "polylines": [
+    99,
+    100,
+    101,
+    217
+   ],
+   "confidence": "high",
+   "mapName": "GRAND LOUP",
+   "note": "end of Grand Loup | continuation | along its printed name"
+  },
+  "hero-prk": {
+   "polylines": [
+    107
+   ],
+   "confidence": "high",
+   "mapName": "HERO PRK",
+   "note": "under the circle of Hero PRK"
+  },
+  "iron-hill": {
+   "polylines": [
+    113
+   ],
+   "confidence": "high",
+   "mapName": "IRON HILL",
+   "note": "under the circle of Iron Hill"
+  },
+  "knowlford": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "KNOWLFORD",
+   "note": "under the circle of Knowlford"
+  },
+  "knowlton": {
+   "polylines": [
+    10,
+    11,
+    50,
+    51,
+    52,
+    142,
+    186,
+    212
+   ],
+   "confidence": "high",
+   "mapName": "KNOWLTON",
+   "note": "end of Knowlton | checked on a crop | along its printed name"
+  },
+  "laval": {
+   "noLine": true,
+   "label": [
+    63.72,
+    53.96
+   ],
+   "confidence": "high"
+  },
+  "magog": {
+   "polylines": [
+    25,
+    26,
+    27,
+    197
+   ],
+   "confidence": "high",
+   "mapName": "MAGOG",
+   "note": "end of Magog | checked on a crop | along its printed name"
+  },
+  "marieville": {
+   "polylines": [
+    17,
+    18,
+    192
+   ],
+   "confidence": "high",
+   "mapName": "MARIEVILLE",
+   "note": "checked on a crop | end of Marieville | along its printed name"
+  },
+  "max-parrot-12": {
+   "polylines": [
+    154,
+    155,
+    204
+   ],
+   "confidence": "high",
+   "mapName": "MAX PARROT (12)",
+   "note": "end of Max Parrot (12) | along its printed name"
+  },
+  "max-parrot-21": {
+   "polylines": [
+    42,
+    43,
+    187
+   ],
+   "confidence": "high",
+   "mapName": "MAX PARROT (21)",
+   "note": "end of Max Parrot (21) | along its printed name"
+  },
+  "montreal": {
+   "polylines": [
+    19,
+    20,
+    21,
+    199
+   ],
+   "confidence": "high",
+   "mapName": "MONTR\u00c9AL",
+   "note": "end of Montr\u00e9al | continuation | along its printed name"
+  },
+  "mystic": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "MYSTIC",
+   "note": "under the circle of Mystic"
+  },
+  "ptit-prk": {
+   "polylines": [
+    152,
+    153,
+    203
+   ],
+   "confidence": "high",
+   "mapName": "P'TIT PRK",
+   "note": "end of P'tit PRK | along its printed name"
+  },
+  "roxton": {
+   "polylines": [
+    162
+   ],
+   "confidence": "high",
+   "mapName": "ROXTON",
+   "note": "under the circle of Roxton"
+  },
+  "sherbrooke": {
+   "polylines": [
+    5,
+    6,
+    208
+   ],
+   "confidence": "high",
+   "mapName": "SHERBROOKE",
+   "note": "end of Sherbrooke | along its printed name"
+  },
+  "st-lambert": {
+   "noLine": true,
+   "label": [
+    52.7,
+    24.54
+   ],
+   "confidence": "high"
+  },
+  "st-paul-lermite": {
+   "polylines": [
+    22,
+    23,
+    24,
+    201
+   ],
+   "confidence": "high",
+   "mapName": "ST-PAUL L'ERMITE",
+   "note": "end of St-Paul l'Ermite | checked on a crop | along its printed name"
+  },
+  "st-tite": {
+   "noLine": true,
+   "label": [
+    40.39,
+    30.31
+   ],
+   "confidence": "high"
+  },
+  "trois-rivieres": {
+   "noLine": true,
+   "label": [
+    41.59,
+    44.58
+   ],
+   "confidence": "high"
+  },
+  "vallee-des-bonbons": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "VALL\u00c9E DES BONBONS",
+   "note": "under the circle of Vall\u00e9e des bonbons"
+  },
+  "waterloo": {
+   "polylines": [
+    3,
+    4,
+    200
+   ],
+   "confidence": "high",
+   "mapName": "WATERLOO",
+   "note": "end of Waterloo | under the circle of Waterloo | along its printed name"
+  },
+  "albany": {
+   "polylines": [
+    35,
+    36,
+    173
+   ],
+   "confidence": "high",
+   "mapName": "ALBANY",
+   "note": "end of Albany | along its printed name"
+  },
+  "atlanta": {
+   "noLine": true,
+   "label": [
+    19.55,
+    34.28
+   ],
+   "confidence": "high"
+  },
+  "augusta": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "AUGUSTA",
+   "note": "under the circle of Augusta"
+  },
+  "buffalo": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO",
+   "note": "under the circle of Buffalo"
+  },
+  "burlington": {
+   "polylines": [
+    97,
+    98,
+    195
+   ],
+   "confidence": "high",
+   "mapName": "BURLINGTON",
+   "note": "end of Burlington | along its printed name"
+  },
+  "cleveland": {
+   "polylines": [
+    123,
+    126
+   ],
+   "confidence": "high",
+   "mapName": "CLEVELAND",
+   "note": "checked on a crop"
+  },
+  "cote-est": {
+   "polylines": [
+    120,
+    121,
+    206
+   ],
+   "confidence": "high",
+   "mapName": "C\u00d4TE EST",
+   "note": "end of C\u00f4te Est | along its printed name"
+  },
+  "detroit": {
+   "polylines": [
+    80,
+    81,
+    82,
+    167,
+    193
+   ],
+   "confidence": "high",
+   "mapName": "D\u00c9TROIT",
+   "note": "end of D\u00e9troit | along its printed name"
+  },
+  "fredericton": {
+   "noLine": true,
+   "label": [
+    18.86,
+    29.68
+   ],
+   "confidence": "high"
+  },
+  "halifax": {
+   "noLine": true,
+   "label": [
+    26.42,
+    21.93
+   ],
+   "confidence": "high"
+  },
+  "hamilton": {
+   "polylines": [
+    156
+   ],
+   "confidence": "high",
+   "mapName": "HAMILTON",
+   "note": "under the circle of Hamilton"
+  },
+  "hartford": {
+   "noLine": true,
+   "label": [
+    20.33,
+    30.97
+   ],
+   "confidence": "high"
+  },
+  "new-york": {
+   "polylines": [
+    61,
+    62,
+    118,
+    119,
+    175,
+    205
+   ],
+   "confidence": "high",
+   "mapName": "NEW YORK",
+   "note": "end of New York | under the circle of New York | along its printed name"
+  },
+  "philadelphie": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "PHILADELPHIE",
+   "note": "under the circle of Philadelphie"
+  },
+  "pittsburgh": {
+   "polylines": [
+    138,
+    139,
+    145,
+    182
+   ],
+   "confidence": "high",
+   "mapName": "PITTSBURGH",
+   "note": "end of Pittsburgh | checked on a crop | along its printed name"
+  },
+  "plattsburgh": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "PLATTSBURGH",
+   "note": "checked on a crop"
+  },
+  "portland": {
+   "polylines": [
+    140
+   ],
+   "confidence": "high",
+   "mapName": "PORTLAND",
+   "note": "under the circle of Portland"
+  },
+  "st-louis": {
+   "polylines": [
+    95,
+    96,
+    191
+   ],
+   "confidence": "high",
+   "mapName": "ST-LOUIS",
+   "note": "end of St-Louis | along its printed name"
+  },
+  "syracuse": {
+   "polylines": [
+    132
+   ],
+   "confidence": "high",
+   "mapName": "SYRACUSE",
+   "note": "under the circle of Syracuse"
+  },
+  "toronto": {
+   "polylines": [
+    122,
+    124,
+    125,
+    164,
+    183
+   ],
+   "confidence": "high",
+   "mapName": "TORONTO",
+   "note": "end of Toronto | along its printed name"
+  },
+  "washington": {
+   "polylines": [
+    7,
+    8,
+    165
+   ],
+   "confidence": "high",
+   "mapName": "WASHINGTON",
+   "note": "end of Washington | along its printed name"
+  },
+  "wells": {
+   "noLine": true,
+   "label": [
+    24.19,
+    26.2
+   ],
+   "confidence": "high"
+  },
+  "barrie": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "BARRIE",
+   "note": "under the circle of Barrie"
+  },
+  "belleville": {
+   "polylines": [
+    130,
+    131,
+    166
+   ],
+   "confidence": "high",
+   "mapName": "BELLEVILLE",
+   "note": "end of Belleville | along its printed name"
+  },
+  "brantford": {
+   "polylines": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    170,
+    194
+   ],
+   "confidence": "high",
+   "mapName": "BRANTFORD",
+   "note": "end of Brantford | continuation | along its printed name"
+  },
+  "cornwall": {
+   "polylines": [
+    127,
+    128,
+    129,
+    168
+   ],
+   "confidence": "high",
+   "mapName": "CORNWALL",
+   "note": "under the circle of Cornwall | end of Cornwall | along its printed name"
+  },
+  "hawkesbury": {
+   "polylines": [
+    29,
+    30,
+    184
+   ],
+   "confidence": "high",
+   "mapName": "HAWKESBURY",
+   "note": "end of Hawkesbury | along its printed name"
+  },
+  "hearst": {
+   "noLine": true,
+   "label": [
+    9.25,
+    31.27
+   ],
+   "confidence": "high"
+  },
+  "kingston": {
+   "polylines": [
+    90,
+    91,
+    174
+   ],
+   "confidence": "high",
+   "mapName": "KINGSTON",
+   "note": "end of Kingston | along its printed name"
+  },
+  "kitchener": {
+   "noLine": true,
+   "label": [
+    22.8,
+    15.0
+   ],
+   "confidence": "high"
+  },
+  "markham": {
+   "noLine": true,
+   "label": [
+    25.64,
+    20.14
+   ],
+   "confidence": "high"
+  },
+  "ottawa": {
+   "polylines": [
+    84,
+    85,
+    178
+   ],
+   "confidence": "high",
+   "mapName": "OTTAWA",
+   "note": "under the circle of Ottawa | end of Ottawa | along its printed name"
+  },
+  "pembroke": {
+   "noLine": true,
+   "label": [
+    8.43,
+    19.97
+   ],
+   "confidence": "high"
+  },
+  "petawawa": {
+   "polylines": [
+    34,
+    86,
+    87,
+    179
+   ],
+   "confidence": "high",
+   "mapName": "PETAWAWA",
+   "note": "under the circle of Petawawa | end of Petawawa | along its printed name"
+  },
+  "sudbury": {
+   "polylines": [
+    88,
+    89,
+    169
+   ],
+   "confidence": "high",
+   "mapName": "SUDBURY",
+   "note": "end of Sudbury | along its printed name"
+  },
+  "timmins": {
+   "polylines": [
+    31,
+    32,
+    172
+   ],
+   "confidence": "high",
+   "mapName": "TIMMINS",
+   "note": "end of Timmins | along its printed name"
+  },
+  "trenton": {
+   "polylines": [
+    104
+   ],
+   "confidence": "high",
+   "mapName": "TRENTON",
+   "note": "checked on a crop"
+  },
+  "banff": {
+   "polylines": [
+    68,
+    69,
+    196
+   ],
+   "confidence": "high",
+   "mapName": "BANFF",
+   "note": "end of Banff | along its printed name"
+  },
+  "calgary": {
+   "polylines": [
+    157,
+    158,
+    159,
+    185,
+    209
+   ],
+   "confidence": "high",
+   "mapName": "CALGARY",
+   "note": "under the circle of Calgary | end of Calgary | along its printed name"
+  },
+  "canmore": {
+   "polylines": [
+    141
+   ],
+   "confidence": "high",
+   "mapName": "CANMORE",
+   "note": "under the circle of Canmore"
+  },
+  "edmonton": {
+   "polylines": [
+    76,
+    77,
+    78,
+    79,
+    188,
+    207
+   ],
+   "confidence": "high",
+   "mapName": "EDMONTON",
+   "note": "end of Edmonton | checked on a crop | along its printed name"
+  },
+  "fernie": {
+   "polylines": [
+    160,
+    161,
+    210
+   ],
+   "confidence": "high",
+   "mapName": "FERNIE",
+   "note": "end of Fernie | along its printed name"
+  },
+  "foret-des-cantons": {
+   "polylines": [
+    149
+   ],
+   "confidence": "high",
+   "mapName": "FOR\u00caT DES CANTONS",
+   "note": "under the circle of For\u00eat des Cantons"
+  },
+  "jasper": {
+   "noLine": true,
+   "label": [
+    61.44,
+    28.22
+   ],
+   "confidence": "high"
+  },
+  "kamloops": {
+   "polylines": [
+    48,
+    49,
+    216
+   ],
+   "confidence": "high",
+   "mapName": "KAMLOOPS",
+   "note": "end of Kamloops | along its printed name"
+  },
+  "kelowna": {
+   "noLine": true,
+   "label": [
+    85.17,
+    57.5
+   ],
+   "confidence": "high"
+  },
+  "medicine-hat": {
+   "polylines": [
+    116
+   ],
+   "confidence": "high",
+   "mapName": "MEDICINE HAT",
+   "note": "under the circle of Medicine Hat"
+  },
+  "mission": {
+   "polylines": [
+    117
+   ],
+   "confidence": "high",
+   "mapName": "MISSION",
+   "note": "under the circle of Mission"
+  },
+  "moose-jaw": {
+   "noLine": true,
+   "label": [
+    66.98,
+    23.35
+   ],
+   "confidence": "high"
+  },
+  "red-deer": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "RED DEER",
+   "note": "under the circle of Red Deer"
+  },
+  "regina": {
+   "polylines": [
+    70,
+    71,
+    177
+   ],
+   "confidence": "high",
+   "mapName": "REGINA",
+   "note": "end of Regina | along its printed name"
+  },
+  "sbx-prk": {
+   "polylines": [
+    150
+   ],
+   "confidence": "high",
+   "mapName": "SBX PRK",
+   "note": "checked on a crop"
+  },
+  "saskatoon": {
+   "polylines": [
+    46,
+    47,
+    180
+   ],
+   "confidence": "high",
+   "mapName": "SASKATOON",
+   "note": "end of Saskatoon | along its printed name"
+  },
+  "vancouver": {
+   "polylines": [
+    53,
+    54,
+    163
+   ],
+   "confidence": "high",
+   "mapName": "VANCOUVER",
+   "note": "end of Vancouver | along its printed name"
+  },
+  "vernon": {
+   "noLine": true,
+   "label": [
+    88.41,
+    57.7
+   ],
+   "confidence": "high"
+  },
+  "winnipeg": {
+   "polylines": [
+    72,
+    73,
+    74,
+    190
+   ],
+   "confidence": "high",
+   "mapName": "WINNIPEG",
+   "note": "end of Winnipeg | under the circle of Winnipeg | along its printed name"
+  },
+  "seattle": {
+   "polylines": [
+    148
+   ],
+   "confidence": "high",
+   "mapName": "SEATTLE",
+   "note": "under the circle of Seattle"
+  },
+  "orlando": {
+   "polylines": [
+    147
+   ],
+   "confidence": "high",
+   "mapName": "ORLANDO",
+   "note": "under the circle of Orlando"
+  },
+  "daveluyville": {
+   "polylines": [
+    102,
+    103,
+    222
+   ],
+   "confidence": "high",
+   "mapName": "DAVELUYVILLE",
+   "note": "end of Daveluyville | along its printed name"
+  },
+  "farnham": {
+   "noLine": true,
+   "label": [
+    40.56,
+    84.47
+   ],
+   "confidence": "high"
+  },
+  "ini-prk": {
+   "polylines": [
+    108,
+    109,
+    220
+   ],
+   "confidence": "high",
+   "mapName": "INI PRK",
+   "note": "end of Ini PRK | along its printed name"
+  },
+  "pente-ecole": {
+   "polylines": [
+    136,
+    137,
+    223
+   ],
+   "confidence": "high",
+   "mapName": "PENTE-\u00c9COLE",
+   "note": "end of Pente-\u00e9cole | along its printed name"
+  },
+  "shefford": {
+   "noLine": true,
+   "label": [
+    30.24,
+    85.89
+   ],
+   "confidence": "high"
+  },
+  "sorel": {
+   "polylines": [
+    93,
+    94,
+    219
+   ],
+   "confidence": "high",
+   "mapName": "SOREL",
+   "note": "checked on a crop | end of Sorel | along its printed name"
+  },
+  "station-dapprentissage-ondulations": {
+   "polylines": [
+    151
+   ],
+   "confidence": "high",
+   "mapName": "STATION D'APPRENTISSAGE - ONDULATIONS",
+   "note": "under the circle of Station d'apprentissage - ondulations"
+  },
+  "victoriaville": {
+   "polylines": [
+    133,
+    134,
+    135,
+    221,
+    224
+   ],
+   "confidence": "high",
+   "mapName": "VICTORIAVILLE",
+   "note": "checked on a crop | under the circle of Victoriaville | end of Victoriaville | along its printed name"
+  }
+ }
+}

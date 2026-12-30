@@ -667,8 +667,8 @@ class Resort:
                     and not glade_name(R, n['name'])
                     and not any(nm == n['name'] and math.dist(q, n['c']) < 40 for nm, q in no_stretch_at)):
                 pts = self.stretch(n)
-                if doubles_back(pts):
-                    continue  # a name printed on two lines (one under the other): no line along it
+                if doubles_back(pts) or length(pts) < 1:
+                    continue  # a name printed on two lines (one under the other), or a number in its symbol: no line
                 pid = len(P)
                 P.append({'id': pid, 'cls': CLS.get(n.get('symbol')) or self.colour_of_assign(assign, P, n['name']),
                           'lengthPx': round(length(pts)), 'points': self.pct(pts), 'pt': pts})

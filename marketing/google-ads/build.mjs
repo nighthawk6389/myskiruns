@@ -860,6 +860,20 @@ const RESORT_ADS = {
     negatives: ['village', 'hotel', 'lodging', 'condo', 'chalet', 'golf', 'hiking', 'randonnee', 'luge',
       'ironman', 'casino', 'parc national', 'national park', 'camping', 'webcam', 'jobs', 'emploi'],
   },
+  bromont: {
+    short: 'Bromont',
+    path: 'Bromont',
+    area: 'All Seven Sides',
+    // bare "bromont" is the town: only with skiing or the mountain
+    names: ['ski bromont', 'bromont ski', 'bromont mountain'],
+    keywords: [
+      ['carte des pistes bromont', 'phrase'],
+      ['bromont trail map', 'exact'],
+    ],
+    // the town, the water park and the bike park, lodging, the horse shows and the balloons
+    negatives: ['parc aquatique', 'water park', 'velo', 'bike', 'mountain bike', 'golf', 'hotel', 'chalet', 'spa',
+      'condo', 'camping', 'equestre', 'horse', 'randonnee', 'hiking', 'webcam', 'emploi', 'jobs', 'meteo'],
+  },
   gore: {
     short: 'Gore Mountain',
     path: 'Gore-Mountain',

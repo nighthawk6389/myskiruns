@@ -220,7 +220,7 @@ def outlined(page, outlines):
 
 def text_labels(page, outlines):
     f = os.path.join(ROOT, 'text.json')
-    if not os.path.exists(f):
+    if not os.path.exists(f) or os.path.getmtime(f) < os.path.getmtime(PDF):  # not another edition's
         run('python3', '-I', f'{T}/pdf_labels.py', PDF, '--page', str(PAGE), '--out', f)
     L = [lab for lab in json.load(open(f))
          if lab['font'].endswith('TradeGothicLTStd-Bd2') and col(lab['color']) in NAME_COLOURS]

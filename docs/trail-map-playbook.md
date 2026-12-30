@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's sixty-three resorts got their overlays, written so the next resort (or the next season of one of
+How the app's sixty-four resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -61,7 +61,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
 
 | the source gives you | route | done this way | start from |
 |---|---|---|---|
-| trail lines as vector strokes, names as text | `extract_pdf_vectors.py` for the pieces, `pdf_labels.py` for the names; `pdf_resort.py` matches each name to the line it is printed along or at the end of; settle the rest on crops | Whiteface, Winter Park (text with no Unicode map), Breckenridge, Hunter Mountain, Big Sky (three PDFs, three panels), Crystal Mountain (rounded symbols; its Northway inset image a panel read on crops, Telluride's way), Mount Snow (recipe D: one older export's strokes, another's text; rated by the names' colours), Stratton (recipe D: an export five seasons older, its changes read on crops), Snowmass (two panels; rated by the colour of each name's pill, the expert runs' cased lines filled outlines, `pdf_outline_lines.py`), Aspen Mountain (the same kind, three panels), Buttermilk (one panel) and Snowbasin (symbols on the lines; four lines drawn as filled outlines, read along their middle), Sun Peaks (two panels; each run's line goes on whole under its name: named by the letters over it), Whitefish Mountain (a PDF per side; some names outlined, read on crops) | Hunter, Big Sky; Snowmass for a map rated by colour; Sun Peaks and Banff Sunshine for lines that run on under the names |
+| trail lines as vector strokes, names as text | `extract_pdf_vectors.py` for the pieces, `pdf_labels.py` for the names; `pdf_resort.py` matches each name to the line it is printed along or at the end of; settle the rest on crops | Whiteface, Winter Park (text with no Unicode map), Breckenridge, Hunter Mountain, Big Sky (three PDFs, three panels), Crystal Mountain (rounded symbols; its Northway inset image a panel read on crops, Telluride's way), Mount Snow (recipe D: one older export's strokes, another's text; rated by the names' colours), Stratton (recipe D: an export five seasons older, its changes read on crops), Snowmass (two panels; rated by the colour of each name's pill, the expert runs' cased lines filled outlines, `pdf_outline_lines.py`), Aspen Mountain (the same kind, three panels), Buttermilk (one panel) and Snowbasin (symbols on the lines; four lines drawn as filled outlines, read along their middle), Sun Peaks (two panels; each run's line goes on whole under its name: named by the letters over it), Whitefish Mountain (a PDF per side; some names outlined, read on crops), Bromont (two paintings and an inset, three panels; every run a number in its symbol, so named by it) | Hunter, Big Sky; Snowmass for a map rated by colour; Sun Peaks and Banff Sunshine for lines that run on under the names |
 | vector strokes, names as outlined glyphs | `extract_pdf_vectors.py`; `pdf_glyphs.py` decodes the names (each glyph shape read once on a contact sheet) | Keystone, Sunday River, Sugarloaf, Smugglers' Notch, Whistler Blackcomb (three panels), Park City, Palisades Tahoe (three PDFs, three panels), Alta (rounded symbols, `pdf_symbols.py --rounded --max-square`), Arapahoe Basin (one page of two paintings, two panels; most runs a name with no line: the stretch along it, `LABEL_LINE`), Telluride (names in the runs' colours, the EX double black; its hike-to terrain on two inset images read on crops: recipe G, step 4), Brighton (a font of its own; long strokes each carrying a run and the next, cut where the next one's symbol or name starts), Mt. Hood Meadows (the painting vectors too; double diamonds one fill of two overlapping, `--overlapped-doubles`; the resort's trail list as an API, the lifts read on the map as areas), Stevens Pass (one page of two paintings, two panels; a symbol farther from its name on the larger-scale panel: `SYMBOL_REACH` per panel), Sun Valley (recipe D on two image-only panels; the least difficult way down's dots the cat tracks' lines, `WAY_DOWN_WIDTH`), Grand Targhee (each name in a gap of its line) | Sunday River, Park City; Alta or Arapahoe Basin for rounded symbols |
 | lines as filled outlines, names as outlined glyphs | rasterise the outlines and thin them to centre lines (Copper Mountain), or read each outline's centre line from its path (`pdf_outline_lines.py`, Heavenly's method); `pdf_glyphs.py` | Copper Mountain, Heavenly (its newest names as text), Mt. Bachelor, Northstar (white names haloed in the line's colour: the halo is the colour, and is dropped from the lines; one united outline for the runs that meet, cut at each junction), Crested Butte (dashed black runs a fill per dash, linked; the boundary's dots never chained; its extreme terrain and an inset of numbered runs markers), Big White (whole lines under their names; lines that curl or close on themselves: `--caps`, `--rings`) | Mt. Bachelor; Big White for lines under their names; Northstar for united outlines; Crested Butte for dashed lines |
 | vector strokes, names you can't extract | numbered tiles named by parallel AI readers (Part 4) | Stowe, Okemo, Sugarbush | Okemo, Sugarbush |
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the sixty-three resorts settled, so the next ones come out alike:
+What the sixty-four resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -664,6 +664,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/pieces.py` | For a `pdf_resort.py` resort: `info` (pieces and names in a box), `pair` (a crop plain and annotated side by side), `seq` (a piece's place in the PDF's drawing order among other runs' strokes), `at` (the point a fraction along a piece, for `decisions.py`), `draw` (chosen pieces alone over a crop, each in its own colour: where one stroke ends and the next starts) |
 | `tools/trailmap/piece_sheet.py` | Each piece alone on its own crop: maps where one line carries several runs |
 | `tools/trailmap/overlay_audit.py` | One cell per trail: its overlay thick, the others thin, its printed labels boxed, how it was named. The main audit |
+| `tools/trailmap/overlay_tiles.py` | The whole map in zoomed tiles, every overlay in its own colour with its id and its ends dotted: shows what `overlay_audit.py`'s cells can't, a drawn line with no overlay |
 | `tools/trailmap/overlay_crop.py` | One box of a committed map with its overlays, each in its own colour with its id: the quickest look at what the app shows |
 | `tools/trailmap/overlay_diff.py` | Two versions of a `trailPaths.json`: each stretch the new one lost or added, trail by trail |
 | `tools/trailmap/moved_overlays.py` | After a rebuild on another image or a changed tool: how far each overlay moved from the committed one, and those that moved, old and new side by side |
@@ -685,7 +686,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | tool | what it does |
 |---|---|
 | `tools/trailmap/resorts/<id>/regen.sh` | Rebuilds one resort from its sources and decisions (`IMAGES=1`: its map image too; `FORCE=1`: on a source with another SHA-256) |
-| `tools/trailmap/regen_all.sh` | Every resort's `regen.sh`, then what git sees changed |
+| `tools/trailmap/regen_all.sh` | Every resort's `regen.sh`, `JOBS` at a time (4), then what git sees changed. Don't run the tests or the build beside it: it rewrites the trail lists |
 | `tools/trailmap/hover_all.sh` | Builds the app, serves it, and runs `hover_check.cjs` on every resort and panel |
 | `tools/trailmap/hover_check.cjs` | Hovers three points of every line and each marker in the real app and compares the tooltip with the trail's name (rendering, not geometry) |
 | `tools/app_check.cjs` | A resort in the real app: found by search, every panel loads with overlays, phone layout, no errors |
@@ -775,6 +776,7 @@ give the same.
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
+| [Bromont](#bromont) | one PDF of two paintings and a summit inset: strokes, names as text, every run numbered in its symbol and in a key; the resort's report | `prepare.py` reads the white numbers in the symbols, `GROUPED`, `ON_CIRCLE`, `MATCH_ENDS`; pointed names kept to check the numbers (`check_lines.py`) | `regen.sh` | runs numbered in their symbols, their names in gaps of their lines or at the end of a pointer |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
 
 ## Killington
@@ -3128,6 +3130,37 @@ map's six bowls and the report's Lower Mountain · `tools/trailmap/resorts/ferni
 - **Checked:** every overlay on crops (`overlay_audit.py`, 60 and 51 cells); symbols on their overlays but Nansen Bas'
   and La Carriole's, printed beside their lines (`symbol_audit.py`); hover on both panels; the app check; a rebuild from
   an empty work folder, byte for byte.
+
+## Bromont
+
+122 trails · Quebec · three panels: the main map (the front), Côte Ouest & Midi (the back), the Summit inset · areas: the
+map's seven sides, the columns of its key · `tools/trailmap/resorts/bromont/`.
+
+- **Source:** the 2026-27 trail map PDF the resort's maps page links (plain curl; 24 MB; the same file as skimap.org's map
+  50986; SHA-256 checked). One page: the front's painting, the back's, a summit inset laid over the front's sky, and the
+  key. The paintings are embedded at 1.4 px/pt, above the app's scale, so the 2022 edition's sharper one isn't needed.
+- **Route:** the runs' 4.1 pt strokes (4.9 and 5.7 in the inset), in green, blue, black and the snow parks' orange.
+  Every run's number stands in white in its symbol, on its line: `prepare.py` makes each number a label with its run's
+  name (`KEY`, checked against the printed key), and the number names the line it is on (`GROUPED`, `ON_CIRCLE`). A name
+  printed in a gap of its line adds the stretch along it, and the ends beside it are joined (`WHOLE_LINES` off). 26 of
+  the 27 glades are dots with no line: markers at their numbers.
+- **A park and a run on one number:** Cowansville and Vallée des bonbons are both 47, Sorel and Ini PRK 4, Calgary and
+  SBX PRK 96: told apart by the colour of the line, or by the name beside the number. Max Parrot is two parks, a green
+  one (12) and a black one (21): the list has Max Parrot (12) and Max Parrot (21).
+- **A number in its symbol has no length:** `pdf_resort.py` made a stretch of none along it; it now leaves out stretches
+  under a pixel. That took a small hook off two Sugarloaf runs named by a number (Gin Pole, Windrow Ext); no other
+  resort's data changed.
+- **Truth:** the resort's report (`status_report.py`, `report.json`): the same 122 runs, numbers and ratings but Moose
+  Jaw (a single diamond on the map and in its key, a double in the report): as printed.
+- **Ratings follow the key,** though the map draws parts of six runs in another colour: Knowlton (black, then blue, then
+  green), Petawawa's top black, the feet of New York and Bromont green, of Los Angeles and Carmel blue.
+- **Decisions** (`panels/*/decisions.py`): feet and ends past a name, by the line's colour and OpenStreetMap's runs; four
+  short links with no name or number on the main map have no overlay. Daytona is two short lines off Orlando, joined along
+  Orlando's line until `GAPS` kept them apart: the hover check's one miss showed it, so look at a miss on a crop.
+- **Rebuild:** `tools/trailmap/resorts/bromont/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on the three maps, tile by tile (`overlay_tiles.py`); `check_lines.py`: every number on its
+  own run's line, every pointer at its own run's but Plattsburgh's and Trenton's, which end where two lines meet; hover
+  386/386; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Gore
 

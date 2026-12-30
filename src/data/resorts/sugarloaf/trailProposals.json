@@ -30,8 +30,8 @@
     5,
     13,
     248,
-    333,
-    343
+    331,
+    341
    ],
    "confidence": "high",
    "mapName": "BEAVER TAIL",
@@ -101,7 +101,7 @@
     19,
     58,
     59,
-    331
+    329
    ],
    "confidence": "high",
    "mapName": "BOARDWALK",
@@ -151,7 +151,7 @@
   "bubblecuffer-ext": {
    "polylines": [
     260,
-    360
+    358
    ],
    "confidence": "high",
    "mapName": "BUBBLECUFFER EXT.",
@@ -187,7 +187,7 @@
    "polylines": [
     135,
     136,
-    321
+    319
    ],
    "confidence": "high",
    "mapName": "CANDY SIDE",
@@ -229,7 +229,7 @@
    "polylines": [
     220,
     221,
-    281
+    280
    ],
    "confidence": "high",
    "mapName": "CHOKER",
@@ -251,7 +251,7 @@
    "polylines": [
     49,
     50,
-    323
+    321
    ],
    "confidence": "high",
    "mapName": "CONDO X-CUT",
@@ -270,7 +270,7 @@
     51,
     52,
     53,
-    328
+    326
    ],
    "confidence": "high",
    "mapName": "CROSS HAUL",
@@ -280,7 +280,7 @@
    "polylines": [
     3,
     14,
-    341
+    339
    ],
    "confidence": "high",
    "mapName": "CUTTER",
@@ -290,7 +290,7 @@
    "polylines": [
     242,
     244,
-    292
+    291
    ],
    "confidence": "high",
    "mapName": "DOUBLE BITTER",
@@ -300,7 +300,7 @@
    "polylines": [
     236,
     237,
-    324
+    322
    ],
    "confidence": "high",
    "mapName": "DROP LINE",
@@ -334,7 +334,7 @@
    "polylines": [
     190,
     191,
-    283
+    282
    ],
    "confidence": "high",
    "mapName": "FLUME",
@@ -353,12 +353,11 @@
     102,
     114,
     178,
-    180,
-    276
+    180
    ],
    "confidence": "high",
    "mapName": "GIN POLE",
-   "note": "end of GIN POLE | checked on a crop | along its printed name"
+   "note": "end of GIN POLE | checked on a crop"
   },
   "golden-road": {
    "polylines": [
@@ -380,7 +379,7 @@
    "polylines": [
     173,
     174,
-    293
+    292
    ],
    "confidence": "high",
    "mapName": "GONDOLA LINE",
@@ -389,7 +388,7 @@
   "gondola-line-ext": {
    "polylines": [
     259,
-    361
+    359
    ],
    "confidence": "high",
    "mapName": "GONDOLA LINE EXT.",
@@ -399,7 +398,7 @@
    "polylines": [
     33,
     249,
-    315
+    313
    ],
    "confidence": "high",
    "mapName": "GOOD CHANCE X-CUT",
@@ -416,7 +415,7 @@
   "hard-tack": {
    "polylines": [
     254,
-    354
+    352
    ],
    "confidence": "high",
    "mapName": "HARD TACK",
@@ -426,7 +425,7 @@
    "polylines": [
     2,
     15,
-    334
+    332
    ],
    "confidence": "high",
    "mapName": "HATCHET",
@@ -448,7 +447,7 @@
     184,
     208,
     209,
-    300
+    299
    ],
    "confidence": "high",
    "mapName": "HAYBURNER",
@@ -460,7 +459,7 @@
     226,
     227,
     228,
-    320
+    318
    ],
    "confidence": "high",
    "mapName": "HAYWIRE",
@@ -477,7 +476,7 @@
   "high-rigger": {
    "polylines": [
     255,
-    353
+    351
    ],
    "confidence": "high",
    "mapName": "HIGH RIGGER",
@@ -495,7 +494,7 @@
   "ignitor": {
    "polylines": [
     258,
-    357
+    355
    ],
    "confidence": "high",
    "mapName": "IGNITOR",
@@ -512,7 +511,7 @@
   "jagger": {
    "polylines": [
     257,
-    356
+    354
    ],
    "confidence": "high",
    "mapName": "JAGGER",
@@ -522,7 +521,7 @@
    "polylines": [
     115,
     116,
-    296
+    295
    ],
    "confidence": "high",
    "mapName": "JILL POKE",
@@ -556,7 +555,7 @@
    "polylines": [
     137,
     138,
-    302
+    301
    ],
    "confidence": "high",
    "mapName": "KING\u2019S LANDING",
@@ -566,7 +565,7 @@
    "polylines": [
     6,
     7,
-    336
+    334
    ],
    "confidence": "high",
    "mapName": "KNOT BUMPER",
@@ -576,7 +575,7 @@
    "polylines": [
     83,
     84,
-    349
+    347
    ],
    "confidence": "high",
    "mapName": "L. BINDER",
@@ -585,7 +584,7 @@
   "l-boomauger": {
    "polylines": [
     172,
-    284
+    283
    ],
    "confidence": "high",
    "mapName": "L. BOOMAUGER",
@@ -595,7 +594,7 @@
    "polylines": [
     234,
     235,
-    291
+    290
    ],
    "confidence": "high",
    "mapName": "L. BUBBLECUFFER",
@@ -606,7 +605,7 @@
     31,
     74,
     75,
-    348
+    346
    ],
    "confidence": "high",
    "mapName": "L. BUCKBOARD",
@@ -616,7 +615,7 @@
    "polylines": [
     164,
     165,
-    306
+    304
    ],
    "confidence": "high",
    "mapName": "L. COMP HILL",
@@ -626,7 +625,7 @@
    "polylines": [
     153,
     154,
-    330
+    328
    ],
    "confidence": "high",
    "mapName": "L. CRUISER",
@@ -638,7 +637,7 @@
     160,
     163,
     181,
-    318
+    316
    ],
    "confidence": "high",
    "mapName": "L. DOUBLE BITTER",
@@ -648,7 +647,7 @@
    "polylines": [
     41,
     68,
-    342
+    340
    ],
    "confidence": "high",
    "mapName": "L. GLANCER",
@@ -658,7 +657,7 @@
    "polylines": [
     60,
     61,
-    326
+    324
    ],
    "confidence": "high",
    "mapName": "L. NARROW GAUGE",
@@ -668,7 +667,7 @@
    "polylines": [
     72,
     73,
-    338
+    336
    ],
    "confidence": "high",
    "mapName": "L. POLE LINE",
@@ -678,7 +677,7 @@
    "polylines": [
     66,
     67,
-    347
+    345
    ],
    "confidence": "high",
    "mapName": "L. SCOOT",
@@ -688,7 +687,7 @@
    "polylines": [
     232,
     233,
-    322
+    320
    ],
    "confidence": "high",
    "mapName": "L. SHEER BOOM",
@@ -698,7 +697,7 @@
    "polylines": [
     211,
     212,
-    304
+    302
    ],
    "confidence": "high",
    "mapName": "L. SKIDDER",
@@ -708,7 +707,7 @@
    "polylines": [
     151,
     152,
-    335
+    333
    ],
    "confidence": "high",
    "mapName": "L. SPRINGBOARD",
@@ -717,7 +716,7 @@
   "l-stubs-trail": {
    "polylines": [
     63,
-    350
+    348
    ],
    "confidence": "high",
    "mapName": "L. STUB\u2019S TRAIL",
@@ -726,7 +725,7 @@
   "l-timberline": {
    "polylines": [
     69,
-    295
+    294
    ],
    "confidence": "high",
    "mapName": "L. TIMBERLINE",
@@ -736,7 +735,7 @@
    "polylines": [
     44,
     45,
-    340
+    338
    ],
    "confidence": "high",
    "mapName": "L. TOTE ROAD",
@@ -747,7 +746,7 @@
     30,
     38,
     79,
-    346
+    344
    ],
    "confidence": "high",
    "mapName": "L. WEST MOUNTAIN",
@@ -758,7 +757,7 @@
     18,
     70,
     71,
-    337
+    335
    ],
    "confidence": "high",
    "mapName": "L. WHIFFLETREE",
@@ -768,7 +767,7 @@
    "polylines": [
     56,
     57,
-    332
+    330
    ],
    "confidence": "high",
    "mapName": "L. WINTER\u2019S WAY",
@@ -795,7 +794,7 @@
    "polylines": [
     142,
     143,
-    298
+    297
    ],
    "confidence": "high",
    "mapName": "LOMBARD X-CUT",
@@ -833,7 +832,7 @@
    "polylines": [
     39,
     40,
-    319
+    317
    ],
    "confidence": "high",
    "mapName": "M. SCOOT",
@@ -856,7 +855,7 @@
    "polylines": [
     197,
     198,
-    280
+    279
    ],
    "confidence": "high",
    "mapName": "MISERY WHIP",
@@ -885,7 +884,7 @@
     29,
     64,
     76,
-    351
+    349
    ],
    "confidence": "high",
    "mapName": "NATALIE\u2019S BIRCHES",
@@ -904,7 +903,7 @@
    "polylines": [
     46,
     47,
-    309
+    307
    ],
    "confidence": "high",
    "mapName": "PEAVY X-CUT",
@@ -940,7 +939,7 @@
   "powder-keg": {
    "polylines": [
     262,
-    358
+    356
    ],
    "confidence": "high",
    "mapName": "POWDER KEG",
@@ -957,7 +956,7 @@
   "pure-heat": {
    "polylines": [
     256,
-    355
+    353
    ],
    "confidence": "high",
    "mapName": "PURE HEAT",
@@ -983,7 +982,7 @@
    "polylines": [
     119,
     120,
-    277
+    276
    ],
    "confidence": "high",
    "mapName": "RAMDOWN",
@@ -1001,7 +1000,7 @@
    "polylines": [
     192,
     193,
-    279
+    278
    ],
    "confidence": "high",
    "mapName": "RIPSAW",
@@ -1010,7 +1009,7 @@
   "rollway": {
    "polylines": [
     81,
-    297
+    296
    ],
    "confidence": "high",
    "mapName": "ROLLWAY",
@@ -1043,7 +1042,7 @@
   "sheer-boom": {
    "polylines": [
     243,
-    307
+    305
    ],
    "confidence": "high",
    "mapName": "SHEER BOOM",
@@ -1053,7 +1052,7 @@
    "polylines": [
     238,
     239,
-    327
+    325
    ],
    "confidence": "high",
    "mapName": "SIDEWINDER",
@@ -1079,7 +1078,7 @@
    "polylines": [
     157,
     158,
-    329
+    327
    ],
    "confidence": "high",
    "mapName": "SLASHER",
@@ -1097,7 +1096,7 @@
    "polylines": [
     140,
     141,
-    286
+    285
    ],
    "confidence": "high",
    "mapName": "SLUICE",
@@ -1126,7 +1125,7 @@
     28,
     65,
     77,
-    352
+    350
    ],
    "confidence": "high",
    "mapName": "SNOWBROOK",
@@ -1138,7 +1137,7 @@
     202,
     267,
     268,
-    362
+    360
    ],
    "confidence": "high",
    "mapName": "SPILLWAY X-CUT",
@@ -1149,7 +1148,7 @@
     103,
     129,
     130,
-    301
+    300
    ],
    "confidence": "high",
    "mapName": "SPURLINE",
@@ -1199,7 +1198,7 @@
    "polylines": [
     54,
     55,
-    344
+    342
    ],
    "confidence": "high",
    "mapName": "THE LANDING",
@@ -1209,7 +1208,7 @@
    "polylines": [
     17,
     82,
-    345
+    343
    ],
    "confidence": "high",
    "mapName": "THE YARD",
@@ -1227,7 +1226,7 @@
    "polylines": [
     144,
     145,
-    294
+    293
    ],
    "confidence": "high",
    "mapName": "TOHAUL",
@@ -1238,8 +1237,8 @@
     122,
     127,
     128,
-    290,
-    363
+    289,
+    361
    ],
    "confidence": "high",
    "mapName": "TOTE ROAD",
@@ -1259,7 +1258,7 @@
    "polylines": [
     108,
     109,
-    299
+    298
    ],
    "confidence": "high",
    "mapName": "TOTE ROAD X-CUT",
@@ -1277,7 +1276,7 @@
    "polylines": [
     205,
     206,
-    278
+    277
    ],
    "confidence": "high",
    "mapName": "U. BINDER",
@@ -1306,7 +1305,7 @@
     85,
     146,
     147,
-    305
+    303
    ],
    "confidence": "high",
    "mapName": "U. BUCKBOARD",
@@ -1316,7 +1315,7 @@
    "polylines": [
     213,
     229,
-    287
+    286
    ],
    "confidence": "high",
    "mapName": "U. COMPETITION HILL",
@@ -1326,7 +1325,7 @@
    "polylines": [
     176,
     177,
-    310
+    308
    ],
    "confidence": "high",
    "mapName": "U. CRUISER",
@@ -1345,7 +1344,7 @@
     161,
     162,
     179,
-    317
+    315
    ],
    "confidence": "high",
    "mapName": "U. GLANCER",
@@ -1366,7 +1365,7 @@
     214,
     224,
     230,
-    282
+    281
    ],
    "confidence": "high",
    "mapName": "U. NARROW GAUGE",
@@ -1376,7 +1375,7 @@
    "polylines": [
     149,
     150,
-    313
+    311
    ],
    "confidence": "high",
    "mapName": "U. POLE LINE",
@@ -1388,7 +1387,7 @@
     97,
     166,
     167,
-    312
+    310
    ],
    "confidence": "high",
    "mapName": "U. SCOOT",
@@ -1398,7 +1397,7 @@
    "polylines": [
     183,
     210,
-    288
+    287
    ],
    "confidence": "high",
    "mapName": "U. SKIDDER",
@@ -1408,7 +1407,7 @@
    "polylines": [
     215,
     216,
-    285
+    284
    ],
    "confidence": "high",
    "mapName": "U. SPILLWAY",
@@ -1418,7 +1417,7 @@
    "polylines": [
     86,
     87,
-    314
+    312
    ],
    "confidence": "high",
    "mapName": "U. SPRINGBOARD",
@@ -1429,7 +1428,7 @@
     16,
     62,
     80,
-    311
+    309
    ],
    "confidence": "high",
    "mapName": "U. STUB\u2019S TRAIL",
@@ -1449,7 +1448,7 @@
    "polylines": [
     131,
     132,
-    325
+    323
    ],
    "confidence": "high",
    "mapName": "U. WEST MOUNTAIN",
@@ -1459,7 +1458,7 @@
    "polylines": [
     48,
     148,
-    308
+    306
    ],
    "confidence": "high",
    "mapName": "U. WHIFFLETREE",
@@ -1469,7 +1468,7 @@
    "polylines": [
     133,
     134,
-    316
+    314
    ],
    "confidence": "high",
    "mapName": "U. WINDROW",
@@ -1496,7 +1495,7 @@
    "polylines": [
     218,
     219,
-    289
+    288
    ],
    "confidence": "high",
    "mapName": "WEDGE",
@@ -1530,7 +1529,7 @@
   "white-nitro-ext": {
    "polylines": [
     261,
-    359
+    357
    ],
    "confidence": "high",
    "mapName": "WHITE NITRO EXT.",
@@ -1550,7 +1549,7 @@
    "polylines": [
     42,
     43,
-    339
+    337
    ],
    "confidence": "high",
    "mapName": "WINDROW",
@@ -1558,12 +1557,11 @@
   },
   "windrow-ext": {
    "polylines": [
-    23,
-    303
+    23
    ],
    "confidence": "high",
    "mapName": "WINDROW EXT.",
-   "note": "end of WINDROW EXT. | along its printed name"
+   "note": "end of WINDROW EXT."
   },
   "yarder": {
    "polylines": [

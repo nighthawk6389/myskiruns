@@ -290,6 +290,12 @@ brettonwoods.com's `snow-trail-report` page is served whole to plain curl: every
 `resorts/bretton-woods/status_report.py` reads it into `report.json` (2026-12-30: 103 rows) and stops at the Nordic
 trails that follow. It has no Park Street, the terrain park the map's key names.
 
+## Bromont
+
+bromontmontagne.com's `en/detailed-conditions/` page is served whole to plain curl: every run under its side of the
+mountain, with its number on the map and its rating's icons. `resorts/bromont/status_report.py` reads it into
+`report.json` (2026-12-30: 122 runs, the same 122 as the map's key).
+
 ## Powder Mountain
 
 powdermountain.com's `conditions` page is served whole to plain curl: every trail under its lift, the park or the

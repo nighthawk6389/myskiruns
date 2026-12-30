@@ -220,7 +220,7 @@ def lines(panel, R, S, W, page):
 def text_labels(panel, R, S, page_no):
     """Names set as text, in the trail colours; of copies of one name at one place the last drawn (it shows)."""
     f = os.path.join(ROOT, f'text_p{page_no}.json')
-    if not os.path.exists(f):
+    if not os.path.exists(f) or os.path.getmtime(f) < os.path.getmtime(PDF):  # not another edition's
         run('python3', f'{T}/pdf_labels.py', PDF, '--page', str(page_no), '--out', f)
     out = []
     for lab in json.load(open(f)):

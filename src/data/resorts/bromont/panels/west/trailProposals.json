@@ -1,0 +1,323 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "cleveland": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "CLEVELAND",
+   "note": "under the circle of Cleveland"
+  },
+  "niagara": {
+   "polylines": [
+    26,
+    27,
+    58
+   ],
+   "confidence": "high",
+   "mapName": "NIAGARA",
+   "note": "end of Niagara | along its printed name"
+  },
+  "plattsburgh": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "PLATTSBURGH",
+   "note": "under the circle of Plattsburgh"
+  },
+  "toronto": {
+   "polylines": [
+    51,
+    52,
+    61
+   ],
+   "confidence": "high",
+   "mapName": "TORONTO",
+   "note": "end of Toronto | along its printed name"
+  },
+  "calgary": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "CALGARY",
+   "note": "under the circle of Calgary"
+  },
+  "vancouver": {
+   "polylines": [
+    34,
+    35,
+    59
+   ],
+   "confidence": "high",
+   "mapName": "VANCOUVER",
+   "note": "end of Vancouver | along its printed name"
+  },
+  "anaheim": {
+   "polylines": [
+    11,
+    12,
+    79
+   ],
+   "confidence": "high",
+   "mapName": "ANAHEIM",
+   "note": "under the circle of Anaheim | end of Anaheim | along its printed name"
+  },
+  "carmel": {
+   "polylines": [
+    5,
+    6,
+    31,
+    32,
+    33,
+    67,
+    75,
+    80
+   ],
+   "confidence": "high",
+   "mapName": "CARMEL",
+   "note": "end of Carmel | along its printed name"
+  },
+  "la-jolla": {
+   "polylines": [
+    7,
+    8,
+    69
+   ],
+   "confidence": "high",
+   "mapName": "LA JOLLA",
+   "note": "end of La Jolla | along its printed name"
+  },
+  "los-angeles": {
+   "polylines": [
+    2,
+    3,
+    4,
+    15,
+    16,
+    71,
+    78
+   ],
+   "confidence": "high",
+   "mapName": "LOS ANGELES",
+   "note": "end of Los Angeles | checked on a crop | under the circle of Los Angeles | along its printed name"
+  },
+  "malibu": {
+   "polylines": [
+    9,
+    10
+   ],
+   "confidence": "high",
+   "mapName": "MALIBU",
+   "note": "checked on a crop | under the circle of Malibu"
+  },
+  "napa": {
+   "noLine": true,
+   "label": [
+    41.18,
+    30.8
+   ],
+   "confidence": "high"
+  },
+  "oakland": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "OAKLAND",
+   "note": "under the circle of Oakland"
+  },
+  "pasadena": {
+   "polylines": [
+    0,
+    1,
+    68
+   ],
+   "confidence": "high",
+   "mapName": "PASADENA",
+   "note": "end of Pasadena | along its printed name"
+  },
+  "pebble-beach": {
+   "polylines": [
+    24,
+    25,
+    60
+   ],
+   "confidence": "high",
+   "mapName": "PEBBLE BEACH",
+   "note": "end of Pebble Beach | along its printed name"
+  },
+  "sacramento": {
+   "noLine": true,
+   "label": [
+    32.58,
+    48.48
+   ],
+   "confidence": "high"
+  },
+  "san-diego": {
+   "polylines": [
+    38,
+    39,
+    40,
+    41,
+    63,
+    77
+   ],
+   "confidence": "high",
+   "mapName": "SAN DIEGO",
+   "note": "under the circle of San Diego | end of San Diego | checked on a crop | along its printed name"
+  },
+  "san-francisco": {
+   "polylines": [
+    45,
+    46,
+    74
+   ],
+   "confidence": "high",
+   "mapName": "SAN FRANCISCO",
+   "note": "end of San Francisco | along its printed name"
+  },
+  "san-jose": {
+   "polylines": [
+    19,
+    20,
+    64
+   ],
+   "confidence": "high",
+   "mapName": "SAN JOS\u00c9",
+   "note": "end of San Jos\u00e9 | along its printed name"
+  },
+  "santa-barbara": {
+   "polylines": [
+    17,
+    18,
+    70
+   ],
+   "confidence": "high",
+   "mapName": "SANTA BARBARA",
+   "note": "end of Santa Barbara | along its printed name"
+  },
+  "santa-cruz": {
+   "polylines": [
+    36,
+    37,
+    65
+   ],
+   "confidence": "high",
+   "mapName": "SANTA CRUZ",
+   "note": "end of Santa Cruz | along its printed name"
+  },
+  "santa-monica": {
+   "noLine": true,
+   "label": [
+    45.72,
+    41.4
+   ],
+   "confidence": "high"
+  },
+  "seattle": {
+   "polylines": [
+    48,
+    49,
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SEATTLE",
+   "note": "end of Seattle | along its printed name"
+  },
+  "sonoma": {
+   "noLine": true,
+   "label": [
+    41.38,
+    26.61
+   ],
+   "confidence": "high"
+  },
+  "daytona": {
+   "polylines": [
+    29,
+    30
+   ],
+   "confidence": "high",
+   "mapName": "DAYTONA",
+   "note": "under the circle of Daytona"
+  },
+  "delray": {
+   "noLine": true,
+   "label": [
+    68.21,
+    39.16
+   ],
+   "confidence": "high"
+  },
+  "fort-lauderdale": {
+   "noLine": true,
+   "label": [
+    65.58,
+    50.26
+   ],
+   "confidence": "high"
+  },
+  "fort-myers": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "FORT MYERS",
+   "note": "under the circle of Fort Myers"
+  },
+  "keys": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "KEYS",
+   "note": "under the circle of Keys"
+  },
+  "miami": {
+   "polylines": [
+    21,
+    22,
+    73
+   ],
+   "confidence": "high",
+   "mapName": "MIAMI",
+   "note": "end of Miami | along its printed name"
+  },
+  "orlando": {
+   "polylines": [
+    53,
+    54,
+    55,
+    56,
+    66,
+    76
+   ],
+   "confidence": "high",
+   "mapName": "ORLANDO",
+   "note": "end of Orlando | checked on a crop | along its printed name"
+  },
+  "pompano": {
+   "polylines": [
+    13,
+    14,
+    72
+   ],
+   "confidence": "high",
+   "mapName": "POMPANO",
+   "note": "end of Pompano | along its printed name"
+  },
+  "tampa": {
+   "polylines": [
+    42,
+    43
+   ],
+   "confidence": "high",
+   "mapName": "TAMPA",
+   "note": "continuation | under the circle of Tampa"
+  }
+ }
+}
