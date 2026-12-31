@@ -3,6 +3,7 @@ import type { Resort } from '../../resorts';
 import type { Recap } from '../../recap/link';
 import { bestPanel } from '../../recap/card';
 import { DIFFICULTY_ICONS, DIFFICULTY_LABELS, DIFFICULTY_UI_COLORS, type Difficulty, type Trail } from '../../types';
+import { Credit } from '../Credit/Credit';
 import { ImageMap, type ImageMapHandle } from '../ImageMap/ImageMap';
 import { useConditions } from '../../hooks/useConditions';
 import { track } from '../../analytics';
@@ -85,12 +86,7 @@ export function RecapView({ resort, recap, onExit }: RecapViewProps) {
             readOnly
             firstPanel={firstPanel}
           />
-          <p className={appStyles.credit}>
-            My Ski Runs is an independent app, not affiliated with {resort.name}.{' '}
-            <a href="/privacy/" target="_blank" rel="noopener">
-              Privacy
-            </a>
-          </p>
+          <Credit resortName={resort.name} />
         </div>
 
         <aside className={`${appStyles.sidebar} ${styles.sidebar}`}>

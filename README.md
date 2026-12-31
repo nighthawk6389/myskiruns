@@ -410,10 +410,20 @@ Resort opened, Run marked, Trail found, Problem reported, Trip created, Summary 
 link, link copied, text), Recap viewed, Recap: track your own. A shared day's link has its trip taken out of the URL
 before it is counted. Only builds made on Vercel send anything, so local builds and the browser checks don't.
 
-The Google tag (`scripts/googleTag.ts`: Tag Manager container GTM-P7M3VBMK, for Google Ads) is in the `<head>` of the app
-and of every landing page, also only in builds made on Vercel. What it counts, and which cookies it sets, is decided by the
-tags published in that container; it sees a page's whole address, a shared day's too. The first run marked in a visit
-also counts toward the Google Ads goal "Run marked" (`src/adGoal.ts`), one per ad click, with nothing about the run.
+The Google tag (`scripts/googleTag.ts`: Tag Manager container GTM-P7M3VBMK, for Google Ads) is on the app and every
+landing page, also only in builds made on Vercel. `public/google-choice.js` loads it, once the visitor's answer or place
+allows it:
+- outside the US and Canada, in Quebec, and where the place isn't known (`/api/region`, `api/_lib/region.ts`), a
+  question shows first and nothing loads from Google before "Allow";
+- in the US and the rest of Canada it runs with no question; a Global Privacy Control signal is a no anywhere;
+- "Cookie settings", by "Privacy" at the foot of the map and of every landing page, opens the question again. Saying no
+  deletes the tag's cookies and reloads the page without it. The answer is kept on the device for a year;
+- the yes covers measuring our ads only: ad personalization and analytics cookies are denied (Google's consent mode), so
+  remarketing or Google Analytics would need the question, that script and `/privacy/` changed first;
+- a shared day's page never has the tag, since its address has the day's runs in it.
+
+What the tag counts is decided by the tags published in that container. The first run marked in a visit also counts
+toward the Google Ads goal "Run marked" (`src/adGoal.ts`), one per ad click, with nothing about the run.
 
 `/privacy/` (`privacyPage` in `scripts/landingPages.ts`) tells visitors what is stored and counted, and the app and every
 landing page link to it. Change it when any of this changes.

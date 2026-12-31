@@ -12,6 +12,7 @@ import { TripBar } from './components/TripBar/TripBar';
 import { TripSummary } from './components/TripSummary/TripSummary';
 import { ResortPicker } from './components/ResortPicker/ResortPicker';
 import { RecapView } from './components/RecapView/RecapView';
+import { Credit } from './components/Credit/Credit';
 import { decodeRecap } from './recap/link';
 import { countRunMarked } from './adGoal';
 import { ANALYTICS_ON, track } from './analytics';
@@ -313,12 +314,7 @@ function ResortApp({
             showHint={skiedTrails.size === 0}
             conditions={conditions}
           />
-          <p className={styles.credit}>
-            My Ski Runs is an independent app, not affiliated with {resort.name}.{' '}
-            <a href="/privacy/" target="_blank" rel="noopener">
-              Privacy
-            </a>
-          </p>
+          <Credit resortName={resort.name} />
         </div>
 
         <aside className={styles.sidebar}>

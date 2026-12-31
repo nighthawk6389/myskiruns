@@ -1,0 +1,45 @@
+/* the map is the resort's, the app isn't: say so where people land (Google's
+   ad rules for sites that name a resort, and plain courtesy) */
+.credit {
+  position: absolute;
+  left: 8px;
+  bottom: 6px;
+  /* clear of the zoom buttons in the bottom right corner */
+  max-width: calc(100% - 96px);
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.88);
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+/* the line lets taps through to the map, its links don't; each is easier to
+   hit than its small letters */
+.credit a,
+.credit button {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  white-space: nowrap;
+  pointer-events: auto;
+}
+
+.credit a::after,
+.credit button::after {
+  content: '';
+  position: absolute;
+  inset: -8px -3px;
+}
+
+@media (max-width: 760px) {
+  /* the zoom buttons are at the top on phones */
+  .credit {
+    max-width: calc(100% - 16px);
+  }
+}

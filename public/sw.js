@@ -10,7 +10,7 @@
 // worker.
 const BUILD = { version: 'dev', assets: [] };
 const CACHE = `myskiruns-${BUILD.version}`;
-const PRECACHE = ['/', '/manifest.webmanifest', '/icon-192.png', ...BUILD.assets];
+const PRECACHE = ['/', '/manifest.webmanifest', '/icon-192.png', '/google-choice.js', ...BUILD.assets];
 
 const isMap = (url) => new URL(url).pathname.startsWith('/maps/');
 // Our files don't vary by request headers, but a server may still send
