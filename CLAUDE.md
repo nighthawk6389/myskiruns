@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Ski-run tracker for eighty-two resorts (React 19 + TS + Vite). The hard part is
+Ski-run tracker for eighty-three resorts (React 19 + TS + Vite). The hard part is
 putting a clickable, correctly *named* overlay on each trail of each resort's
 map (`public/maps/<id>.jpg`, or `<id>-<panel>.jpg` for a map in several panels
 such as Vail's). Read `docs/trail-map-playbook.md` before labeling another
@@ -66,6 +66,7 @@ the already-assigned path (that is circular).
   `trailProposals.json` + `trailReviews.json`; never hand-edit it. Human
   review decisions in `trailReviews.json` (entries without `"by": "claude"`)
   outrank every automatic source, and a regeneration must keep them.
+- Names and ratings are the mountain's own, as its map has them, whatever they are (the owner's rule).
 - Every resort's data is rebuilt byte for byte by
   `tools/trailmap/resorts/<id>/regen.sh` from its sources and its folder's
   readings and decisions: Vail's from `names.py` + `decisions.py`; Hunter's and
@@ -82,7 +83,7 @@ the already-assigned path (that is circular).
   is the map read on crops); Deer
   Valley's PDF is the web map's, registered on the print (one flattened image), and Mount Snow's two older exports (the 2023-24 PDF's lines, the 2024-25 uphill map's
   names) on its CDN image, and Stratton's 2020-21 export on its 2026-27 PDF (its lines and names outlined), and Gore's 2022-23 one on its,
-  and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Loveland's 2015-16 PDF on its image (this season's changes laid over the old one's sharper painting), and Marmot Basin's 2017-18 PDF on its 2025-26 image (every run a number, the seven redrawn since routed on the image), and Nakiska's December 2025 PDF (the 2026-27 image is the same artwork: only its boxes of text laid on), and Angel Fire's November 2024 PDF on its 2026-27 image (the 18 lines it redrew, or drew as outlines, routed on the image), and Ski Santa Fe's 2019-20 PDF on its flattened 2024 one (its lines joined through the names of a `names.py` read on crops), and Fernie's 2025-26 PDF on its 2026-27 image (three panels: the map and two insets, every run a number in its key), and Sun Valley's
+  and Sugarloaf's 2025-26 PDF on its flattened 2026-27 one, and Mt. Hood Meadows' 2025-26 PDF on its 2026-27 image (the lines it redrew routed on the image), and Loveland's 2015-16 PDF on its image (this season's changes laid over the old one's sharper painting), and Marmot Basin's 2017-18 PDF on its 2025-26 image (every run a number, the seven redrawn since routed on the image), and Nakiska's December 2025 PDF (the 2026-27 image is the same artwork: only its boxes of text laid on), and Angel Fire's November 2024 PDF on its 2026-27 image (the 18 lines it redrew, or drew as outlines, routed on the image), and Ski Santa Fe's 2019-20 PDF on its flattened 2024 one (its lines joined through the names of a `names.py` read on crops), and Apex's 2022 PDF on its 2023 one, printed flat (joined through names the same way), and Fernie's 2025-26 PDF on its 2026-27 image (three panels: the map and two insets, every run a number in its key), and Sun Valley's
   2023-24 exports on this season's two images (their least-difficult-way-down dots the cat tracks' lines); Steamboat
   has no PDF: its interactive map's SVG is the vector layer, and so are Snowshoe's (an image only), Solitude's (a flattened PDF) and Loon's (an image that draws no lines); Bretton Woods' PDF is one flattened image and its inset: its `names.py` is the map read on crops, and so is Powder Mountain's (a PDF of two flattened images, most lines dashed) and Great Divide's (one JPEG, half its runs a symbol and a name with no line) and Lake Louise's (two JPEGs, two panels, every run a number in the resort's own list) and Castle Mountain's (two JPEGs of two photographs each, four panels) and SilverStar's and Red Mountain's (each a PDF of three flattened images, three panels) and Taos's (one small JPEG of two paintings, its lines routed on a threefold copy); Mount Bohemia's four JPEGs draw no lines: its `names.py` has points read down the middle of every slope, joined and smoothed; Kirkwood's PDF draws no lines either: its slopes are read on the bare painting, from its 2022-23 PDF's sharper copy (`slopes.py`); Sugar Bowl's map is its own interactive map, composed (`compose_layers.cjs`: its two SVGs over the PDF's sharper painting), and so is 49 Degrees North's (its SVG of lines between a painting and an image of names; its `names.py` the names and symbols read on it); Mammoth's PDF draws
   no trail lines: its interactive maps' SVGs give them; Aspen Mountain's, Aspen Highlands'

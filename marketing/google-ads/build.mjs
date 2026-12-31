@@ -1031,6 +1031,19 @@ const RESORT_ADS = {
     negatives: ['australia', 'western australia', 'south africa', 'big hole', 'cruise', 'golf', 'mountain bike', 'hiking', 'nordic',
       'cross country', 'summer', 'hotel', 'condo', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  apex: {
+    short: 'Apex Mountain',
+    path: 'Apex-Mountain',
+    area: 'Gunbarrel to the Wildside',
+    // bare "apex" is a game, a town and a hundred companies: only with the mountain or skiing
+    names: ['apex mountain', 'apex mountain resort', 'apex ski resort'],
+    keywords: [
+      ['apex ski hill map', 'phrase'],
+      ['penticton ski map', 'phrase'],
+    ],
+    negatives: ['legends', 'apex legends', 'nc', 'north carolina', 'summer', 'hiking', 'mountain bike', 'nordic', 'cross country', 'skating',
+      'tube park', 'hotel', 'cabin', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   'banff-sunshine': {
     short: 'Banff Sunshine',
     path: 'Banff-Sunshine',

@@ -291,6 +291,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'polar-peak', name: 'Polar Peak', paths: () => import('./data/resorts/fernie/panels/polar-peak/trailPaths.json') },
   ], ['Fernie Alpine Resort', 'FAR', 'Lizard Range', 'Lizard Bowl', 'Currie Bowl', 'Timber Bowl', 'Siberia Bowl', 'Griz', 'Kootenays', 'Canada', 'BC']),
   oneMap('kimberley', 'Kimberley', 'British Columbia', () => import('./data/resorts/kimberley/trails'), () => import('./data/resorts/kimberley/trailPaths.json'), ['Kimberley Alpine Resort', 'Ski Kimberley', 'Northstar Mountain', 'North Star', 'Tamarack Ridge', 'Vimy Ridge', 'Black Forest', 'Cranbrook', 'Kootenay Rockies', 'Canada', 'BC']),
+  oneMap('apex', 'Apex Mountain', 'British Columbia', () => import('./data/resorts/apex/trails'), () => import('./data/resorts/apex/trailPaths.json'), ['Apex Mountain Resort', 'Apex Alpine', 'Beaconsfield Mountain', 'Wildside', 'Penticton', 'Okanagan', 'Canada', 'BC']),
   panels('banff-sunshine', 'Banff Sunshine', 'Alberta', () => import('./data/resorts/banff-sunshine/trails'), [
     { id: 'goats-eye', name: "Goat's Eye", paths: () => import('./data/resorts/banff-sunshine/panels/goats-eye/trailPaths.json') },
     { id: 'lookout', name: 'Lookout', paths: () => import('./data/resorts/banff-sunshine/panels/lookout/trailPaths.json') },

@@ -1,0 +1,8 @@
+// Apex Mountain Resort (Penticton, British Columbia), from its December 2023 trail map PDF,
+// the newest there is. The lines are the vectors of the 2022 PDF of the same drawing, read
+// run by run on zoomed crops (names.py) and joined through the printed names. Names are
+// spelled as the map prints them. Ratings are the printed symbols: a green circle, a blue
+// square, a black diamond, two diamonds expert. Of the four terrain parks (orange bars) two
+// have a diamond, the others no rating: they are shown blue. The Wildside, behind the
+// mountain, is the map's inset. Areas are the lifts the runs are skied from. x/y/baseY/width
+// are unused layout fields.

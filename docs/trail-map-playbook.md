@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's eighty-two resorts got their overlays, written so the next resort (or the next season of one of
+How the app's eighty-three resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -198,11 +198,11 @@ outside their clip (last season's names left in the file: drop them), names on l
    it the symbol printed by it (`SYMBOL_OF`).
 3. Then A's steps 5-7. Expect more pieces to settle on crops: centre lines fork at junctions.
 
-A map whose every line stops at its run's name and goes on after it, whether outlines (Purgatory) or strokes (Ski Santa Fe):
+A map whose every line stops at its run's name and goes on after it, whether outlines (Purgatory) or strokes (Ski Santa Fe, Apex):
 don't match names to pieces. Number the lines on tiles (`line_tiles.py`), read each run's own from the top down into a
 `names.py`, and let `join_names.py` draw them on through the letters.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Ski Santa Fe, Angel Fire; Deer Valley's web export on its print)
+### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Ski Santa Fe, Angel Fire, Apex; Deer Valley's web export on its print)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -385,9 +385,9 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the eighty-two resorts settled, so the next ones come out alike:
+What the eighty-three resorts settled, so the next ones come out alike:
 
-- **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
+- **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
   Jay Peak's "Lower Lift Linee"). A run the report has renamed since the map was drawn keeps the map's name
   (Heavenly's Express Line, until its next map caught up). Ids stay put when a name changes (skied history is kept by id).
@@ -801,6 +801,7 @@ give the same.
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Kimberley](#kimberley) | one vector PDF, its lines filled outlines; runs named only by the number in their symbol; a low-resolution painting; the grooming report a PDF | Fernie's route on one panel, the digits read by shape, the painting from an older PDF | `prepare.py`, `letters.json`, `reports/rcr_grooming_pdf.py` | numbered maps in vectors; Resorts of the Canadian Rockies hills |
+| [Apex Mountain](#apex-mountain) | the newest PDF printed flat; the year before's of the same drawing: whole 1 pt strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py` | two PDFs of one drawing, only the older with live lines |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Lake Louise](#lake-louise) | two JPEGs of about 1,900 px, the front and the back; every run a number in its symbol, and the resort's own numbered run list | the map read on numbered crops (`names.py`), the lines routed; two panels | `regen.sh` | small images with numbered runs and a list to check them against |
 | [Castle Mountain](#castle-mountain) | two 7200 px JPEGs of two aerial photographs each, lines 5 to 14 px wide, two photographs partly dimmed | SilverStar's reading and routing at the images' own size | `prepare.py`, `check_lines.py`, `snow_report.py` | a colour's dimmed tone needs its own ink; one line with two names cut by the master plan's heights |
@@ -3556,6 +3557,31 @@ map's six bowls and the report's Lower Mountain · `tools/trailmap/resorts/ferni
 - **Heights:** the three chairs' tops, from the ground (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); every line on its ink but Stemwinder's bit under the arrow
   (`ink_check.py`); hover 225 of 225; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Apex Mountain
+
+80 trails (4 of them glades, 4 terrain parks) · British Columbia · one map, the Wildside its inset · areas: the lifts and the Wildside ·
+`tools/trailmap/resorts/apex/`.
+
+- **Source:** www.apexresort.com answers automated visitors with 403, so both PDFs are skimap.org's copies. The newest is December 2023's (27990), printed
+  flat: painting in tiles, lines and names as filled shapes. December 2022's (24376) is the same drawing with live 1 pt strokes. Laid on each other
+  and compared pixel by pixel, they differ only in three numbers on the photograph of the village.
+- **Image:** the 2023 page in the 2022 page's frame, at the painting's own 3,302 px (a point inside its soft edge).
+- **Registering two PDFs:** render both from a whole pixel (`prepare.py`'s matrix with the shift in it). `get_pixmap` starts at the pixel its clip box
+  begins in, which first left every line 1.5 px off its ink. Measure the lines against the ink after a registration: now a median of 0.2 px.
+- **Lines and names:** Ski Santa Fe's way. The strokes stop at every name, so `names.py` picks them by a point each and `join_names.py` runs them on
+  along the letters. Curved names have a third shade of blue, Maverick's and Sweet Louise's lines a second one (`lines.INK`).
+  Golden Eagle and The Great Wall are one stroke, up the one and down the other (`TURN`). Two lines run on past the inset's edge: cut there.
+- **Names on a line of another run:** below Rookie's Trail the stroke is Grandfather's Trail; 97 turns into 97C where Juniper comes in; Gambit,
+  Motherlode and Old Mill go on, unnamed, below the traverse each crosses (OpenStreetMap).
+- **Both paintings:** The Cut and Grandmother's Trail are on the main map and the inset: one trail each, with lines on both.
+- **No line:** Hidden Gold (its name has an arrow to the purple patch) and Any Which Way Glades: markers at their diamonds.
+- **Terrain parks:** an orange bar on a black line. Claim Jumper and Prospector have a diamond too; Okanagan Park and Little Nuggets no rating: blue.
+- **Unnamed:** the blue link from Maverick to Whipsaw. The dashed green trails are for snowshoes.
+- **Truth:** the map says 80 runs, and it names 80. No trail report could be read. OpenStreetMap has 59 of them under one name and agrees with 57
+  ratings: 97 is black there, blue here, and Grandmother's Trail starts black there; Wishbone is an easy upper and a blue lower run there.
+- **Heights:** Beaconsfield Mountain's is printed; the other lifts' tops from the ground (`lift_tops.py --dataset srtm30m`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 236 of 236; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

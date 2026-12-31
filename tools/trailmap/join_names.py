@@ -1,5 +1,5 @@
 """Joins a map's drawn lines into its runs as a reading says, on through the printed names: for a vector map whose lines
-stop at each run's name and go on after it (Purgatory, Ski Santa Fe). The resort's names.py is the reading, in points of
+stop at each run's name and go on after it (Purgatory, Ski Santa Fe, Apex). The resort's names.py is the reading, in points of
 the PDF's page: per run its lines, each from the top down as parts,
 
     (x, y)              the drawn line at this point
