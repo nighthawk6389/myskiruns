@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { GOOGLE_TAG } from '../scripts/googleTag.ts';
-import { indexPage, pagePath, resortPage, robots, sitemap, type LandingResort } from '../scripts/landingPages.ts';
+import { indexPage, pagePath, privacyPage, resortPage, robots, sitemap, type LandingResort } from '../scripts/landingPages.ts';
 
 const stowe: LandingResort = {
   id: 'stowe',
@@ -45,17 +45,26 @@ test('the index, the sitemap and robots.txt list every resort page', () => {
   assert.match(html, /<title>Ski Trail Maps for 2 Resorts \| My Ski Runs<\/title>/);
   assert.ok(html.includes('Smugglers&#39; Notch trail map'));
   const xml = sitemap([stowe, smuggs], '2026-10-12');
-  assert.equal((xml.match(/<loc>/g) ?? []).length, 4);
+  assert.equal((xml.match(/<loc>/g) ?? []).length, 5);
   assert.ok(xml.includes('<loc>https://www.myskiruns.app/smugglers-notch-trail-map/</loc>'));
   assert.match(robots(), /Sitemap: https:\/\/www.myskiruns.app\/sitemap.xml/);
   assert.match(robots(), /Allow: \/api\/og\nDisallow: \/api\//);
+});
+
+test('the privacy page says how ads are measured, and every page links to it', () => {
+  const html = privacyPage();
+  assert.match(html, /<title>Privacy \| My Ski Runs<\/title>/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/www.myskiruns.app\/privacy\/" \/>/);
+  assert.match(html, /Google's tag is on our pages/);
+  for (const page of [html, resortPage(stowe, [stowe, smuggs]), indexPage([stowe, smuggs])]) assert.ok(page.includes('<a href="/privacy/">Privacy</a>'));
+  assert.ok(sitemap([stowe], '2026-10-12').includes('<loc>https://www.myskiruns.app/privacy/</loc>'));
 });
 
 test('the Google tag is in the head of every landing page built on Vercel, and in no other build', () => {
   const was = process.env.VERCEL;
   try {
     process.env.VERCEL = '1';
-    for (const html of [resortPage(stowe, [stowe, smuggs]), indexPage([stowe, smuggs])]) {
+    for (const html of [resortPage(stowe, [stowe, smuggs]), indexPage([stowe, smuggs]), privacyPage()]) {
       assert.equal(html.split(GOOGLE_TAG).length, 2, 'once');
       assert.ok(html.indexOf(GOOGLE_TAG) < html.indexOf('</head>'));
     }

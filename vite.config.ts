@@ -9,7 +9,7 @@ import { memoryRedis } from './api/_lib/redis'
 import { handleMarks, handleSeason, recordVote } from './api/_lib/season'
 import { handleReport, handleReports } from './api/_lib/reports'
 import { googleTag } from './scripts/googleTag'
-import { indexPage, pagePath, resortPage, robots, sitemap } from './scripts/landingPages'
+import { indexPage, pagePath, privacyPage, resortPage, robots, sitemap } from './scripts/landingPages'
 
 // `vite` / `vite preview` serve /api/conditions, /api/marks, /api/season and /api/report(s) from memory so the shared
 // conditions votes and season tallies work locally, and /api/account against the Supabase project
@@ -175,6 +175,8 @@ function previewData(): Plugin {
       }
       mkdirSync(join(outDir, 'trail-maps'), { recursive: true })
       writeFileSync(join(outDir, 'trail-maps', 'index.html'), indexPage(resorts))
+      mkdirSync(join(outDir, 'privacy'), { recursive: true })
+      writeFileSync(join(outDir, 'privacy', 'index.html'), privacyPage())
       writeFileSync(join(outDir, 'sitemap.xml'), sitemap(resorts, new Date().toISOString().slice(0, 10)))
       writeFileSync(join(outDir, 'robots.txt'), robots())
     },

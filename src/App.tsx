@@ -13,6 +13,7 @@ import { TripSummary } from './components/TripSummary/TripSummary';
 import { ResortPicker } from './components/ResortPicker/ResortPicker';
 import { RecapView } from './components/RecapView/RecapView';
 import { decodeRecap } from './recap/link';
+import { countRunMarked } from './adGoal';
 import { ANALYTICS_ON, track } from './analytics';
 import { reportMark } from './marks';
 import styles from './App.module.css';
@@ -231,7 +232,10 @@ function ResortApp({
   const [summaryOpen, setSummaryOpen] = useState(false);
   const toggle = (id: string) => {
     const marking = !skiedTrails.has(id);
-    if (marking) track('Run marked', { resort: resort.id });
+    if (marking) {
+      track('Run marked', { resort: resort.id });
+      countRunMarked();
+    }
     reportMark(resort.id, id, marking);
     toggleRun(id);
   };
@@ -309,7 +313,12 @@ function ResortApp({
             showHint={skiedTrails.size === 0}
             conditions={conditions}
           />
-          <p className={styles.credit}>My Ski Runs is an independent app, not affiliated with {resort.name}.</p>
+          <p className={styles.credit}>
+            My Ski Runs is an independent app, not affiliated with {resort.name}.{' '}
+            <a href="/privacy/" target="_blank" rel="noopener">
+              Privacy
+            </a>
+          </p>
         </div>
 
         <aside className={styles.sidebar}>

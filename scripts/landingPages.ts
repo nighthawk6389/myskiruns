@@ -3,6 +3,7 @@
 //   /<id>-trail-map/   one per resort: its map, its runs by area with their
 //                      ratings, each linking into the app on that run
 //   /trail-maps/       every resort, by state or province
+//   /privacy/          what the site stores and counts, linked from every page
 //   /sitemap.xml, /robots.txt
 // People searching "<resort> trail map" land on a page about that resort, with
 // a way into the interactive map. tests/landingPages.test.ts checks them.
@@ -102,7 +103,7 @@ ${o.jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j).re
 <body>
 <header><a class="brand" href="/">⛷ MY SKI RUNS</a><a href="/trail-maps/">All trail maps</a></header>
 ${o.body}
-<footer><p>My Ski Runs is an independent app, not affiliated with any resort. Trail maps are the resorts' own; runs and ratings as each map prints them.</p><p><a href="/">Open the app</a> · <a href="/trail-maps/">All trail maps</a></p></footer>
+<footer><p>My Ski Runs is an independent app, not affiliated with any resort. Trail maps are the resorts' own; runs and ratings as each map prints them.</p><p><a href="/">Open the app</a> · <a href="/trail-maps/">All trail maps</a> · <a href="/privacy/">Privacy</a></p></footer>
 </body>
 </html>
 `;
@@ -199,8 +200,29 @@ ${othersList(all)}
   return shell({ title, description, path: '/trail-maps/', image: `${SITE}/og/default.jpg`, body, jsonLd: [] });
 }
 
+/** What the site stores and counts. Keep it true: src/analytics.ts, src/adGoal.ts, scripts/googleTag.ts, src/account/,
+ * api/_lib/season.ts, api/_lib/conditions.ts and api/_lib/reports.ts are what it describes. */
+export function privacyPage(): string {
+  const title = 'Privacy | My Ski Runs';
+  const description = 'What My Ski Runs stores and counts: your trips stay on your device unless you sign in, and how visits and ads are measured.';
+  const body = `<main>
+<h1>Privacy</h1>
+<p class="lede">The short version: your trips stay on your device unless you sign in, and we count visits and ad results.</p>
+<h2>Your trips</h2>
+<p>Trips and the runs you mark are saved on your device. If you sign in, which is optional, your email address and your trips are also saved to your account so they stay in step across your devices. You can delete the account, and the trips saved in it, in the app.</p>
+<h2>Ratings, marked runs and reports</h2>
+<p>When you rate a run's conditions, mark a run or report a problem with a map, the app sends that run with a random number that stands for your device, so each device counts once. Your name and email address are not sent with it.</p>
+<h2>Counting visits</h2>
+<p>Vercel Web Analytics counts page views and a few actions, such as opening a resort or marking a run. It uses no cookies.</p>
+<h2>Measuring our ads</h2>
+<p>We advertise on Google, and Google's tag is on our pages to show which ads bring people who use the app. It can set cookies, and Google receives the address of the page you open and details such as your browser and IP address. The address of a shared day's link includes that day's runs. When you mark your first run in a visit, the tag tells Google that a run was marked, and that message doesn't say which one.</p>
+<p>If you block Google's tag or cookies in your browser, the app works the same.</p>
+</main>`;
+  return shell({ title, description, path: '/privacy/', image: `${SITE}/og/default.jpg`, body, jsonLd: [] });
+}
+
 export function sitemap(all: LandingResort[], lastmod: string): string {
-  const urls = ['/', '/trail-maps/', ...all.map((r) => pagePath(r.id))];
+  const urls = ['/', '/trail-maps/', '/privacy/', ...all.map((r) => pagePath(r.id))];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')}
