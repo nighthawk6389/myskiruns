@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and one resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -61,7 +61,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
 
 | the source gives you | route | done this way | start from |
 |---|---|---|---|
-| trail lines as vector strokes, names as text | `extract_pdf_vectors.py` for the pieces, `pdf_labels.py` for the names; `pdf_resort.py` matches each name to the line it is printed along or at the end of; settle the rest on crops | Whiteface, Winter Park (text with no Unicode map), Breckenridge, Hunter Mountain, Big Sky (three PDFs, three panels), Crystal Mountain (rounded symbols; its Northway inset image a panel read on crops, Telluride's way), Mount Snow (recipe D: one older export's strokes, another's text; rated by the names' colours), Stratton (recipe D: an export five seasons older, its changes read on crops), Snowmass (two panels; rated by the colour of each name's pill, the expert runs' cased lines filled outlines, `pdf_outline_lines.py`), Aspen Mountain (the same kind, three panels), Buttermilk (one panel) and Snowbasin (symbols on the lines; four lines drawn as filled outlines, read along their middle), Sun Peaks (two panels; each run's line goes on whole under its name: named by the letters over it), Whitefish Mountain (a PDF per side; some names outlined, read on crops), Bromont (two paintings and an inset, three panels; every run a number in its symbol, so named by it) | Hunter, Big Sky; Snowmass for a map rated by colour; Sun Peaks and Banff Sunshine for lines that run on under the names |
+| trail lines as vector strokes, names as text | `extract_pdf_vectors.py` for the pieces, `pdf_labels.py` for the names; `pdf_resort.py` matches each name to the line it is printed along or at the end of; settle the rest on crops | Whiteface, Winter Park (text with no Unicode map), Breckenridge, Hunter Mountain, Big Sky (three PDFs, three panels), Crystal Mountain (rounded symbols; its Northway inset image a panel read on crops, Telluride's way), Mount Snow (recipe D: one older export's strokes, another's text; rated by the names' colours), Stratton (recipe D: an export five seasons older, its changes read on crops), Snowmass (two panels; rated by the colour of each name's pill, the expert runs' cased lines filled outlines, `pdf_outline_lines.py`), Aspen Mountain (the same kind, three panels), Buttermilk (one panel) and Snowbasin (symbols on the lines; four lines drawn as filled outlines, read along their middle), Sun Peaks (two panels; each run's line goes on whole under its name: named by the letters over it), Whitefish Mountain (a PDF per side; some names outlined, read on crops), Bromont (two paintings and an inset, three panels; every run a number in its symbol, so named by it), Mont-Sainte-Anne (two PDFs, three panels; named by the letters on the line) | Hunter, Big Sky; Snowmass for a map rated by colour; Mont-Sainte-Anne, Sun Peaks and Banff Sunshine for lines that run on under the names |
 | vector strokes, names as outlined glyphs | `extract_pdf_vectors.py`; `pdf_glyphs.py` decodes the names (each glyph shape read once on a contact sheet) | Keystone, Sunday River, Sugarloaf, Smugglers' Notch, Whistler Blackcomb (three panels), Park City, Palisades Tahoe (three PDFs, three panels), Alta (rounded symbols, `pdf_symbols.py --rounded --max-square`), Arapahoe Basin (one page of two paintings, two panels; most runs a name with no line: the stretch along it, `LABEL_LINE`), Telluride (names in the runs' colours, the EX double black; its hike-to terrain on two inset images read on crops: recipe G, step 4), Brighton (a font of its own; long strokes each carrying a run and the next, cut where the next one's symbol or name starts), Mt. Hood Meadows (the painting vectors too; double diamonds one fill of two overlapping, `--overlapped-doubles`; the resort's trail list as an API, the lifts read on the map as areas), Stevens Pass (one page of two paintings, two panels; a symbol farther from its name on the larger-scale panel: `SYMBOL_REACH` per panel), Sun Valley (recipe D on two image-only panels; the least difficult way down's dots the cat tracks' lines, `WAY_DOWN_WIDTH`), Grand Targhee (each name in a gap of its line) | Sunday River, Park City; Alta or Arapahoe Basin for rounded symbols |
 | lines as filled outlines, names as outlined glyphs | rasterise the outlines and thin them to centre lines (Copper Mountain), or read each outline's centre line from its path (`pdf_outline_lines.py`, Heavenly's method); `pdf_glyphs.py` | Copper Mountain, Heavenly (its newest names as text), Mt. Bachelor, Northstar (white names haloed in the line's colour: the halo is the colour, and is dropped from the lines; one united outline for the runs that meet, cut at each junction), Crested Butte (dashed black runs a fill per dash, linked; the boundary's dots never chained; its extreme terrain and an inset of numbered runs markers), Big White (whole lines under their names; lines that curl or close on themselves: `--caps`, `--rings`) | Mt. Bachelor; Big White for lines under their names; Northstar for united outlines; Crested Butte for dashed lines |
 | vector strokes, names you can't extract | numbered tiles named by parallel AI readers (Part 4) | Stowe, Okemo, Sugarbush | Okemo, Sugarbush |
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred resorts settled, so the next ones come out alike:
+What the one hundred and one resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -826,6 +826,7 @@ give the same.
 | [Lake Louise](#lake-louise) | two JPEGs of about 1,900 px, the front and the back; every run a number in its symbol, and the resort's own numbered run list | the map read on numbered crops (`names.py`), the lines routed; two panels | `regen.sh` | small images with numbered runs and a list to check them against |
 | [Castle Mountain](#castle-mountain) | two 7200 px JPEGs of two aerial photographs each, lines 5 to 14 px wide, two photographs partly dimmed | SilverStar's reading and routing at the images' own size | `prepare.py`, `check_lines.py`, `snow_report.py` | a colour's dimmed tone needs its own ink; one line with two names cut by the master plan's heights |
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
+| [Mont-Sainte-Anne](#mont-sainte-anne) | two PDFs, one of them with a plan of the summit: strokes, names as text; the resort's report | `prepare.py` names each line by the letters lying on it (`ON`), the few printed off theirs by a point on it (`BESIDE`); `check_lines.py` | `regen.sh` | lines that run on whole under their names, no numbers in the symbols |
 | [Bromont](#bromont) | one PDF of two paintings and a summit inset: strokes, names as text, every run numbered in its symbol and in a key; the resort's report | `prepare.py` reads the white numbers in the symbols, `GROUPED`, `ON_CIRCLE`, `MATCH_ENDS`; pointed names kept to check the numbers (`check_lines.py`) | `regen.sh` | runs numbered in their symbols, their names in gaps of their lines or at the end of a pointer |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
 
@@ -4210,6 +4211,27 @@ four panels: Front Side, The Chutes, Huckleberry, Mount Haig · areas: the snow 
 - **Checked:** every overlay on crops (`overlay_audit.py`, 60 and 51 cells); symbols on their overlays but Nansen Bas'
   and La Carriole's, printed beside their lines (`symbol_audit.py`); hover on both panels; the app check; a rebuild from
   an empty work folder, byte for byte.
+
+## Mont-Sainte-Anne
+
+72 trails (50 on the south side, 17 on the north, 5 on the west; 13 of them glades) · Quebec · three panels: South Side, North & West Sides, Summit · areas: the maps' three sides ·
+`tools/trailmap/resorts/mont-sainte-anne/`.
+
+- **Source:** the two PDFs the resort's trail maps page links (`https://mont-sainte-anne.com/en/alpine-skiing-trail-maps/`; plain curl, SHA-256 checked): the south side of December 2026 (52 MB), its
+  runs listed under it, and the north and west sides of January 2024, still the one linked, a plan of the summit in its corner. Vector strokes and live text over a painting.
+- **Route:** Sun Peaks' kind of map: a run's stroke goes on whole under its name. `prepare.py` gives each line the name whose letters lie on it (`ON`) and each symbol its line's (`GROUPED`).
+  Matching names to line ends had gone wrong here, since lines end at each other's. A name printed off its line, and a line with no name, get a point on the line and the reason (`BESIDE` in `panels/*/resort.py`).
+- **Two inks:** the names are printed in two blacks; reading one of them alone lost La Ferréolaise and La Pente Douce. The check that every name of the list is on a panel shows it.
+- **Lines with no name of their own:** the black top of La Montmorency and the blue foot of La Crête (each with its symbol), the black top of La Grande Ouest, and above L'Escapade the tops of La Quanik
+  and La Soumande: from OpenStreetMap's runs and the vertical drops of the resort's lists (summit to base, or not). OpenStreetMap gives La Quanik's top to La Première Neige: the 2020 list's
+  323 m for La Quanik settle it.
+- **Ratings:** the printed symbols; a black square is black, two are double black. A run whose line changes colour keeps the lists' rating: La Crête and La Montmorency black, La Grande Ouest blue.
+- **Truth:** the snow conditions page's feed (`status_report.py`, `report.json`): 71 runs, as many as the map's own key counts. (The key has 14 very
+  difficult and 9 extreme; the symbols printed on the runs give 13 and 10, and the feed has the same 10 extreme.) Map and feed differ in spelling (Domino, L'Amarok, Les Ilots, La Sydney Dawes...) and on L'Archipel, blue on the map and black there. Only on the map: La Passe à Pierrot, a thin green line with an arrow from its name.
+- **Not runs:** the smileys (family zones), the snowpark signs on La Grande Allée and L'Envolée, which stay green runs, and the arrow "Rejoint La Familiale".
+- **OpenStreetMap by position is no test here:** the painting bends the mountain, and `osm_check.py`'s fit is some 90 px off. `check_lines.py` tests the letters, symbols, trees and colours instead.
+- **Rebuild:** `tools/trailmap/resorts/mont-sainte-anne/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on the three panels (`overlay_tiles.py`); `check_lines.py`: no letter, symbol or tree on another run's line; hover 261/261; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Bromont
 

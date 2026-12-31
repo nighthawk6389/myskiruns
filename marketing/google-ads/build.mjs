@@ -1357,6 +1357,19 @@ const RESORT_ADS = {
     negatives: ['village', 'hotel', 'lodging', 'condo', 'chalet', 'golf', 'hiking', 'randonnee', 'luge',
       'ironman', 'casino', 'parc national', 'national park', 'camping', 'webcam', 'jobs', 'emploi'],
   },
+  'mont-sainte-anne': {
+    short: 'Mont Ste-Anne',
+    path: 'Mt-Ste-Anne',
+    area: 'South, North, West Sides',
+    names: ['mont sainte anne', 'mont ste anne', 'mount sainte anne'],
+    keywords: [
+      ['carte des pistes mont sainte anne', 'phrase'],
+      ['plan des pistes mont sainte anne', 'phrase'],
+    ],
+    // the bike park and its world cup, the falls and the canyon, the shrine nearby, lodging, the cross-country center
+    negatives: ['velo', 'bike', 'mountain bike', 'world cup', 'enduro', 'canyon', 'chutes', 'falls', 'basilique', 'basilica', 'golf', 'camping', 'hotel',
+      'chalet', 'condo', 'chateau', 'spa', 'randonnee', 'hiking', 'cross country', 'ski de fond', 'webcam', 'emploi', 'jobs', 'meteo', 'weather'],
+  },
   bromont: {
     short: 'Bromont',
     path: 'Bromont',
@@ -1607,7 +1620,7 @@ const EAST_SITELINKS = {
   'New Hampshire': ['bretton-woods', 'cannon', 'attitash'],
   Maine: ['sunday-river', 'sugarloaf'],
   'New York': ['whiteface', 'gore'],
-  Quebec: ['mont-tremblant', 'bromont'],
+  Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont'],
   Michigan: ['mount-bohemia', 'lutsen'],
   Minnesota: ['mount-bohemia', 'lutsen'],
 };

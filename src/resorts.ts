@@ -356,6 +356,11 @@ export const RESORTS: ResortEntry[] = [
     { id: 'south', name: 'South Side & Soleil', paths: () => import('./data/resorts/mont-tremblant/panels/south/trailPaths.json') },
     { id: 'north', name: 'North Side & Edge', paths: () => import('./data/resorts/mont-tremblant/panels/north/trailPaths.json') },
   ], ['Tremblant', 'Mont Tremblant', 'Mount Tremblant', 'Versant Sud', 'Versant Nord', 'Versant Soleil', 'Le Edge', 'The Edge', 'Laurentians', 'Laurentides', 'Québec', 'Canada', 'QC']),
+  panels('mont-sainte-anne', 'Mont-Sainte-Anne', 'Quebec', () => import('./data/resorts/mont-sainte-anne/trails'), [
+    { id: 'south', name: 'South Side', paths: () => import('./data/resorts/mont-sainte-anne/panels/south/trailPaths.json') },
+    { id: 'north', name: 'North & West Sides', paths: () => import('./data/resorts/mont-sainte-anne/panels/north/trailPaths.json') },
+    { id: 'summit', name: 'Summit', paths: () => import('./data/resorts/mont-sainte-anne/panels/summit/trailPaths.json') },
+  ], ['Mont Sainte Anne', 'Mont Ste-Anne', 'Mont Ste Anne', 'Mount Sainte Anne', 'MSA', 'Versant Sud', 'Versant Nord', 'Versant Ouest', 'Beaupré', 'Côte-de-Beaupré', 'Quebec City', 'Ville de Québec', 'Québec', 'Canada', 'QC']),
   panels('bromont', 'Bromont', 'Quebec', () => import('./data/resorts/bromont/trails'), [
     { id: 'main', name: 'Main map', paths: () => import('./data/resorts/bromont/panels/main/trailPaths.json') },
     { id: 'west', name: 'Côte Ouest & Midi', paths: () => import('./data/resorts/bromont/panels/west/trailPaths.json') },

@@ -1,0 +1,110 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "la-familiale": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "LA FAMILIALE",
+   "note": "its group"
+  },
+  "la-gondoleuse-haut": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LA GONDOLEUSE-HAUT",
+   "note": "its group"
+  },
+  "la-grande-allee": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LA GRANDE ALL\u00c9E",
+   "note": "its group"
+  },
+  "la-pionniere": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LA PIONNI\u00c8RE",
+   "note": "its group"
+  },
+  "le-canyon": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "LE CANYON",
+   "note": "its group"
+  },
+  "le-gros-vallon": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "LE GROS VALLON",
+   "note": "its group"
+  },
+  "les-sept-chutes": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LES SEPT-CHUTES",
+   "note": "its group"
+  },
+  "lanore": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "L'ANORE",
+   "note": "its group"
+  },
+  "la-belanger": {
+   "polylines": [
+    0,
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LA B\u00c9LANGER",
+   "note": "its group"
+  },
+  "la-melanie-turgeon": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LA M\u00c9LANIE TURGEON",
+   "note": "its group"
+  },
+  "la-paradeuse": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "LA PARADEUSE",
+   "note": "its group"
+  },
+  "la-printaniere": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LA PRINTANI\u00c8RE",
+   "note": "its group"
+  },
+  "la-soumande": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LA SOUMANDE",
+   "note": "its group"
+  }
+ }
+}

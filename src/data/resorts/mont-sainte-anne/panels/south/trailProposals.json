@@ -1,0 +1,408 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "lalouette": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "L'ALOUETTE",
+   "note": "its group"
+  },
+  "lantre-du-dragon": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "L'ANTRE DU DRAGON",
+   "note": "its group"
+  },
+  "lenvolee": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "L'ENVOL\u00c9E",
+   "note": "its group"
+  },
+  "lespoir": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "L'ESPOIR",
+   "note": "its group"
+  },
+  "lexpress": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "L'EXPRESS",
+   "note": "its group"
+  },
+  "loie-blanche": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "L'OIE BLANCHE",
+   "note": "its group"
+  },
+  "lorleans": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "L'ORL\u00c9ANS",
+   "note": "its group"
+  },
+  "lecoliere": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "L'\u00c9COLI\u00c8RE",
+   "note": "its group"
+  },
+  "lerabliere": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "L'\u00c9RABLI\u00c8RE",
+   "note": "its group"
+  },
+  "la-beaupre": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LA BEAUPR\u00c9",
+   "note": "its group"
+  },
+  "la-beauregard": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "LA BEAUREGARD",
+   "note": "its group"
+  },
+  "la-belle": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "LA BELLE",
+   "note": "its group"
+  },
+  "la-brunelle": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LA BRUNELLE",
+   "note": "its group"
+  },
+  "la-buissoniere": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LA BUISSONI\u00c8RE",
+   "note": "its group"
+  },
+  "la-bete": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LA B\u00caTE",
+   "note": "its group"
+  },
+  "la-cachette": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "LA CACHETTE",
+   "note": "its group"
+  },
+  "la-connexion": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LA CONNEXION",
+   "note": "its group"
+  },
+  "la-crete": {
+   "polylines": [
+    48,
+    49
+   ],
+   "confidence": "high",
+   "mapName": "LA CR\u00caTE",
+   "note": "its group"
+  },
+  "la-dolce-vita": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "LA DOLCE VITA",
+   "note": "its group"
+  },
+  "la-domino": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LA DOMINO",
+   "note": "its group"
+  },
+  "la-familiale": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LA FAMILIALE",
+   "note": "its group"
+  },
+  "la-gondoleuse-bas": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LA GONDOLEUSE-BAS",
+   "note": "its group"
+  },
+  "la-gondoleuse-haut": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "LA GONDOLEUSE-HAUT",
+   "note": "its group"
+  },
+  "la-grande-allee": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "LA GRANDE ALL\u00c9E",
+   "note": "its group"
+  },
+  "la-juvenile": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "LA JUV\u00c9NILE",
+   "note": "its group"
+  },
+  "la-miche": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LA MICHE",
+   "note": "its group"
+  },
+  "la-montmorency": {
+   "polylines": [
+    14,
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LA MONTMORENCY",
+   "note": "its group"
+  },
+  "la-p-a-rousseau": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "LA P-A ROUSSEAU",
+   "note": "its group"
+  },
+  "la-palette": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "LA PALETTE",
+   "note": "its group"
+  },
+  "la-passe-a-alex": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LA PASSE \u00c0 ALEX",
+   "note": "its group"
+  },
+  "la-passe-a-pierrot": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "LA PASSE \u00c0 PIERROT",
+   "note": "its group"
+  },
+  "la-pichard": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "LA PICHARD",
+   "note": "its group"
+  },
+  "la-pionniere": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "LA PIONNI\u00c8RE",
+   "note": "its group"
+  },
+  "la-rigolo": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "LA RIGOLO",
+   "note": "its group"
+  },
+  "la-saint-laurent": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "LA SAINT-LAURENT",
+   "note": "its group"
+  },
+  "la-super-s": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LA SUPER \u00ab S \u00bb",
+   "note": "its group"
+  },
+  "la-tourmente": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LA TOURMENTE",
+   "note": "its group"
+  },
+  "la-traverse": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "LA TRAVERSE",
+   "note": "its group"
+  },
+  "la-yahoo": {
+   "polylines": [
+    9,
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LA YAHOO",
+   "note": "its group"
+  },
+  "la-s": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "LA \u00ab S \u00bb",
+   "note": "its group"
+  },
+  "le-canyon": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "LE CANYON",
+   "note": "its group"
+  },
+  "le-corridor": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "LE CORRIDOR",
+   "note": "its group"
+  },
+  "le-court-vallon": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LE COURT VALLON",
+   "note": "its group"
+  },
+  "le-gros-vallon": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "LE GROS VALLON",
+   "note": "its group"
+  },
+  "les-sept-chutes": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LES SEPT-CHUTES",
+   "note": "its group"
+  },
+  "les-ilots": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "LES \u00ceLOTS",
+   "note": "its group"
+  },
+  "munster": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "MUNSTER",
+   "note": "its group"
+  },
+  "premiere-glisse": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "PREMI\u00c8RE GLISSE",
+   "note": "its group"
+  },
+  "schnell": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "SCHNELL",
+   "note": "its group"
+  },
+  "triumph": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "TRIUMPH",
+   "note": "its group"
+  }
+ }
+}

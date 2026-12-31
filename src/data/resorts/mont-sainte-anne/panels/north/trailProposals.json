@@ -1,0 +1,201 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "la-familiale": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LA FAMILIALE",
+   "note": "its group"
+  },
+  "la-pichard": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LA PICHARD",
+   "note": "its group"
+  },
+  "lanore": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "L'ANORE",
+   "note": "its group"
+  },
+  "larchipel": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "L'ARCHIPEL",
+   "note": "its group"
+  },
+  "lescapade": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "L'ESCAPADE",
+   "note": "its group"
+  },
+  "lespresso": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "L'ESPRESSO",
+   "note": "its group"
+  },
+  "la-belanger": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LA B\u00c9LANGER",
+   "note": "its group"
+  },
+  "la-ferreolaise": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LA FERR\u00c9OLAISE",
+   "note": "its group"
+  },
+  "la-foret-enchantee": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LA FOR\u00caT ENCHANT\u00c9E",
+   "note": "its group"
+  },
+  "la-melanie-turgeon": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LA M\u00c9LANIE TURGEON",
+   "note": "its group"
+  },
+  "la-paradeuse": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LA PARADEUSE",
+   "note": "its group"
+  },
+  "la-pente-douce": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LA PENTE DOUCE",
+   "note": "its group"
+  },
+  "la-premiere-neige": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LA PREMI\u00c8RE NEIGE",
+   "note": "its group"
+  },
+  "la-printaniere": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LA PRINTANI\u00c8RE",
+   "note": "its group"
+  },
+  "la-quanik": {
+   "polylines": [
+    19,
+    20
+   ],
+   "confidence": "high",
+   "mapName": "LA QUANIK",
+   "note": "its group"
+  },
+  "la-sidney-dawes": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "LA SIDNEY-DAWES",
+   "note": "its group"
+  },
+  "la-soumande": {
+   "polylines": [
+    17,
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LA SOUMANDE",
+   "note": "its group"
+  },
+  "la-vital-roy": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LA VITAL-ROY",
+   "note": "its group"
+  },
+  "le-chemin-du-roy": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LE CHEMIN DU ROY",
+   "note": "its group"
+  },
+  "lamaroq": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "L'AMAROQ",
+   "note": "its group"
+  },
+  "la-grande-ouest": {
+   "polylines": [
+    2,
+    3,
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LA GRANDE OUEST",
+   "note": "its group"
+  },
+  "la-nipivik": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "LA NIPIVIK",
+   "note": "its group"
+  },
+  "la-passe-a-gio": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LA PASSE \u00c0 GIO",
+   "note": "its group"
+  },
+  "le-sentier-des-bouleaux": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LE SENTIER DES BOULEAUX",
+   "note": "its group"
+  }
+ }
+}

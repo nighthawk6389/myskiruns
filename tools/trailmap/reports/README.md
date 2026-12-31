@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North, Kimberley, Nakiska, Bogus Basin, Wolf Creek, Granite Peak, Bridger Bowl, Cannon, Bolton Valley, Red Lodge, Attitash, Whitewater, Sunlight, Silver Mountain, Discovery, Bear Valley, Mount Sunapee and Snoqualmie keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North, Kimberley, Nakiska, Bogus Basin, Wolf Creek, Granite Peak, Bridger Bowl, Cannon, Bolton Valley, Red Lodge, Attitash, Whitewater, Sunlight, Silver Mountain, Discovery, Bear Valley, Mount Sunapee, Snoqualmie and Mont-Sainte-Anne keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -578,4 +578,15 @@ python3 tools/trailmap/resorts/bolton-valley/interactive_map.py work/bolton-vall
 curl -sSL -A Mozilla/5.0 https://www.cannonmt.com/trails-lifts -o work/cannon/trails-lifts.html
 python3 -I tools/trailmap/resorts/cannon/trail_report.py work/cannon/trails-lifts.html \
   --source "..." --out tools/trailmap/resorts/cannon/report.json
+```
+
+## Mont-Sainte-Anne
+
+The snow conditions page is filled in by `https://mont-sainte-anne.com/refresh/refresh.php?lang=en` (plain curl): every run under its side, with an icon for its
+rating and a tree for a glade. 2026-12-31: 71 runs.
+
+```bash
+curl -sSL -A Mozilla/5.0 'https://mont-sainte-anne.com/refresh/refresh.php?lang=en' -o work/mont-sainte-anne/refresh.html
+python3 -I tools/trailmap/resorts/mont-sainte-anne/status_report.py work/mont-sainte-anne/refresh.html \
+  --date 2026-12-31 --out tools/trailmap/resorts/mont-sainte-anne/report.json
 ```

@@ -1,0 +1,14 @@
+// Mont-Sainte-Anne's two current trail maps (mont-sainte-anne.com's trail
+// maps page), on three panels: the south side (December 2026), the north
+// and west sides (January 2024, the one the page still links), and the plan
+// of the summit printed in that one's corner. Names as printed, the south
+// side's as in the list under its map. Ratings are the printed symbols: a
+// circle easy, a square difficult, a black square very difficult, two of
+// them extreme. A run whose line changes colour keeps one rating: La Crête
+// and La Montmorency are black with a blue foot, La Grande Ouest blue with
+// a black top, each as the resort's lists rate it. L'Archipel is blue on
+// the map and black in the resort's trail report. La Passe à Pierrot, a
+// thin green line, is on the map and in neither list. Glades are the runs
+// with a tree on their line. Areas are the maps' three sides; all start at
+// the summit, whose 2,625 ft is the top of each.
+// x/y/baseY/width are unused layout fields.
