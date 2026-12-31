@@ -910,6 +910,20 @@ const RESORT_ADS = {
       '1944', 'economics', 'hotel', 'spa', 'wedding', 'golf', 'cog railway', 'nordic', 'cross country', 'canopy tour',
       'zipline', 'summer', 'hiking', 'jobs', 'webcam', 'weather'],
   },
+  cannon: {
+    short: 'Cannon',
+    path: 'Cannon',
+    area: 'the summit to Mittersill',
+    // never bare "cannon": the guns, the cameras, Cannon Beach
+    names: ['cannon mountain', 'cannon mountain nh', 'cannon mountain ski area'],
+    keywords: [
+      ['mittersill trail map', 'phrase'],
+      ['cannon mountain ski runs', 'phrase'],
+      ['franconia notch ski map', 'phrase'],
+    ],
+    negatives: ['tramway', 'tram tickets', 'aerial tram', 'hiking', 'hike', 'cliff', 'climbing', 'camping', 'campground', 'biking', 'bike', 'summer',
+      'cannon beach', 'camera', 'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
+  },
   'sun-valley': {
     short: 'Sun Valley',
     path: 'Sun-Valley',

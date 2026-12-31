@@ -254,6 +254,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'main', name: 'Bretton Woods', paths: () => import('./data/resorts/bretton-woods/panels/main/trailPaths.json') },
     { id: 'rosebrook-glades', name: 'Rosebrook Glades', paths: () => import('./data/resorts/bretton-woods/panels/rosebrook-glades/trailPaths.json') },
   ], ['Omni Mount Washington Resort', 'Mount Washington Resort', 'Mount Rosebrook', 'West Mountain', 'Mount Stickney', 'Carroll', 'Twin Mountain', 'White Mountains']),
+  oneMap('cannon', 'Cannon Mountain', 'New Hampshire', () => import('./data/resorts/cannon/trails'), () => import('./data/resorts/cannon/trailPaths.json'),
+    ['Cannon', 'Mittersill', 'Tuckerbrook', 'Front Five', 'Franconia Notch', 'Franconia', 'White Mountains', 'NH']),
   panels('sun-valley', 'Sun Valley', 'Idaho', () => import('./data/resorts/sun-valley/trails'), [
     { id: 'bald-mountain', name: 'Bald Mountain', paths: () => import('./data/resorts/sun-valley/panels/bald-mountain/trailPaths.json') },
     { id: 'dollar-mountain', name: 'Dollar Mountain', paths: () => import('./data/resorts/sun-valley/panels/dollar-mountain/trailPaths.json') },

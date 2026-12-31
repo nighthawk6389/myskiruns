@@ -1,0 +1,7 @@
+// Cannon Mountain (Franconia, New Hampshire), from its 2025-26 trail map, the one on its trail map page. The
+// lines are the image's painted ones (lines.py), read run by run on zoomed crops (names.py). Names are spelled
+// as the map prints them; Gremlin, Red Ball, Turnpike, Fleitman Trail and Baron's Run, one name over two
+// ratings, are Upper and Lower as in the resort's trail list (report.json), and the shortened Stinky St. and
+// MH Cut Thru are written out as there. Ratings are the printed symbols: a green circle, a blue square, a
+// black diamond. The list rates one run otherwise: Stinky Street green. Areas are the list's parts of the
+// mountain. x/y/baseY/width are unused layout fields.

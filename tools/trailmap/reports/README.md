@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North, Kimberley, Nakiska, Bogus Basin, Wolf Creek, Granite Peak and Bridger Bowl keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North, Kimberley, Nakiska, Bogus Basin, Wolf Creek, Granite Peak, Bridger Bowl and Cannon keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -547,4 +547,14 @@ the ridge's names without either. 2026-12-31. The list under it has only the run
 PLAYWRIGHT_PATH=$(npm root -g)/playwright node tools/trailmap/resorts/bridger-bowl/grooming_map.cjs work/bridger-bowl/grooming.svg
 python3 tools/trailmap/resorts/bridger-bowl/grooming_map.py work/bridger-bowl/grooming.svg \
   --source "..." --out tools/trailmap/resorts/bridger-bowl/report.json          # and the lines, for mountain_live.py
+```
+
+## Cannon Mountain
+
+`https://www.cannonmt.com/trails-lifts` (plain curl) lists every trail under its part of the mountain, with its symbol. 2026-12-31: 102 trails.
+
+```bash
+curl -sSL -A Mozilla/5.0 https://www.cannonmt.com/trails-lifts -o work/cannon/trails-lifts.html
+python3 -I tools/trailmap/resorts/cannon/trail_report.py work/cannon/trails-lifts.html \
+  --source "..." --out tools/trailmap/resorts/cannon/report.json
 ```

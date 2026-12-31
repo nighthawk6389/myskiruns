@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "ride-around": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, or on the name (Ride Around)",
+   "at": "2026-12-31T15:40:13.000Z",
+   "by": "claude",
+   "labelAt": [
+    4.8,
+    63.05
+   ]
+  }
+ }
+}

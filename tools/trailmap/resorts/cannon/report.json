@@ -1,0 +1,515 @@
+{
+"_source": "https://www.cannonmt.com/trails-lifts, 2026-12-31: every trail under its part of the mountain, with its symbol (trail_report.py)",
+"trails": [
+[
+"DAVID'S DETOUR",
+"Upper Mountain",
+"Blue"
+],
+[
+"PROFILE",
+"Upper Mountain",
+"Black"
+],
+[
+"SKYLIGHT",
+"Upper Mountain",
+"Black"
+],
+[
+"TAFT SLALOM",
+"Upper Mountain",
+"Blue"
+],
+[
+"TRAMWAY",
+"Upper Mountain",
+"Blue"
+],
+[
+"UPPER CANNON",
+"Upper Mountain",
+"Blue"
+],
+[
+"UPPER HARDSCRABBLE",
+"Upper Mountain",
+"Black"
+],
+[
+"UPPER RAVINE",
+"Upper Mountain",
+"Blue"
+],
+[
+"VISTA WAY",
+"Upper Mountain",
+"Blue"
+],
+[
+"BEAR PAW",
+"Tuckerbrook Family Area",
+"Green"
+],
+[
+"BROOKSIDE",
+"Tuckerbrook Family Area",
+"Green"
+],
+[
+"COYOTE CROSSING",
+"Tuckerbrook Family Area",
+"Green"
+],
+[
+"DEER RUN",
+"Tuckerbrook Family Area",
+"Green"
+],
+[
+"FLEITMAN TRAIL, UPPER",
+"Tuckerbrook Family Area",
+"Green"
+],
+[
+"FLEITMAN TRAIL, LOWER",
+"Tuckerbrook Family Area",
+"Blue"
+],
+[
+"FOX TAIL",
+"Tuckerbrook Family Area",
+"Green"
+],
+[
+"HUCKERBROOK",
+"Tuckerbrook Family Area",
+"Green"
+],
+[
+"MOOSE ALLEY",
+"Tuckerbrook Family Area",
+"Blue"
+],
+[
+"RABBIT PATH",
+"Tuckerbrook Family Area",
+"Blue"
+],
+[
+"RAVEN RIDGE",
+"Tuckerbrook Family Area",
+"Green"
+],
+[
+"TURKEY TROT",
+"Tuckerbrook Family Area",
+"Blue"
+],
+[
+"BIG LINK",
+"Mid-Mountain",
+"Blue"
+],
+[
+"BLUEBALL",
+"Mid-Mountain",
+"Blue"
+],
+[
+"BYPASS",
+"Mid-Mountain",
+"Black"
+],
+[
+"CHUTE",
+"Mid-Mountain",
+"Blue"
+],
+[
+"EASY LINK",
+"Mid-Mountain",
+"Blue"
+],
+[
+"EXTENSION",
+"Mid-Mountain",
+"Black"
+],
+[
+"GOAT PATH",
+"Mid-Mountain",
+"Blue"
+],
+[
+"UPPER GREMLIN",
+"Mid-Mountain",
+"Blue"
+],
+[
+"LOWER GREMLIN",
+"Mid-Mountain",
+"Green"
+],
+[
+"LOWER CANNON",
+"Mid-Mountain",
+"Green"
+],
+[
+"LOWER HARDSCRABBLE",
+"Mid-Mountain",
+"Blue"
+],
+[
+"LOWER RAVINE",
+"Mid-Mountain",
+"Blue"
+],
+[
+"MIDDLE CANNON",
+"Mid-Mountain",
+"Blue"
+],
+[
+"MIDDLE HARDSCRABBLE",
+"Mid-Mountain",
+"Black"
+],
+[
+"MIDDLE HARDSCRABBLE CUT-THRU",
+"Mid-Mountain",
+"Blue"
+],
+[
+"MIDDLE RAVINE",
+"Mid-Mountain",
+"Blue"
+],
+[
+"MISSING LINK",
+"Mid-Mountain",
+"Blue"
+],
+[
+"PARKWAY",
+"Mid-Mountain",
+"Green"
+],
+[
+"RED BALL, UPPER",
+"Mid-Mountain",
+"Blue"
+],
+[
+"RED BALL, LOWER",
+"Mid-Mountain",
+"Green"
+],
+[
+"ROCK GARDEN",
+"Mid-Mountain",
+"Blue"
+],
+[
+"SHORT FUSE",
+"Mid-Mountain",
+"Black"
+],
+[
+"SPOOKIE",
+"Mid-Mountain",
+"Blue"
+],
+[
+"STINKY STREET",
+"Mid-Mountain",
+"Green"
+],
+[
+"TIME ZONE",
+"Mid-Mountain",
+"Blue"
+],
+[
+"TOSS-UP FREESTYLE TERRAIN",
+"Mid-Mountain",
+"Black"
+],
+[
+"TURNPIKE, UPPER",
+"Mid-Mountain",
+"Blue"
+],
+[
+"TURNPIKE, LOWER",
+"Mid-Mountain",
+"Green"
+],
+[
+"AVALANCHE",
+"Front5",
+"Black"
+],
+[
+"BANSHEE",
+"Front5",
+"Blue"
+],
+[
+"BANSHEE CUT-THRU",
+"Front5",
+"Blue"
+],
+[
+"BANSHEE LIFT LINE",
+"Front5",
+"Blue"
+],
+[
+"GARY'S",
+"Front5",
+"Blue"
+],
+[
+"JASPER'S HIDEAWAY",
+"Front5",
+"Blue"
+],
+[
+"LAKESIDE",
+"Front5",
+"Green"
+],
+[
+"MICKEY'S MARGIN",
+"Front5",
+"Blue"
+],
+[
+"PAULIE'S FOLLY",
+"Front5",
+"Black"
+],
+[
+"RIDE AROUND",
+"Front5",
+"Blue"
+],
+[
+"ROCKET",
+"Front5",
+"Blue"
+],
+[
+"SKATEWAY",
+"Front5",
+"Green"
+],
+[
+"TRAM CUTBACK",
+"Front5",
+"Blue"
+],
+[
+"ZOOMALANCHE",
+"Front5",
+"Blue"
+],
+[
+"ZOOMER",
+"Front5",
+"Black"
+],
+[
+"ZOOMER LIFT LINE",
+"Front5",
+"Black"
+],
+[
+"ACCESS TRAIL",
+"Mittersill",
+"Blue"
+],
+[
+"BARON'S RUN, LOWER",
+"Mittersill",
+"Blue"
+],
+[
+"BARON'S RUN, UPPER",
+"Mittersill",
+"Black"
+],
+[
+"CANNONBALL",
+"Mittersill",
+"Black"
+],
+[
+"CHRISTIANA SLOPE",
+"Mittersill",
+"Blue"
+],
+[
+"DRAGONS' DROP",
+"Mittersill",
+"Black"
+],
+[
+"LIFT LINE",
+"Mittersill",
+"Black"
+],
+[
+"NORTH SLOPE",
+"Mittersill",
+"Blue"
+],
+[
+"RIDGE RUN",
+"Mittersill",
+"Black"
+],
+[
+"SKYLINE",
+"Mittersill",
+"Black"
+],
+[
+"TAFT TRAINING SLOPE",
+"Mittersill",
+"Black"
+],
+[
+"THE SADDLE",
+"Mittersill",
+"Blue"
+],
+[
+"TRACK TRACK",
+"Mittersill",
+"Blue"
+],
+[
+"WAY BACK",
+"Mittersill",
+"Blue"
+],
+[
+"AMAZON",
+"Glades",
+"Black"
+],
+[
+"ANIMAL GLADE",
+"Glades",
+"Black"
+],
+[
+"BANSHEE GLADE",
+"Glades",
+"Blue"
+],
+[
+"BOBCAT GLADE",
+"Glades",
+"Blue"
+],
+[
+"CANDYLAND",
+"Glades",
+"Black"
+],
+[
+"DJ'S TRAMLINE",
+"Glades",
+"Black"
+],
+[
+"ECHO WOODS GLADE",
+"Glades",
+"Black"
+],
+[
+"GLOBAL WARMING GLADE",
+"Glades",
+"Black"
+],
+[
+"GO GREEN GLADE",
+"Glades",
+"Black"
+],
+[
+"GOLDEN BIRCHES",
+"Glades",
+"Black"
+],
+[
+"IDIOT'S DELIGHT",
+"Glades",
+"Black"
+],
+[
+"KINSMAN GLADE",
+"Glades",
+"Black"
+],
+[
+"LAKEVIEW GLADE",
+"Glades",
+"Black"
+],
+[
+"LIL' BERTHA",
+"Glades",
+"Blue"
+],
+[
+"LOST BOYS GLADE",
+"Glades",
+"Black"
+],
+[
+"MUSHROOM GLADE",
+"Glades",
+"Black"
+],
+[
+"PEREGRINE PARKWAY GLADE",
+"Glades",
+"Blue"
+],
+[
+"ROBIN'S NEST GLADE",
+"Glades",
+"Blue"
+],
+[
+"SNOWMAKERS' GLADE",
+"Glades",
+"Blue"
+],
+[
+"THE CREEK",
+"Glades",
+"Black"
+],
+[
+"TURNPIKE GLADE",
+"Glades",
+"Blue"
+],
+[
+"WHISKEY TOWNE",
+"Glades",
+"Black"
+],
+[
+"WICKED HAAHHD",
+"Glades",
+"Black"
+]
+]
+}
