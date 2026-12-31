@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-five resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-six resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -198,7 +198,7 @@ outside their clip (last season's names left in the file: drop them), names on l
    it the symbol printed by it (`SYMBOL_OF`).
 3. Then A's steps 5-7. Expect more pieces to settle on crops: centre lines fork at junctions.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland; Deer Valley's web export on its print)
+### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin; Deer Valley's web export on its print)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -381,7 +381,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-five resorts settled, so the next ones come out alike:
+What the seventy-six resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -775,6 +775,7 @@ give the same.
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
+| [Marmot Basin](#marmot-basin) | this season's map a flattened JPEG; the 2017-18 vector PDF of the artwork (skimap.org): whole 3 pt strokes, every run a number on its line | registration, each stroke named by the number on it, the redrawn lines routed on the image | `prepare.py`, `checks/redrawn.py`, `status_report.py` | an older PDF with whole, numbered lines: no auto-match, the names read once per number |
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
 | [Grand Targhee](#grand-targhee) | PDF strokes and outlined names, each in a gap of its own line; the resort's live report | `pdf_resort.py`, Mt. Hood Meadows' `letters.json` | `regen.sh` | the plainest VistaMap PDF: strokes, glyph names, nothing to register |
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
@@ -3455,6 +3456,36 @@ resort's run list (Front Side, West Bowl, Back Bowls, Larch, Richardson's Ridge)
 - **Checked:** every overlay, on 4x tiles of the two maps (`overlay_tiles.py`); `check_lines.py`: no routed stretch off
   its ink but where a lift, a sign or a symbol covers it, each looked at on a crop; hover 443 of 443; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Marmot Basin
+
+99 trails · Alberta · one panel · areas: the run list's four parts · `tools/trailmap/resorts/marmot-basin/`.
+
+- **Source:** the map skimarmot.com links from its trail-map page, a flattened 3825 x 3404 px JPEG ("25-26 edits", the
+  same file as skimap.org's map 36744), and skimap.org's 2017-18 PDF of the same artwork (map 13640), all vectors. Both
+  SHA-256s checked. `register_pages.py` lays the page on the image (`REG`: 700 inliers, median residual 0.44 px). The map
+  image is the JPEG without its title (`BOX`).
+- **Lines:** 3 pt strokes in the runs' green, blue and black, whole, on under the symbols and names. Every run's number is
+  white live text in its symbol, on its line: the nearest number names the stroke (`prepare.py`), and `names.py` has the
+  91 names, read on crops of the new map. (The lifts' numbers, in red circles, are 25 px or more from any run.)
+- **Redrawn since 2017-18:** Tres Hombres' five runs, Whyte Avenue, Peak Run, and Knob Traverse above the new Knob Quad
+  (`REDRAWN`, `NEW_TOP`): points read on the image, routed along its ink, straight under a number or a name, where the
+  route would follow the symbol's black rim. `checks/redrawn.py` measures every line: each has 90% or more of its visible
+  length within 3 px of its ink.
+- **Two ratings:** Spillway, Lift Line, Dromedary and Tranquilizer are each two separate lines, both with the number and the
+  name, the lower one green: Upper and Lower here (the resort's park page says "Lower Lift Line", and OpenStreetMap has them
+  apart too). Basin Run's three lines are one green run, blue across below the Knob, as the run list has it.
+- **Truth:** the run list (`report.json`, 94 rows): every rating agrees (Tranquilizer's is its lower line's). OpenStreetMap
+  agrees with 77 of the 79 it has (not Class Is In, Tres Hombres). Caribou Knoll Trail, the white line back from the foot of
+  Tres Hombres, has no number and no rating: black, as the runs it leads back from.
+- **Parks:** three orange bands, all printed TERRAIN PARK; the run list and the park page name them Lower Park (on Lower Lift
+  Line), Mini Rail Park (by the Eagle Ridge Quad's base) and Terrain Park (by the mid-mountain chalet). Lower Park's band has
+  Lower Lift Line's green line down its middle, so its own overlay runs in the band's upper half.
+- **Left out:** Marmot Cirque ("new expert terrain"), a name over a bowl; OpenStreetMap has eight lines there.
+- **Heights:** Marmot Peak and Cornice as printed; the Paradise Quad's and Eagle Express's tops from the ground (SRTM).
+- **Rebuild:** `tools/trailmap/resorts/marmot-basin/regen.sh` (`IMAGES=1` for the image).
+- **Checked:** every overlay on 1.7x tiles of the whole map (`overlay_tiles.py`), the redrawn ones closer; `trail_gaps.py`;
+  hover 297/297; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Castle Mountain
 

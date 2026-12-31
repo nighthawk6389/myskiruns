@@ -1,0 +1,15 @@
+// Marmot Basin's 2025-26 trail map (skimarmot.com: one flattened 3825x3404
+// JPEG). Its lines are those of the 2017-18 PDF, the same artwork (strokes in
+// the runs' colours), laid on the image; the seven runs redrawn since, and
+// Knob Traverse's upper end, are routed along the image's own lines. A run's
+// number is printed on its line, 1 to 91; its name was read on zoomed crops
+// (names.py). Ratings are the printed colours and symbols: green circle
+// (novice), blue square (intermediate), black diamond (advanced), two
+// diamonds (expert). Spillway, Lift Line, Dromedary and Tranquilizer are
+// each drawn as two lines in two ratings: Upper and Lower here. Basin Run is
+// green, but for its middle, blue across below the Knob. Caribou Knoll
+// Trail, a white line with no rating, is black here, as the runs it leads
+// back from. The parks are orange bands, all printed TERRAIN PARK: their
+// names are the resort's run list's. Areas are the list's four parts.
+// Left out: Marmot Cirque, new expert terrain with no run named on it.
+// x/y/baseY/width are unused layout fields.

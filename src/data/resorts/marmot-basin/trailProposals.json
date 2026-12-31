@@ -1,0 +1,799 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "charlies-bowl": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CHARLIE'S BOWL",
+   "note": "its group"
+  },
+  "dupres-bowl": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "DUPRES BOWL",
+   "note": "its group"
+  },
+  "dupres-chutes": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "DUPRES CHUTES",
+   "note": "its group"
+  },
+  "knob-bowl": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "KNOB BOWL",
+   "note": "its group"
+  },
+  "knob-hill": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "KNOB HILL",
+   "note": "its group"
+  },
+  "knob-traverse": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "KNOB TRAVERSE",
+   "note": "its group"
+  },
+  "mccreadys-choice": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "MCCREADY'S CHOICE",
+   "note": "its group"
+  },
+  "party-slope": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "PARTY SLOPE",
+   "note": "its group"
+  },
+  "peak-run": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "PEAK RUN",
+   "note": "its group"
+  },
+  "suzies": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "SUZIE'S",
+   "note": "its group"
+  },
+  "t-bar-ridge": {
+   "polylines": [
+    90
+   ],
+   "confidence": "high",
+   "mapName": "T-BAR RIDGE",
+   "note": "its group"
+  },
+  "upper-basin": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BASIN",
+   "note": "its group"
+  },
+  "wendys-choice": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "WENDY'S CHOICE",
+   "note": "its group"
+  },
+  "birthday-bowl": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "BIRTHDAY BOWL",
+   "note": "its group"
+  },
+  "chalet-express": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "CHALET EXPRESS",
+   "note": "its group"
+  },
+  "class-is-in": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "CLASS IS IN",
+   "note": "its group"
+  },
+  "cornice": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "CORNICE",
+   "note": "its group"
+  },
+  "diamond-glades": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "DIAMOND GLADES",
+   "note": "its group"
+  },
+  "drop-zone": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "DROP ZONE",
+   "note": "its group"
+  },
+  "easter-alley": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "EASTER ALLEY",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "face-shot": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "FACE SHOT",
+   "note": "its group"
+  },
+  "fresh-tracks": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "FRESH TRACKS",
+   "note": "its group"
+  },
+  "grizzly-glades": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY GLADES",
+   "note": "its group"
+  },
+  "high-trail": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "HIGH TRAIL",
+   "note": "its group"
+  },
+  "hobbits-hollow": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "HOBBIT'S HOLLOW",
+   "note": "its group"
+  },
+  "hour-glass": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "HOUR GLASS",
+   "note": "its group"
+  },
+  "izzies-everglades": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "IZZIE'S EVERGLADES",
+   "note": "its group"
+  },
+  "jasper-avenue": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "JASPER AVENUE",
+   "note": "its group"
+  },
+  "morning-glory": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "MORNING GLORY",
+   "note": "its group"
+  },
+  "outback": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK",
+   "note": "its group"
+  },
+  "phone-home-gully": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "PHONE HOME GULLY",
+   "note": "its group"
+  },
+  "poachers": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "POACHER'S",
+   "note": "its group"
+  },
+  "solace": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "SOLACE",
+   "note": "its group"
+  },
+  "south-glades": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH GLADES",
+   "note": "its group"
+  },
+  "sugar-bowl": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "SUGAR BOWL",
+   "note": "its group"
+  },
+  "sunset-boulevard": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET BOULEVARD",
+   "note": "its group"
+  },
+  "terminator": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "TERMINATOR",
+   "note": "its group"
+  },
+  "thunder-bowl": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "THUNDER BOWL",
+   "note": "its group"
+  },
+  "upper-eagle-flight": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "UPPER EAGLE FLIGHT",
+   "note": "its group"
+  },
+  "basin-run": {
+   "polylines": [
+    10,
+    21,
+    25
+   ],
+   "confidence": "high",
+   "mapName": "BASIN RUN",
+   "note": "its group"
+  },
+  "canadian-courage": {
+   "polylines": [
+    96
+   ],
+   "confidence": "high",
+   "mapName": "CANADIAN COURAGE",
+   "note": "its group"
+  },
+  "caribou-knoll": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "CARIBOU KNOLL",
+   "note": "its group"
+  },
+  "caribou-knoll-trail": {
+   "polylines": [
+    97
+   ],
+   "confidence": "high",
+   "mapName": "CARIBOU KNOLL TRAIL",
+   "note": "its group"
+  },
+  "cowleys-way": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "COWLEYS WAY",
+   "note": "its group"
+  },
+  "el-diablo": {
+   "polylines": [
+    95
+   ],
+   "confidence": "high",
+   "mapName": "EL DIABLO",
+   "note": "its group"
+  },
+  "elevator-chutes": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "ELEVATOR CHUTES",
+   "note": "its group"
+  },
+  "escalator": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "ESCALATOR",
+   "note": "its group"
+  },
+  "exhibition": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "its group"
+  },
+  "gun-sight": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "GUN SIGHT",
+   "note": "its group"
+  },
+  "headwall": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALL",
+   "note": "its group"
+  },
+  "highway-16": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "HIGHWAY 16",
+   "note": "its group"
+  },
+  "holy-guacamole": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "HOLY GUACAMOLE",
+   "note": "its group"
+  },
+  "jenns-run": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "JENN'S RUN",
+   "note": "its group"
+  },
+  "kiefers-dream": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "KIEFER'S DREAM",
+   "note": "its group"
+  },
+  "little-chicago": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE CHICAGO",
+   "note": "its group"
+  },
+  "marmot-run": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MARMOT RUN",
+   "note": "its group"
+  },
+  "milk-run": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "MILK RUN",
+   "note": "its group"
+  },
+  "no-fear": {
+   "polylines": [
+    94
+   ],
+   "confidence": "high",
+   "mapName": "NO FEAR",
+   "note": "its group"
+  },
+  "no-show": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "NO SHOW",
+   "note": "its group"
+  },
+  "paradise": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE",
+   "note": "its group"
+  },
+  "porteous-way": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "PORTEOUS WAY",
+   "note": "its group"
+  },
+  "punch-bowl": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "PUNCH BOWL",
+   "note": "its group"
+  },
+  "s-turns": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "S-TURNS",
+   "note": "its group"
+  },
+  "show-off-cat-track": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "SHOW OFF CAT TRACK",
+   "note": "its group"
+  },
+  "showoff": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "SHOWOFF",
+   "note": "its group"
+  },
+  "surfers": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SURFER'S",
+   "note": "its group"
+  },
+  "terrain-park": {
+   "polylines": [
+    100
+   ],
+   "confidence": "high",
+   "mapName": "TERRAIN PARK",
+   "note": "its group"
+  },
+  "tres-hombres": {
+   "polylines": [
+    93
+   ],
+   "confidence": "high",
+   "mapName": "TRES HOMBRES",
+   "note": "its group"
+  },
+  "wallow-traverse": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "WALLOW TRAVERSE",
+   "note": "its group"
+  },
+  "whyte-avenue": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "WHYTE AVENUE",
+   "note": "its group"
+  },
+  "willis-way": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "WILLI'S WAY",
+   "note": "its group"
+  },
+  "wolverine-wallow": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "WOLVERINE WALLOW",
+   "note": "its group"
+  },
+  "bunny-hop": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BUNNY HOP",
+   "note": "its group"
+  },
+  "eagle-flight": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE FLIGHT",
+   "note": "its group"
+  },
+  "expressway": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "EXPRESSWAY",
+   "note": "its group"
+  },
+  "handlons-hollow": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "HANDLON'S HOLLOW",
+   "note": "its group"
+  },
+  "home-run": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "its group"
+  },
+  "lower-dromedary": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DROMEDARY",
+   "note": "its group"
+  },
+  "lower-lift-line": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LIFT LINE",
+   "note": "its group"
+  },
+  "lower-park": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PARK",
+   "note": "its group"
+  },
+  "lower-spillway": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SPILLWAY",
+   "note": "its group"
+  },
+  "lower-tranquilizer": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TRANQUILIZER",
+   "note": "its group"
+  },
+  "mini-rail-park": {
+   "polylines": [
+    99
+   ],
+   "confidence": "high",
+   "mapName": "MINI RAIL PARK",
+   "note": "its group"
+  },
+  "old-road": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "OLD ROAD",
+   "note": "its group"
+  },
+  "power-line": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "POWER LINE",
+   "note": "its group"
+  },
+  "rock-gardens": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "ROCK GARDENS",
+   "note": "its group"
+  },
+  "roll-out": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "ROLL OUT",
+   "note": "its group"
+  },
+  "school-house": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "SCHOOL HOUSE",
+   "note": "its group"
+  },
+  "slash": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SLASH",
+   "note": "its group"
+  },
+  "sleepy-hollow": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPY HOLLOW",
+   "note": "its group"
+  },
+  "slow-poke": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "SLOW POKE",
+   "note": "its group"
+  },
+  "the-dell": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "THE DELL",
+   "note": "its group"
+  },
+  "triple-access": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE ACCESS",
+   "note": "its group"
+  },
+  "upper-access": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "UPPER ACCESS",
+   "note": "its group"
+  },
+  "upper-dromedary": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DROMEDARY",
+   "note": "its group"
+  },
+  "upper-lift-line": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "UPPER LIFT LINE",
+   "note": "its group"
+  },
+  "upper-spillway": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SPILLWAY",
+   "note": "its group"
+  },
+  "upper-tranquilizer": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "UPPER TRANQUILIZER",
+   "note": "its group"
+  }
+ }
+}

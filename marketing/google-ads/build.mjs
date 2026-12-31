@@ -1007,6 +1007,19 @@ const RESORT_ADS = {
     negatives: ['hiking', 'hike', 'hikes', 'climbing', 'lookout', 'junction', 'banff', 'chalet', 'chalets', 'hostel', 'camping',
       'campground', 'summer', 'huckleberry festival', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'marmot-basin': {
+    short: 'Marmot Basin',
+    path: 'Marmot-Basin',
+    area: 'The Knob to Eagle Ridge',
+    // bare "marmot" is the animal and the clothing brand; "jasper" the town and its park
+    names: ['marmot basin', 'marmot basin ski resort', 'ski marmot basin'],
+    keywords: [
+      ['marmot basin runs', 'phrase'],
+      ['jasper ski map', 'exact'],
+    ],
+    negatives: ['jacket', 'jackets', 'tent', 'sleeping bag', 'hiking', 'summer', 'wildfire', 'hotel', 'lodge', 'cabins',
+      'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   'mont-tremblant': {
     short: 'Mont-Tremblant',
     path: 'Tremblant',

@@ -1,0 +1,475 @@
+{
+ "_source": "Marmot Basin's run list (https://www.skimarmot.com/mountain/trail-map-lift-status/), fetched 2026-12-31: every run by part of the mountain",
+ "trails": [
+  [
+   "School House",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Home Run",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Tranquilizer",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Handlon's Hollow",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Slow Poke",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Old Road",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Bunny Hop",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Sleepy Hollow",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Triple Access",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Power Line",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Roll Out",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Eagle Flight",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Upper Access",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "The Dell",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Dromedary",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Lift Line",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Spillway",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Rock Gardens",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Slash",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Expressway",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Lower Park",
+   "Lower Mountain",
+   "Park"
+  ],
+  [
+   "Mini Rail Park",
+   "Lower Mountain",
+   "Park"
+  ],
+  [
+   "Basin Run",
+   "Upper Mountain",
+   "Green"
+  ],
+  [
+   "Wallow Traverse",
+   "Upper Mountain",
+   "Green"
+  ],
+  [
+   "S-Turns",
+   "Upper Mountain",
+   "Green"
+  ],
+  [
+   "Marmot Run",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Paradise",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Punch Bowl",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Gun Sight",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Show Off Cat Track",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Wolverine Wallow",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Willi's Way",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Highway 16",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Showoff",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Jenn's Run",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Exhibition",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Kiefer's Dream",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Porteous Way",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Surfer's",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Milk Run",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Headwall",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Cowleys Way",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Elevator Chutes",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Escalator",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Little Chicago",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Whyte Avenue",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "No Show",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Caribou Knoll",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Holy Guacamole",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Tres Hombres",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "El Diablo",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "No Fear",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Canadian Courage",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Terrain Park",
+   "Upper Mountain",
+   "Park"
+  ],
+  [
+   "Easy Street",
+   "Eagle Ridge Area",
+   "Green"
+  ],
+  [
+   "Fresh Tracks",
+   "Eagle Ridge Area",
+   "Blue"
+  ],
+  [
+   "Solace",
+   "Eagle Ridge Area",
+   "Blue"
+  ],
+  [
+   "Hobbit's Hollow",
+   "Eagle Ridge Area",
+   "Blue"
+  ],
+  [
+   "Chalet Express",
+   "Eagle Ridge Area",
+   "Blue"
+  ],
+  [
+   "High Trail",
+   "Eagle Ridge Area",
+   "Blue"
+  ],
+  [
+   "Phone Home Gully",
+   "Eagle Ridge Area",
+   "Black"
+  ],
+  [
+   "Sunset Boulevard",
+   "Eagle Ridge Area",
+   "Black"
+  ],
+  [
+   "Upper Eagle Flight",
+   "Eagle Ridge Area",
+   "Black"
+  ],
+  [
+   "Diamond Glades",
+   "Eagle Ridge Area",
+   "Black"
+  ],
+  [
+   "Jasper Avenue",
+   "Eagle Ridge Area",
+   "Black"
+  ],
+  [
+   "Grizzly Glades",
+   "Eagle Ridge Area",
+   "Black"
+  ],
+  [
+   "Thunder Bowl",
+   "Eagle Ridge Area",
+   "Black"
+  ],
+  [
+   "Cornice",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Birthday Bowl",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Sugar Bowl",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Drop Zone",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Class Is In",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Outback",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Easter Alley",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Poacher's",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Morning Glory",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Terminator",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Face Shot",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "South Glades",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Izzie's Everglades",
+   "Eagle Ridge Area",
+   "DoubleBlack"
+  ],
+  [
+   "Hour Glass",
+   "Eagle Ridge Area",
+   "Black"
+  ],
+  [
+   "Knob Traverse",
+   "Knob Area",
+   "Blue"
+  ],
+  [
+   "McCready's Choice",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Party Slope",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Knob Bowl",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Knob Hill",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Dupres Bowl",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Dupres Chutes",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Wendy's Choice",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Charlie's Bowl",
+   "Knob Area",
+   "DoubleBlack"
+  ],
+  [
+   "T-Bar Ridge",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Upper Basin",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Suzie's",
+   "Knob Area",
+   "Black"
+  ],
+  [
+   "Peak Run",
+   "Knob Area",
+   "Black"
+  ]
+ ]
+}
