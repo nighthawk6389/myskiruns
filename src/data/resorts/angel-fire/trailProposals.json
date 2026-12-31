@@ -1,0 +1,753 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "arriba": {
+   "polylines": [
+    32,
+    56
+   ],
+   "confidence": "high",
+   "mapName": "ARRIBA",
+   "note": "along Arriba | checked on a crop"
+  },
+  "arriba-pitch": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "ARRIBA PITCH",
+   "note": "along Arriba Pitch"
+  },
+  "baa-da-bing": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BAA-DA-BING",
+   "note": "along Baa-Da-Bing"
+  },
+  "baa-da-boom": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "BAA-DA-BOOM",
+   "note": "along Baa-Da-Boom"
+  },
+  "bear-glade": {
+   "noLine": true,
+   "label": [
+    31.88,
+    61.83
+   ],
+   "confidence": "high"
+  },
+  "c-4": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "C-4",
+   "note": "along C-4"
+  },
+  "detonator": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "DETONATOR",
+   "note": "along Detonator"
+  },
+  "eagle-glade": {
+   "noLine": true,
+   "label": [
+    29.61,
+    43.01
+   ],
+   "confidence": "high"
+  },
+  "el-sol": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "EL SOL",
+   "note": "checked on a crop"
+  },
+  "fat-city": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "FAT CITY",
+   "note": "along Fat City"
+  },
+  "fire-escape": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "FIRE ESCAPE",
+   "note": "along Fire Escape"
+  },
+  "fly-home": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "FLY HOME",
+   "note": "along Fly Home"
+  },
+  "flyway": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "FLYWAY",
+   "note": "along Flyway"
+  },
+  "go-round": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "GO ROUND",
+   "note": "along Go Round"
+  },
+  "gully-cut-off": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "GULLY CUT-OFF",
+   "note": "along Gully Cut-Off"
+  },
+  "hallelujah": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "HALLELUJAH",
+   "note": "along Hallelujah"
+  },
+  "heck-no": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "HECK NO",
+   "note": "along Heck No"
+  },
+  "highway": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "HIGHWAY",
+   "note": "along Highway"
+  },
+  "hully-gully": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "HULLY GULLY",
+   "note": "along Hully Gully"
+  },
+  "joes-road": {
+   "polylines": [
+    64,
+    93
+   ],
+   "confidence": "high",
+   "mapName": "JOE'S ROAD",
+   "note": "along Joe's Road | checked on a crop"
+  },
+  "la-bajada": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "LA BAJADA",
+   "note": "along La Bajada"
+  },
+  "lower-fat-city": {
+   "polylines": [
+    92
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FAT CITY",
+   "note": "along Lower Fat City"
+  },
+  "lower-la-bajada": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LA BAJADA",
+   "note": "along Lower La Bajada"
+  },
+  "mother-lode": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "MOTHER LODE",
+   "note": "along Mother Lode"
+  },
+  "nitro": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "NITRO",
+   "note": "along Nitro"
+  },
+  "rip-cord": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "RIP CORD",
+   "note": "along Rip Cord"
+  },
+  "shanes-glade": {
+   "noLine": true,
+   "label": [
+    34.53,
+    40.35
+   ],
+   "confidence": "high"
+  },
+  "short-cut": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "SHORT CUT",
+   "note": "along Short Cut"
+  },
+  "short-fuse": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SHORT FUSE",
+   "note": "along Short Fuse"
+  },
+  "upper-el-sol": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "UPPER EL SOL",
+   "note": "checked on a crop"
+  },
+  "aspen-lane": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "ASPEN LANE",
+   "note": "along Aspen Lane"
+  },
+  "bodacious": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "BODACIOUS",
+   "note": "along Bodacious"
+  },
+  "crossover": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "CROSSOVER",
+   "note": "along Crossover"
+  },
+  "domingo": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "DOMINGO",
+   "note": "along Domingo"
+  },
+  "elk-glade": {
+   "noLine": true,
+   "label": [
+    63.32,
+    47.85
+   ],
+   "confidence": "high"
+  },
+  "free-flight": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "FREE FLIGHT",
+   "note": "along Free Flight"
+  },
+  "glory-hole": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "GLORY HOLE",
+   "note": "along Glory Hole"
+  },
+  "gusto-grande": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "GUSTO GRANDE",
+   "note": "along Gusto Grande"
+  },
+  "headin-home": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "HEADIN' HOME",
+   "note": "checked on a crop"
+  },
+  "i-25": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "I-25",
+   "note": "along I-25"
+  },
+  "index": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "INDEX",
+   "note": "along Index"
+  },
+  "jaspers": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "JASPER'S",
+   "note": "along Jasper's"
+  },
+  "leons-lane": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "LEON'S LANE",
+   "note": "along Leon's Lane"
+  },
+  "lower-domingo": {
+   "polylines": [
+    86
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DOMINGO",
+   "note": "along Lower Domingo"
+  },
+  "lower-free-flight": {
+   "polylines": [
+    88
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FREE FLIGHT",
+   "note": "along Lower Free Flight"
+  },
+  "lower-i-25": {
+   "polylines": [
+    91
+   ],
+   "confidence": "high",
+   "mapName": "LOWER I-25",
+   "note": "along Lower I-25"
+  },
+  "lower-jaspers": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "LOWER JASPER'S",
+   "note": "along Lower Jasper's"
+  },
+  "lower-leons-lane": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LEON'S LANE",
+   "note": "checked on a crop"
+  },
+  "lower-prospector": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PROSPECTOR",
+   "note": "along Lower Prospector"
+  },
+  "malpais": {
+   "polylines": [
+    41,
+    42
+   ],
+   "confidence": "high",
+   "mapName": "MALPAIS",
+   "note": "along Malpais | continuation"
+  },
+  "maxwells-grant": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "MAXWELL'S GRANT",
+   "note": "checked on a crop"
+  },
+  "micks": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "MICKS",
+   "note": "along Micks"
+  },
+  "middle": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE",
+   "note": "along Middle"
+  },
+  "middle-domingo": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE DOMINGO",
+   "note": "along Middle Domingo"
+  },
+  "moes-road": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "MOE'S ROAD",
+   "note": "along Moe's Road"
+  },
+  "pinky": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "PINKY",
+   "note": "along Pinky"
+  },
+  "prospector": {
+   "polylines": [
+    89
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR",
+   "note": "checked on a crop"
+  },
+  "ring": {
+   "polylines": [
+    90
+   ],
+   "confidence": "high",
+   "mapName": "RING",
+   "note": "along Ring"
+  },
+  "silver-chute": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SILVER CHUTE",
+   "note": "checked on a crop"
+  },
+  "sluice-box": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SLUICE BOX",
+   "note": "along Sluice Box"
+  },
+  "texas-flats": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "TEXAS FLATS",
+   "note": "checked on a crop"
+  },
+  "thumb": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "THUMB",
+   "note": "along Thumb"
+  },
+  "upper-domingo": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DOMINGO",
+   "note": "along Upper Domingo"
+  },
+  "alley": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "ALLEY",
+   "note": "along Alley"
+  },
+  "angels-plunge": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "ANGEL'S PLUNGE",
+   "note": "along Angel's Plunge"
+  },
+  "charisma": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CHARISMA",
+   "note": "along Charisma"
+  },
+  "grouse-blitz": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "GROUSE BLITZ",
+   "note": "checked on a crop"
+  },
+  "hari-kari": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "HARI KARI",
+   "note": "along Hari Kari"
+  },
+  "hells-bells": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "HELL'S BELLS",
+   "note": "checked on a crop"
+  },
+  "hells-gate": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "HELL'S GATE",
+   "note": "checked on a crop"
+  },
+  "johnnys-run": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "JOHNNY'S RUN",
+   "note": "along Johnny's Run"
+  },
+  "lower-hari-kari": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HARI KARI",
+   "note": "checked on a crop"
+  },
+  "lower-minder-binder": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MINDER BINDER",
+   "note": "along Lower Minder Binder"
+  },
+  "lower-nice-day": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NICE DAY",
+   "note": "along Lower Nice Day"
+  },
+  "minder-binder": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "MINDER BINDER",
+   "note": "along Minder Binder"
+  },
+  "nice-day": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "NICE DAY",
+   "note": "checked on a crop"
+  },
+  "the-steeps": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "THE STEEPS",
+   "note": "checked on a crop"
+  },
+  "turbulence": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "TURBULENCE",
+   "note": "checked on a crop"
+  },
+  "angel-food": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "ANGEL FOOD",
+   "note": "checked on a crop"
+  },
+  "bodacious-pitch": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BODACIOUS PITCH",
+   "note": "checked on a crop"
+  },
+  "bominable": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "BOMINABLE",
+   "note": "along Bominable"
+  },
+  "corkscrew": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "CORKSCREW",
+   "note": "checked on a crop"
+  },
+  "deer-glade": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "DEER GLADE",
+   "note": "checked on a crop"
+  },
+  "exhibition": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "along Exhibition"
+  },
+  "heaven-sent": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "HEAVEN SENT",
+   "note": "checked on a crop"
+  },
+  "koflers-run": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "KOFLER'S RUN",
+   "note": "checked on a crop"
+  },
+  "lower-bodacious": {
+   "polylines": [
+    49,
+    57
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BODACIOUS",
+   "note": "checked on a crop"
+  },
+  "lucky-7": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "LUCKY #7",
+   "note": "along Lucky #7"
+  },
+  "middle-bodacious": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE BODACIOUS",
+   "note": "along Middle Bodacious"
+  },
+  "old-bo": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "OLD BO'",
+   "note": "along Old Bo'"
+  },
+  "park-avenue": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "PARK AVENUE",
+   "note": "along Park Avenue"
+  },
+  "ridge-run": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE RUN",
+   "note": "along Ridge Run"
+  },
+  "dream-catcher": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "DREAM CATCHER",
+   "note": "along Dream Catcher"
+  }
+ }
+}

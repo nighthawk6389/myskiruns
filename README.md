@@ -5,10 +5,10 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Eighty resorts so far, 10,430 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Eighty-one resorts so far, 10,526 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Sunday River,
 Sugarloaf, Snowshoe, Mount Bohemia, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
-Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Taos, Ski Santa Fe, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
+Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Taos, Ski Santa Fe, Angel Fire, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Palisades Tahoe, Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt.
 Hood Meadows, Crystal Mountain, Stevens Pass, 49 Degrees North, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar, Red Mountain,
@@ -119,6 +119,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Purgatory | Colorado | 120 (112 + 8) | 2 | two PDFs, the main map and its new Colorado Couloir lift's: their lines' filled outlines and strokes, every name read on crops, the lines joined through the printed names | `tools/trailmap/resorts/purgatory/regen.sh` |
 | Taos Ski Valley | New Mexico | 111 (101 + 10) | 2 | one small image of two paintings, the whole mountain and its ridges larger: every name read on crops against the resort's trail list, each line routed along the painted one on a threefold copy | `tools/trailmap/resorts/taos/regen.sh` |
 | Ski Santa Fe | New Mexico | 89 | 1 | the map PDF, one flattened image; the 2019-20 vector PDF of the same artwork registered on it: every name read on crops, its lines joined through the printed names | `tools/trailmap/resorts/ski-santa-fe/regen.sh` |
+| Angel Fire | New Mexico | 96 | 1 | the 2026-27 map, an image; the November 2024 vector PDF of the same artwork registered on it: its strokes, its names as text on bars in the run's colour; the 18 lines redrawn or hidden since routed along the image's own | `tools/trailmap/resorts/angel-fire/regen.sh` |
 | Park City Mountain | Utah | 345 (252 + 93) | 1 | PDF strokes, outlined names, a redrawn inset | `tools/trailmap/resorts/park-city/regen.sh` |
 | Deer Valley | Utah | 213 (187 + 26) | 1 | the 2026-27 web map's strokes and outlined names on the print of it; checked against the interactive map | `tools/trailmap/resorts/deer-valley/regen.sh` |
 | Snowbasin | Utah | 125 (119 + 6) | 1 | PDF strokes (a few as filled outlines) and text over a painting | `tools/trailmap/resorts/snowbasin/regen.sh` |
@@ -431,7 +432,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 29,845 of 29,850 points (2026-12-31, all 80 resorts). The five misses are points where
+3. The hover check passes 30,119 of 30,124 points (2026-12-31, all 81 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

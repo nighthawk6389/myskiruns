@@ -661,6 +661,19 @@ const RESORT_ADS = {
     negatives: ['gallery', 'art', 'opera', 'museum', 'plaza', 'spa', 'hiking', 'aspen viewing', 'fall colors', 'summer', 'hotel',
       'lodging', 'condo', 'real estate', 'bus', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'angel-fire': {
+    short: 'Angel Fire',
+    path: 'Angel-Fire',
+    area: 'Southwest Flyer runs',
+    // bare "angel fire" is the village, and as much its bike park in summer: only with skiing or the resort
+    names: ['angel fire ski', 'ski angel fire', 'angel fire resort'],
+    keywords: [
+      ['angel fire nm trail map', 'phrase'],
+      ['angel fire ski runs', 'phrase'],
+    ],
+    negatives: ['bike', 'mountain bike', 'biking', 'zipline', 'golf', 'tubing', 'hiking', 'summer', 'fishing', 'memorial', 'balloon',
+      'cabin', 'lodging', 'hotel', 'condo', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions', 'lyrics'],
+  },
   'mount-snow': {
     short: 'Mount Snow',
     path: 'Mount-Snow',
