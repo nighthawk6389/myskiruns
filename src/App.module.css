@@ -62,6 +62,12 @@
   pointer-events: none;
 }
 
+/* the line lets taps through to the map, its link doesn't */
+.credit a {
+  color: inherit;
+  pointer-events: auto;
+}
+
 .sidebar {
   width: 340px;
   border-left: 1px solid var(--border);

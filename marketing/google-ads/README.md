@@ -192,21 +192,21 @@ alongside the old, so remove the old ad.
 
 ### Measuring results
 
-Maximize clicks needs no conversion tracking, so the campaign can launch
-without it. You will see clicks, click-through rate and cost per click, but
-not what visitors do once they're on the site. Adding a Google Ads tag
-would show that, counting:
+Maximize clicks needs no conversion tracking to run. What visitors do once
+they're on the site shows in the "Run marked" goal in Google Ads (Goals): the
+first run marked after an ad click, one per click, sent by the site's Google
+tag (`src/adGoal.ts`). To see it per ad group or ad, segment the report by
+conversion action. The goal is filed under Google's "Sign-up" category, the
+closest it offers, and each one is worth $1 there only because Google asks
+for a value. The site's privacy note is at `/privacy/`.
 
-- the first run marked (the main conversion);
-- installs to the home screen;
-- shared trip recaps.
+Not counted yet: installs to the home screen and shared trip recaps.
 
-Once you have about 30 conversions a month, switch to Maximize conversions.
-The tag needs your Google Ads conversion ID and a short privacy note on the
-site. The app could load it only when an environment variable is set, the way
-accounts work today. Until then, the final URL suffix tags every ad visit
-with `utm_source=google`, and Vercel Web Analytics (already on the site)
-records the tagged address, so ad visits can be told apart from the rest.
+Once you have about 30 marked runs a month, consider switching to Maximize
+conversions, and first take Google's own "Page view" goal out of the account
+defaults, or the bids would chase page views. The final URL suffix also tags every ad visit with
+`utm_source=google`, and Vercel Web Analytics records the tagged address, so
+ad visits can be told apart from the rest there too.
 
 ## Policy notes
 

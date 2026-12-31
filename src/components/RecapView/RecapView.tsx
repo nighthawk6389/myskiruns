@@ -85,7 +85,12 @@ export function RecapView({ resort, recap, onExit }: RecapViewProps) {
             readOnly
             firstPanel={firstPanel}
           />
-          <p className={appStyles.credit}>My Ski Runs is an independent app, not affiliated with {resort.name}.</p>
+          <p className={appStyles.credit}>
+            My Ski Runs is an independent app, not affiliated with {resort.name}.{' '}
+            <a href="/privacy/" target="_blank" rel="noopener">
+              Privacy
+            </a>
+          </p>
         </div>
 
         <aside className={`${appStyles.sidebar} ${styles.sidebar}`}>

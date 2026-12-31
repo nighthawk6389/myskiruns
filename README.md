@@ -383,7 +383,8 @@ says (its section in Part 3); `x`/`y` place a missing trail on the map.
 The app itself is one page, so for search engines the build also writes a plain page per resort,
 `/<id>-trail-map/` ("Stowe Trail Map: All 125 Runs"): the runs by area with their ratings, each linking into the app
 on that trail, the difficulty mix, a link to open the map, and the other resorts by state. `/trail-maps/` lists every
-resort, and `sitemap.xml` and `robots.txt` list them all (`scripts/landingPages.ts`, called from `vite.config.ts`).
+resort, `/privacy/` says what the site stores and counts, and `sitemap.xml` and `robots.txt` list them all
+(`scripts/landingPages.ts`, called from `vite.config.ts`).
 Their picture is the resort's link-preview image (`/api/og?resort=<id>`). After the first deploy, submit
 `https://www.myskiruns.app/sitemap.xml` in Google Search Console (Sitemaps). The service worker leaves these pages
 to the network.
@@ -411,7 +412,11 @@ before it is counted. Only builds made on Vercel send anything, so local builds 
 
 The Google tag (`scripts/googleTag.ts`: Tag Manager container GTM-P7M3VBMK, for Google Ads) is in the `<head>` of the app
 and of every landing page, also only in builds made on Vercel. What it counts, and which cookies it sets, is decided by the
-tags published in that container; it sees a page's whole address, a shared day's too.
+tags published in that container; it sees a page's whole address, a shared day's too. The first run marked in a visit
+also counts toward the Google Ads goal "Run marked" (`src/adGoal.ts`), one per ad click, with nothing about the run.
+
+`/privacy/` (`privacyPage` in `scripts/landingPages.ts`) tells visitors what is stored and counted, and the app and every
+landing page link to it. Change it when any of this changes.
 
 To turn Vercel's counts on: Vercel dashboard → the project → **Analytics** → **Enable** (Web Analytics), then redeploy. Page views
 show on every plan; the custom events show on Vercel's Pro plan (on Hobby they are dropped).
