@@ -1,0 +1,7 @@
+// Powderhorn (Mesa, Colorado), from its 2022-23 trail map PDF, the newest in skimap.org's
+// archive (the resort's own site turns automated visitors away). The lines are the PDF's
+// own strokes, read run by run on zoomed crops (names.py) and joined through the printed
+// names. Names are spelled as printed. Ratings are the lines' colours, green, blue and
+// black, and the two diamonds printed before Cannonball and Mudslide. Areas are the three
+// chairs, each with the runs that come down from its top. The two terrain parks are signs
+// without a name, so not in the list. x/y/baseY/width are unused layout fields.

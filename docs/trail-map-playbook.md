@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and two resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and three resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -198,7 +198,7 @@ outside their clip (last season's names left in the file: drop them), names on l
    it the symbol printed by it (`SYMBOL_OF`).
 3. Then A's steps 5-7. Expect more pieces to settle on crops: centre lines fork at junctions.
 
-A map whose every line stops at its run's name and goes on after it, whether outlines (Purgatory) or strokes (Ski Santa Fe, Apex):
+A map whose every line stops at its run's name and goes on after it, whether outlines (Purgatory) or strokes (Ski Santa Fe, Apex, Powderhorn):
 don't match names to pieces. Number the lines on tiles (`line_tiles.py`), read each run's own from the top down into a
 `names.py`, and let `join_names.py` draw them on through the letters. The same reading does where the lines run whole under the names (Bogus Basin, Wolf Creek):
 each run is then one line, or a few to be joined.
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and two resorts settled, so the next ones come out alike:
+What the one hundred and three resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -790,6 +790,7 @@ give the same.
 | [Bridger Bowl](#bridger-bowl) | one vector PDF: strokes whole under live text, roads in a colour of their own | Granite Peak's, with nothing to join | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a map whose lines need no joining; lines checked against the resort's grooming map |
 | [Red Lodge Mountain](#red-lodge-mountain) | a PDF of flat pictures, twice as sharp in the edition before, three inks with room around lines, symbols and names | Cannon's: `ink_lines.py`, then `join_names.py` | `lines.py`, `names.py`, `prepare.py` | a flattened map whose lines stand clear of names; an older edition's sharper painting |
 | [Sunlight](#sunlight) | one JPEG of 3000 px, flat inks, lines 8 px wide broken at every name | Cannon's: `ink_lines.py` on a smaller copy, then `join_names.py` | `lines.py` (`THIN`), `names.py`, `prepare.py`, `trail_report.py` | a flattened map with thick lines and many short ones beside names |
+| [Powderhorn](#powderhorn) | a vector PDF: strokes in the ratings' colours, broken at every name, the names outlines; an older one with the painting sharper and the names as text | Ski Santa Fe's reading and joining on the PDF itself | `lines.py`, `names.py`, `painting.py`, `check_names.py` | strokes broken at every name; an older edition's text as a check of the reading |
 | [Silver Mountain](#silver-mountain) | one web image of 1920 px, lines 2 px wide, letters that touch | Cannon's with colour differences for inks, names taken whole | `lines.py` (`far`, `name_middles`), `names.py`, `prepare.py`, `trail_report.py` | a small flattened map with no larger copy |
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
 | [Bear Valley](#bear-valley) | a PDF of one flat picture holding two paintings, the lines painted in, the inks not the same on both | Red Mountain's: read on crops and routed; the runs drawn on both have a line on each | `prepare.py` (`INK` per panel, `CUT`), `trail_report.py`, `check_lines.py` | two paintings on one flat page, or a color with more than one ink |
@@ -2596,6 +2597,25 @@ Colorado Couloir · areas: the map's two sides, the beginner area, the Couloir l
 - **Heights:** Compass Peak's from the map; the other two chairs' tops, and Defiance's for the East Ridge, from the ground (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), redrawn after the corrections; ink under all but three dashed glades (`ink_check.py`); hover 223 of 223; the app
   check; a rebuild from an empty work folder, byte for byte.
+
+## Powderhorn
+
+53 trails (5 of them glades) · Colorado · one panel · areas: the three chairs · `tools/trailmap/resorts/powderhorn/`.
+
+- **Source:** the 2022-23 PDF (James Niehues' painting), the newest in skimap.org's archive (map 27918). The resort's own site turns automated visitors away, so whether it has a newer
+  one is not known. SHA-256 checked.
+- **Image:** the PDF's page, its painting (1389 px wide) swapped for the 2021-22 PDF's copy of the same one (map 22014), 1.7 times as sharp and just as bare: laid on the other's frame by
+  `painting.py` (1374 inliers, median residual 0.4 px), then `matte_pdf_layer.py --replace`.
+- **Lines and names:** Ski Santa Fe's way. 108 strokes of 2 pt in the ratings' colours, one above each run's name and one below it; `names.py` picks them by a point each, `join_names.py` runs
+  them on through the letters. Every stroke is named (`prepare.py` stops on one that isn't).
+- **Red Eye** splits twice around a stand of trees. The ways round have no name of their own: Red Eye's too.
+- **Ratings:** the lines' colours; two diamonds stand before Cannonball and Mudslide.
+- **Not runs:** the two terrain parks, an orange bar in a box by Upper and Lower Peacemaker, have no names.
+- **Truth:** no trail report could be read. `check_names.py` lays last season's live text on this map: each of its 66 pieces of a run's name is nearest the line of that name, and every run's whole
+  name is there, in the same colour. OpenStreetMap has 46 of the names, and Hooligan and Sweet Misery without upper and lower: the 46 ratings are the same.
+- **Heights:** the chairs' tops from the ground (`lift_tops.py`); the map prints one summit, 9,850 ft, without saying whose.
+- **Rebuild:** `tools/trailmap/resorts/powderhorn/regen.sh` (`IMAGES=1` for the image).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_names.py`; hover 159/159; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Wolf Creek
 

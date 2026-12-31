@@ -1,0 +1,431 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bills-run": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BILL'S RUN",
+   "note": "its group"
+  },
+  "boardwalk": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BOARDWALK",
+   "note": "its group"
+  },
+  "cannonball": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "CANNONBALL",
+   "note": "its group"
+  },
+  "greenhorn": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "GREENHORN",
+   "note": "its group"
+  },
+  "harolds-way": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "HAROLD'S WAY",
+   "note": "its group"
+  },
+  "kiddie-keg": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "KIDDIE KEG",
+   "note": "its group"
+  },
+  "looky-looky": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "LOOKY LOOKY",
+   "note": "its group"
+  },
+  "lower-equalizer": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LOWER EQUALIZER",
+   "note": "its group"
+  },
+  "lower-maverick": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MAVERICK",
+   "note": "its group"
+  },
+  "lower-peacemaker": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PEACEMAKER",
+   "note": "its group"
+  },
+  "lower-wonderbump": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WONDERBUMP",
+   "note": "its group"
+  },
+  "middle-dude": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE DUDE",
+   "note": "its group"
+  },
+  "midway-traverse": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MIDWAY TRAVERSE",
+   "note": "its group"
+  },
+  "powderkeg": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "POWDERKEG",
+   "note": "its group"
+  },
+  "quickdraw": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "QUICKDRAW",
+   "note": "its group"
+  },
+  "racers-edge": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "RACER'S EDGE",
+   "note": "its group"
+  },
+  "racers-glade": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "RACER'S GLADE",
+   "note": "its group"
+  },
+  "showdown": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "SHOWDOWN",
+   "note": "its group"
+  },
+  "stagecoach": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "STAGECOACH",
+   "note": "its group"
+  },
+  "svens-bend": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SVEN'S BEND",
+   "note": "its group"
+  },
+  "upper-dude": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DUDE",
+   "note": "its group"
+  },
+  "upper-equalizer": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "UPPER EQUALIZER",
+   "note": "its group"
+  },
+  "upper-maverick": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "UPPER MAVERICK",
+   "note": "its group"
+  },
+  "upper-peacemaker": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "UPPER PEACEMAKER",
+   "note": "its group"
+  },
+  "upper-wonderbump": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WONDERBUMP",
+   "note": "its group"
+  },
+  "whistle-pig": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "WHISTLE PIG",
+   "note": "its group"
+  },
+  "yoo-hoo": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "YOO HOO",
+   "note": "its group"
+  },
+  "bear-claw": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "BEAR CLAW",
+   "note": "its group"
+  },
+  "bronco": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "BRONCO",
+   "note": "its group"
+  },
+  "cow-camp": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "COW CAMP",
+   "note": "its group"
+  },
+  "diversion": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "DIVERSION",
+   "note": "its group"
+  },
+  "hooker": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "HOOKER",
+   "note": "its group"
+  },
+  "lower-hooligan": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HOOLIGAN",
+   "note": "its group"
+  },
+  "lower-snowcloud": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SNOWCLOUD",
+   "note": "its group"
+  },
+  "lower-sweet-misery": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SWEET MISERY",
+   "note": "its group"
+  },
+  "lower-thunderbird-glade": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LOWER THUNDERBIRD GLADE",
+   "note": "its group"
+  },
+  "mad-dog-glade": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "MAD DOG GLADE",
+   "note": "its group"
+  },
+  "middle-snowcloud": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE SNOWCLOUD",
+   "note": "its group"
+  },
+  "mudslide": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "MUDSLIDE",
+   "note": "its group"
+  },
+  "red-eye": {
+   "polylines": [
+    33,
+    34,
+    35
+   ],
+   "confidence": "high",
+   "mapName": "RED EYE",
+   "note": "its group"
+  },
+  "second-thoughts": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SECOND THOUGHTS",
+   "note": "its group"
+  },
+  "tenderfoot": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "TENDERFOOT",
+   "note": "its group"
+  },
+  "thunder-mountain-glade": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "THUNDER MOUNTAIN GLADE",
+   "note": "its group"
+  },
+  "upper-hooligan": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HOOLIGAN",
+   "note": "its group"
+  },
+  "upper-snowcloud": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SNOWCLOUD",
+   "note": "its group"
+  },
+  "upper-sweet-misery": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SWEET MISERY",
+   "note": "its group"
+  },
+  "upper-thunderbird-glade": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "UPPER THUNDERBIRD GLADE",
+   "note": "its group"
+  },
+  "way-out": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "WAY OUT",
+   "note": "its group"
+  },
+  "bottoms-up": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BOTTOM'S UP",
+   "note": "its group"
+  },
+  "e-z": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "E-Z",
+   "note": "its group"
+  },
+  "lower-dude": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DUDE",
+   "note": "its group"
+  },
+  "magic-forest": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "MAGIC FOREST",
+   "note": "its group"
+  },
+  "whistle-pup": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "WHISTLE PUP",
+   "note": "its group"
+  }
+ }
+}

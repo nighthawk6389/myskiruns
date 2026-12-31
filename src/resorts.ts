@@ -225,6 +225,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'couloir', name: 'Colorado Couloir', paths: () => import('./data/resorts/purgatory/panels/couloir/trailPaths.json') },
   ], ['Purgatory Resort', 'Durango Mountain Resort', 'Durango', 'Colorado Couloir', 'Legends', 'San Juan Mountains', 'CO']),
   oneMap('sunlight', 'Sunlight', 'Colorado', () => import('./data/resorts/sunlight/trails'), () => import('./data/resorts/sunlight/trailPaths.json'), ['Sunlight Mountain Resort', 'Sunlight Mountain', 'Ski Sunlight', 'Compass Peak', 'East Ridge', 'Glenwood Springs', 'Roaring Fork Valley', 'CO']),
+  oneMap('powderhorn', 'Powderhorn', 'Colorado', () => import('./data/resorts/powderhorn/trails'), () => import('./data/resorts/powderhorn/trailPaths.json'), ['Powderhorn Mountain Resort', 'Ski Powderhorn', 'Grand Mesa', 'Flat Top Flyer', 'West End', 'Mesa', 'Grand Junction', 'CO']),
   oneMap('wolf-creek', 'Wolf Creek', 'Colorado', () => import('./data/resorts/wolf-creek/trails'), () => import('./data/resorts/wolf-creek/trailPaths.json'), ['Wolf Creek Ski Area', 'Wolf Creek Pass', 'Alberta Peak', 'Knife Ridge', 'Pagosa Springs', 'South Fork', 'San Juan Mountains', 'CO']),
   panels('taos', 'Taos Ski Valley', 'New Mexico', () => import('./data/resorts/taos/trails'), [
     { id: 'main', name: 'Whole mountain', paths: () => import('./data/resorts/taos/panels/main/trailPaths.json') },

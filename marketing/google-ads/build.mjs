@@ -754,6 +754,20 @@ const RESORT_ADS = {
       'summer', 'hiking', 'hike', 'biking', 'bike', 'snowmobile', 'nordic', 'cross country', 'lodging', 'hotel', 'condo', 'condos', 'real estate',
       'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
   },
+  powderhorn: {
+    short: 'Powderhorn',
+    path: 'Powderhorn',
+    area: 'Flat Top Flyer to West End',
+    // bare "powderhorn" is a flask, a ranch, a town and Michigan's Big Powderhorn: only with this one's own name or skiing
+    names: ['powderhorn mountain resort', 'powderhorn ski resort', 'ski powderhorn'],
+    keywords: [
+      ['powderhorn colorado trail map', 'phrase'],
+      ['grand mesa ski map', 'phrase'],
+    ],
+    negatives: ['big powderhorn', 'michigan', 'bessemer', 'indianhead', 'gun', 'musket', 'antique', 'ranch', 'wilderness', 'bike park', 'mountain bike',
+      'biking', 'summer', 'hiking', 'nordic', 'cross country', 'snowshoe', 'lodging', 'hotel', 'condo', 'condos', 'tiny homes', 'real estate', 'jobs',
+      'webcam', 'weather', 'snow report', 'season pass'],
+  },
   'wolf-creek': {
     short: 'Wolf Creek',
     path: 'Wolf-Creek',
