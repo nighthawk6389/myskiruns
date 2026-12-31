@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-three resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-four resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -198,7 +198,7 @@ outside their clip (last season's names left in the file: drop them), names on l
    it the symbol printed by it (`SYMBOL_OF`).
 3. Then A's steps 5-7. Expect more pieces to settle on crops: centre lines fork at junctions.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore; Deer Valley's web export on its print)
+### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland; Deer Valley's web export on its print)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -228,6 +228,11 @@ image's run-coloured pixels the old page has none of (`new_lines.py`). Then, in 
 moved or shortened (`MOVED`: the old label's characters spaced along the new label's line), new (`NEW_LABELS`,
 `NEW_SYMBOLS`); in `decisions.py`, the old strokes no longer drawn (`UNNAMED`) and the lines drawn anew (`TRACED`,
 `trace_ink.py` along the line's colour). A line that runs past the new image's edge is trimmed to it (`TRIMS`).
+
+When this season's image is small and the old page sharp (Loveland: 1920 px against vectors), make the map from both: the
+old page rendered in the image's frame, its colours fitted to the image's (a cubic in r, g, b on the pixels the two agree
+on), and the image's own pixels laid over it wherever they differ (`resorts/loveland/prepare.py`). Look at every such region
+side by side: they are the list of what the season changed.
 
 An export may hold the painting as an image of its own, without lines, names or symbols (Gore, 2022-23). Take it out
 too: on it a run painted as a white slope with no line can be traced down its middle (`slope_trace.py`, a few points
@@ -376,7 +381,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-three resorts settled, so the next ones come out alike:
+What the seventy-four resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -769,6 +774,7 @@ give the same.
 | [Great Divide](#great-divide) | one flattened JPEG in exact colours; half the runs drawn as line, symbol, name, line, the others a symbol and a name with no line | the map read on numbered crops (`names.py`), the lines routed, the names' stretches straight from their symbols | `regen.sh` | a flattened map whose names stand in gaps of their lines, or alone |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
+| [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
 | [Grand Targhee](#grand-targhee) | PDF strokes and outlined names, each in a gap of its own line; the resort's live report | `pdf_resort.py`, Mt. Hood Meadows' `letters.json` | `regen.sh` | the plainest VistaMap PDF: strokes, glyph names, nothing to register |
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
@@ -2759,6 +2765,41 @@ Eagle, Moose & Mystery · areas: the report's four mountains · `tools/trailmap/
 - **Rebuild:** `tools/trailmap/resorts/lutsen/regen.sh` (`IMAGES=1` for the images).
 - **Checked:** every overlay on tiles of both maps (`overlay_tiles.py`); hover 86/86 and 161/161; the app check; a rebuild from an
   empty work folder, byte for byte.
+
+## Loveland
+
+93 trails · Colorado · one panel · areas: the report's lifts · `tools/trailmap/resorts/loveland/`.
+
+- **Source:** the map skiloveland.com shows, a 1920 x 960 px JPEG (`TrailMap-96x48`, October 2025, still its map in
+  2026-27; its media library has no larger copy or PDF), and skimap.org's 2015-16 PDF of the same artwork (map 9223), all
+  vectors with live text, registered on it (`REG`: median residual 0.21 px). Both SHA-256s checked. The map image is the
+  old page rendered at 1.5 px/pt under this season's changes (`prepare.py`): 42 regions, each looked at side by side. No run's
+  line changed. New since 2015-16: half the diamonds, the "EX" marks, Tunnel Face (where East Ropes was; that moved),
+  Porcupine Saddle's place, Chet's Dream (the old Lift 1), "Zig-Zag Family Ski Zone" along Zig-Zag, and the insets.
+- **Lines:** 1.5 pt strokes in green, blue and black, dashed for the Easiest Way Down and the cat tracks, broken for the
+  names. **Names:** live text in the run's colour, drawn twice (a halo pass, dropped); names set on two lines need
+  `JOIN_GAP` 40 here. **Symbols:** read off the JPEG (`SYMBOLS`; `checks/diamonds.py` finds them). A diamond halfway between
+  two names is both's (names in black are black runs anyway); one printed off to the side gives the rating only
+  (`RATING`), or the stretch along the name would start with a spur to it.
+- **Ratings:** the colours and symbols; EX, Extreme Terrain, is double black. The report differs on Porcupine Saddle (map
+  single diamond, report double black). Velvet Hammer's own mark isn't clear on the print (an EX between it and Super
+  Nova's line): double black, as the report. Royal Flush and Straight Flush, blue on the map, are the report's two parks.
+- **Truth:** the trail and lift report (`report.json`, 94 runs; it spells many names its own way, `REPORT_AS`). Its South
+  Chute # 1 and # 2 and North Chutes # 1 and # 2 are the map's South Chutes and North Chutes; only on the map: Tunnel Face,
+  Cat's Nix Trees. Porcupine Ridge and Golden Bear are peaks. OpenStreetMap agrees with 83 of the 87 ratings it has
+  (not Deuces Wild, Marmot, Primer Bowl; Cat's Nix Trees it has both ways).
+- **Whose a stretch is:** the resort's 2017 master plan (skimap.org map 43546) lists every run's top and bottom elevation
+  and draws the runs on an aerial photo: Cat Walk to Mambo, Upper Richard's to Richard's Run, Mambo to Home Run, Lower
+  Creek Trail to Tango Road, Perfect Bowl to Scrub are cut there (`CUTS`). Sources disagree below the junction by the
+  Ginny Lee Cabin: the map and OpenStreetMap carry Zip Basin Street on to Lift 8's base, the plan has Chet's Run there;
+  kept as the map draws it.
+- **Bowls and chutes** are a name between two lines, or over several: all of them the run's, left apart (`GAPS`), as
+  `trails:apply` would join two edges round the top.
+- **No line:** East Ropes, West Ropes, Tunnel Face, Cat Walk Trees and Cat's Nix Trees (markers); Fail Safe Trees has its
+  lines. One short green line by the Valley's Rainbow Magic Carpet has no name.
+- **Rebuild:** `tools/trailmap/resorts/loveland/regen.sh` (`IMAGES=1` for the image).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), `trail_gaps.py` both ways; hover 269/269; the app
+  check; a rebuild from an empty work folder, byte for byte.
 
 ## Loon
 

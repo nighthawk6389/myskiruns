@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos and Lutsen keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen and Loveland keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -392,6 +392,18 @@ later page changes.
 ```bash
 curl -sSL -A Mozilla/5.0 https://www.panoramaresort.com/panorama-today/daily-snow-report/ -o work/panorama/report.html
 python3 -I tools/trailmap/resorts/panorama/status_report.py work/panorama/report.html --date 2026-12-30
+```
+
+## Loveland
+
+`https://skiloveland.com/trail-lift-report/` (plain curl) has a table for each lift: every run with its difficulty icon,
+grooming and side (Basin or Valley). `resorts/loveland/lift_report.py` reads it into `report.json` (2026-12-31: 94 runs,
+two of them rated only as terrain parks).
+
+```bash
+curl -sSL -A Mozilla/5.0 https://skiloveland.com/trail-lift-report/ -o work/loveland/report.html
+python3 -I tools/trailmap/resorts/loveland/lift_report.py work/loveland/report.html \
+  --source "..." --out tools/trailmap/resorts/loveland/report.json
 ```
 
 ## Lutsen Mountains

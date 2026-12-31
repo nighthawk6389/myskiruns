@@ -1,0 +1,43 @@
+{
+ "reviews": {
+  "west-ropes": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "a glade: its name and symbol, no line",
+   "at": "2026-12-31T00:13:31.000Z",
+   "by": "claude",
+   "labelAt": [
+    69.73,
+    47.03
+   ]
+  },
+  "tunnel-face": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "a glade: its name and symbol, no line",
+   "at": "2026-12-31T00:13:31.000Z",
+   "by": "claude",
+   "labelAt": [
+    71.33,
+    52.41
+   ]
+  },
+  "east-ropes": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "a glade: its name and symbol, no line",
+   "at": "2026-12-31T00:13:31.000Z",
+   "by": "claude",
+   "labelAt": [
+    71.33,
+    60.01
+   ]
+  }
+ }
+}

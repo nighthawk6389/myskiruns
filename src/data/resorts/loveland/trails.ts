@@ -1,0 +1,126 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Loveland's trail map: the season's is published as an image only (October
+// 2025, still the resort's map in 2026-27), the artwork of its 2015-16 PDF,
+// whose lines and names these are (registered on it within a third of a
+// pixel): green, blue and black strokes, dashed for the Easiest Way Down and
+// the cat tracks, each run's name in its colour. The bowls and chutes are
+// names between black (or blue) lines down their edges, both of them theirs;
+// the Ropes and Tunnel Face are glades, a name and no line. Names are spelled
+// as on the map (its "Dueces Wild" as the report's Deuces Wild; "Zig-Zag
+// Family Ski Zone" is Zig-Zag), ratings are the printed colours and symbols:
+// "EX", Extreme Terrain, is double black. One differs from the resort's
+// report: Porcupine Saddle, double black there. The report's South Chute
+// # 1 and # 2 and North Chutes # 1 and # 2 are the map's South Chutes and
+// North Chutes; Tunnel Face and Cat's Nix Trees are only on the map. Royal
+// Flush and Straight Flush, blue on the map, are its two terrain parks.
+// Where one run ends and the next begins on one line is as in the resort's
+// 2017 master plan. Areas are the lifts' as the report lists the runs, with
+// their tops' heights.
+// x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'chets-dream', name: "Chet's Dream", elevation: 11838, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'lift-2', name: 'Lift 2', elevation: 11240, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'ptarmigan', name: 'Ptarmigan', elevation: 12050, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'lift-4', name: 'Lift 4', elevation: 12195, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'lift-6', name: 'Lift 6', elevation: 11865, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'lift-8', name: 'Lift 8', elevation: 12131, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'lift-9', name: 'Lift 9 & the Ridge', elevation: 12700, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'valley', name: 'Loveland Valley', elevation: 11454, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'avalanche-bowl', name: 'Avalanche Bowl', difficulty: 'double-black', peak: 'chets-dream' },
+  { id: 'busy-gully', name: 'Busy Gully', difficulty: 'black', peak: 'chets-dream' },
+  { id: 'cat-walk', name: 'Cat Walk', difficulty: 'green', peak: 'chets-dream' },
+  { id: 'cat-walk-trees', name: 'Cat Walk Trees', difficulty: 'black', peak: 'chets-dream', isGlade: true },
+  { id: 'cats-meow', name: "Cat's Meow", difficulty: 'black', peak: 'chets-dream' },
+  { id: 'cats-nix-trees', name: "Cat's Nix Trees", difficulty: 'double-black', peak: 'chets-dream', isGlade: true },
+  { id: 'excelleration', name: 'Excelleration', difficulty: 'blue', peak: 'chets-dream' },
+  { id: 'holy-cat', name: 'Holy Cat', difficulty: 'black', peak: 'chets-dream' },
+  { id: 'home-run', name: 'Home Run', difficulty: 'green', peak: 'chets-dream' },
+  { id: 'mambo', name: 'Mambo', difficulty: 'green', peak: 'chets-dream' },
+  { id: 'nix-nox', name: 'Nix Nox', difficulty: 'blue', peak: 'chets-dream' },
+  { id: 'over-the-rainbow', name: 'Over the Rainbow', difficulty: 'double-black', peak: 'chets-dream' },
+  { id: 'rainbow', name: 'Rainbow', difficulty: 'double-black', peak: 'chets-dream' },
+  { id: 'richards-run', name: "Richard's Run", difficulty: 'blue', peak: 'chets-dream' },
+  { id: 'spillway', name: 'Spillway', difficulty: 'blue', peak: 'chets-dream' },
+  { id: 'tempest', name: 'Tempest', difficulty: 'blue', peak: 'chets-dream' },
+  { id: 'tigers-tail', name: "Tiger's Tail", difficulty: 'black', peak: 'chets-dream' },
+  { id: 'upper-richards-run', name: "Upper Richard's Run", difficulty: 'blue', peak: 'chets-dream' },
+  { id: 'waterfall', name: 'Waterfall', difficulty: 'blue', peak: 'chets-dream' },
+  { id: 'zoom', name: 'Zoom', difficulty: 'double-black', peak: 'chets-dream' },
+  { id: 'tango-road', name: 'Tango Road', difficulty: 'green', peak: 'lift-2' },
+  { id: 'turtle-creek', name: 'Turtle Creek', difficulty: 'green', peak: 'lift-2' },
+  { id: 'bennetts-bowl', name: "Bennett's Bowl", difficulty: 'blue', peak: 'ptarmigan' },
+  { id: 'drifter', name: 'Drifter', difficulty: 'blue', peak: 'ptarmigan' },
+  { id: 'fire-bowl', name: 'Fire Bowl', difficulty: 'green', peak: 'ptarmigan' },
+  { id: 'firecut', name: 'Firecut', difficulty: 'blue', peak: 'ptarmigan' },
+  { id: 'north-turtle-creek', name: 'North Turtle Creek', difficulty: 'green', peak: 'ptarmigan' },
+  { id: 'our-bowl', name: 'Our Bowl', difficulty: 'blue', peak: 'ptarmigan' },
+  { id: 'poma-line', name: 'Poma Line', difficulty: 'blue', peak: 'ptarmigan' },
+  { id: 'south-chutes', name: 'South Chutes', difficulty: 'blue', peak: 'ptarmigan' },
+  { id: 'south-turtle-creek', name: 'South Turtle Creek', difficulty: 'green', peak: 'ptarmigan' },
+  { id: 'tomahawk', name: 'Tomahawk', difficulty: 'blue', peak: 'ptarmigan' },
+  { id: 'apollo', name: 'Apollo', difficulty: 'blue', peak: 'lift-4' },
+  { id: 'creek-trail', name: 'Creek Trail', difficulty: 'green', peak: 'lift-4' },
+  { id: 'fail-safe', name: 'Fail Safe', difficulty: 'green', peak: 'lift-4' },
+  { id: 'fail-safe-trees', name: 'Fail Safe Trees', difficulty: 'black', peak: 'lift-4', isGlade: true },
+  { id: 'lower-creek-trail', name: 'Lower Creek Trail', difficulty: 'green', peak: 'lift-4' },
+  { id: 'mercury', name: 'Mercury', difficulty: 'blue', peak: 'lift-4' },
+  { id: 'no-4-headwall', name: 'No. 4 Headwall', difficulty: 'double-black', peak: 'lift-4' },
+  { id: 'north-chute', name: 'North Chute', difficulty: 'blue', peak: 'lift-4' },
+  { id: 'north-chutes', name: 'North Chutes', difficulty: 'blue', peak: 'lift-4' },
+  { id: 'perfect-bowl', name: 'Perfect Bowl', difficulty: 'blue', peak: 'lift-4' },
+  { id: 'scrub', name: 'Scrub', difficulty: 'blue', peak: 'lift-4' },
+  { id: 'splashdown', name: 'Splashdown', difficulty: 'black', peak: 'lift-4' },
+  { id: 'sunburst-bowl', name: 'Sunburst Bowl', difficulty: 'blue', peak: 'lift-4' },
+  { id: 'sunburst-chutes', name: 'Sunburst Chutes', difficulty: 'black', peak: 'lift-4' },
+  { id: 'telestar', name: 'Telestar', difficulty: 'blue', peak: 'lift-4' },
+  { id: 'west-ropes', name: 'West Ropes', difficulty: 'double-black', peak: 'lift-4' },
+  { id: 'blackjack', name: 'Blackjack', difficulty: 'blue', peak: 'lift-6' },
+  { id: 'dealers-choice', name: "Dealer's Choice", difficulty: 'blue', peak: 'lift-6' },
+  { id: 'deuces-wild', name: 'Deuces Wild', difficulty: 'green', peak: 'lift-6' },
+  { id: 'forest-meadow', name: 'Forest Meadow', difficulty: 'green', peak: 'lift-6' },
+  { id: 'keno', name: 'Keno', difficulty: 'blue', peak: 'lift-6' },
+  { id: 'north-blackjack', name: 'North Blackjack', difficulty: 'blue', peak: 'lift-6' },
+  { id: 'roulette', name: 'Roulette', difficulty: 'blue', peak: 'lift-6' },
+  { id: 'royal-flush', name: 'Royal Flush', difficulty: 'blue', peak: 'lift-6', isTerrainPark: true },
+  { id: 'south-blackjack', name: 'South Blackjack', difficulty: 'blue', peak: 'lift-6' },
+  { id: 'straight-flush', name: 'Straight Flush', difficulty: 'blue', peak: 'lift-6', isTerrainPark: true },
+  { id: 'awesome', name: 'Awesome', difficulty: 'blue', peak: 'lift-8' },
+  { id: 'chets-run', name: "Chet's Run", difficulty: 'blue', peak: 'lift-8' },
+  { id: 'east-ropes', name: 'East Ropes', difficulty: 'double-black', peak: 'lift-8' },
+  { id: 'hook-em-horns', name: "Hook 'em Horns", difficulty: 'black', peak: 'lift-8' },
+  { id: 'in-the-mood', name: 'In the Mood', difficulty: 'black', peak: 'lift-8' },
+  { id: 'the-face', name: 'The Face', difficulty: 'black', peak: 'lift-8' },
+  { id: 'the-plunge', name: 'The Plunge', difficulty: 'black', peak: 'lift-8' },
+  { id: 'tickler-gulch', name: 'Tickler Gulch', difficulty: 'blue', peak: 'lift-8' },
+  { id: 'tunnel-face', name: 'Tunnel Face', difficulty: 'double-black', peak: 'lift-8' },
+  { id: 'zip-basin-street', name: 'Zip Basin Street', difficulty: 'blue', peak: 'lift-8' },
+  { id: 'zip-trail', name: 'Zip Trail', difficulty: 'blue', peak: 'lift-8' },
+  { id: 'zippity-split', name: 'Zippity Split', difficulty: 'blue', peak: 'lift-8' },
+  { id: 'castle-rock', name: 'Castle Rock', difficulty: 'black', peak: 'lift-9' },
+  { id: 'challenger', name: 'Challenger', difficulty: 'black', peak: 'lift-9' },
+  { id: 'field-of-dreams', name: 'Field of Dreams', difficulty: 'black', peak: 'lift-9' },
+  { id: 'jelly-roll', name: 'Jelly Roll', difficulty: 'black', peak: 'lift-9' },
+  { id: 'marmot', name: 'Marmot', difficulty: 'double-black', peak: 'lift-9' },
+  { id: 'north-star', name: 'North Star', difficulty: 'black', peak: 'lift-9' },
+  { id: 'patrol-bowl', name: 'Patrol Bowl', difficulty: 'double-black', peak: 'lift-9' },
+  { id: 'porcupine-saddle', name: 'Porcupine Saddle', difficulty: 'black', peak: 'lift-9' },
+  { id: 'primer-bowl', name: 'Primer Bowl', difficulty: 'black', peak: 'lift-9' },
+  { id: 'rock-chutes', name: 'Rock Chutes', difficulty: 'double-black', peak: 'lift-9' },
+  { id: 'rookie-road', name: 'Rookie Road', difficulty: 'blue', peak: 'lift-9' },
+  { id: 'super-bowl', name: 'Super Bowl', difficulty: 'double-black', peak: 'lift-9' },
+  { id: 'super-nova', name: 'Super Nova', difficulty: 'double-black', peak: 'lift-9' },
+  { id: 'tickler', name: 'Tickler', difficulty: 'double-black', peak: 'lift-9' },
+  { id: 'velvet-hammer', name: 'Velvet Hammer', difficulty: 'double-black', peak: 'lift-9' },
+  { id: 'wild-child', name: 'Wild Child', difficulty: 'double-black', peak: 'lift-9' },
+  { id: 'all-smiles', name: 'All Smiles', difficulty: 'green', peak: 'valley' },
+  { id: 'boomerang', name: 'Boomerang', difficulty: 'green', peak: 'valley' },
+  { id: 'double-dip', name: 'Double Dip', difficulty: 'blue', peak: 'valley' },
+  { id: 'switchback', name: 'Switchback', difficulty: 'blue', peak: 'valley' },
+  { id: 'take-off', name: 'Take Off', difficulty: 'green', peak: 'valley' },
+  { id: 'twist', name: 'Twist', difficulty: 'blue', peak: 'valley' },
+  { id: 'zig-zag', name: 'Zig-Zag', difficulty: 'green', peak: 'valley' },
+];

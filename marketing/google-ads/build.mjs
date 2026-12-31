@@ -578,6 +578,19 @@ const RESORT_ADS = {
     negatives: ['summer', 'via ferrata', 'aerial adventure park', 'zip line', 'concert', 'hiking', 'mountain bike',
       'jobs', 'wedding', 'hotel', 'lodging', 'webcam', 'parking'],
   },
+  loveland: {
+    short: 'Loveland',
+    path: 'Loveland',
+    area: 'The Basin and the Valley',
+    // "loveland trail map" alone is the towns' hiking and bike trails (Colorado's, Ohio's): only with the ski area's names
+    names: ['loveland ski area', 'loveland ski resort'],
+    keywords: [
+      ['loveland ski map', 'exact'],
+      ['loveland ski runs', 'phrase'],
+    ],
+    negatives: ['ohio', 'bike trail', 'hiking', 'snowshoe', 'summer', 'frog', 'castle', 'sculpture', 'restaurant', 'hotel', 'lodging',
+      'apartments', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions', 'backcountry'],
+  },
   telluride: {
     short: 'Telluride',
     path: 'Telluride',

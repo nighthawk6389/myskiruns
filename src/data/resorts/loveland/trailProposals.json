@@ -1,0 +1,877 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "avalanche-bowl": {
+   "polylines": [
+    7,
+    8,
+    217
+   ],
+   "confidence": "high",
+   "mapName": "AVALANCHE BOWL",
+   "note": "end of Avalanche Bowl | symbol of Avalanche Bowl | along its printed name"
+  },
+  "busy-gully": {
+   "polylines": [
+    14,
+    15,
+    232
+   ],
+   "confidence": "high",
+   "mapName": "BUSY GULLY",
+   "note": "end of Busy Gully | checked on a crop | along its printed name"
+  },
+  "cat-walk": {
+   "polylines": [
+    164,
+    165,
+    199
+   ],
+   "confidence": "high",
+   "mapName": "CAT WALK",
+   "note": "checked on a crop | end of Cat Walk | along its printed name"
+  },
+  "cat-walk-trees": {
+   "noLine": true,
+   "label": [
+    41.84,
+    33.83
+   ],
+   "confidence": "high"
+  },
+  "cats-meow": {
+   "polylines": [
+    9,
+    10,
+    227
+   ],
+   "confidence": "high",
+   "mapName": "CAT'S MEOW",
+   "note": "end of Cat's Meow | symbol of Cat's Meow | along its printed name"
+  },
+  "cats-nix-trees": {
+   "noLine": true,
+   "label": [
+    51.44,
+    54.32
+   ],
+   "confidence": "high"
+  },
+  "excelleration": {
+   "polylines": [
+    135,
+    136,
+    209
+   ],
+   "confidence": "high",
+   "mapName": "EXCELLERATION",
+   "note": "end of Excelleration | along its printed name"
+  },
+  "holy-cat": {
+   "polylines": [
+    16,
+    17,
+    229
+   ],
+   "confidence": "high",
+   "mapName": "HOLY CAT",
+   "note": "end of Holy Cat | checked on a crop | along its printed name"
+  },
+  "home-run": {
+   "polylines": [
+    162,
+    168,
+    234
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "end of Home Run | checked on a crop | along its printed name"
+  },
+  "mambo": {
+   "polylines": [
+    163,
+    166,
+    220
+   ],
+   "confidence": "high",
+   "mapName": "MAMBO",
+   "note": "checked on a crop | along its printed name"
+  },
+  "nix-nox": {
+   "polylines": [
+    76,
+    77,
+    226
+   ],
+   "confidence": "high",
+   "mapName": "NIX NOX",
+   "note": "end of Nix Nox | along its printed name"
+  },
+  "over-the-rainbow": {
+   "polylines": [
+    20,
+    21,
+    225
+   ],
+   "confidence": "high",
+   "mapName": "OVER THE RAINBOW",
+   "note": "end of Over the Rainbow | checked on a crop | along its printed name"
+  },
+  "rainbow": {
+   "polylines": [
+    18,
+    19,
+    233
+   ],
+   "confidence": "high",
+   "mapName": "RAINBOW",
+   "note": "end of Rainbow | checked on a crop | along its printed name"
+  },
+  "richards-run": {
+   "polylines": [
+    67,
+    167,
+    223
+   ],
+   "confidence": "high",
+   "mapName": "RICHARD'S RUN",
+   "note": "end of Richard's Run | checked on a crop | along its printed name"
+  },
+  "spillway": {
+   "polylines": [
+    69,
+    70,
+    210
+   ],
+   "confidence": "high",
+   "mapName": "SPILLWAY",
+   "note": "end of Spillway | along its printed name"
+  },
+  "tempest": {
+   "polylines": [
+    133,
+    134,
+    139,
+    216
+   ],
+   "confidence": "high",
+   "mapName": "TEMPEST",
+   "note": "end of Tempest | checked on a crop | along its printed name"
+  },
+  "tigers-tail": {
+   "polylines": [
+    11,
+    12,
+    13,
+    219
+   ],
+   "confidence": "high",
+   "mapName": "TIGER'S TAIL",
+   "note": "end of Tiger's Tail | checked on a crop | along its printed name"
+  },
+  "upper-richards-run": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RICHARD'S RUN",
+   "note": "checked on a crop"
+  },
+  "waterfall": {
+   "polylines": [
+    131,
+    132,
+    218
+   ],
+   "confidence": "high",
+   "mapName": "WATERFALL",
+   "note": "end of Waterfall | along its printed name"
+  },
+  "zoom": {
+   "polylines": [
+    5,
+    6,
+    228
+   ],
+   "confidence": "high",
+   "mapName": "ZOOM",
+   "note": "end of Zoom | checked on a crop | along its printed name"
+  },
+  "tango-road": {
+   "polylines": [
+    145,
+    146,
+    231
+   ],
+   "confidence": "high",
+   "mapName": "TANGO ROAD",
+   "note": "checked on a crop | end of Tango Road | along its printed name"
+  },
+  "turtle-creek": {
+   "polylines": [
+    152,
+    153,
+    160,
+    221
+   ],
+   "confidence": "high",
+   "mapName": "TURTLE CREEK",
+   "note": "end of Turtle Creek | checked on a crop | along its printed name"
+  },
+  "bennetts-bowl": {
+   "polylines": [
+    93
+   ],
+   "confidence": "high",
+   "mapName": "BENNETT'S BOWL",
+   "note": "checked on a crop"
+  },
+  "drifter": {
+   "polylines": [
+    91,
+    92,
+    206
+   ],
+   "confidence": "high",
+   "mapName": "DRIFTER",
+   "note": "end of Drifter | along its printed name"
+  },
+  "fire-bowl": {
+   "polylines": [
+    156
+   ],
+   "confidence": "high",
+   "mapName": "FIRE BOWL",
+   "note": "checked on a crop"
+  },
+  "firecut": {
+   "polylines": [
+    94,
+    95,
+    200
+   ],
+   "confidence": "high",
+   "mapName": "FIRECUT",
+   "note": "end of Firecut | along its printed name"
+  },
+  "north-turtle-creek": {
+   "polylines": [
+    157,
+    205
+   ],
+   "confidence": "high",
+   "mapName": "NORTH TURTLE CREEK",
+   "note": "end of North Turtle Creek | along its printed name"
+  },
+  "our-bowl": {
+   "polylines": [
+    128,
+    129
+   ],
+   "confidence": "high",
+   "mapName": "OUR BOWL",
+   "note": "checked on a crop"
+  },
+  "poma-line": {
+   "polylines": [
+    62,
+    63,
+    211
+   ],
+   "confidence": "high",
+   "mapName": "POMA LINE",
+   "note": "end of Poma Line | along its printed name"
+  },
+  "south-chutes": {
+   "polylines": [
+    98,
+    99,
+    100
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH CHUTES",
+   "note": "checked on a crop"
+  },
+  "south-turtle-creek": {
+   "polylines": [
+    207
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH TURTLE CREEK",
+   "note": "along its printed name"
+  },
+  "tomahawk": {
+   "polylines": [
+    96,
+    97,
+    202
+   ],
+   "confidence": "high",
+   "mapName": "TOMAHAWK",
+   "note": "end of Tomahawk | along its printed name"
+  },
+  "apollo": {
+   "polylines": [
+    103,
+    104,
+    180
+   ],
+   "confidence": "high",
+   "mapName": "APOLLO",
+   "note": "checked on a crop | end of Apollo | along its printed name"
+  },
+  "creek-trail": {
+   "polylines": [
+    144,
+    189
+   ],
+   "confidence": "high",
+   "mapName": "CREEK TRAIL",
+   "note": "checked on a crop | along its printed name"
+  },
+  "fail-safe": {
+   "polylines": [
+    161
+   ],
+   "confidence": "high",
+   "mapName": "FAIL SAFE",
+   "note": "along Fail Safe"
+  },
+  "fail-safe-trees": {
+   "polylines": [
+    33,
+    34,
+    35,
+    36
+   ],
+   "confidence": "high",
+   "mapName": "FAIL SAFE TREES",
+   "note": "checked on a crop"
+  },
+  "lower-creek-trail": {
+   "polylines": [
+    169,
+    224
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CREEK TRAIL",
+   "note": "checked on a crop | along its printed name"
+  },
+  "mercury": {
+   "polylines": [
+    112,
+    113,
+    181
+   ],
+   "confidence": "high",
+   "mapName": "MERCURY",
+   "note": "end of Mercury | along its printed name"
+  },
+  "no-4-headwall": {
+   "polylines": [
+    32,
+    58
+   ],
+   "confidence": "high",
+   "mapName": "NO. 4 HEADWALL",
+   "note": "checked on a crop"
+  },
+  "north-chute": {
+   "polylines": [
+    142,
+    143,
+    197
+   ],
+   "confidence": "high",
+   "mapName": "NORTH CHUTE",
+   "note": "end of North Chute | along its printed name"
+  },
+  "north-chutes": {
+   "polylines": [
+    105,
+    106,
+    107
+   ],
+   "confidence": "high",
+   "mapName": "NORTH CHUTES",
+   "note": "checked on a crop"
+  },
+  "perfect-bowl": {
+   "polylines": [
+    109,
+    191
+   ],
+   "confidence": "high",
+   "mapName": "PERFECT BOWL",
+   "note": "checked on a crop | along its printed name"
+  },
+  "scrub": {
+   "polylines": [
+    108,
+    171,
+    222
+   ],
+   "confidence": "high",
+   "mapName": "SCRUB",
+   "note": "end of Scrub | checked on a crop | along its printed name"
+  },
+  "splashdown": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "SPLASHDOWN",
+   "note": "along Splashdown"
+  },
+  "sunburst-bowl": {
+   "polylines": [
+    116,
+    117,
+    182
+   ],
+   "confidence": "high",
+   "mapName": "SUNBURST BOWL",
+   "note": "end of Sunburst Bowl | along its printed name"
+  },
+  "sunburst-chutes": {
+   "polylines": [
+    40,
+    41,
+    214
+   ],
+   "confidence": "high",
+   "mapName": "SUNBURST CHUTES",
+   "note": "checked on a crop | end of Sunburst Chutes | along its printed name"
+  },
+  "telestar": {
+   "polylines": [
+    110,
+    111,
+    183
+   ],
+   "confidence": "high",
+   "mapName": "TELESTAR",
+   "note": "checked on a crop | end of Telestar | along its printed name"
+  },
+  "blackjack": {
+   "polylines": [
+    85,
+    170,
+    204
+   ],
+   "confidence": "high",
+   "mapName": "BLACKJACK",
+   "note": "end of Blackjack | checked on a crop | along its printed name"
+  },
+  "dealers-choice": {
+   "polylines": [
+    90,
+    186
+   ],
+   "confidence": "high",
+   "mapName": "DEALER'S CHOICE",
+   "note": "end of Dealer's Choice | along its printed name"
+  },
+  "deuces-wild": {
+   "polylines": [
+    154,
+    155,
+    184
+   ],
+   "confidence": "high",
+   "mapName": "DEUCES WILD",
+   "note": "end of Deuces Wild | along its printed name"
+  },
+  "forest-meadow": {
+   "polylines": [
+    150,
+    151,
+    201
+   ],
+   "confidence": "high",
+   "mapName": "FOREST MEADOW",
+   "note": "end of Forest Meadow | along its printed name"
+  },
+  "keno": {
+   "polylines": [
+    88,
+    89,
+    194
+   ],
+   "confidence": "high",
+   "mapName": "KENO",
+   "note": "end of Keno | along its printed name"
+  },
+  "north-blackjack": {
+   "polylines": [
+    84,
+    190
+   ],
+   "confidence": "high",
+   "mapName": "NORTH BLACKJACK",
+   "note": "end of North Blackjack | along its printed name"
+  },
+  "roulette": {
+   "polylines": [
+    82,
+    83,
+    195
+   ],
+   "confidence": "high",
+   "mapName": "ROULETTE",
+   "note": "end of Roulette | along its printed name"
+  },
+  "royal-flush": {
+   "polylines": [
+    80,
+    81,
+    185
+   ],
+   "confidence": "high",
+   "mapName": "ROYAL FLUSH",
+   "note": "end of Royal Flush | along its printed name"
+  },
+  "south-blackjack": {
+   "polylines": [
+    86,
+    87,
+    192
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH BLACKJACK",
+   "note": "checked on a crop | end of South Blackjack | along its printed name"
+  },
+  "straight-flush": {
+   "polylines": [
+    78,
+    79,
+    188
+   ],
+   "confidence": "high",
+   "mapName": "STRAIGHT FLUSH",
+   "note": "end of Straight Flush | along its printed name"
+  },
+  "awesome": {
+   "polylines": [
+    120,
+    121,
+    193
+   ],
+   "confidence": "high",
+   "mapName": "AWESOME",
+   "note": "end of Awesome | along its printed name"
+  },
+  "chets-run": {
+   "polylines": [
+    122,
+    123,
+    213
+   ],
+   "confidence": "high",
+   "mapName": "CHET'S RUN",
+   "note": "end of Chet's Run | along its printed name"
+  },
+  "hook-em-horns": {
+   "polylines": [
+    44,
+    45,
+    215
+   ],
+   "confidence": "high",
+   "mapName": "HOOK 'EM HORNS",
+   "note": "end of Hook 'em Horns | symbol of Hook 'em Horns | along its printed name"
+  },
+  "in-the-mood": {
+   "polylines": [
+    42,
+    43,
+    212
+   ],
+   "confidence": "high",
+   "mapName": "IN THE MOOD",
+   "note": "end of In the Mood | symbol of In the Mood | along its printed name"
+  },
+  "the-face": {
+   "polylines": [
+    37,
+    38,
+    61,
+    237
+   ],
+   "confidence": "high",
+   "mapName": "THE FACE",
+   "note": "checked on a crop | end of The Face | along its printed name"
+  },
+  "the-plunge": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "THE PLUNGE",
+   "note": "end of The Plunge"
+  },
+  "tickler-gulch": {
+   "polylines": [
+    126,
+    127,
+    198
+   ],
+   "confidence": "high",
+   "mapName": "TICKLER GULCH",
+   "note": "end of Tickler Gulch | along its printed name"
+  },
+  "zip-basin-street": {
+   "polylines": [
+    124,
+    125,
+    196
+   ],
+   "confidence": "high",
+   "mapName": "ZIP BASIN STREET",
+   "note": "end of Zip Basin Street | along its printed name"
+  },
+  "zip-trail": {
+   "polylines": [
+    118,
+    119,
+    130,
+    208
+   ],
+   "confidence": "high",
+   "mapName": "ZIP TRAIL",
+   "note": "end of Zip Trail | checked on a crop | along its printed name"
+  },
+  "zippity-split": {
+   "polylines": [
+    114,
+    115,
+    140,
+    141,
+    187,
+    203
+   ],
+   "confidence": "high",
+   "mapName": "ZIPPITY SPLIT",
+   "note": "end of Zippity Split | along its printed name"
+  },
+  "castle-rock": {
+   "polylines": [
+    24,
+    25,
+    177
+   ],
+   "confidence": "high",
+   "mapName": "CASTLE ROCK",
+   "note": "end of Castle Rock | along its printed name"
+  },
+  "challenger": {
+   "polylines": [
+    3,
+    4,
+    175
+   ],
+   "confidence": "high",
+   "mapName": "CHALLENGER",
+   "note": "end of Challenger | along its printed name"
+  },
+  "field-of-dreams": {
+   "polylines": [
+    48,
+    174
+   ],
+   "confidence": "high",
+   "mapName": "FIELD OF DREAMS",
+   "note": "end of Field of Dreams | along its printed name"
+  },
+  "jelly-roll": {
+   "polylines": [
+    26,
+    27,
+    176
+   ],
+   "confidence": "high",
+   "mapName": "JELLY ROLL",
+   "note": "end of Jelly Roll | checked on a crop | along its printed name"
+  },
+  "marmot": {
+   "polylines": [
+    46,
+    47,
+    173
+   ],
+   "confidence": "high",
+   "mapName": "MARMOT",
+   "note": "end of Marmot | along its printed name"
+  },
+  "north-star": {
+   "polylines": [
+    1,
+    2,
+    178
+   ],
+   "confidence": "high",
+   "mapName": "NORTH STAR",
+   "note": "checked on a crop | along its printed name"
+  },
+  "patrol-bowl": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "PATROL BOWL",
+   "note": "checked on a crop"
+  },
+  "porcupine-saddle": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "PORCUPINE SADDLE",
+   "note": "checked on a crop"
+  },
+  "primer-bowl": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "PRIMER BOWL",
+   "note": "checked on a crop"
+  },
+  "rock-chutes": {
+   "polylines": [
+    51,
+    52,
+    53,
+    60
+   ],
+   "confidence": "high",
+   "mapName": "ROCK CHUTES",
+   "note": "checked on a crop"
+  },
+  "rookie-road": {
+   "polylines": [
+    101,
+    102,
+    172
+   ],
+   "confidence": "high",
+   "mapName": "ROOKIE ROAD",
+   "note": "checked on a crop | end of Rookie Road | along its printed name"
+  },
+  "super-bowl": {
+   "polylines": [
+    28,
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SUPER BOWL",
+   "note": "checked on a crop"
+  },
+  "super-nova": {
+   "polylines": [
+    56,
+    59
+   ],
+   "confidence": "high",
+   "mapName": "SUPER NOVA",
+   "note": "checked on a crop"
+  },
+  "tickler": {
+   "polylines": [
+    49,
+    50
+   ],
+   "confidence": "high",
+   "mapName": "TICKLER",
+   "note": "checked on a crop"
+  },
+  "velvet-hammer": {
+   "polylines": [
+    54,
+    55,
+    179
+   ],
+   "confidence": "high",
+   "mapName": "VELVET HAMMER",
+   "note": "end of Velvet Hammer | along its printed name"
+  },
+  "wild-child": {
+   "polylines": [
+    30,
+    57
+   ],
+   "confidence": "high",
+   "mapName": "WILD CHILD",
+   "note": "checked on a crop"
+  },
+  "all-smiles": {
+   "polylines": [
+    71,
+    72,
+    239
+   ],
+   "confidence": "high",
+   "mapName": "ALL SMILES",
+   "note": "end of All Smiles | along its printed name"
+  },
+  "boomerang": {
+   "polylines": [
+    158,
+    159,
+    238
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "end of Boomerang | along its printed name"
+  },
+  "double-dip": {
+   "polylines": [
+    66,
+    230
+   ],
+   "confidence": "high",
+   "mapName": "DOUBLE DIP",
+   "note": "end of Double Dip | along its printed name"
+  },
+  "switchback": {
+   "polylines": [
+    64,
+    65,
+    236
+   ],
+   "confidence": "high",
+   "mapName": "SWITCHBACK",
+   "note": "end of Switchback | along its printed name"
+  },
+  "take-off": {
+   "polylines": [
+    73,
+    74,
+    240
+   ],
+   "confidence": "high",
+   "mapName": "TAKE OFF",
+   "note": "end of Take Off | along its printed name"
+  },
+  "twist": {
+   "polylines": [
+    137,
+    138,
+    235
+   ],
+   "confidence": "high",
+   "mapName": "TWIST",
+   "note": "end of Twist | along its printed name"
+  },
+  "zig-zag": {
+   "polylines": [
+    147,
+    148,
+    149
+   ],
+   "confidence": "high",
+   "mapName": "ZIG-ZAG",
+   "note": "checked on a crop"
+  }
+ }
+}

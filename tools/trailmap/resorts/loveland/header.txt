@@ -1,0 +1,18 @@
+// Loveland's trail map: the season's is published as an image only (October
+// 2025, still the resort's map in 2026-27), the artwork of its 2015-16 PDF,
+// whose lines and names these are (registered on it within a third of a
+// pixel): green, blue and black strokes, dashed for the Easiest Way Down and
+// the cat tracks, each run's name in its colour. The bowls and chutes are
+// names between black (or blue) lines down their edges, both of them theirs;
+// the Ropes and Tunnel Face are glades, a name and no line. Names are spelled
+// as on the map (its "Dueces Wild" as the report's Deuces Wild; "Zig-Zag
+// Family Ski Zone" is Zig-Zag), ratings are the printed colours and symbols:
+// "EX", Extreme Terrain, is double black. One differs from the resort's
+// report: Porcupine Saddle, double black there. The report's South Chute
+// # 1 and # 2 and North Chutes # 1 and # 2 are the map's South Chutes and
+// North Chutes; Tunnel Face and Cat's Nix Trees are only on the map. Royal
+// Flush and Straight Flush, blue on the map, are its two terrain parks.
+// Where one run ends and the next begins on one line is as in the resort's
+// 2017 master plan. Areas are the lifts' as the report lists the runs, with
+// their tops' heights.
+// x/y/baseY/width are unused layout fields.

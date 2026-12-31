@@ -1,0 +1,475 @@
+{
+ "_source": "Loveland's trail and lift report (https://skiloveland.com/trail-lift-report/), fetched 2026-12-31: every run by lift",
+ "trails": [
+  [
+   "All Smiles",
+   "Rainbow Magic Carpet",
+   "Green"
+  ],
+  [
+   "Take Off",
+   "Rainbow Magic Carpet",
+   "Green"
+  ],
+  [
+   "Catwalk",
+   "Chet's Dream",
+   "Green"
+  ],
+  [
+   "Mambo",
+   "Chet's Dream",
+   "Green"
+  ],
+  [
+   "Home Run",
+   "Chet's Dream",
+   "Green"
+  ],
+  [
+   "Lower Richards Run",
+   "Chet's Dream",
+   "Blue"
+  ],
+  [
+   "Spillway",
+   "Chet's Dream",
+   "Blue"
+  ],
+  [
+   "Tempest",
+   "Chet's Dream",
+   "Blue"
+  ],
+  [
+   "Upper Richards Run",
+   "Chet's Dream",
+   "Blue"
+  ],
+  [
+   "Waterfall",
+   "Chet's Dream",
+   "Blue"
+  ],
+  [
+   "Nix Nox",
+   "Chet's Dream",
+   "Blue"
+  ],
+  [
+   "Excelleration",
+   "Chet's Dream",
+   "Blue"
+  ],
+  [
+   "Cat's Meow",
+   "Chet's Dream",
+   "Black"
+  ],
+  [
+   "Tiger's Tail",
+   "Chet's Dream",
+   "Black"
+  ],
+  [
+   "Busy Gully",
+   "Chet's Dream",
+   "Black"
+  ],
+  [
+   "Holy Cat",
+   "Chet's Dream",
+   "Black"
+  ],
+  [
+   "Cat Walk Trees",
+   "Chet's Dream",
+   "Black"
+  ],
+  [
+   "Avalanche Bowl",
+   "Chet's Dream",
+   "DoubleBlack"
+  ],
+  [
+   "Zoom",
+   "Chet's Dream",
+   "DoubleBlack"
+  ],
+  [
+   "Rainbow",
+   "Chet's Dream",
+   "DoubleBlack"
+  ],
+  [
+   "Over The Rainbow",
+   "Chet's Dream",
+   "DoubleBlack"
+  ],
+  [
+   "Tango Road",
+   "Lift 2",
+   "Green"
+  ],
+  [
+   "Turtle Creek",
+   "Lift 2",
+   "Green"
+  ],
+  [
+   "Fire Bowl",
+   "PTARMIGAN LIFT",
+   "Green"
+  ],
+  [
+   "So. Turtle Creek",
+   "PTARMIGAN LIFT",
+   "Green"
+  ],
+  [
+   "No. Turtle Creek",
+   "PTARMIGAN LIFT",
+   "Green"
+  ],
+  [
+   "Drifter",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "Fire Cut",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "Bennett's Bowl",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "Poma Line",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "South Chute # 1",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "South Chute # 2",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "South Chutes",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "Tomahawk",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "Our Bowl",
+   "PTARMIGAN LIFT",
+   "Blue"
+  ],
+  [
+   "Switchback",
+   "Lift 3",
+   "Blue"
+  ],
+  [
+   "Boomerang",
+   "Lift 3",
+   "Green"
+  ],
+  [
+   "Zig Zag",
+   "Lift 3",
+   "Green"
+  ],
+  [
+   "Twist",
+   "Lift 3",
+   "Blue"
+  ],
+  [
+   "Double Dip",
+   "Lift 3",
+   "Blue"
+  ],
+  [
+   "Creek Trail",
+   "Lift 4",
+   "Green"
+  ],
+  [
+   "Lower Creek Trail",
+   "Lift 4",
+   "Green"
+  ],
+  [
+   "Fail Safe Catwalk",
+   "Lift 4",
+   "Green"
+  ],
+  [
+   "Perfect Bowl",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "Scrub",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "Apollo",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "Telestar",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "Mercury",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "Sunburst Bowl",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "North Chutes # 1",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "North Chutes # 2",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "North Chute",
+   "Lift 4",
+   "Blue"
+  ],
+  [
+   "Fail Safe Trees",
+   "Lift 4",
+   "Black"
+  ],
+  [
+   "Sunburst Chutes",
+   "Lift 4",
+   "Black"
+  ],
+  [
+   "Splashdown",
+   "Lift 4",
+   "Black"
+  ],
+  [
+   "# 4 Headwall",
+   "Lift 4",
+   "DoubleBlack"
+  ],
+  [
+   "West Ropes",
+   "Lift 4",
+   "DoubleBlack"
+  ],
+  [
+   "Deuces Wild",
+   "Lift 6",
+   "Green"
+  ],
+  [
+   "Forest Meadow",
+   "Lift 6",
+   "Green"
+  ],
+  [
+   "Roulette",
+   "Lift 6",
+   "Blue"
+  ],
+  [
+   "Keno",
+   "Lift 6",
+   "Blue"
+  ],
+  [
+   "Blackjack",
+   "Lift 6",
+   "Blue"
+  ],
+  [
+   "So. Blackjack",
+   "Lift 6",
+   "Blue"
+  ],
+  [
+   "Royal Flush",
+   "Lift 6",
+   "Park"
+  ],
+  [
+   "Dealers Choice",
+   "Lift 6",
+   "Blue"
+  ],
+  [
+   "Straight Flush",
+   "Lift 6",
+   "Park"
+  ],
+  [
+   "No. Blackjack",
+   "Lift 6",
+   "Blue"
+  ],
+  [
+   "Zip Trail",
+   "Lift 8",
+   "Blue"
+  ],
+  [
+   "Zippity Split",
+   "Lift 8",
+   "Blue"
+  ],
+  [
+   "Chet's Run",
+   "Lift 8",
+   "Blue"
+  ],
+  [
+   "Tickler Gulch",
+   "Lift 8",
+   "Blue"
+  ],
+  [
+   "Zip Basin Street",
+   "Lift 8",
+   "Blue"
+  ],
+  [
+   "Awesome",
+   "Lift 8",
+   "Blue"
+  ],
+  [
+   "Hook'em Horns",
+   "Lift 8",
+   "Black"
+  ],
+  [
+   "In The Mood",
+   "Lift 8",
+   "Black"
+  ],
+  [
+   "The Plunge",
+   "Lift 8",
+   "Black"
+  ],
+  [
+   "The Face",
+   "Lift 8",
+   "Black"
+  ],
+  [
+   "East Ropes",
+   "Lift 8",
+   "DoubleBlack"
+  ],
+  [
+   "Primer Bowl",
+   "Lift 9",
+   "Black"
+  ],
+  [
+   "Castle Rock",
+   "Lift 9",
+   "Black"
+  ],
+  [
+   "Jelly Roll",
+   "Lift 9",
+   "Black"
+  ],
+  [
+   "Super Bowl",
+   "Lift 9",
+   "DoubleBlack"
+  ],
+  [
+   "Wild Child Chutes",
+   "Lift 9",
+   "DoubleBlack"
+  ],
+  [
+   "Porcupine Saddle",
+   "Lift 9",
+   "DoubleBlack"
+  ],
+  [
+   "Rookie Road",
+   "Lift 9",
+   "Blue"
+  ],
+  [
+   "Patrol Bowl",
+   "Lift 9",
+   "DoubleBlack"
+  ],
+  [
+   "Challenger",
+   "Lift 9",
+   "Black"
+  ],
+  [
+   "North Star Bowl",
+   "Lift 9",
+   "Black"
+  ],
+  [
+   "Super Nova",
+   "Lift 9",
+   "DoubleBlack"
+  ],
+  [
+   "Velvet Hammer",
+   "Lift 9",
+   "DoubleBlack"
+  ],
+  [
+   "Tickler",
+   "Lift 9",
+   "DoubleBlack"
+  ],
+  [
+   "Field of Dreams",
+   "Lift 9",
+   "Black"
+  ],
+  [
+   "Rock Chutes",
+   "Lift 9",
+   "DoubleBlack"
+  ],
+  [
+   "Marmot",
+   "Lift 9",
+   "DoubleBlack"
+  ]
+ ]
+}

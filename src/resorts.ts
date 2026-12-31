@@ -190,6 +190,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'frontside', name: 'Frontside & The Beavers', paths: () => import('./data/resorts/arapahoe-basin/panels/frontside/trailPaths.json') },
     { id: 'zuma-bowl', name: 'Zuma Bowl', paths: () => import('./data/resorts/arapahoe-basin/panels/zuma-bowl/trailPaths.json') },
   ], ['A-Basin', 'Arapahoe Basin Ski Area', 'Montezuma Bowl', 'Pallavicini', 'Summit County']),
+  oneMap('loveland', 'Loveland', 'Colorado', () => import('./data/resorts/loveland/trails'), () => import('./data/resorts/loveland/trailPaths.json'), ['Loveland Ski Area', 'Loveland Basin', 'Loveland Valley', 'Loveland Pass', 'Continental Divide', 'Clear Creek County']),
   panels('telluride', 'Telluride', 'Colorado', () => import('./data/resorts/telluride/trails'), [
     { id: 'main', name: 'Telluride', paths: () => import('./data/resorts/telluride/panels/main/trailPaths.json') },
     { id: 'revelation', name: 'Revelation Bowl', paths: () => import('./data/resorts/telluride/panels/revelation/trailPaths.json') },

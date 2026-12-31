@@ -5,9 +5,9 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Seventy-three resorts so far, 9,728 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Seventy-four resorts so far, 9,821 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Sunday River,
-Sugarloaf, Snowshoe, Mount Bohemia, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Copper Mountain, Winter Park, Steamboat,
+Sugarloaf, Snowshoe, Mount Bohemia, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Taos, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Palisades Tahoe, Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt.
@@ -106,6 +106,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Breckenridge | Colorado | 196 (157 + 39) | 1 | PDF strokes, and an older PDF's text | `tools/trailmap/resorts/breckenridge/regen.sh` |
 | Keystone | Colorado | 148 (124 + 24) | 1 | PDF strokes, outlined names, CDN painting | `tools/trailmap/resorts/keystone/regen.sh` |
 | Arapahoe Basin | Colorado | 148 (122 + 26) | 2 | one PDF of two paintings (the Frontside, Zuma Bowl): strokes and outlined names; the runs with no line along their printed names | `tools/trailmap/resorts/arapahoe-basin/regen.sh` |
+| Loveland | Colorado | 93 | 1 | the map image, a small JPEG; the 2015-16 vector PDF of the same artwork registered on it: strokes and live text, the painting sharper under this season's changes | `tools/trailmap/resorts/loveland/regen.sh` |
 | Copper Mountain | Colorado | 127 (104 + 23) | 1 | PDF lines and names both as filled outlines | `tools/trailmap/resorts/copper-mountain/regen.sh` |
 | Winter Park | Colorado | 173 (114 + 59) | 1 | PDF strokes, text with no Unicode map | `tools/trailmap/resorts/winter-park/regen.sh` |
 | Steamboat | Colorado | 189 (144 + 45) | 1 | the map as an image; its interactive map's SVG as the vector layer, routed onto the print's lines | `tools/trailmap/resorts/steamboat/regen.sh` |
@@ -424,7 +425,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 27,585 of 27,590 points (2026-12-31, all 73 resorts). The five misses are points where
+3. The hover check passes 27,854 of 27,859 points (2026-12-31, all 74 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its
