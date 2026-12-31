@@ -208,6 +208,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'main', name: 'Whole mountain', paths: () => import('./data/resorts/taos/panels/main/trailPaths.json') },
     { id: 'ridges', name: 'Kachina Peak & Ridges', paths: () => import('./data/resorts/taos/panels/ridges/trailPaths.json') },
   ], ['Taos', 'TSV', 'Kachina Peak', 'Highline Ridge', 'West Basin', 'Sangre de Cristo', 'NM']),
+  oneMap('ski-santa-fe', 'Ski Santa Fe', 'New Mexico', () => import('./data/resorts/ski-santa-fe/trails'), () => import('./data/resorts/ski-santa-fe/trailPaths.json'), ['Santa Fe Ski Basin', 'Santa Fe', 'Tesuque Peak', 'Millennium', 'Hyde Park', 'Sangre de Cristo', 'NM']),
   oneMap('mount-snow', 'Mount Snow', 'Vermont', () => import('./data/resorts/mount-snow/trails'), () => import('./data/resorts/mount-snow/trailPaths.json'),
     ['Mt. Snow', 'Carinthia', 'Sunbrook', 'North Face', 'West Dover']),
   oneMap('stratton', 'Stratton', 'Vermont', () => import('./data/resorts/stratton/trails'), () => import('./data/resorts/stratton/trailPaths.json'),

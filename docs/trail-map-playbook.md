@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-seven resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-eight resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -198,7 +198,11 @@ outside their clip (last season's names left in the file: drop them), names on l
    it the symbol printed by it (`SYMBOL_OF`).
 3. Then A's steps 5-7. Expect more pieces to settle on crops: centre lines fork at junctions.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin; Deer Valley's web export on its print)
+A map whose every line stops at its run's name and goes on after it, whether outlines (Purgatory) or strokes (Ski Santa Fe):
+don't match names to pieces. Number the lines on tiles (`line_tiles.py`), read each run's own from the top down into a
+`names.py`, and let `join_names.py` draw them on through the letters.
+
+### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Ski Santa Fe; Deer Valley's web export on its print)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -381,7 +385,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-seven resorts settled, so the next ones come out alike:
+What the seventy-eight resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -612,6 +616,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/pdf_outline_lines.py` | Numbered pieces from a PDF whose lines are filled outlines, by their centre lines (recipe C): `--color` classes, `--dark` ones taken only `--dark-min` pt long or more, `--max-width`, `--min-length`, `--dash` (chain a dashed line), `--exclude` boxes, `--glyphs` + `--letters` (leave out the names' letters), `--seq A,B` (only the drawings in that stretch of the page's order: the lines without the letters), `--caps` (an outline ends at its line's two flat ends, not at its two farthest points: lines that curl back), `--rings` (a line closed on itself, an outline with a hole) |
 | `tools/trailmap/raster_lines.py` | Numbered pieces from a raster map: strict colour masks (`--palette`: Vail's, Steamboat's, Whitefish's, Jackson Hole's), text and icons dropped, dashes linked, skeleton, junctions joined straight |
 | `tools/trailmap/split_pieces.py` | Cuts a piece at a point where it runs into a differently named trail |
+| `tools/trailmap/join_names.py` | Where every line stops at its run's name: joins the lines a `names.py` reading picks by a point each, on along the letters' middles, into `pieces.json` and `printed.json`; stops when a point is on no line or on two (Purgatory, Ski Santa Fe) |
 | `tools/trailmap/snap_trace.py` | A few rough points read off a grid crop snapped onto the painted line: a stretch the extraction missed |
 | `tools/trailmap/trace_ink.py` | The cheapest path along the painted line between a few points (`--rgb` or `--dark`): a stretch from its two ends, `--show` to check it |
 | `tools/trailmap/route_trace.py` | The same for every run of a map read on crops: a module (`Router(image, palette).route(cls, waypoints, casing)`) over `raster_lines.py`'s colour masks, casings cheap too, waypoints moved onto their line (Jackson Hole, Snowbird, Bretton Woods, Powder Mountain, Great Divide, Lake Louise, SilverStar) |
@@ -647,6 +652,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | tool | what it does |
 |---|---|
 | `tools/trailmap/render_tiles.py` | Overlapping zoomed tiles with every piece drawn and numbered |
+| `tools/trailmap/line_tiles.py` | The same for lines not yet pieces (a `lines.json` in the PDF page's points, over the map): numbers, end dots and a grid in points, to read a `names.py` off (Purgatory, Ski Santa Fe) |
 | `tools/trailmap/prompts/*.md` | The readers' prompts: name the pieces of a new map (`0-new-map.md`), symbols and missing trails, whole-map search, trace pass (`4-trace.md`) |
 | `.claude/workflows/trailmap-readers.js`, `trailmap-trace.js` | The workflows that run them in parallel; `tools/trailmap/runs/*.json` are example arguments |
 | `tools/trailmap/score_traces.py` | Trace readers scored against a person's drawn geometry |
@@ -784,6 +790,7 @@ give the same.
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
 | [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
+| [Ski Santa Fe](#ski-santa-fe) | this season's PDF one flattened image; the 2019-20 vector PDF of the artwork: whole strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | a flattened map with an older vector export whose names are outlines |
 | [Red Mountain](#red-mountain) | a PDF of three flattened paintings that show the same mountain from the front, the south and the north; a third of the runs on more than one | SilverStar's reading and routing; a run has its line on every painting that draws it, and a marker on one that only names it | `prepare.py` (`XREF`), `MARK_ON_EACH`, `MARK_DRAWN`, `check_lines.py` (`KINK`) | a map whose insets show the main map's runs again |
 | [Mount Bohemia](#mount-bohemia) | four JPEGs (6200 px wide) of white slopes between trees, no line drawn, each run's name printed over the snow | points read down the middle of every slope on grid crops, joined straight and smoothed; no tracer, as the names hide what it would follow | `names.py` (`READING`), `prepare.py`, `check_lines.py` (`OFF`, `KINK`) | a map of painted slopes without lines whose names cover them |
 | [Lutsen Mountains](#lutsen-mountains) | two vector PDFs, a painting each: 1.5 and 2 pt strokes broken for their names, letters as outlines, glades in brown | strokes and glyphs, auto-match, a dozen pieces a map read on crops | `prepare.py`, `mountain_report.py` | the same mountain drawn from both sides, its runs named on one map only |
@@ -2420,7 +2427,7 @@ Colorado Couloir · areas: the map's two sides, the beginner area, the Couloir l
 - **Lines** (`lines.py`): mostly filled outlines, whose centre lines `pdf_outline_lines.py` reads. Its ends hook round a
   square cap: `straight_ends()` lays them along the line again. About twenty are strokes, and two are clip paths over a
   colour gradient (Bank's green turning into Lower Bank's blue). Some lines are drawn twice, a point or two apart: once here.
-- **Names** (`names.py`): read run by run on numbered tiles (`checks/line_tiles.py`), each run its lines from the top down as points on
+- **Names** (`names.py`): read run by run on numbered tiles (`line_tiles.py`), each run its lines from the top down as points on
   the page. A line stops at its name's symbol and goes on below the last letter: `prepare.py` joins the two along the letters' middles.
   A name down a slope with no line (Ambassadors' Glade, Limbo Alley, Gateway) is that stretch.
 - **Joined there, not again:** without `WHOLE_LINES`, `trails:apply` bridged what the map leaves open: the three Monkey Launch
@@ -2471,6 +2478,36 @@ Peak & Ridges · areas: the peak or ridge hiked to, or the lift a run is skied f
 - **Rebuild:** `tools/trailmap/resorts/taos/regen.sh` (`IMAGES=1` for the images).
 - **Checked:** every overlay on 3x tiles of both maps (`overlay_tiles.py`); `check_lines.py`: off the ink only across the
   dashes' gaps and under a lift; hover 535/535; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Ski Santa Fe
+
+89 trails · New Mexico · one panel · areas: the trail report's two · `tools/trailmap/resorts/ski-santa-fe/`.
+
+- **Source:** the PDF its trail report page links ("2024"; the same file as skimap.org's map 29923) is one flattened 3780 x
+  3347 px image, all of it the app's map. skimap.org's 2019-20 PDF (view 16467) is the last with vectors. Both SHA-256s
+  checked. `register_pages.py` lays its page on the image (`AFFINE`: 2268 inliers, median residual 0.11 px).
+- **Changed since** (the page rendered through `AFFINE`, against the image): no line moved. The blues are another blue, the line
+  from Midland to Thruway is green now (`lines.py`, `RECOLOURED`), Lower Sunny Side has its name, and three orange bars
+  replace the hatched terrain park.
+- **Lines** (`lines.py`): 128 whole 1.8 pt strokes in the ratings' colours, each stopping at its run's name.
+- **Names** (`names.py`): Purgatory's way, read on `line_tiles.py`'s numbered tiles and joined by `join_names.py`. Six runs have only
+  their name down the slope above a short line (Lower Thunderbird, Slalom Slope, Upper Broadway), two no line at all (Cornice, Cody's
+  Glade): points along the letters.
+- **One line, two names:** eight lines are cut where they go on under another name, settled by which runs meet there in
+  OpenStreetMap (`osm_check.py topo`): Molly Hogan ends where Pipeline comes in, Fall Line at Santa Fe Trail (as Road Runner and
+  Parachute do), Sunset Trail at Sunrise's foot.
+- **Unnamed** (`UNNAMED`): three short links without a name on either PDF: from Sunrise to Sunset Trail (in OpenStreetMap,
+  unnamed), from Road Runner to Fall Line, from Santa Fe Trail to Marmot.
+- **Parks:** three orange bars without names. The 2025 sign (skimap.org 38250) prints a size in each, and the resort's terrain
+  park page says which park is where: Buena Vista by Cornice, Shred or Green by Broadway, Harper's Hideout lower down. No
+  rating: blue.
+- **Truth:** the trail report (`report.json`): the same 89 trails, and every rating agrees. It spells Roadrunner, Lower Sunnyside
+  and Dr. Rich, as the app does. OpenStreetMap agrees with 72 of the 75 it has: not Lower Burro (map blue, there green), Adventure
+  Land (green, blue) or Riblet Road (green, there blue for its 40 m to Gayway).
+- **Heights:** the resort's summit, 12,075 ft; the Santa Fe Express's top from the ground (`lift_tops.py`).
+- **Rebuild:** `tools/trailmap/resorts/ski-santa-fe/regen.sh` (`IMAGES=1` for the image).
+- **Checked:** every overlay on 2x tiles of the whole map (`overlay_tiles.py`); `trail_gaps.py`; hover 227/227; the app check; a rebuild
+  from an empty work folder, byte for byte.
 
 ## Mount Snow
 

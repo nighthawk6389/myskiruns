@@ -1,0 +1,69 @@
+{
+ "reviews": {
+  "buena-vista-terrain-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "An orange bar on the slope, with no line drawn: marker at the bar",
+   "at": "2026-12-31T01:33:45.000Z",
+   "by": "claude",
+   "labelAt": [
+    76.38,
+    27.97
+   ]
+  },
+  "central-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T01:33:45.000Z",
+   "by": "claude",
+   "labelAt": [
+    29.81,
+    42.34
+   ]
+  },
+  "shred-or-green-terrain-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "An orange bar on the slope, with no line drawn: marker at the bar",
+   "at": "2026-12-31T01:33:45.000Z",
+   "by": "claude",
+   "labelAt": [
+    76.43,
+    61.64
+   ]
+  },
+  "harpers-hideout-terrain-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "An orange bar on the slope, with no line drawn: marker at the bar",
+   "at": "2026-12-31T01:33:45.000Z",
+   "by": "claude",
+   "labelAt": [
+    73.2,
+    67.64
+   ]
+  },
+  "chipmunk-corner": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "The children's area at Lift 5, with no line drawn: marker at its name",
+   "at": "2026-12-31T01:34:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    53.65,
+    93.07
+   ]
+  }
+ }
+}

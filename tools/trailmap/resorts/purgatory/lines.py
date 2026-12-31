@@ -9,6 +9,7 @@
 
 A few letters without a halo (the boxes' titles) come through as short lines; names.py picks none of them.
 """
+import json
 import math
 import os
 import sys
@@ -107,8 +108,9 @@ def glyphs(pdf, panel):
             for d in D if d['seqno'] in names and d['type'] == 'f' and colour(d['fill'], panel)]
 
 
-if __name__ == '__main__':
+if __name__ == '__main__':  # lines.py <work folder>: each panel's lines.json, for tools/trailmap/line_tiles.py
     for f, panel in (('purgatory_2026-27.pdf', 'main'), ('couloir_2026-27.pdf', 'couloir')):
         L = lines(os.path.join(sys.argv[1], f), panel)
+        json.dump(L, open(os.path.join(sys.argv[1], panel, 'lines.json'), 'w'))
         n = [sum(math.dist(a, b) for a, b in zip(p, p[1:])) for _k, p in L]
         print(panel, len(L), {k: sum(c == k for c, _p in L) for k in INK[panel]}, 'shortest', [round(v, 1) for v in sorted(n)[:12]])

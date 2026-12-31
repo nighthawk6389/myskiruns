@@ -1,21 +1,20 @@
-"""Overlapping tiles of a map's page with its drawn lines (lines.py) numbered over it and a grid in the page's points:
-what the runs in names.py were read from.
+"""Overlapping tiles of a map with its drawn lines numbered over it and a grid in its page's points: what a reading for
+join_names.py is made from. The lines, in the page's points, come from the resort's own lines.py (`lines.py ... --json`).
 
-    python3 tools/trailmap/resorts/purgatory/checks/line_tiles.py main|couloir --size 200,150 --zoom 7 --out work/purgatory/tiles/m
-        [--box x0,y0,x1,y1] [--plain] [--work work/purgatory]
+    python3 tools/trailmap/line_tiles.py --map work/<id>/map.png --lines work/<id>/lines.json --clip x0,y0,x1,y1 \\
+        --size 200,150 --zoom 5 --out work/<id>/tiles/t [--box x0,y0,x1,y1] [--grid 20] [--plain]
+
+--clip is the page box the map image shows (resort.py's), --size and --box in points, --zoom the tile's px per point;
+--plain leaves the lines out. A line's number is its place in lines.json.
 """
 import argparse
+import json
 import math
 import os
-import sys
 
-import pymupdf
 from PIL import Image, ImageDraw, ImageFont
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from lines import lines  # noqa: E402
-from resort import PAGE  # noqa: E402
-
+Image.MAX_IMAGE_PIXELS = None
 FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 INKS = [(255, 0, 255), (255, 130, 0), (0, 220, 220), (255, 50, 50), (150, 60, 255)]
 
@@ -31,26 +30,27 @@ def floats(s):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('panel', choices=PAGE)
+    ap.add_argument('--map', required=True)
+    ap.add_argument('--lines', required=True)
+    ap.add_argument('--clip', type=floats, required=True)
     ap.add_argument('--size', type=floats, required=True)
     ap.add_argument('--zoom', type=float, required=True)
     ap.add_argument('--out', required=True)
     ap.add_argument('--box', type=floats)
+    ap.add_argument('--grid', type=int, default=20)
     ap.add_argument('--plain', action='store_true')
-    ap.add_argument('--work', default='work/purgatory')
     a = ap.parse_args()
-    pdf, box, _scale = PAGE[a.panel]
-    pdf, box, (w, h), z = os.path.join(a.work, pdf), a.box or box, a.size, a.zoom
-    page, drawn = pymupdf.open(pdf)[0], [] if a.plain else lines(pdf, a.panel)
+    image, clip, box, (w, h), z, grid = Image.open(a.map).convert('RGB'), a.clip, a.box or a.clip, a.size, a.zoom, a.grid
+    scale = image.width / (clip[2] - clip[0])
+    drawn = [] if a.plain else json.load(open(a.lines))
     big, small = ImageFont.truetype(FONT, 15), ImageFont.truetype(FONT, 12)
-    grid = 20 if a.panel == 'main' else 50
     os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)
     k = 0
     for y0 in starts(box[1], box[3], h):
         for x0 in starts(box[0], box[2], w):
             k += 1
-            px = page.get_pixmap(matrix=pymupdf.Matrix(z, z), clip=pymupdf.Rect(x0, y0, x0 + w, y0 + h))
-            im = Image.frombytes('RGB', (px.width, px.height), px.samples)
+            part = [(v - o) * scale for v, o in zip((x0, y0, x0 + w, y0 + h), (clip[0], clip[1]) * 2)]
+            im = image.crop([round(v) for v in part]).resize((round(w * z), round(h * z)), Image.LANCZOS)
             d = ImageDraw.Draw(im)
             for i, (_colour, p) in enumerate(drawn):
                 s, ink = [((x - x0) * z, (y - y0) * z) for x, y in p], INKS[i % 5]

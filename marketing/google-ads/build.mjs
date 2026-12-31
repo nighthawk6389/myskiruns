@@ -648,6 +648,19 @@ const RESORT_ADS = {
     negatives: ['pueblo', 'gallery', 'art', 'museum', 'rafting', 'rio grande', 'hot springs', 'earthship', 'summer', 'hiking',
       'wheeler peak', 'mountain bike', 'hotel', 'lodging', 'real estate', 'airport', 'jobs', 'webcam'],
   },
+  'ski-santa-fe': {
+    short: 'Ski Santa Fe',
+    path: 'Ski-Santa-Fe',
+    area: 'Tesuque Peak runs',
+    // bare "santa fe" is the city, its art and its opera: only with skiing
+    names: ['ski santa fe', 'santa fe ski basin', 'santa fe ski area'],
+    keywords: [
+      ['santa fe ski trail map', 'phrase'],
+      ['santa fe ski runs', 'phrase'],
+    ],
+    negatives: ['gallery', 'art', 'opera', 'museum', 'plaza', 'spa', 'hiking', 'aspen viewing', 'fall colors', 'summer', 'hotel',
+      'lodging', 'condo', 'real estate', 'bus', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   'mount-snow': {
     short: 'Mount Snow',
     path: 'Mount-Snow',

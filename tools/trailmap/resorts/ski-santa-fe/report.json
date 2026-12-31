@@ -1,0 +1,450 @@
+{
+ "_source": "Ski Santa Fe's trail report (https://www.skisantafe.com/conditions/lift-trail-report, its list /api/trails), fetched 2026-12-31: every trail with its area and rating",
+ "trails": [
+  [
+   "Adventure Land",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Adventure Land Glade",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Alpine",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Avalanche Bowl",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Azmataz",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Big Rocks Glade",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Bozo",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Bozo's Glade",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Broadway",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Buena Vista Terrain Park",
+   "Upper Mountain",
+   "TerrainPark"
+  ],
+  [
+   "Burro Alley",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Camp Robber",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Central Park",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Chiles Glade",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Chipmunk Corner",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Cody's Glade",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Columbine",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Cornice",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Coyote",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Crossover",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Davey Lane",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Desafio",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Desperado",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Double Eagle V",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Dr. Rich",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Easter Bowl",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Easy Street",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Fall Line",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "First Tracks Glade",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Free Fall",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Gayway",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Harper's Hideout Terrain Park",
+   "Lower Mountain",
+   "TerrainPark"
+  ],
+  [
+   "Highline",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Highline Glade",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "JC",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Little Alpine",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Lobo",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Lower Broadway",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Lower Burro",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Lower Fall Line",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Lower Gayway",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Lower Midland",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Lower Parachute",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Lower Sunnyside",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Lower Thunderbird",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Lower Wizard",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Luge",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Marmot",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Midland",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Molly Hogan",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Muerte",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "North Burn",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Old Burro Runout",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Open Slope",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Parachute",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Pinball Alley",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Pine Flats",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Pipeline",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Pope Snows",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Raven",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Riblet Road",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Richard's Run",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Ripcord",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Ristra",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Roadrunner",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Saddle",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Santa Fe Trail",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Shred or Green Terrain Park",
+   "Lower Mountain",
+   "TerrainPark"
+  ],
+  [
+   "Sierra Cat",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Slalom Slope",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "South Burn",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Spruce Bowl",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Spruce Catwalk",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Sunnyside",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Sunrise",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Sunrise Glade",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Sunset",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "Sunset Bowl",
+   "Upper Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Sunset Glade",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Sunset Trail",
+   "Upper Mountain",
+   "Blue"
+  ],
+  [
+   "T Bird Glade",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Tequila Sunrise Glade",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Thruway",
+   "Lower Mountain",
+   "Green"
+  ],
+  [
+   "Thunderbird",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Upper Broadway",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Upper Midland",
+   "Lower Mountain",
+   "Blue"
+  ],
+  [
+   "Upper Parachute",
+   "Upper Mountain",
+   "Black"
+  ],
+  [
+   "Upper Thunderbird",
+   "Lower Mountain",
+   "Black"
+  ],
+  [
+   "Wizard",
+   "Upper Mountain",
+   "Black"
+  ]
+ ]
+}

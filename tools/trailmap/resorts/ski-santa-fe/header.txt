@@ -1,0 +1,9 @@
+// Ski Santa Fe (Santa Fe, New Mexico), from the resort's current trail map (a PDF of one
+// flattened image, issued in 2024). The lines are the vectors of the 2019-20 PDF of the
+// same artwork, laid on it, read run by run on zoomed crops (names.py) and joined
+// through the printed names. Names are spelled as the resort's trail report does (the
+// map prints Road Runner, Lower Sunny Side and Dr Rich). Ratings are the printed
+// symbols: a green circle, a blue square, a black diamond, two diamonds expert; all
+// agree with the report. The three terrain parks are orange bars without a rating and
+// are shown blue. A run with its symbol and name on the slope and no line is a marker.
+// Areas are the report's. x/y/baseY/width are unused layout fields.
