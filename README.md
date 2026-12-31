@@ -5,13 +5,13 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Eighty-eight resorts so far, 11,174 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Eighty-nine resorts so far, 11,293 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Cannon Mountain, Sunday River,
 Sugarloaf, Snowshoe, Mount Bohemia, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Bridger Bowl, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Bogus Basin, Palisades Tahoe, Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt.
-Hood Meadows, Crystal Mountain, Stevens Pass, 49 Degrees North, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar, Red Mountain,
+Hood Meadows, Crystal Mountain, Stevens Pass, 49 Degrees North, Alyeska, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar, Red Mountain,
 Panorama, Kicking Horse, Fernie, Kimberley, Apex Mountain, Banff Sunshine, Lake Louise, Castle Mountain, Marmot Basin, Nakiska, Mont-Tremblant and Bromont.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
@@ -151,6 +151,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Crystal Mountain | Washington | 122 (76 + 46) | 2 | a vector PDF of strokes and text; its Northway inset image read on crops, the lines routed along the painted ones | `tools/trailmap/resorts/crystal-mountain/regen.sh` |
 | Stevens Pass | Washington | 71 (55 + 16) | 2 | one PDF of two paintings (Front Side, Mill Valley) under strokes and outlined names | `tools/trailmap/resorts/stevens-pass/regen.sh` |
 | 49 Degrees North | Washington | 95 | 1 | the resort's interactive map: an SVG with a group per run between a painting and an image of names, which are read on it; Boothill, only on the downloadable map, laid on from it | `tools/trailmap/resorts/49-degrees-north/regen.sh` |
+| Alyeska | Alaska | 119 | 1 | a vector PDF whose lines are filled outlines drawn whole under their names, live text; names carried on one line cut where the next begins | `tools/trailmap/resorts/alyeska/regen.sh` |
 | Whistler Blackcomb | British Columbia | 231 (209 + 22) | 3 | one PDF read as a main map and two insets | `tools/trailmap/resorts/whistler-blackcomb/regen.sh` |
 | Sun Peaks | British Columbia | 157 (133 + 24) | 2 | a vector PDF of strokes and text, the runs' lines drawn on whole under their names; the West Bowl inset a panel of its own | `tools/trailmap/resorts/sun-peaks/regen.sh` |
 | Revelstoke | British Columbia | 88 (69 + 19) | 2 | a vector PDF of strokes and text over a painting, the lines drawn on whole under their names; the North Bowl inset a panel of its own, its painting from last season's sharper copy | `tools/trailmap/resorts/revelstoke/regen.sh` |
@@ -439,7 +440,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 31,781 of 31,786 points (2026-12-31, all 88 resorts). The five misses are points where
+3. The hover check passes 32,064 of 32,069 points (2026-12-31, all 89 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

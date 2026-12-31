@@ -1,0 +1,485 @@
+{
+ "reviews": {
+  "high-sun-spots": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    44.99,
+    13.83
+   ]
+  },
+  "low-sun-spots": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    47.21,
+    19.72
+   ]
+  },
+  "wedge": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    55.58,
+    21.65
+   ]
+  },
+  "high-silver": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    42.85,
+    22.58
+   ]
+  },
+  "chilkoot-knoll": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.25,
+    26.85
+   ]
+  },
+  "maxs-chute": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    79.73,
+    31.57
+   ]
+  },
+  "zugs-slide": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    17.87,
+    33.1
+   ]
+  },
+  "surprise-gully": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    57.59,
+    33.19
+   ]
+  },
+  "low-shadows": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    66.19,
+    33.87
+   ]
+  },
+  "ruebens-shoulder": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    8.99,
+    34.03
+   ]
+  },
+  "wicks-knoll": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    47.57,
+    38.02
+   ]
+  },
+  "tram-pocket": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    37.42,
+    40.69
+   ]
+  },
+  "chump-change": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    11.96,
+    41.37
+   ]
+  },
+  "knuckles": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    26.91,
+    41.85
+   ]
+  },
+  "the-fan": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    78.25,
+    45.44
+   ]
+  },
+  "facet": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    22.34,
+    46.29
+   ]
+  },
+  "banjo": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    39.15,
+    47.42
+   ]
+  },
+  "chili-dog": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    35.87,
+    48.31
+   ]
+  },
+  "lolos": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    40.62,
+    48.87
+   ]
+  },
+  "marshalls-meadows": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    74.51,
+    50.32
+   ]
+  },
+  "ballroom": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    30.91,
+    51.61
+   ]
+  },
+  "big-doo-doo": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    23.97,
+    53.87
+   ]
+  },
+  "blue-lagoon": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    13.3,
+    53.91
+   ]
+  },
+  "hourglass": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    79.62,
+    55.69
+   ]
+  },
+  "far-meadows": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    90.29,
+    57.38
+   ]
+  },
+  "voluptuous-rolls": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    11.96,
+    60.32
+   ]
+  },
+  "international": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    76.42,
+    62.18
+   ]
+  },
+  "big-dipper": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    29.78,
+    64.27
+   ]
+  },
+  "barnyard": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    12.04,
+    64.52
+   ]
+  },
+  "tiger-trap": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    20.25,
+    64.64
+   ]
+  },
+  "pads-pitch": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    91.89,
+    65.28
+   ]
+  },
+  "tanaka-express": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    89.02,
+    70.81
+   ]
+  },
+  "cabbage-patch": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    75.52,
+    73.39
+   ]
+  },
+  "northwest-passage": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    36.88,
+    79.92
+   ]
+  },
+  "pump-station-3-terrain-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    53.36,
+    85.28
+   ]
+  },
+  "the-refinery-terrain-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    34.84,
+    87.98
+   ]
+  },
+  "north-slope-terrain-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol, a park's on its name",
+   "at": "2026-12-31T15:53:09.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.89,
+    89.88
+   ]
+  }
+ }
+}

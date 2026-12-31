@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's eighty-eight resorts got their overlays, written so the next resort (or the next season of one of
+How the app's eighty-nine resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the eighty-eight resorts settled, so the next ones come out alike:
+What the eighty-nine resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -794,6 +794,7 @@ give the same.
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
 | [Revelstoke](#revelstoke) | PDF strokes and text, each line drawn on whole under its name; an inset of the North Bowl, its painting sharper in last season's PDF; the resort's grooming report | Sun Peaks' settings, no `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends | `regen.sh` | an inset printed coarser than an older edition has it, runs named in parts |
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
+| [Alyeska](#alyeska) | PDF lines as filled outlines, each drawn whole under its names, live text | `pdf_outline_lines.py`, then Bridger Bowl's reading: a point on each line | `lines.py` (`CUTS`), `names.py`, `prepare.py` | one outline carrying up to four names |
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
 | [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
 | [Ski Santa Fe](#ski-santa-fe) | this season's PDF one flattened image; the 2019-20 vector PDF of the artwork: whole strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | a flattened map with an older vector export whose names are outlines |
@@ -2131,6 +2132,31 @@ areas too) · `tools/trailmap/resorts/schweitzer/`.
   shell variable can't start with a digit.
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); every line on its ink (`ink_check.py --reach 1`: bare only
   under names and lifts, and the glades' white dots); hover 283 of 283; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Alyeska
+
+119 trails, 37 of them markers (34 bowls, chutes and glades, three terrain parks) · Alaska · one map · areas: the parts of the mountain the map names in
+large type, and the beginners' lifts · `tools/trailmap/resorts/alyeska/`.
+
+- **Source:** the winter map PDF of December 2024, the newest on the resort's site (plain curl): one page of 1494 x 1224 pt, live text over James
+  Niehues's painting, 3.2 px a point, which is the scale kept. The resort's mountain report still links the 2020 edition's JPEG; another PDF has this
+  map with the summer's. The app shows the mountain without the legend, the notices and the village's lower half.
+- **Lines (`lines.py`):** every stroke is a filled outline, whole under its name: `pdf_outline_lines.py` with the three inks (`--dark black`). It
+  misses only an end that tapers into another line, or stands apart after a letter: Sourdough's two, Chair 3 Road's first and Runway's last
+  are read by points.
+- **One line, several names:** Main Street, Champagne, Weir and Runway are one outline; so are Ego Flats, Corkscrew, Switchback and Klondike;
+  Silvertip and its Face; High Traverse and Max's Traverse; and four more pairs. Each is cut at the fork, or at the foot of another run,
+  beside the next name's symbol (`lines.CUTS`), as OpenStreetMap has them.
+- **No symbol:** Eagle Rock, black by the three black lines that leave South Face for its name (OpenStreetMap has the run from there to Alpine). The
+  other names without one are places, not runs, and left out: Glacier Bowl, Tea Cup Bowl, Picnic Rock, Max's Southwest Face, the creeks,
+  and Shadows and Last Chance Cliffs, permanently closed. A fourth orange pill has no name, nor has the blue link below Hammel Highway.
+- **Ski Back Trail:** a green line under blue letters and a blue square: the symbol counts. The parks have no difficulty: blue, as on other maps.
+- **Truth:** the resort publishes no list of its trails, only a count (50 of 76 open, on 2026-12-31). OpenStreetMap has 92 of the names, some spelled
+  otherwise (Vom Imhof, Jetway, Cheechacko), and rates 90 alike: Max's Traverse is black there, and Tram Pocket partly.
+- **Heights:** Alyeska Peak's and Max's as printed; the others the ground at the top of the tram, Glacier Bowl Express, Ted's Express and Bear
+  Cub Quad (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), on ink but for Eagle Rock's under other names and Ski Back Trail's
+  green (`ink_check.py`); hover 283 of 283; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Northstar
 

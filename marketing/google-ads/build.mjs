@@ -32,7 +32,7 @@ const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Vir
   'Quebec']);
 // states and provinces east to west, for lists in ads (others go last)
 const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'Quebec', 'West Virginia', 'Michigan', 'Minnesota', 'Colorado',
-  'New Mexico', 'Wyoming', 'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'Alberta', 'British Columbia'];
+  'New Mexico', 'Wyoming', 'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'Alberta', 'British Columbia', 'Alaska'];
 
 // budget: dollars a day. West gets the most: it has over twice East's resorts
 const CAMPAIGNS = [
@@ -923,6 +923,21 @@ const RESORT_ADS = {
     ],
     negatives: ['tramway', 'tram tickets', 'aerial tram', 'hiking', 'hike', 'cliff', 'climbing', 'camping', 'campground', 'biking', 'bike', 'summer',
       'cannon beach', 'camera', 'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
+  },
+  alyeska: {
+    short: 'Alyeska',
+    path: 'Alyeska',
+    area: 'the North Face to Max\'s',
+    // never bare "alyeska": the pipeline company
+    names: ['alyeska resort', 'alyeska ski resort', 'mount alyeska', 'girdwood'],
+    keywords: [
+      ['alyeska trail map', 'phrase'],
+      ['alyeska ski map', 'phrase'],
+      ['alyeska ski runs', 'phrase'],
+      ['alyeska north face map', 'phrase'],
+    ],
+    negatives: ['pipeline', 'pipeline service', 'tram tickets', 'aerial tram', 'nordic', 'winner creek', 'hiking', 'hike', 'biking', 'bike', 'summer', 'spa',
+      'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
   },
   'sun-valley': {
     short: 'Sun Valley',

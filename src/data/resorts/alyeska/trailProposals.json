@@ -1,0 +1,663 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "blueberry-hill": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "BLUEBERRY HILL",
+   "note": "its group"
+  },
+  "chair-3-road": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "CHAIR 3 ROAD",
+   "note": "its group"
+  },
+  "cheechako": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "CHEECHAKO",
+   "note": "its group"
+  },
+  "christmas": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "CHRISTMAS",
+   "note": "its group"
+  },
+  "confidence": {
+   "polylines": [
+    78
+   ],
+   "confidence": "high",
+   "mapName": "CONFIDENCE",
+   "note": "its group"
+  },
+  "gummy-worm": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "GUMMY WORM",
+   "note": "its group"
+  },
+  "lower-confidence": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CONFIDENCE",
+   "note": "its group"
+  },
+  "perseverance": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "PERSEVERANCE",
+   "note": "its group"
+  },
+  "rollover": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "ROLLOVER",
+   "note": "its group"
+  },
+  "sitzmark-run": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "SITZMARK RUN",
+   "note": "its group"
+  },
+  "ski-back-trail": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "SKI BACK TRAIL",
+   "note": "its group"
+  },
+  "dons-run": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "DON'S RUN",
+   "note": "its group"
+  },
+  "klondike-cut-off": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "KLONDIKE CUT-OFF",
+   "note": "its group"
+  },
+  "lower-race-trail": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "LOWER RACE TRAIL",
+   "note": "its group"
+  },
+  "lower-von-imhof": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "LOWER VON IMHOF",
+   "note": "its group"
+  },
+  "slot": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "SLOT",
+   "note": "its group"
+  },
+  "sourdough": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SOURDOUGH",
+   "note": "its group"
+  },
+  "steilhang": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "STEILHANG",
+   "note": "its group"
+  },
+  "upper-race-trail": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RACE TRAIL",
+   "note": "its group"
+  },
+  "upper-von-imhof": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "UPPER VON IMHOF",
+   "note": "its group"
+  },
+  "autobahn": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "AUTOBAHN",
+   "note": "its group"
+  },
+  "christmas-chute": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "CHRISTMAS CHUTE",
+   "note": "its group"
+  },
+  "chucks-traverse": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "CHUCK'S TRAVERSE",
+   "note": "its group"
+  },
+  "gun-barrel": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "GUN BARREL",
+   "note": "its group"
+  },
+  "home-stretch": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "HOME STRETCH",
+   "note": "its group"
+  },
+  "jays-way": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "JAY'S WAY",
+   "note": "its group"
+  },
+  "jims-branch": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "JIM'S BRANCH",
+   "note": "its group"
+  },
+  "little-dipper": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DIPPER",
+   "note": "its group"
+  },
+  "money-1": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MONEY 1",
+   "note": "its group"
+  },
+  "money-2": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MONEY 2",
+   "note": "its group"
+  },
+  "new-years-chute": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "NEW YEAR'S CHUTE",
+   "note": "its group"
+  },
+  "north-star": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "NORTH STAR",
+   "note": "its group"
+  },
+  "pandora": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "PANDORA",
+   "note": "its group"
+  },
+  "ragdoll": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "RAGDOLL",
+   "note": "its group"
+  },
+  "short-cut": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SHORT CUT",
+   "note": "its group"
+  },
+  "spider-bite": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SPIDER BITE",
+   "note": "its group"
+  },
+  "west-line": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "WEST LINE",
+   "note": "its group"
+  },
+  "wyatts-burp": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "WYATT'S BURP",
+   "note": "its group"
+  },
+  "alpine": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "ALPINE",
+   "note": "its group"
+  },
+  "bear-trap": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "BEAR TRAP",
+   "note": "its group"
+  },
+  "black-friday": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "BLACK FRIDAY",
+   "note": "its group"
+  },
+  "brown-shorts": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "BROWN SHORTS",
+   "note": "its group"
+  },
+  "champagne": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "CHAMPAGNE",
+   "note": "its group"
+  },
+  "chilkoot-ridge": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "CHILKOOT RIDGE",
+   "note": "its group"
+  },
+  "citation": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "CITATION",
+   "note": "its group"
+  },
+  "denali": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "DENALI",
+   "note": "its group"
+  },
+  "dogleg": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "DOGLEG",
+   "note": "its group"
+  },
+  "eagle-rock": {
+   "polylines": [
+    43,
+    44,
+    45
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE ROCK",
+   "note": "its group"
+  },
+  "ego-flats": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "EGO FLATS",
+   "note": "its group"
+  },
+  "gails-gully": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "GAIL'S GULLY",
+   "note": "its group"
+  },
+  "gear-jammer": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "GEAR JAMMER",
+   "note": "its group"
+  },
+  "hammel-highway": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "HAMMEL HIGHWAY",
+   "note": "its group"
+  },
+  "jettway": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "JETTWAY",
+   "note": "its group"
+  },
+  "main-street": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "MAIN STREET",
+   "note": "its group"
+  },
+  "mambo": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "MAMBO",
+   "note": "its group"
+  },
+  "mighty-mite": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "MIGHTY MITE",
+   "note": "its group"
+  },
+  "peel-off": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "PEEL OFF",
+   "note": "its group"
+  },
+  "prospector": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR",
+   "note": "its group"
+  },
+  "ptarmigan-gully": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "PTARMIGAN GULLY",
+   "note": "its group"
+  },
+  "runway": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "RUNWAY",
+   "note": "its group"
+  },
+  "silvertip": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SILVERTIP",
+   "note": "its group"
+  },
+  "silvertip-face": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SILVERTIP FACE",
+   "note": "its group"
+  },
+  "south-edge": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH EDGE",
+   "note": "its group"
+  },
+  "south-face": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH FACE",
+   "note": "its group"
+  },
+  "spoon-line": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SPOON LINE",
+   "note": "its group"
+  },
+  "trapline": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "TRAPLINE",
+   "note": "its group"
+  },
+  "weir": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "WEIR",
+   "note": "its group"
+  },
+  "white-friday": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "WHITE FRIDAY",
+   "note": "its group"
+  },
+  "corkscrew": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "CORKSCREW",
+   "note": "its group"
+  },
+  "klondike": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "KLONDIKE",
+   "note": "its group"
+  },
+  "maxs-traverse": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "MAX'S TRAVERSE",
+   "note": "its group"
+  },
+  "switchback": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "SWITCHBACK",
+   "note": "its group"
+  },
+  "tanaka-cat-road": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "TANAKA CAT ROAD",
+   "note": "its group"
+  },
+  "tanaka-hill": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "TANAKA HILL",
+   "note": "its group"
+  },
+  "waterfall": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "WATERFALL",
+   "note": "its group"
+  },
+  "alyeska-chute": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "ALYESKA CHUTE",
+   "note": "its group"
+  },
+  "center-ridge": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "CENTER RIDGE",
+   "note": "its group"
+  },
+  "fast-boy": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "FAST BOY",
+   "note": "its group"
+  },
+  "high-traverse": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "HIGH TRAVERSE",
+   "note": "its group"
+  },
+  "saddle": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SADDLE",
+   "note": "its group"
+  },
+  "slow-boy-1": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SLOW BOY 1",
+   "note": "its group"
+  },
+  "slow-boy-2": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "SLOW BOY 2",
+   "note": "its group"
+  }
+ }
+}

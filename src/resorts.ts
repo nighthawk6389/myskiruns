@@ -256,6 +256,8 @@ export const RESORTS: ResortEntry[] = [
   ], ['Omni Mount Washington Resort', 'Mount Washington Resort', 'Mount Rosebrook', 'West Mountain', 'Mount Stickney', 'Carroll', 'Twin Mountain', 'White Mountains']),
   oneMap('cannon', 'Cannon Mountain', 'New Hampshire', () => import('./data/resorts/cannon/trails'), () => import('./data/resorts/cannon/trailPaths.json'),
     ['Cannon', 'Mittersill', 'Tuckerbrook', 'Front Five', 'Franconia Notch', 'Franconia', 'White Mountains', 'NH']),
+  oneMap('alyeska', 'Alyeska', 'Alaska', () => import('./data/resorts/alyeska/trails'), () => import('./data/resorts/alyeska/trailPaths.json'),
+    ['Alyeska Resort', 'Mount Alyeska', 'Girdwood', 'Anchorage', 'Chugach', 'AK']),
   panels('sun-valley', 'Sun Valley', 'Idaho', () => import('./data/resorts/sun-valley/trails'), [
     { id: 'bald-mountain', name: 'Bald Mountain', paths: () => import('./data/resorts/sun-valley/panels/bald-mountain/trailPaths.json') },
     { id: 'dollar-mountain', name: 'Dollar Mountain', paths: () => import('./data/resorts/sun-valley/panels/dollar-mountain/trailPaths.json') },

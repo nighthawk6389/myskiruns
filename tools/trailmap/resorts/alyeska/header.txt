@@ -1,0 +1,6 @@
+// Alyeska (Girdwood, Alaska), from its winter trail map PDF of December 2024, the newest on its site. The
+// lines are the PDF's own outlined strokes, read run by run on zoomed crops (names.py). Names are spelled as
+// the map prints them. Ratings are the printed symbols: a green circle, a blue square, a black diamond, two
+// diamonds expert. Eagle Rock has none: black, as the lines that lead to it. The terrain parks have no
+// difficulty: blue, as other maps' parks. Areas are the map's own names for the parts of the mountain, and
+// the beginners' lifts. x/y/baseY/width are unused layout fields.
