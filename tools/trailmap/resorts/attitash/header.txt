@@ -1,0 +1,8 @@
+// Attitash Mountain Resort (Bartlett, New Hampshire), from its 2025-26 trail map, the one on its trail map page. That
+// image is flat; the lines are the 2023-24 web export's of the same drawing, laid on it, with the few drawn since (lines.py),
+// read run by run on zoomed crops (names.py). The four glades have a sign and no line: a marker.
+// Names are spelled as the map prints them, with U., M. and L. written out as in the resort's trail report (report.json);
+// Ptarmigan Park, a park sign with no name on the map, is the report's. Ratings are the printed symbols: a green circle, a
+// blue square, a black diamond; the glades', whose signs have none, are the report's. It has the same for every run. Terrain
+// parks are shown blue. Areas are the report's two peaks.
+// x/y/baseY/width are unused layout fields.

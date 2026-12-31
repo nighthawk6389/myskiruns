@@ -117,6 +117,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'blue-sky', name: 'Blue Sky Basin', paths: () => import('./data/resorts/vail/panels/blue-sky/trailPaths.json') },
   ]),
   oneMap('hunter', 'Hunter Mountain', 'New York', () => import('./data/resorts/hunter/trails'), () => import('./data/resorts/hunter/trailPaths.json')),
+  oneMap('attitash', 'Attitash', 'New Hampshire', () => import('./data/resorts/attitash/trails'), () => import('./data/resorts/attitash/trailPaths.json'),
+    ['Attitash Mountain', 'Bear Peak', 'Bartlett', 'North Conway', 'Mount Washington Valley', 'NH']),
   oneMap('wildcat', 'Wildcat Mountain', 'New Hampshire', () => import('./data/resorts/wildcat/trails'), () => import('./data/resorts/wildcat/trailPaths.json')),
   oneMap('sunday-river', 'Sunday River', 'Maine', () => import('./data/resorts/sunday-river/trails'), () => import('./data/resorts/sunday-river/trailPaths.json')),
   oneMap('sugarloaf', 'Sugarloaf', 'Maine', () => import('./data/resorts/sugarloaf/trails'), () => import('./data/resorts/sugarloaf/trailPaths.json')),

@@ -1,0 +1,616 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "alley-way": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "ALLEY WAY",
+   "note": "its group"
+  },
+  "ammonoosuc": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "AMMONOOSUC",
+   "note": "its group"
+  },
+  "bear-notch-pass": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "BEAR NOTCH PASS",
+   "note": "its group"
+  },
+  "bear-right": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "BEAR RIGHT",
+   "note": "its group"
+  },
+  "carrigan": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "CARRIGAN",
+   "note": "its group"
+  },
+  "cathedral": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "CATHEDRAL",
+   "note": "its group"
+  },
+  "chickens-option": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "CHICKEN'S OPTION",
+   "note": "its group"
+  },
+  "councilors-run": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "COUNCILOR'S RUN",
+   "note": "its group"
+  },
+  "farther-out": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "FARTHER OUT",
+   "note": "its group"
+  },
+  "grandstand": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "GRANDSTAND",
+   "note": "its group"
+  },
+  "hall-street": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "HALL STREET",
+   "note": "its group"
+  },
+  "homeward-bound": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "HOMEWARD BOUND",
+   "note": "its group"
+  },
+  "humphreys-ledge": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "HUMPHREY'S LEDGE",
+   "note": "its group"
+  },
+  "hunky-dory": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "HUNKY DORY",
+   "note": "its group"
+  },
+  "idiots-option": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "IDIOT'S OPTION",
+   "note": "its group"
+  },
+  "inside-out": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "INSIDE OUT",
+   "note": "its group"
+  },
+  "lower-far-out": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FAR OUT",
+   "note": "its group"
+  },
+  "lower-highway": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HIGHWAY",
+   "note": "its group"
+  },
+  "lower-ptarmigan": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PTARMIGAN",
+   "note": "its group"
+  },
+  "lower-saco": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SACO",
+   "note": "its group"
+  },
+  "middle-highway": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE HIGHWAY",
+   "note": "its group"
+  },
+  "middle-ptarmigan": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE PTARMIGAN",
+   "note": "its group"
+  },
+  "middle-saco": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE SACO",
+   "note": "its group"
+  },
+  "moat": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "MOAT",
+   "note": "its group"
+  },
+  "northwest-passage": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "NORTHWEST PASSAGE",
+   "note": "its group"
+  },
+  "ptarmigan-park": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "PTARMIGAN PARK",
+   "note": "its group"
+  },
+  "snowbelt": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "SNOWBELT",
+   "note": "its group"
+  },
+  "spillway": {
+   "polylines": [
+    30,
+    31
+   ],
+   "confidence": "high",
+   "mapName": "SPILLWAY",
+   "note": "its group"
+  },
+  "stony-brook": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "STONY BROOK",
+   "note": "its group"
+  },
+  "stony-brook-bypass": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "STONY BROOK BYPASS",
+   "note": "its group"
+  },
+  "straight-shot": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "STRAIGHT SHOT",
+   "note": "its group"
+  },
+  "thads-choice": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "THAD'S CHOICE",
+   "note": "its group"
+  },
+  "the-learning-center": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "THE LEARNING CENTER",
+   "note": "its group"
+  },
+  "tightrope": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "TIGHTROPE",
+   "note": "its group"
+  },
+  "tims": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "TIM'S",
+   "note": "its group"
+  },
+  "turkey-chute": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "TURKEY CHUTE",
+   "note": "its group"
+  },
+  "upper-far-out": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "UPPER FAR OUT",
+   "note": "its group"
+  },
+  "upper-highway": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HIGHWAY",
+   "note": "its group"
+  },
+  "upper-ptarmigan": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "UPPER PTARMIGAN",
+   "note": "its group"
+  },
+  "upper-saco": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SACO",
+   "note": "its group"
+  },
+  "white-horse": {
+   "polylines": [
+    28,
+    29
+   ],
+   "confidence": "high",
+   "mapName": "WHITE HORSE",
+   "note": "its group"
+  },
+  "wilfreds-gawm": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "WILFRED'S GAWM",
+   "note": "its group"
+  },
+  "arcade": {
+   "polylines": [
+    52,
+    53
+   ],
+   "confidence": "high",
+   "mapName": "ARCADE",
+   "note": "its group"
+  },
+  "avenger": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "AVENGER",
+   "note": "its group"
+  },
+  "barksville-glade": {
+   "noLine": true,
+   "label": [
+    57.04,
+    65.61
+   ],
+   "confidence": "high"
+  },
+  "bear-necessity": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "BEAR NECESSITY",
+   "note": "its group"
+  },
+  "bearback": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "BEARBACK",
+   "note": "its group"
+  },
+  "bearfoot": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "BEARFOOT",
+   "note": "its group"
+  },
+  "bearfoot-creek-trail": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "BEARFOOT CREEK TRAIL",
+   "note": "its group"
+  },
+  "billys-bbq": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "BILLY'S BBQ",
+   "note": "its group"
+  },
+  "blueberry-lane": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "BLUEBERRY LANE",
+   "note": "its group"
+  },
+  "broken-arrow-glade": {
+   "noLine": true,
+   "label": [
+    89.24,
+    53.04
+   ],
+   "confidence": "high"
+  },
+  "bumper": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "BUMPER",
+   "note": "its group"
+  },
+  "chilly-mac": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "CHILLY MAC",
+   "note": "its group"
+  },
+  "crawford-path": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "CRAWFORD PATH",
+   "note": "its group"
+  },
+  "cubs-cut": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "CUB'S CUT",
+   "note": "its group"
+  },
+  "hotel-way": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "HOTEL WAY",
+   "note": "its group"
+  },
+  "illusion": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "ILLUSION",
+   "note": "its group"
+  },
+  "kachina-falls": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "KACHINA FALLS",
+   "note": "its group"
+  },
+  "lift-line": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "LIFT LINE",
+   "note": "its group"
+  },
+  "lower-morning-star": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MORNING STAR",
+   "note": "its group"
+  },
+  "lumberyard-glade": {
+   "noLine": true,
+   "label": [
+    63.83,
+    68.12
+   ],
+   "confidence": "high"
+  },
+  "middle-kachina": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE KACHINA",
+   "note": "its group"
+  },
+  "moonbeam": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "MOONBEAM",
+   "note": "its group"
+  },
+  "morning-star": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "MORNING STAR",
+   "note": "its group"
+  },
+  "mythmaker": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "MYTHMAKER",
+   "note": "its group"
+  },
+  "pinball-alley": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "PINBALL ALLEY",
+   "note": "its group"
+  },
+  "quiver": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "QUIVER",
+   "note": "its group"
+  },
+  "quiver-glade": {
+   "noLine": true,
+   "label": [
+    68.46,
+    63.76
+   ],
+   "confidence": "high"
+  },
+  "ski-way": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "SKI WAY",
+   "note": "its group"
+  },
+  "ski-ball": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SKI-BALL",
+   "note": "its group"
+  },
+  "snow-dancer": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "SNOW DANCER",
+   "note": "its group"
+  },
+  "tilt": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "TILT",
+   "note": "its group"
+  },
+  "trillium": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "TRILLIUM",
+   "note": "its group"
+  },
+  "upper-kachina": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "UPPER KACHINA",
+   "note": "its group"
+  },
+  "wandering-skis": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "WANDERING SKIS",
+   "note": "its group"
+  }
+ }
+}

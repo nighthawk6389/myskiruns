@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's ninety-two resorts got their overlays, written so the next resort (or the next season of one of
+How the app's ninety-three resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -203,7 +203,7 @@ don't match names to pieces. Number the lines on tiles (`line_tiles.py`), read e
 `names.py`, and let `join_names.py` draw them on through the letters. The same reading does where the lines run whole under the names (Bogus Basin, Wolf Creek):
 each run is then one line, or a few to be joined.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Ski Santa Fe, Angel Fire, Apex; Deer Valley's web export on its print)
+### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Ski Santa Fe, Angel Fire, Apex, Attitash; Deer Valley's web export on its print)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the ninety-two resorts settled, so the next ones come out alike:
+What the ninety-three resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -741,6 +741,7 @@ give the same.
 | [Vail](#vail) | three raster paintings | `raster_lines.py`, review tiles | `regen.sh` (points) | a raster-only map |
 | [Hunter Mountain](#hunter-mountain) | PDF strokes and text | `pdf_resort.py` | `regen.sh` | a PDF of strokes and text |
 | [Wildcat Mountain](#wildcat-mountain) | older export's strokes and text | `pdf_resort.py`, one line for several runs | `regen.sh` | an older export on this season's image |
+| [Attitash](#attitash) | this season's map a flat image (4990 px on the CDN); a 2023-24 web export with every line a stroke, names outlined | the strokes laid on the image, the few new lines traced; Apex's `join_names.py` | `lines.py`, `names.py`, `prepare.py` | an older export with strokes but no text |
 | [Sunday River](#sunday-river) | PDF strokes, glyph names, insets | `pdf_resort.py` | `regen.sh` | glyph names, insets at other scales |
 | [Sugarloaf](#sugarloaf) | this season's PDF flattened; last season's strokes, glyph names, key circles, raster inset | `pdf_resort.py` | `regen.sh` | numbered key circles |
 | [Smugglers' Notch](#smugglers-notch) | glyph names on label boxes, leader lines | `pdf_resort.py` | `regen.sh` | label boxes and leaders |
@@ -1150,6 +1151,29 @@ and text** (`resort.py`, `decisions.py`, `header.txt`, `regen.sh`, all run by `p
   4 pt, preferring the symbol's colour; a piece from one name's text to the next name's symbol belongs to the first;
   then continuations. 127 of 129 pieces named so; 2 settled on crops; 66 stretches through the names.
 - **Checked:** crops, symbol audit; hover 202/202.
+
+## Attitash
+
+76 trails, four of them markers (glades) · New Hampshire · one map · areas: the two peaks its trail report lists the runs under · `tools/trailmap/resorts/attitash/`.
+
+- **Source:** the 2025-26 map, still the one on attitash.com's trail map page. Its PDF is flat; Vail Resorts' image server has the picture at 4990 px across
+  (`20251226_AT_winter-trail_map_001`, with `fmt=png-alpha&wid=4990`), sharper than the PDF's. skimap.org has the 2023-24 map's web export (map 25217) with
+  every line a stroke and the names outlined.
+- **Lines (`lines.py`):** that export's strokes laid on the image, a median of 0.22 px off its painted lines. Two things are new since: Hunky Dory's two
+  short lines and the top of Arcade, traced by the middle of their ink. A stroke drawn twice and two stubs under Arcade are dropped.
+- **Names:** `join_names.py`, read on numbered tiles (`names.py`), as on Apex. A first part is turned by the nearest ends, wrong for Middle Highway's bend: points down its name settle it (Red
+  Lodge's Drainage). Middle Ptarmigan, Carrigan and Snowbelt have a dash of line or none: the stretch along the name.
+- **Whose line:** by OpenStreetMap (`osm_check.py topo`): Tightrope ends at Upper Far Out, where Spillway takes over; Upper, Middle and Lower Highway meet at
+  Middle Ptarmigan and at Grandstand. `names.py` lists them.
+- **Parks:** Arcade and Ski-Ball are orange pills with a name, shown blue. The pill by Attitash Lodge has none: it is the one park on that peak, and
+  the report has one there, Ptarmigan Park.
+- **Glades:** a brown sign without a rating, no line: markers, rated as in the report (Barksville blue, the other three black).
+- **Names:** the map's, with U., M., L. and St. written out: Stony Brook, Wilfred's Gawm, Snow Dancer, Cub's Cut and Crawford Path, where the report has Stoney
+  Brook, Wildfred's Gawm, Snowdancer, Cubs Cut and Crawfords Path.
+- **Truth:** the trail report (`report.json`) has the same 76 runs, every rating the same. OpenStreetMap has 69 of them and rates four otherwise, in whole or part: Bear Notch
+  Pass, Upper Far Out, Barksville Glade and Illusion.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 220/220; the app check; a rebuild from an empty work folder, byte for
+  byte.
 
 ## Wildcat Mountain
 

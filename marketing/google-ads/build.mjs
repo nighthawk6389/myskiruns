@@ -130,6 +130,18 @@ const RESORT_ADS = {
     names: ['hunter mountain'],
     negatives: ['fire tower', 'spruceton', 'devils path'],
   },
+  attitash: {
+    short: 'Attitash',
+    path: 'Attitash',
+    area: 'Attitash and Bear Peak',
+    names: ['attitash', 'attitash mountain', 'attitash bear peak'],
+    keywords: [
+      ['attitash ski runs', 'phrase'],
+      ['north conway ski map', 'phrase'],
+    ],
+    negatives: ['alpine slide', 'mountain coaster', 'water park', 'hiking', 'hike', 'biking', 'bike', 'summer', 'wedding', 'mountain village', 'condo', 'timeshare',
+      'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
+  },
   wildcat: {
     short: 'Wildcat',
     path: 'Wildcat',
