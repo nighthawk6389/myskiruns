@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's eighty-four resorts got their overlays, written so the next resort (or the next season of one of
+How the app's eighty-five resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -200,7 +200,7 @@ outside their clip (last season's names left in the file: drop them), names on l
 
 A map whose every line stops at its run's name and goes on after it, whether outlines (Purgatory) or strokes (Ski Santa Fe, Apex):
 don't match names to pieces. Number the lines on tiles (`line_tiles.py`), read each run's own from the top down into a
-`names.py`, and let `join_names.py` draw them on through the letters. The same reading does where the lines run whole under the names (Bogus Basin):
+`names.py`, and let `join_names.py` draw them on through the letters. The same reading does where the lines run whole under the names (Bogus Basin, Wolf Creek):
 each run is then one line, or a few to be joined.
 
 ### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Ski Santa Fe, Angel Fire, Apex; Deer Valley's web export on its print)
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the eighty-four resorts settled, so the next ones come out alike:
+What the eighty-five resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -804,6 +804,7 @@ give the same.
 | [Kimberley](#kimberley) | one vector PDF, its lines filled outlines; runs named only by the number in their symbol; a low-resolution painting; the grooming report a PDF | Fernie's route on one panel, the digits read by shape, the painting from an older PDF | `prepare.py`, `letters.json`, `reports/rcr_grooming_pdf.py` | numbered maps in vectors; Resorts of the Canadian Rockies hills |
 | [Apex Mountain](#apex-mountain) | the newest PDF printed flat; the year before's of the same drawing: whole 1 pt strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py` | two PDFs of one drawing, only the older with live lines |
 | [Bogus Basin](#bogus-basin) | one large vector PDF: strokes whole under outlined names, cat tracks as bands of arrows | A's strokes, Purgatory's reading | `lines.py`, `names.py`, `prepare.py` | cat tracks drawn as tiles; names over unbroken lines |
+| [Wolf Creek](#wolf-creek) | one vector PDF: strokes whole under live text; over half its names on no line | Bogus Basin's | `lines.py`, `names.py`, `prepare.py` | lines that lost their names, read on the resort's older maps; names above a ridge with no symbol |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Lake Louise](#lake-louise) | two JPEGs of about 1,900 px, the front and the back; every run a number in its symbol, and the resort's own numbered run list | the map read on numbered crops (`names.py`), the lines routed; two panels | `regen.sh` | small images with numbered runs and a list to check them against |
 | [Castle Mountain](#castle-mountain) | two 7200 px JPEGs of two aerial photographs each, lines 5 to 14 px wide, two photographs partly dimmed | SilverStar's reading and routing at the images' own size | `prepare.py`, `check_lines.py`, `snow_report.py` | a colour's dimmed tone needs its own ink; one line with two names cut by the master plan's heights |
@@ -2477,6 +2478,35 @@ Colorado Couloir · areas: the map's two sides, the beginner area, the Couloir l
 - **Rebuild:** `tools/trailmap/resorts/purgatory/regen.sh` (`IMAGES=1` for the images).
 - **Checked:** every overlay on 2.2x tiles of the main map and 1.15x of the Couloir's (`overlay_tiles.py`); `trail_gaps.py`;
   hover 375/375; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Wolf Creek
+
+152 trails (7 of them named glades), 86 of them with no line · Colorado · one map · areas: the grooming report's four bases and the ridge ·
+`tools/trailmap/resorts/wolf-creek/`.
+
+- **Source:** the PDF of January 27, 2026 on the resort's area maps page (plain curl): a 2592 x 901 pt page, strokes and text over a 3,741 px
+  painting. An upload of August 2026 is the same file. The resort's 10,800 px JPEG looked like a sharper painting and is not: the same one enlarged
+  (compare a crop, not the pixel counts). The older maps' copies are smaller.
+- **Lines:** strokes drawn whole under their names, solid and dashed: Bogus Basin's way (`line_tiles.py`, `names.py`, `join_names.py`). Five stop at
+  their name and are carried through it. Four strokes carry two runs each: cut in `lines.CUTS` where the second begins.
+- **Lines that lost their names:** this map keeps the lines and squares of Muskrat Ramble, Pitch's Gate and Nova and prints no names on them. The
+  resort's own 2019-20 and 2023 maps (still on its site) print them, and the grooming report lists all three. Compare a map with its older editions
+  before leaving a line unnamed.
+- **A way of two colours under one name:** Camino Del Monte Sol and Gun Barrel (black, then blue) and Powder Puff (blue, then green: the report's
+  Upper and Lower Powder Puff). One run each, rated by the symbol at the name.
+- **Names above the ridge:** two rows of names stand over the boundary, each over its way in. Two stand over a line; the rest are markers at the
+  name's foot. With no symbol of their own they take the one of the terrain below: EX over the Knife Ridge, a black diamond over the bowls by The Summit.
+- **Waterfall Area:** nine names share its one EX. Little Moka, Birdy Bird, Bamboo and Spooner Hill have no symbol near them: black, OpenStreetMap's
+  rating.
+- **Glory Hole** is two places, the black bowl and the blue run below it: the bowl is Glory Hole (Bowl) in the app.
+- **Left out:** Knife Ridge Staircase (the steel stairs up to the ridge), the Igloo Maintenance Building, the rail park, the avalanche gates' numbers,
+  the uphill route, Nordic Access and the cross country loops.
+- **Truth:** the grooming report has only the 48 groomed runs, 44 of them named here. It rates four otherwise: Coyote Park Trail, Feather Duster and
+  Silver Streak blue, A-Way green. OpenStreetMap has 137 of the 152 by name: 129 rated alike, and four otherwise (Coyote Park Trail, Feather Duster
+  and Serendipity blue, Pitch's Glade black); the other four are the two Glory Holes, Gun Barrel and
+  Powder Puff, which it has in both colours too.
+- **Heights:** Alberta Peak's and The Summit's are printed; Alberta Lift's, Raven's and Nova's tops from the ground (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 284/284; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Taos Ski Valley
 

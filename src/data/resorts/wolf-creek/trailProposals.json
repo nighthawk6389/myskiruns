@@ -1,0 +1,593 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "lettered-glades": {
+   "noLine": true,
+   "label": [
+    17.48,
+    19.88
+   ],
+   "confidence": "high"
+  },
+  "staircase-glades": {
+   "noLine": true,
+   "label": [
+    40.12,
+    17.95
+   ],
+   "confidence": "high"
+  },
+  "bankshot": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "BANKSHOT",
+   "note": "its group"
+  },
+  "c-elliott-parkway": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "C. ELLIOTT PARKWAY",
+   "note": "its group"
+  },
+  "camino-del-monte-sol": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "CAMINO DEL MONTE SOL",
+   "note": "its group"
+  },
+  "coyote-park-trail": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "COYOTE PARK TRAIL",
+   "note": "its group"
+  },
+  "engelmann-glades": {
+   "noLine": true,
+   "label": [
+    57.23,
+    74.36
+   ],
+   "confidence": "high"
+  },
+  "erikas-glades": {
+   "noLine": true,
+   "label": [
+    12.07,
+    30.04
+   ],
+   "confidence": "high"
+  },
+  "exit-strategy": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "EXIT STRATEGY",
+   "note": "its group"
+  },
+  "feather-duster": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "FEATHER DUSTER",
+   "note": "its group"
+  },
+  "flim-flam": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "FLIM FLAM",
+   "note": "its group"
+  },
+  "keiths-glades": {
+   "noLine": true,
+   "label": [
+    19.61,
+    42.12
+   ],
+   "confidence": "high"
+  },
+  "laverty-lane": {
+   "polylines": [
+    1,
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LAVERTY LANE",
+   "note": "its group"
+  },
+  "little-bankshot": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE BANKSHOT",
+   "note": "its group"
+  },
+  "looky-loo": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LOOKY LOO",
+   "note": "its group"
+  },
+  "lower-feather-duster": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FEATHER DUSTER",
+   "note": "its group"
+  },
+  "orions-beltway": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "ORION'S BELTWAY",
+   "note": "its group"
+  },
+  "park-avenue": {
+   "polylines": [
+    7,
+    8
+   ],
+   "confidence": "high",
+   "mapName": "PARK AVENUE",
+   "note": "its group"
+  },
+  "pitchs-glade": {
+   "noLine": true,
+   "label": [
+    43.66,
+    45.21
+   ],
+   "confidence": "high"
+  },
+  "swonderful": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "S'WONDERFUL",
+   "note": "its group"
+  },
+  "sasquatch": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "SASQUATCH",
+   "note": "its group"
+  },
+  "schuss-boom": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SCHUSS BOOM!",
+   "note": "its group"
+  },
+  "sleeping-beauty-glades": {
+   "noLine": true,
+   "label": [
+    9.03,
+    24.54
+   ],
+   "confidence": "high"
+  },
+  "tail-spin": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "TAIL SPIN",
+   "note": "its group"
+  },
+  "whoopsie": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "WHOOPSIE",
+   "note": "its group"
+  },
+  "alberta-face": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "ALBERTA FACE",
+   "note": "its group"
+  },
+  "apollo-landing": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "APOLLO LANDING",
+   "note": "its group"
+  },
+  "bonanza-crossover": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA CROSSOVER",
+   "note": "its group"
+  },
+  "bonanza-trail": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA TRAIL",
+   "note": "its group"
+  },
+  "caterpillar": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "CATERPILLAR",
+   "note": "its group"
+  },
+  "charisma-crossover": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "CHARISMA CROSSOVER",
+   "note": "its group"
+  },
+  "criss-cross": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "CRISS CROSS",
+   "note": "its group"
+  },
+  "divide-trail": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "DIVIDE TRAIL",
+   "note": "its group"
+  },
+  "glory-hole": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "GLORY HOLE",
+   "note": "its group"
+  },
+  "grizzly": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY",
+   "note": "its group"
+  },
+  "kaa": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "KAA",
+   "note": "its group"
+  },
+  "legs": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LEGS",
+   "note": "its group"
+  },
+  "lower-navajo-trail": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NAVAJO TRAIL",
+   "note": "its group"
+  },
+  "lower-treasure": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TREASURE",
+   "note": "its group"
+  },
+  "lower-windjammer": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WINDJAMMER",
+   "note": "its group"
+  },
+  "muskrat-ramble": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "MUSKRAT RAMBLE",
+   "note": "its group"
+  },
+  "navajo-trail": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "NAVAJO TRAIL",
+   "note": "its group"
+  },
+  "pitchs-gate": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "PITCH'S GATE",
+   "note": "its group"
+  },
+  "powder-puff": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "POWDER PUFF",
+   "note": "its group"
+  },
+  "quick-silver": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "QUICK SILVER",
+   "note": "its group"
+  },
+  "rockn-robin": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "ROCK'N ROBIN",
+   "note": "its group"
+  },
+  "scrambler": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "SCRAMBLER",
+   "note": "its group"
+  },
+  "silver-streak": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SILVER STREAK",
+   "note": "its group"
+  },
+  "star-wars": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "STAR WARS",
+   "note": "its group"
+  },
+  "summer-day": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SUMMER DAY",
+   "note": "its group"
+  },
+  "tranquility": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "TRANQUILITY",
+   "note": "its group"
+  },
+  "treasure-falls": {
+   "polylines": [
+    34,
+    35
+   ],
+   "confidence": "high",
+   "mapName": "TREASURE FALLS",
+   "note": "its group"
+  },
+  "windjammer": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "WINDJAMMER",
+   "note": "its group"
+  },
+  "4x4": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "4X4",
+   "note": "its group"
+  },
+  "bunny-hop": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "BUNNY HOP",
+   "note": "its group"
+  },
+  "caution-corner": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "CAUTION CORNER",
+   "note": "its group"
+  },
+  "charisma": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "CHARISMA",
+   "note": "its group"
+  },
+  "easy-out": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "EASY OUT",
+   "note": "its group"
+  },
+  "gun-barrel": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "GUN BARREL",
+   "note": "its group"
+  },
+  "kelly-boyce-trail": {
+   "polylines": [
+    57,
+    58
+   ],
+   "confidence": "high",
+   "mapName": "KELLY BOYCE TRAIL",
+   "note": "its group"
+  },
+  "snow-shoe": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SNOW SHOE",
+   "note": "its group"
+  },
+  "thumper": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "THUMPER",
+   "note": "its group"
+  },
+  "turnpike": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "TURNPIKE",
+   "note": "its group"
+  },
+  "a-way": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "A-WAY",
+   "note": "its group"
+  },
+  "ditto": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "DITTO",
+   "note": "its group"
+  },
+  "flora": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "FLORA",
+   "note": "its group"
+  },
+  "foxy": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "FOXY",
+   "note": "its group"
+  },
+  "lunch-run": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "LUNCH RUN",
+   "note": "its group"
+  },
+  "nova": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "NOVA",
+   "note": "its group"
+  },
+  "okey-dokey": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "OKEY DOKEY",
+   "note": "its group"
+  },
+  "sparkle": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "SPARKLE",
+   "note": "its group"
+  },
+  "spencers-run": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "SPENCER'S RUN",
+   "note": "its group"
+  },
+  "susans": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "SUSAN'S",
+   "note": "its group"
+  }
+ }
+}

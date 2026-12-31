@@ -1,0 +1,8 @@
+// Wolf Creek (Pagosa Springs, Colorado), from its trail map PDF of January 27, 2026, the one on its area
+// maps page. The lines are the PDF's own vectors, read run by run on zoomed crops (names.py). Names are
+// spelled as the map prints them; Muskrat Ramble, Pitch's Gate and Nova, whose lines this map leaves
+// without a name, are the grooming report's (report.json) and the resort's older maps'. Ratings are the
+// printed symbols: a green circle, a blue square, a black square or diamond, EX (two diamonds) expert. The
+// grooming report rates four otherwise: Coyote Park Trail, Feather Duster and Silver Streak blue, A-Way
+// green; it has Powder Puff's lower half apart, green. Areas are its base areas, and the hike-to ridge.
+// x/y/baseY/width are unused layout fields.

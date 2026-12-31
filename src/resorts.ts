@@ -204,6 +204,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'main', name: 'Purgatory', paths: () => import('./data/resorts/purgatory/panels/main/trailPaths.json') },
     { id: 'couloir', name: 'Colorado Couloir', paths: () => import('./data/resorts/purgatory/panels/couloir/trailPaths.json') },
   ], ['Purgatory Resort', 'Durango Mountain Resort', 'Durango', 'Colorado Couloir', 'Legends', 'San Juan Mountains', 'CO']),
+  oneMap('wolf-creek', 'Wolf Creek', 'Colorado', () => import('./data/resorts/wolf-creek/trails'), () => import('./data/resorts/wolf-creek/trailPaths.json'), ['Wolf Creek Ski Area', 'Wolf Creek Pass', 'Alberta Peak', 'Knife Ridge', 'Pagosa Springs', 'South Fork', 'San Juan Mountains', 'CO']),
   panels('taos', 'Taos Ski Valley', 'New Mexico', () => import('./data/resorts/taos/trails'), [
     { id: 'main', name: 'Whole mountain', paths: () => import('./data/resorts/taos/panels/main/trailPaths.json') },
     { id: 'ridges', name: 'Kachina Peak & Ridges', paths: () => import('./data/resorts/taos/panels/ridges/trailPaths.json') },

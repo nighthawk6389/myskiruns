@@ -634,6 +634,20 @@ const RESORT_ADS = {
     negatives: ['dante', 'catholic', 'bible', 'golf', 'chasm', 'creek', 'hiking', 'hike', 'hikes', 'biking', 'bike', 'summer', 'alpine slide',
       'coaster', 'hotel', 'lodging', 'condo', 'condos', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'wolf-creek': {
+    short: 'Wolf Creek',
+    path: 'Wolf-Creek',
+    area: 'Alberta to Raven',
+    // bare "wolf creek" is a nuclear plant, a dam, a golf course in Utah and a film: only with skiing or the ski area
+    names: ['wolf creek ski area', 'wolf creek ski', 'wolf creek colorado'],
+    keywords: [
+      ['wolf creek ski runs', 'phrase'],
+      ['wolf creek pass ski map', 'phrase'],
+      ['pagosa springs ski map', 'phrase'],
+    ],
+    negatives: ['nuclear', 'dam', 'golf', 'movie', 'film', 'series', 'summer', 'hiking', 'hike', 'biking', 'bike', 'waterfall', 'hot springs',
+      'lodging', 'cabin', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
+  },
   taos: {
     short: 'Taos',
     path: 'Taos',
