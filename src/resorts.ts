@@ -235,6 +235,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'little-boho', name: 'Little Boho', paths: () => import('./data/resorts/mount-bohemia/panels/little-boho/trailPaths.json') },
     { id: 'voodoo', name: 'Voodoo Mountain', paths: () => import('./data/resorts/mount-bohemia/panels/voodoo/trailPaths.json') },
   ], ['Mt. Bohemia', 'Boho', 'Haunted Valley', 'Middle Earth', 'Bear Den', 'Pirates Cove', 'Voodoo Mountain', 'Lac La Belle', 'Keweenaw', 'Upper Peninsula', 'Midwest', 'MI']),
+  oneMap('granite-peak', 'Granite Peak', 'Wisconsin', () => import('./data/resorts/granite-peak/trails'), () => import('./data/resorts/granite-peak/trailPaths.json'), ['Granite Peak Ski Area', 'Rib Mountain', 'Wausau', 'WI']),
   panels('lutsen', 'Lutsen Mountains', 'Minnesota', () => import('./data/resorts/lutsen/trails'), [
     { id: 'eagle', name: 'Ullr & Eagle', paths: () => import('./data/resorts/lutsen/panels/eagle/trailPaths.json') },
     { id: 'moose', name: 'Moose & Mystery', paths: () => import('./data/resorts/lutsen/panels/moose/trailPaths.json') },

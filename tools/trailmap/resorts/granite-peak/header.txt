@@ -1,0 +1,8 @@
+// Granite Peak (Wausau, Wisconsin), from its trail map PDF of September 2025, the one on its trail map
+// page. The lines are the PDF's own vectors, read run by run on zoomed crops (names.py). Names are spelled
+// as the map prints them. Ratings are the printed symbols: a green circle, a blue square, a black diamond,
+// two diamonds expert. The terrain parks (The Grom Park, Sky High, Aspen) have no difficulty, in the
+// mountain report (report.json) either: blue, as other maps' parks. So have the three Fun Slopes: Timber
+// Pass is blue in the report, Gem Stone and Red Quartz in OpenStreetMap. The report rates one run
+// otherwise: Hawk's Ridge black; it has Upper Dusky as a terrain park. Areas are its lifts.
+// x/y/baseY/width are unused layout fields.

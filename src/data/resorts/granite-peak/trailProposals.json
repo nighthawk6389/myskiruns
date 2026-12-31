@@ -1,0 +1,517 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bergs-boundary": {
+   "noLine": true,
+   "label": [
+    15.75,
+    18.12
+   ],
+   "confidence": "high"
+  },
+  "eastern-escape": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "EASTERN ESCAPE",
+   "note": "its group"
+  },
+  "idle-wild": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "IDLE WILD",
+   "note": "its group"
+  },
+  "mission-ridge": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "MISSION RIDGE",
+   "note": "its group"
+  },
+  "overlook": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "OVERLOOK",
+   "note": "its group"
+  },
+  "pranges-glade": {
+   "noLine": true,
+   "label": [
+    23.7,
+    18.28
+   ],
+   "confidence": "high"
+  },
+  "rendezvous": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "RENDEZVOUS",
+   "note": "its group"
+  },
+  "robin-hood": {
+   "noLine": true,
+   "label": [
+    17.47,
+    29.91
+   ],
+   "confidence": "high"
+  },
+  "shadowridge": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SHADOWRIDGE",
+   "note": "its group"
+  },
+  "sherwood": {
+   "noLine": true,
+   "label": [
+    18.18,
+    32.7
+   ],
+   "confidence": "high"
+  },
+  "sidewinder": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "stonebridge": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "STONEBRIDGE",
+   "note": "its group"
+  },
+  "wedge-woods": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "WEDGE WOODS",
+   "note": "its group"
+  },
+  "white-wolf": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "WHITE WOLF",
+   "note": "its group"
+  },
+  "wildwood": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "WILDWOOD",
+   "note": "its group"
+  },
+  "adios": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "ADIOS",
+   "note": "its group"
+  },
+  "carmies-couloir": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "CARMIE'S COULOIR",
+   "note": "its group"
+  },
+  "carver": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "CARVER",
+   "note": "its group"
+  },
+  "cottonwood": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "COTTONWOOD",
+   "note": "its group"
+  },
+  "enchanted-forest": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "ENCHANTED FOREST",
+   "note": "its group"
+  },
+  "high-traverse": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "HIGH TRAVERSE",
+   "note": "its group"
+  },
+  "hot-cocoa": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "HOT COCOA",
+   "note": "its group"
+  },
+  "meadow-ridge": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "MEADOW RIDGE",
+   "note": "its group"
+  },
+  "meadows": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "MEADOWS",
+   "note": "its group"
+  },
+  "mystery": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "MYSTERY",
+   "note": "its group"
+  },
+  "slalom": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SLALOM",
+   "note": "its group"
+  },
+  "snowflake": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SNOWFLAKE",
+   "note": "its group"
+  },
+  "sundance": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "its group"
+  },
+  "superstition": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "SUPERSTITION",
+   "note": "its group"
+  },
+  "the-grom-park": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "THE GROM PARK",
+   "note": "its group"
+  },
+  "whitetail": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "WHITETAIL",
+   "note": "its group"
+  },
+  "woodspur": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "WOODSPUR",
+   "note": "its group"
+  },
+  "aspen": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "ASPEN",
+   "note": "its group"
+  },
+  "birch": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "BIRCH",
+   "note": "its group"
+  },
+  "black-bear": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAR",
+   "note": "its group"
+  },
+  "elk-run": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "ELK RUN",
+   "note": "its group"
+  },
+  "exhibition": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "its group"
+  },
+  "hawks-ridge": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "HAWK'S RIDGE",
+   "note": "its group"
+  },
+  "lower-dusky": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DUSKY",
+   "note": "its group"
+  },
+  "miracle": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "MIRACLE",
+   "note": "its group"
+  },
+  "rock-pile-woods": {
+   "noLine": true,
+   "label": [
+    49.07,
+    20.13
+   ],
+   "confidence": "high"
+  },
+  "sky-high": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "SKY HIGH",
+   "note": "its group"
+  },
+  "summit-trail": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SUMMIT TRAIL",
+   "note": "its group"
+  },
+  "upper-dusky": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DUSKY",
+   "note": "its group"
+  },
+  "beyond": {
+   "noLine": true,
+   "label": [
+    87.59,
+    33.57
+   ],
+   "confidence": "high"
+  },
+  "bobcat": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "BOBCAT",
+   "note": "its group"
+  },
+  "coyote-gulch": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "COYOTE GULCH",
+   "note": "its group"
+  },
+  "gem-stone": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "GEM STONE",
+   "note": "its group"
+  },
+  "infinity": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "INFINITY",
+   "note": "its group"
+  },
+  "kingdom": {
+   "noLine": true,
+   "label": [
+    84.27,
+    35.07
+   ],
+   "confidence": "high"
+  },
+  "legends": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "LEGENDS",
+   "note": "its group"
+  },
+  "main-event": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "MAIN EVENT",
+   "note": "its group"
+  },
+  "panorama": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "PANORAMA",
+   "note": "its group"
+  },
+  "red-quartz": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "RED QUARTZ",
+   "note": "its group"
+  },
+  "silver-birch": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "SILVER BIRCH",
+   "note": "its group"
+  },
+  "snowshoe": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "SNOWSHOE",
+   "note": "its group"
+  },
+  "sunset": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "its group"
+  },
+  "sweet-return": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "SWEET RETURN",
+   "note": "its group"
+  },
+  "timber-pass": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "TIMBER PASS",
+   "note": "its group"
+  },
+  "timber-wolf": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TIMBER WOLF",
+   "note": "its group"
+  },
+  "top-notch": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "TOP NOTCH",
+   "note": "its group"
+  },
+  "western-frontier": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "WESTERN FRONTIER",
+   "note": "its group"
+  },
+  "westwood": {
+   "noLine": true,
+   "label": [
+    91.96,
+    33.49
+   ],
+   "confidence": "high"
+  },
+  "white-lightning": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "WHITE LIGHTNING",
+   "note": "its group"
+  }
+ }
+}

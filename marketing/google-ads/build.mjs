@@ -809,6 +809,20 @@ const RESORT_ADS = {
     negatives: ['czech', 'prague', 'crystal', 'hiking', 'mountain bike', 'summer', 'spa', 'nordic', 'cabin', 'hostel', 'yurt',
       'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'granite-peak': {
+    short: 'Granite Peak',
+    path: 'Granite-Peak',
+    area: 'Comet to Dasher',
+    // bare "granite peak" is Montana's highest mountain and a dozen others: only with skiing, the state or the town
+    names: ['granite peak ski area', 'granite peak wisconsin', 'granite peak ski'],
+    keywords: [
+      ['granite peak ski runs', 'phrase'],
+      ['rib mountain ski map', 'phrase'],
+      ['wausau ski trail map', 'phrase'],
+    ],
+    negatives: ['montana', 'nevada', 'utah', 'climb', 'climbing', 'hiking', 'hike', 'biking', 'bike', 'summer', 'state park', 'countertops',
+      'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
+  },
   lutsen: {
     short: 'Lutsen',
     path: 'Lutsen',

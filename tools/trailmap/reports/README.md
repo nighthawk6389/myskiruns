@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North, Kimberley, Nakiska, Bogus Basin and Wolf Creek keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North, Kimberley, Nakiska, Bogus Basin, Wolf Creek and Granite Peak keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -524,4 +524,16 @@ its runs under Greens, Blues and Blacks, in `snow-report-left-text` elements. 20
 curl -sSL -A Mozilla/5.0 https://wolfcreekski.com/grooming-report-2/ -o work/wolf-creek/groom.html
 python3 -I tools/trailmap/resorts/wolf-creek/trail_report.py work/wolf-creek/groom.html \
   --source "..." --out tools/trailmap/resorts/wolf-creek/report.json
+```
+
+## Granite Peak
+
+`https://www.skigranitepeak.com/mountain-info/mountain-report` (plain curl) lists the trails under each lift (`node--type-trail` elements), a trail
+under every lift that serves it; the terrain parks have no difficulty. 2026-12-31: 71 rows, 68 names. The resort's interactive map,
+`https://mountain.live/interactive-map/granite-peak/us`, has the same list with each trail's line (`tools/trailmap/mountain_live.py`).
+
+```bash
+curl -sSL -A Mozilla/5.0 https://www.skigranitepeak.com/mountain-info/mountain-report -o work/granite-peak/report.html
+python3 -I tools/trailmap/resorts/granite-peak/trail_report.py work/granite-peak/report.html \
+  --source "..." --out tools/trailmap/resorts/granite-peak/report.json
 ```

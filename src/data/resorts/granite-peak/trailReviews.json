@@ -1,0 +1,43 @@
+{
+ "reviews": {
+  "charlottes-chute": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol",
+   "at": "2026-12-31T15:08:39.000Z",
+   "by": "claude",
+   "labelAt": [
+    36.15,
+    14.54
+   ]
+  },
+  "carolines-couloir": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol",
+   "at": "2026-12-31T15:08:39.000Z",
+   "by": "claude",
+   "labelAt": [
+    37.37,
+    16.04
+   ]
+  },
+  "mamma-mie": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol",
+   "at": "2026-12-31T15:08:39.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.74,
+    17.3
+   ]
+  }
+ }
+}

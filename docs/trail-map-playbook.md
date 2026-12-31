@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's eighty-five resorts got their overlays, written so the next resort (or the next season of one of
+How the app's eighty-six resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the eighty-five resorts settled, so the next ones come out alike:
+What the eighty-six resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -686,6 +686,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/carry_review.py`, `review_diff.py` | A person's review of last season's map laid on a new edition's lines, and sheets of the reviewed line under the new overlay for each trail that differs (Killington) |
 | `tools/trailmap/trail_gaps.py` | Gaps between the parts of each trail's overlay, longest first: names and bridges to trace, stray pieces; `--joined`: the stretches of an overlay on none of the trail's own pieces, where a gap was joined |
 | `tools/trailmap/ink_check.py` | Lines from one export laid on another's image: the pieces that lie on none of its ink of their colour, and (`--extra`) its line ink on no piece |
+| `tools/trailmap/mountain_live.py` | A resort's overlays, names and ratings against its own interactive map, where that is a mountain.live one (Lumiplan) that lists each trail's line |
 | `tools/trailmap/compose_layers.cjs` | A map image from an interactive map's layers: a painting and SVGs over it, drawn in headless Chromium at any scale, scripts off and nothing fetched |
 | `tools/trailmap/line_ink_diff.py` | The same question put to two editions, before any piece: the line ink a new image has and last season's PDF hasn't, and the reverse, each drawn side by side |
 | `tools/trailmap/region_audit.py` | Every overlay tagged with its name over zoomed regions: the whole map at a glance |
@@ -797,6 +798,7 @@ give the same.
 | [Angel Fire](#angel-fire) | this season's map an image; a vector PDF of the artwork two years older: whole strokes, names as text on bars in the run's colour | registration (recipe D); the lines changed since routed along the image's own | `prepare.py` (`Way`) | an image whose older PDF differs in some lines |
 | [Red Mountain](#red-mountain) | a PDF of three flattened paintings that show the same mountain from the front, the south and the north; a third of the runs on more than one | SilverStar's reading and routing; a run has its line on every painting that draws it, and a marker on one that only names it | `prepare.py` (`XREF`), `MARK_ON_EACH`, `MARK_DRAWN`, `check_lines.py` (`KINK`) | a map whose insets show the main map's runs again |
 | [Mount Bohemia](#mount-bohemia) | four JPEGs (6200 px wide) of white slopes between trees, no line drawn, each run's name printed over the snow | points read down the middle of every slope on grid crops, joined straight and smoothed; no tracer, as the names hide what it would follow | `names.py` (`READING`), `prepare.py`, `check_lines.py` (`OFF`, `KINK`) | a map of painted slopes without lines whose names cover them |
+| [Granite Peak](#granite-peak) | one vector PDF: strokes broken for their names, outlined letters; terrain parks orange, fun slopes teal | Purgatory's: read by number, joined through the names | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a run that changes its colour; every line checked against the resort's interactive map |
 | [Lutsen Mountains](#lutsen-mountains) | two vector PDFs, a painting each: 1.5 and 2 pt strokes broken for their names, letters as outlines, glades in brown | strokes and glyphs, auto-match, a dozen pieces a map read on crops | `prepare.py`, `mountain_report.py` | the same mountain drawn from both sides, its runs named on one map only |
 | [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
@@ -2899,6 +2901,29 @@ Voodoo's two peaks · `tools/trailmap/resorts/mount-bohemia/`.
 - **Rebuild:** `tools/trailmap/resorts/mount-bohemia/regen.sh` (`IMAGES=1` for the images).
 - **Checked:** every overlay on tiles of the four maps (`overlay_tiles.py`), and every stretch `OFF` lists on closer crops;
   hover 538/538; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Granite Peak
+
+67 trails (9 glades, 5 terrain parks), 11 of them with no line · Wisconsin · one map · areas: its lifts (Cupid, Blitzen & Santa, Comet, Dasher) ·
+`tools/trailmap/resorts/granite-peak/`.
+
+- **Source:** the PDF of September 2025 on the resort's trail map page (plain curl): a 2755 x 1516 pt page, strokes and outlined letters over a
+  12,065 px painting by VistaMap. The app shows the page with its key, which explains the orange, the teal and the dashed lines.
+- **Lines:** 1.5 pt strokes, 2.2 pt dashes on the two catwalks (Summit Trail, Eastern Escape). Nearly every line stops at its name and goes on below:
+  read with `line_tiles.py`, carried through the names by the letters (`join_names.py`). No line is left over.
+- **Wedge Woods** turns green below Whitetail, with a green circle and no name. The 2021 map (skimap.org) draws it as one stroke that changes its
+  colour: one run, blue by the square at its name.
+- **Orange and teal:** the terrain parks (The Grom Park, Sky High, Aspen) have a pill for the size of their features, the Fun Slopes (Gem Stone,
+  Red Quartz, Timber Pass) a shield with a snowflake; none has a difficulty. The parks are blue, as other maps'. Timber Pass is blue in the report;
+  Gem Stone and Red Quartz, terrain parks there and marked so here, are blue in OpenStreetMap.
+- **Markers:** eight of the glades (brown names) and three chutes, each at its diamond. Enchanted Forest is a glade with a line.
+- **Left out:** Frosty Learning, the beginners' slope beside the Frosty carpet: in the report, with no name on the map.
+- **Truth:** the mountain report has all 67 and rates one otherwise, Hawk's Ridge (black); Upper Dusky, a black diamond here, is a terrain park there.
+  OpenStreetMap rates 50 of them: 46 alike; Hawk's Ridge and Superstition black, Slalom expert, White Wolf's lower half blue.
+- **The interactive map** (mountain.live) is the same artwork in another frame and lists each trail with its line: `mountain_live.py` lays it on ours.
+  All 56 lines are the same runs, 95% of each within 10 px of the other on a 4940 px image. The best check of the names there is: look for it early.
+- **Heights:** the ground at each lift's top (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 179 of 179; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Lutsen Mountains
 
