@@ -1,0 +1,149 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "lums-run": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LUMS RUN",
+   "note": "its group"
+  },
+  "gold-bug": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "GOLD BUG",
+   "note": "its group"
+  },
+  "northern-lights": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN LIGHTS",
+   "note": "its group"
+  },
+  "pintler-scenic-route": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "PINTLER SCENIC ROUTE",
+   "note": "its group"
+  },
+  "sapphire": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SAPPHIRE",
+   "note": "its group"
+  },
+  "atlantic-cable": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "ATLANTIC CABLE",
+   "note": "its group"
+  },
+  "berkeley": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "BERKELEY",
+   "note": "its group"
+  },
+  "britton": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "BRITTON",
+   "note": "its group"
+  },
+  "claim-jumper": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "CLAIM JUMPER",
+   "note": "its group"
+  },
+  "gold-rush": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "GOLD RUSH",
+   "note": "its group"
+  },
+  "mills-road": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "MILLS ROAD",
+   "note": "its group"
+  },
+  "mungas": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MUNGAS",
+   "note": "its group"
+  },
+  "platinum": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "PLATINUM",
+   "note": "its group"
+  },
+  "red-lion": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "RED LION",
+   "note": "its group"
+  },
+  "silver-bow": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SILVER BOW",
+   "note": "its group"
+  },
+  "sluice-box": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SLUICE BOX",
+   "note": "its group"
+  },
+  "southern-cross": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHERN CROSS",
+   "note": "its group"
+  },
+  "tenderfoot": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "TENDERFOOT",
+   "note": "its group"
+  }
+ }
+}

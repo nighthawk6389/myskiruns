@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "tea-cups": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "a name and a square in the trees: the map paints no slope there",
+   "at": "2026-12-31T21:36:56.000Z",
+   "by": "claude",
+   "labelAt": [
+    48.19,
+    31.67
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+// Discovery Ski Area (Montana), from its two trail maps of 2017, still the ones on its
+// site (skidiscovery.com): the front of the mountain, its back, and the back's Silver
+// Chief inset. The runs are painted slopes with no line drawn: each one's line is the
+// middle of its slope, read on zoomed crops (names.py). Names are as the maps print
+// them ("Tap r Lite", "Old # 7"). Ratings are the printed symbols: a circle beginner, a
+// square intermediate, a diamond advanced, two diamonds ("Experts Only") expert. Areas
+// are the lifts of the resort's own trail report. Tea Cups, a name in the trees with
+// no slope, is a marker. x/y/baseY/width are unused layout fields.

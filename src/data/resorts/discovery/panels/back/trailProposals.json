@@ -1,0 +1,277 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "black-moon": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "BLACK MOON",
+   "note": "its group"
+  },
+  "boiler-maker": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "BOILER MAKER",
+   "note": "its group"
+  },
+  "burro-alley": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "BURRO ALLEY",
+   "note": "its group"
+  },
+  "center-stage": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "CENTER STAGE",
+   "note": "its group"
+  },
+  "granite": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "GRANITE",
+   "note": "its group"
+  },
+  "head-frame": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "HEAD FRAME",
+   "note": "its group"
+  },
+  "orphan-girl": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "ORPHAN GIRL",
+   "note": "its group"
+  },
+  "stage-right": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "STAGE RIGHT",
+   "note": "its group"
+  },
+  "tap-r-lite": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "TAP R LITE",
+   "note": "its group"
+  },
+  "truefisher": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "TRUEFISHER",
+   "note": "its group"
+  },
+  "winning-ridge": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "WINNING RIDGE",
+   "note": "its group"
+  },
+  "youse-guys": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "YOUSE GUYS",
+   "note": "its group"
+  },
+  "ajax": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "AJAX",
+   "note": "its group"
+  },
+  "bad-finger": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BAD FINGER",
+   "note": "its group"
+  },
+  "catchawave": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "CATCHAWAVE",
+   "note": "its group"
+  },
+  "christmas-park": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "CHRISTMAS PARK",
+   "note": "its group"
+  },
+  "good-finger": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "GOOD FINGER",
+   "note": "its group"
+  },
+  "guns-roses": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "GUNS & ROSES",
+   "note": "its group"
+  },
+  "haunted-forest": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "HAUNTED FOREST",
+   "note": "its group"
+  },
+  "limelight": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "LIMELIGHT",
+   "note": "its group"
+  },
+  "little-finger": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE FINGER",
+   "note": "its group"
+  },
+  "manhattan": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MANHATTAN",
+   "note": "its group"
+  },
+  "maverick": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "MAVERICK",
+   "note": "its group"
+  },
+  "medicine-ridge": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "MEDICINE RIDGE",
+   "note": "its group"
+  },
+  "mother-lode": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MOTHER LODE",
+   "note": "its group"
+  },
+  "neversweat": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "NEVERSWEAT",
+   "note": "its group"
+  },
+  "old-7": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "OLD # 7",
+   "note": "its group"
+  },
+  "russell": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "RUSSELL",
+   "note": "its group"
+  },
+  "snaggle-tooth": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SNAGGLE TOOTH",
+   "note": "its group"
+  },
+  "spooky-hollow": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "SPOOKY HOLLOW",
+   "note": "its group"
+  },
+  "terminator": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "TERMINATOR",
+   "note": "its group"
+  },
+  "the-pitch": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "THE PITCH",
+   "note": "its group"
+  },
+  "trilbys": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "TRILBY'S",
+   "note": "its group"
+  },
+  "the-wright-stuff": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "THE WRIGHT STUFF",
+   "note": "its group"
+  }
+ }
+}

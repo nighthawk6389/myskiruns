@@ -1,0 +1,93 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "winning-ridge": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "WINNING RIDGE",
+   "note": "its group"
+  },
+  "almost-famous": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "ALMOST FAMOUS",
+   "note": "its group"
+  },
+  "colters-escape": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "COLTER'S ESCAPE",
+   "note": "its group"
+  },
+  "e-miner": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "E MINER",
+   "note": "its group"
+  },
+  "exhibition": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "its group"
+  },
+  "little-darling": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DARLING",
+   "note": "its group"
+  },
+  "lords-retreat": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LORD'S RETREAT",
+   "note": "its group"
+  },
+  "reecer": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "REECER",
+   "note": "its group"
+  },
+  "rising-star": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "RISING STAR",
+   "note": "its group"
+  },
+  "the-way-west": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "THE WAY WEST",
+   "note": "its group"
+  },
+  "the-wright-stuff": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "THE WRIGHT STUFF",
+   "note": "its group"
+  }
+ }
+}

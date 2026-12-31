@@ -448,6 +448,20 @@ const RESORT_ADS = {
     negatives: ['beartooth highway', 'yellowstone', 'hiking', 'hike', 'biking', 'bike', 'snowmobile', 'nordic', 'cross country', 'golf', 'summer', 'wedding', 'zoo',
       'lift tickets', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
   },
+  discovery: {
+    short: 'Discovery',
+    path: 'Discovery-Ski',
+    area: 'Limelight & Silver Chief',
+    // bare "discovery" is a TV channel, a car and a shuttle: only with skiing or Montana
+    names: ['discovery ski area', 'discovery ski resort', 'discovery ski montana'],
+    keywords: [
+      ['discovery ski map', 'phrase'],
+      ['philipsburg ski trail map', 'phrase'],
+      ['anaconda montana ski map', 'phrase'],
+    ],
+    negatives: ['channel', 'discovery plus', 'land rover', 'shuttle', 'museum', 'copper mine', 'hiking', 'hike', 'biking', 'bike', 'summer', 'nordic',
+      'cross country', 'lift tickets', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
+  },
   'bridger-bowl': {
     short: 'Bridger Bowl',
     path: 'Bridger-Bowl',

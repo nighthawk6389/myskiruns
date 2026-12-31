@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's ninety-six resorts got their overlays, written so the next resort (or the next season of one of
+How the app's ninety-seven resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the ninety-six resorts settled, so the next ones come out alike:
+What the ninety-seven resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -791,6 +791,7 @@ give the same.
 | [Red Lodge Mountain](#red-lodge-mountain) | a PDF of flat pictures, twice as sharp in the edition before, three inks with room around lines, symbols and names | Cannon's: `ink_lines.py`, then `join_names.py` | `lines.py`, `names.py`, `prepare.py` | a flattened map whose lines stand clear of names; an older edition's sharper painting |
 | [Sunlight](#sunlight) | one JPEG of 3000 px, flat inks, lines 8 px wide broken at every name | Cannon's: `ink_lines.py` on a smaller copy, then `join_names.py` | `lines.py` (`THIN`), `names.py`, `prepare.py`, `trail_report.py` | a flattened map with thick lines and many short ones beside names |
 | [Silver Mountain](#silver-mountain) | one web image of 1920 px, lines 2 px wide, letters that touch | Cannon's with colour differences for inks, names taken whole | `lines.py` (`far`, `name_middles`), `names.py`, `prepare.py`, `trail_report.py` | a small flattened map with no larger copy |
+| [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
@@ -3931,6 +3932,29 @@ map's six bowls and the report's Lower Mountain · `tools/trailmap/resorts/ferni
 - **Heights:** Kellogg Peak's from the map, the chairs' tops from the ground (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), the corrected ones again on close-ups; ink under the lines (`ink_check.py`: bare only under names); hover 215 of 215; the app
   check; a rebuild from an empty work folder, byte for byte.
+
+## Discovery Ski Area
+
+62 trails (19 on the front, 34 on the back, 11 on Silver Chief; Winning Ridge and The Wright Stuff on two) · Montana ·
+three panels: Front Side, Back Side, Silver Chief · areas: the resort's lifts, as its trail report lists the runs ·
+`tools/trailmap/resorts/discovery/`.
+
+- **Source:** the two maps on the resort's trail map page (`https://www.skidiscovery.com/`), of 2017 and still its own, SHA-256 checked: the front a JPEG of 1936x1042 px, the back a PDF
+  that is one flat painting. `prepare.py` renders the PDF at 300 dpi and cuts it in two: the back, and its Silver Chief inset, drawn at a scale of its own. The site's robots.txt asks for 30
+  seconds between requests: `regen.sh` waits.
+- **Lines:** Mount Bohemia's method: white slopes between trees, no line drawn, each name printed over the snow. `names.py` has points down the middle of each slope, read on gridded crops;
+  `check_lines.py` lists the stretches off the snow. What it still lists lies under a name (Mills Road, Britton) or in the shaded gap of Mungas.
+- **Whose a stretch is:** `names.py` lists each decision, most of them from OpenStreetMap's runs laid over the panels by the lifts: where Southern Cross, Mills Road, Red Lion and Platinum
+  begin; Medicine Ridge along the ridge, then down the road to Limelight's foot; what leaves Exhibition one after another. Mungas looked like a name with no slope until the
+  contrast was raised: a narrow shaded gap in the trees along it.
+- **No line:** Tea Cups is a marker: a name and a square in the trees, where the map paints no slope. The two orange terrain-park pills have no names on the map.
+- **Ratings:** the symbols. The back map's two diamonds, "Experts Only", are the app's double black: 18 runs, all under Limelight, which the trail report has as plain black.
+- **Names:** as printed: "Tap r Lite" (the report: Tap'er Lite), "Guns & Roses", "Old # 7".
+- **Truth:** the trail report (`trail_report.py`, `report.json`) has each run's lift and sign, and every run but Britton, Mungas and Stage Right. It rates The Wright Stuff blue, where the map
+  has a black diamond: the map's symbol stays. Only there: Anaconda, Corridor, Easy Street, Jubilee, Lower Sapphire and the terrain park. OpenStreetMap (`osm_check.py`) lacks Granite and
+  Stage Right, and agrees with every rating it has.
+- **Heights:** the lifts' tops as the maps print them; Easy's, which they don't, from the ground (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the three panels, the corrected ones again on close-ups; hover 190/190; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

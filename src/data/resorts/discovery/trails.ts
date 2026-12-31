@@ -1,0 +1,83 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Discovery Ski Area (Montana), from its two trail maps of 2017, still the ones on its
+// site (skidiscovery.com): the front of the mountain, its back, and the back's Silver
+// Chief inset. The runs are painted slopes with no line drawn: each one's line is the
+// middle of its slope, read on zoomed crops (names.py). Names are as the maps print
+// them ("Tap r Lite", "Old # 7"). Ratings are the printed symbols: a circle beginner, a
+// square intermediate, a diamond advanced, two diamonds ("Experts Only") expert. Areas
+// are the lifts of the resort's own trail report. Tea Cups, a name in the trees with
+// no slope, is a marker. x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'easy', name: 'Easy & Totemoff', elevation: 6979, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'jubilee', name: 'Jubilee', elevation: 7650, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'rumsey-anaconda', name: 'Rumsey & Anaconda', elevation: 8150, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'granite', name: 'Granite', elevation: 8150, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'limelight', name: 'Limelight', elevation: 8000, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'silver-chief', name: 'Silver Chief', elevation: 6785, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'lums-run', name: 'Lums Run', difficulty: 'green', peak: 'easy' },
+  { id: 'gold-bug', name: 'Gold Bug', difficulty: 'green', peak: 'jubilee' },
+  { id: 'northern-lights', name: 'Northern Lights', difficulty: 'black', peak: 'jubilee' },
+  { id: 'pintler-scenic-route', name: 'Pintler Scenic Route', difficulty: 'green', peak: 'jubilee' },
+  { id: 'sapphire', name: 'Sapphire', difficulty: 'blue', peak: 'jubilee' },
+  { id: 'atlantic-cable', name: 'Atlantic Cable', difficulty: 'black', peak: 'rumsey-anaconda' },
+  { id: 'berkeley', name: 'Berkeley', difficulty: 'blue', peak: 'rumsey-anaconda' },
+  { id: 'britton', name: 'Britton', difficulty: 'green', peak: 'rumsey-anaconda' },
+  { id: 'claim-jumper', name: 'Claim Jumper', difficulty: 'blue', peak: 'rumsey-anaconda' },
+  { id: 'gold-rush', name: 'Gold Rush', difficulty: 'black', peak: 'rumsey-anaconda' },
+  { id: 'mills-road', name: 'Mills Road', difficulty: 'green', peak: 'rumsey-anaconda' },
+  { id: 'mungas', name: 'Mungas', difficulty: 'green', peak: 'rumsey-anaconda' },
+  { id: 'platinum', name: 'Platinum', difficulty: 'blue', peak: 'rumsey-anaconda' },
+  { id: 'red-lion', name: 'Red Lion', difficulty: 'green', peak: 'rumsey-anaconda' },
+  { id: 'silver-bow', name: 'Silver Bow', difficulty: 'black', peak: 'rumsey-anaconda' },
+  { id: 'sluice-box', name: 'Sluice Box', difficulty: 'black', peak: 'rumsey-anaconda' },
+  { id: 'southern-cross', name: 'Southern Cross', difficulty: 'blue', peak: 'rumsey-anaconda' },
+  { id: 'tea-cups', name: 'Tea Cups', difficulty: 'blue', peak: 'rumsey-anaconda' },
+  { id: 'tenderfoot', name: 'Tenderfoot', difficulty: 'green', peak: 'rumsey-anaconda' },
+  { id: 'black-moon', name: 'Black Moon', difficulty: 'black', peak: 'granite' },
+  { id: 'boiler-maker', name: 'Boiler Maker', difficulty: 'blue', peak: 'granite' },
+  { id: 'burro-alley', name: 'Burro Alley', difficulty: 'blue', peak: 'granite' },
+  { id: 'center-stage', name: 'Center Stage', difficulty: 'black', peak: 'granite' },
+  { id: 'granite', name: 'Granite', difficulty: 'black', peak: 'granite' },
+  { id: 'head-frame', name: 'Head Frame', difficulty: 'blue', peak: 'granite' },
+  { id: 'orphan-girl', name: 'Orphan Girl', difficulty: 'black', peak: 'granite' },
+  { id: 'stage-right', name: 'Stage Right', difficulty: 'black', peak: 'granite' },
+  { id: 'tap-r-lite', name: 'Tap r Lite', difficulty: 'black', peak: 'granite' },
+  { id: 'truefisher', name: 'Truefisher', difficulty: 'black', peak: 'granite' },
+  { id: 'winning-ridge', name: 'Winning Ridge', difficulty: 'blue', peak: 'granite' },
+  { id: 'youse-guys', name: 'Youse Guys', difficulty: 'black', peak: 'granite' },
+  { id: 'ajax', name: 'Ajax', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'bad-finger', name: 'Bad Finger', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'catchawave', name: 'Catchawave', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'christmas-park', name: 'Christmas Park', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'good-finger', name: 'Good Finger', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'guns-roses', name: 'Guns & Roses', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'haunted-forest', name: 'Haunted Forest', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'limelight', name: 'Limelight', difficulty: 'black', peak: 'limelight' },
+  { id: 'little-finger', name: 'Little Finger', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'manhattan', name: 'Manhattan', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'maverick', name: 'Maverick', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'medicine-ridge', name: 'Medicine Ridge', difficulty: 'blue', peak: 'limelight' },
+  { id: 'mother-lode', name: 'Mother Lode', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'neversweat', name: 'Neversweat', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'old-7', name: 'Old # 7', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'russell', name: 'Russell', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'snaggle-tooth', name: 'Snaggle Tooth', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'spooky-hollow', name: 'Spooky Hollow', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'terminator', name: 'Terminator', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'the-pitch', name: 'The Pitch', difficulty: 'double-black', peak: 'limelight' },
+  { id: 'trilbys', name: "Trilby's", difficulty: 'black', peak: 'limelight' },
+  { id: 'almost-famous', name: 'Almost Famous', difficulty: 'blue', peak: 'silver-chief' },
+  { id: 'colters-escape', name: "Colter's Escape", difficulty: 'green', peak: 'silver-chief' },
+  { id: 'e-miner', name: 'E Miner', difficulty: 'blue', peak: 'silver-chief' },
+  { id: 'exhibition', name: 'Exhibition', difficulty: 'blue', peak: 'silver-chief' },
+  { id: 'little-darling', name: 'Little Darling', difficulty: 'blue', peak: 'silver-chief' },
+  { id: 'lords-retreat', name: "Lord's Retreat", difficulty: 'green', peak: 'silver-chief' },
+  { id: 'reecer', name: 'Reecer', difficulty: 'blue', peak: 'silver-chief' },
+  { id: 'rising-star', name: 'Rising Star', difficulty: 'blue', peak: 'silver-chief' },
+  { id: 'the-way-west', name: 'The Way West', difficulty: 'blue', peak: 'silver-chief' },
+  { id: 'the-wright-stuff', name: 'The Wright Stuff', difficulty: 'black', peak: 'silver-chief' },
+];

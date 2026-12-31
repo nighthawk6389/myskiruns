@@ -179,6 +179,11 @@ export const RESORTS: ResortEntry[] = [
   oneMap('red-lodge', 'Red Lodge Mountain', 'Montana', () => import('./data/resorts/red-lodge/trails'), () => import('./data/resorts/red-lodge/trailPaths.json'),
     ['Red Lodge', 'Grizzly Peak', 'Cole Creek', 'Beartooth', 'Billings', 'MT']),
   oneMap('bridger-bowl', 'Bridger Bowl', 'Montana', () => import('./data/resorts/bridger-bowl/trails'), () => import('./data/resorts/bridger-bowl/trailPaths.json'), ['Bridger Bowl Ski Area', 'Bridger Mountains', 'The Ridge', 'Bozeman', 'MT']),
+  panels('discovery', 'Discovery Ski Area', 'Montana', () => import('./data/resorts/discovery/trails'), [
+    { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/discovery/panels/front/trailPaths.json') },
+    { id: 'back', name: 'Back Side', paths: () => import('./data/resorts/discovery/panels/back/trailPaths.json') },
+    { id: 'silver-chief', name: 'Silver Chief', paths: () => import('./data/resorts/discovery/panels/silver-chief/trailPaths.json') },
+  ], ['Discovery Basin', 'Disco', 'Rumsey Mountain', 'Limelight', 'Georgetown Lake', 'Philipsburg', 'Anaconda', 'Butte', 'MT']),
   panels('schweitzer', 'Schweitzer', 'Idaho', () => import('./data/resorts/schweitzer/trails'), [
     { id: 'schweitzer-bowl', name: 'Schweitzer Bowl', paths: () => import('./data/resorts/schweitzer/panels/schweitzer-bowl/trailPaths.json') },
     { id: 'outback-bowl', name: 'Outback Bowl', paths: () => import('./data/resorts/schweitzer/panels/outback-bowl/trailPaths.json') },
