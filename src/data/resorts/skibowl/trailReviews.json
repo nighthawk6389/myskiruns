@@ -1,0 +1,43 @@
+{
+ "reviews": {
+  "tom-dick-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name and two black diamonds, with no line drawn: marker at the diamonds",
+   "at": "2026-12-31T23:43:03.000Z",
+   "by": "claude",
+   "labelAt": [
+    90.74,
+    23.85
+   ]
+  },
+  "five-lakes-basin": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name and two black diamonds, with no line drawn: marker at the diamonds",
+   "at": "2026-12-31T23:43:03.000Z",
+   "by": "claude",
+   "labelAt": [
+    79.96,
+    28.2
+   ]
+  },
+  "kevs-korner-terrain-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its sign beside the slope, with no line drawn: marker at the sign",
+   "at": "2026-12-31T23:43:03.000Z",
+   "by": "claude",
+   "labelAt": [
+    56.56,
+    84.92
+   ]
+  }
+ }
+}

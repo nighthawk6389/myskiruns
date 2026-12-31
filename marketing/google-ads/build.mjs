@@ -1007,6 +1007,21 @@ const RESORT_ADS = {
     // the mountain's climbs and its other ski areas (Timberline, Skibowl), the summer
     negatives: ['climb', 'climbing', 'summit', 'timberline', 'skibowl', 'cooper spur', 'camping', 'hiking'],
   },
+  skibowl: {
+    short: 'Skibowl',
+    path: 'Skibowl',
+    area: 'Multorpor to the Outback',
+    // bare "ski bowl" is a run or a lift at many a resort: only with Mt. Hood
+    names: ['mt hood skibowl', 'mount hood skibowl', 'skibowl oregon', 'mt hood ski bowl'],
+    keywords: [
+      ['government camp ski map', 'phrase'],
+      ['skibowl night skiing map', 'phrase'],
+    ],
+    // its tubing, its summer park, and the mountain's other ski areas
+    negatives: ['montana', 'missoula', 'snowbowl', 'arizona', 'flagstaff', 'tubing', 'cosmic', 'adventure park', 'alpine slide', 'summer', 'bike', 'biking',
+      'timberline', 'meadows', 'cooper spur', 'summit pass', 'climb', 'climbing', 'hiking', 'hike', 'camping', 'lodging', 'hotel', 'cabins', 'jobs', 'webcam',
+      'weather', 'snow report', 'road conditions', 'season pass'],
+  },
   'stevens-pass': {
     short: 'Stevens Pass',
     path: 'Stevens-Pass',

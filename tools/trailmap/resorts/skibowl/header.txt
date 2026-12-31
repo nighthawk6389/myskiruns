@@ -1,0 +1,7 @@
+// Mt. Hood Skibowl (Government Camp, Oregon), from its 2026-27 trail map. The lines are the map's drawn ones,
+// found by their ink (lines.py) and read run by run on zoomed crops (names.py). Names are spelled as the map
+// prints them. Ratings are the printed symbols: a green circle, a blue square, a black diamond, two black
+// diamonds (experts only); a run printed with none has its line's colour. The three terrain parks have an
+// orange pill and no rating, and are shown blue. Tom Dick Bowl, Outback Glades, Five Lakes Basin and Kev's
+// Korner have no line drawn: markers. Areas are the four chairs and the Outback. x/y/baseY/width are unused
+// layout fields.

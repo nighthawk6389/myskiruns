@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and four resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and five resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and four resorts settled, so the next ones come out alike:
+What the one hundred and five resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -799,6 +799,7 @@ give the same.
 | [The Summit at Snoqualmie](#the-summit-at-snoqualmie) | four flat JPEGs of six paintings: some runs drawn as lines, the others only a name and a symbol on the slope | Bear Valley's for the drawn lines, Mount Bohemia's for the slopes, read on the bare paintings older PDFs of the resort's hold | `names.py` (`down(...)`), `reading_crops.py` (`BARE`), `check_lines.py` | a map that draws only part of its runs, or whose older PDFs have the painting without the printing |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
+| [Mt. Hood Skibowl](#mt-hood-skibowl) | one flat picture of 6691 px, flat inks, lines 20 px wide broken at every name and symbol, some of them dashed | Cannon's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`THIN`, `dashes`, `letters`), `names.py`, `prepare.py`, `check_lines.py` | a flat map much larger than usual, or with dashed runs |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
 | [Marmot Basin](#marmot-basin) | this season's map a flattened JPEG; the 2017-18 vector PDF of the artwork (skimap.org): whole 3 pt strokes, every run a number on its line | registration, each stroke named by the number on it, the redrawn lines routed on the image | `prepare.py`, `checks/redrawn.py`, `status_report.py` | an older PDF with whole, numbered lines: no auto-match, the names read once per number |
 | [Nakiska](#nakiska) | a PNG; last season's vector PDF of the same artwork, its lines filled outlines with round ends; runs named only by the number in their symbol | Kimberley's route, with the numbers read on crops and the changed boxes laid on | `prepare.py` (`ends`, `smooth`, `SPLICES`) | an image whose older PDF is the same drawing; numbered maps |
@@ -3504,6 +3505,32 @@ map) · `tools/trailmap/resorts/mt-hood-meadows/`.
   `symbol_audit.py --mode off` (three symbols off their overlay: 1 Bowl's, Hinterlands'
   and Accordion Bowl's, whose lines start away from their names); hover 277/277; the app check; a rebuild from an
   empty work folder, byte for byte.
+
+## Mt. Hood Skibowl
+
+74 trails (71 runs and three terrain parks; one a glade), four of them markers · Oregon · one map · areas: its four chairs, Upper Bowl, Lower Bowl, Multorpor and Cascade, and the Outback ·
+`tools/trailmap/resorts/skibowl/`.
+
+- **Source:** the 2026-27 map on the resort's trail map page (`https://skibowl.com/about-winter/trail-map/`), a PNG of 6691x4138 px (28 MB). The page shows a copy scaled to 2560 px, as
+  skimap.org does (map 49257); the address without `-scaled` is the full one. SHA-256 checked.
+- **Lines (`lines.py`):** Cannon's method (`ink_lines.py`), in green, blue, black and the parks' orange. The lines are 20 px wide, several times what the tool expects: they are found on a
+  copy a third the size (`THIN`), after the symbols are taken out at full size. Lines thinner than a run's, a tree's shadow or a letter's stroke, are dropped.
+- **Dashed runs:** eight (West Wall, Banfield, Outback 1 to 3, TT5, Powder Keg, The Chutes) are rows of black bars, each too short to be a line. `dashes()` picks the bars by their size and strings each to its
+  nearest neighbours. The key does not say what a dashed run is.
+- **Joined (`names.py`, `join_names.py`):** numbered tiles. 27 short lines between a symbol and a name are read by hand (`SHORT_LINES`), then laid on the middle of their own ink: two of the
+  tiles had been converted two units off, which the ink showed. The letters the joiner follows are found at full size (`letters`): on the small copy fewer than one in ten were seen, and the joiner cut the corners of
+  the curved names.
+- **Whose line:** a symbol stands next to its name, and the line beyond it is that name's, as in OpenStreetMap: West Boundary, Red Label and Black Label Pitch follow each other down one line,
+  each name with a little of the line above it; Log Road goes on from the foot of Fistful of Willows. Kelly's Cut goes on where TT5 leaves Upper Cutoff, Scotty's Way where Carolyn's
+  Woods leaves East Traverse, Peak Hike where Treviso's Traverse leaves Hanna Ridge.
+- **No symbol:** Pizzaz, Hanna Ridge, Peak Hike, Shortcut (black lines) and Lower Left (green): the line's colour is the rating. The parks have an orange pill and no rating: shown blue.
+- **No line:** Tom Dick Bowl, Outback Glades and Five Lakes Basin are a name and two diamonds, Kev's Korner Terrain Park a sign: markers.
+- **Not runs:** the yellow band (uphill travel), Lake Road, West Summit Loop Trail and Machine Road (cross country).
+- **Truth:** there is no list of the runs on the site. Its text counts 71 day runs, as many as the map has without the parks. OpenStreetMap has 61 of the 74 names, 50 rated alike; the other 11 are
+  as the map prints them (nine of them in the Outback, two diamonds each).
+- **Heights:** Skibowl Peak's and Tom Dick Peak's from the map; the other three chairs' tops from the ground (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), redrawn after the corrections; `check_lines.py`, which leaves only the gaps between two diamonds, a sign and trees;
+  hover 214/214; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Sun Valley
 

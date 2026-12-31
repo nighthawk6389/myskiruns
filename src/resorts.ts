@@ -274,6 +274,8 @@ export const RESORTS: ResortEntry[] = [
   ], ['Lutsen', 'Eagle Mountain', 'Moose Mountain', 'Ullr Mountain', 'Mystery Mountain', 'Lake Superior', 'North Shore', 'Midwest', 'MN']),
   oneMap('mt-hood-meadows', 'Mt. Hood Meadows', 'Oregon', () => import('./data/resorts/mt-hood-meadows/trails'), () => import('./data/resorts/mt-hood-meadows/trailPaths.json'),
     ['Mount Hood Meadows', 'Mt. Hood', 'Heather Canyon', 'Hood River Meadows', 'Portland']),
+  oneMap('skibowl', 'Mt. Hood Skibowl', 'Oregon', () => import('./data/resorts/skibowl/trails'), () => import('./data/resorts/skibowl/trailPaths.json'),
+    ['Mount Hood Skibowl', 'Skibowl', 'Ski Bowl', 'Mt. Hood', 'Multorpor', 'Government Camp', 'Tom Dick Peak', 'Outback', 'Portland', 'OR']),
   panels('stevens-pass', 'Stevens Pass', 'Washington', () => import('./data/resorts/stevens-pass/trails'), [
     { id: 'front-side', name: 'Front Side', paths: () => import('./data/resorts/stevens-pass/panels/front-side/trailPaths.json') },
     { id: 'mill-valley', name: 'Mill Valley', paths: () => import('./data/resorts/stevens-pass/panels/mill-valley/trailPaths.json') },

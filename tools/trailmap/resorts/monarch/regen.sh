@@ -17,7 +17,7 @@ export MONARCH_WORK=${MONARCH_WORK:-$PWD/work/monarch}; W=$MONARCH_WORK
 mkdir -p "$W"
 
 # 1. the sources (plain curl): the three PDFs on https://skimonarch.com/mountain-maps/. skimap.org has the same files as maps
-# 36835, 36836 (Mirkwood) and 36837 (No Name)
+# 36835, 36836 (No Name) and 36837 (Mirkwood)
 U=https://skimonarch.com/wp-content/uploads/2025/09
 [ -f "$W/front.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/front.pdf" "$U/Frontside.pdf"
 [ -f "$W/noname.pdf" ] || curl -sSfL -A 'Mozilla/5.0' -o "$W/noname.pdf" "$U/No-NAME.pdf"
