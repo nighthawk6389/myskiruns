@@ -1192,6 +1192,20 @@ const RESORT_ADS = {
     negatives: ['legends', 'apex legends', 'nc', 'north carolina', 'summer', 'hiking', 'mountain bike', 'nordic', 'cross country', 'skating',
       'tube park', 'hotel', 'cabin', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'silver-mountain': {
+    short: 'Silver Mtn',
+    path: 'Silver-Mtn',
+    area: 'Kellogg & Wardner Peaks',
+    // bare "silver mountain" is any mountain of that name, a winery and a mine too: only with the resort, skiing or Idaho
+    names: ['silver mountain resort', 'silver mountain ski resort', 'silver mountain idaho'],
+    keywords: [
+      ['silver mountain ski map', 'phrase'],
+      ['silver mountain ski runs', 'phrase'],
+      ['kellogg idaho ski map', 'phrase'],
+    ],
+    negatives: ['waterpark', 'water park', 'silver rapids', 'summer', 'hiking', 'hike', 'biking', 'bike', 'golf', 'gondola', 'tubing', 'winery', 'wine',
+      'mine', 'mining', 'lodging', 'hotel', 'condo', 'condos', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass', 'silverstar', 'silverton'],
+  },
   'bogus-basin': {
     short: 'Bogus Basin',
     path: 'Bogus-Basin',

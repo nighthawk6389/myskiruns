@@ -1,0 +1,584 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "alpenway": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "ALPENWAY",
+   "note": "its group"
+  },
+  "fast-eddy": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "FAST EDDY",
+   "note": "its group"
+  },
+  "gem": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "GEM",
+   "note": "its group"
+  },
+  "get-there": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "GET THERE",
+   "note": "its group"
+  },
+  "happy-jack": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "HAPPY JACK",
+   "note": "its group"
+  },
+  "junction": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "JUNCTION",
+   "note": "its group"
+  },
+  "dribble-down": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "DRIBBLE DOWN",
+   "note": "its group"
+  },
+  "hammys-delight": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "HAMMY'S DELIGHT",
+   "note": "its group"
+  },
+  "heaven": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "HEAVEN",
+   "note": "its group"
+  },
+  "klondike-express": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "KLONDIKE EXPRESS",
+   "note": "its group"
+  },
+  "lower-quicksilver": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LOWER QUICKSILVER",
+   "note": "its group"
+  },
+  "lower-steep-deep": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "LOWER STEEP & DEEP",
+   "note": "its group"
+  },
+  "north-star": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "NORTH STAR",
+   "note": "its group"
+  },
+  "northern-lights": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN LIGHTS",
+   "note": "its group"
+  },
+  "quicksilver": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "QUICKSILVER",
+   "note": "its group"
+  },
+  "rendezvous": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "RENDEZVOUS",
+   "note": "its group"
+  },
+  "sob-cat-track": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SOB CAT TRACK",
+   "note": "its group"
+  },
+  "sob-glades": {
+   "polylines": [
+    7,
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SOB GLADES",
+   "note": "its group"
+  },
+  "shady-lady": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SHADY LADY",
+   "note": "its group"
+  },
+  "silver-belt": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SILVER BELT",
+   "note": "its group"
+  },
+  "skyway-ridge": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SKYWAY RIDGE",
+   "note": "its group"
+  },
+  "steep-deep": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "STEEP & DEEP",
+   "note": "its group"
+  },
+  "sunrise": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE",
+   "note": "its group"
+  },
+  "sunset": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "its group"
+  },
+  "t2d2": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "T2D2",
+   "note": "its group"
+  },
+  "tall-paul": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "TALL PAUL",
+   "note": "its group"
+  },
+  "the-north-face-glades": {
+   "noLine": true,
+   "label": [
+    39.48,
+    33.97
+   ],
+   "confidence": "high"
+  },
+  "why-not": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "WHY NOT",
+   "note": "its group"
+  },
+  "collateral": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "COLLATERAL",
+   "note": "its group"
+  },
+  "lower-paymaster": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PAYMASTER",
+   "note": "its group"
+  },
+  "lower-terrible-edith": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TERRIBLE EDITH",
+   "note": "its group"
+  },
+  "paymaster": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "PAYMASTER",
+   "note": "its group"
+  },
+  "saddleback": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SADDLEBACK",
+   "note": "its group"
+  },
+  "terrible-edith": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "TERRIBLE EDITH",
+   "note": "its group"
+  },
+  "16-to-1": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "16 TO 1",
+   "note": "its group"
+  },
+  "access-road": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "ACCESS ROAD",
+   "note": "its group"
+  },
+  "assay-road": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "ASSAY ROAD",
+   "note": "its group"
+  },
+  "bootlegger": {
+   "polylines": [
+    43,
+    44
+   ],
+   "confidence": "high",
+   "mapName": "BOOTLEGGER",
+   "note": "its group"
+  },
+  "centennial": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "CENTENNIAL",
+   "note": "its group"
+  },
+  "corkscrew": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "CORKSCREW",
+   "note": "its group"
+  },
+  "eureka": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "EUREKA",
+   "note": "its group"
+  },
+  "gold": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "GOLD",
+   "note": "its group"
+  },
+  "half-pipe": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "HALF PIPE",
+   "note": "its group"
+  },
+  "hercules": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "HERCULES",
+   "note": "its group"
+  },
+  "home-james": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "HOME JAMES",
+   "note": "its group"
+  },
+  "jackass": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "JACKASS",
+   "note": "its group"
+  },
+  "last-chance": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "its group"
+  },
+  "lower-centennial": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CENTENNIAL",
+   "note": "its group"
+  },
+  "lower-gold": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GOLD",
+   "note": "its group"
+  },
+  "lower-ridge": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "LOWER RIDGE",
+   "note": "its group"
+  },
+  "midway-chair-4-traverse": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "MIDWAY CHAIR 4 TRAVERSE",
+   "note": "its group"
+  },
+  "moonshine": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "MOONSHINE",
+   "note": "its group"
+  },
+  "morning-star": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "MORNING STAR",
+   "note": "its group"
+  },
+  "prospector": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR",
+   "note": "its group"
+  },
+  "quarter-pipe": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "QUARTER PIPE",
+   "note": "its group"
+  },
+  "shaft": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "SHAFT",
+   "note": "its group"
+  },
+  "sheer-bliss": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "SHEER BLISS",
+   "note": "its group"
+  },
+  "silver-basin": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SILVER BASIN",
+   "note": "its group"
+  },
+  "silver-basin-traverse": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SILVER BASIN TRAVERSE",
+   "note": "its group"
+  },
+  "solitude": {
+   "polylines": [
+    39,
+    40
+   ],
+   "confidence": "high",
+   "mapName": "SOLITUDE",
+   "note": "its group"
+  },
+  "tamarack": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "TAMARACK",
+   "note": "its group"
+  },
+  "the-meadows": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "THE MEADOWS",
+   "note": "its group"
+  },
+  "the-ridge": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "THE RIDGE",
+   "note": "its group"
+  },
+  "wardner-peak-traverse": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "WARDNER PEAK TRAVERSE",
+   "note": "its group"
+  },
+  "bear-grass": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "BEAR GRASS",
+   "note": "its group"
+  },
+  "claim-jumper": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "CLAIM JUMPER",
+   "note": "its group"
+  },
+  "dawdler": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "DAWDLER",
+   "note": "its group"
+  },
+  "huckleberry": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY",
+   "note": "its group"
+  },
+  "lower-noahs": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NOAH'S",
+   "note": "its group"
+  },
+  "ross-run": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "ROSS' RUN",
+   "note": "its group"
+  },
+  "upper-noahs": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "UPPER NOAH'S",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "shortcut": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name and symbol, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T21:17:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    30.94,
+    59.85
+   ]
+  }
+ }
+}

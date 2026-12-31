@@ -1,0 +1,5 @@
+// Silver Mountain Resort (Kellogg, Idaho), from its 2026 trail map. The lines are the map's drawn ones, found by
+// their ink (lines.py) and read run by run on zoomed crops (names.py). Names are spelled as the map prints them, and
+// ratings are its printed symbols: a green circle, a blue square, a black diamond, two black diamonds. "Noah's" is
+// printed once between a green line and a blue one: the resort's list has them as Upper and Lower Noah's. Areas are
+// the chairs, as on the resort's trail status page (report.json). x/y/baseY/width are unused layout fields.
