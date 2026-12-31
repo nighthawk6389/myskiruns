@@ -5,11 +5,11 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Eighty-six resorts so far, 10,992 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Eighty-seven resorts so far, 11,072 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Sunday River,
 Sugarloaf, Snowshoe, Mount Bohemia, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
-Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Jackson Hole, Grand Targhee, Schweitzer,
+Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Bridger Bowl, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Bogus Basin, Palisades Tahoe, Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt.
 Hood Meadows, Crystal Mountain, Stevens Pass, 49 Degrees North, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar, Red Mountain,
 Panorama, Kicking Horse, Fernie, Kimberley, Apex Mountain, Banff Sunshine, Lake Louise, Castle Mountain, Marmot Basin, Nakiska, Mont-Tremblant and Bromont.
@@ -133,6 +133,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Big Sky | Montana | 322 (286 + 36) | 3 | three PDFs of strokes and text | `tools/trailmap/resorts/big-sky/regen.sh` |
 | Whitefish Mountain | Montana | 116 (80 + 36) | 3 | a PDF per side (skimap.org): strokes, and names as text, some as outlines read on crops | `tools/trailmap/resorts/whitefish/regen.sh` |
 | Great Divide | Montana | 127 (93 + 34) | 1 | one flattened JPEG in exact colours: every name read on crops, each drawn line routed; a run with a name and no line is the stretch along it | `tools/trailmap/resorts/great-divide/regen.sh` |
+| Bridger Bowl | Montana | 80 | 1 | the PDF's own strokes, whole under the names; checked against the lines of the resort's grooming map | `tools/trailmap/resorts/bridger-bowl/regen.sh` |
 | Jackson Hole | Wyoming | 141 (109 + 32) | 1 | one image, no PDF, thin lines blending into the snow: the map read on crops, each line routed along the painted one | `tools/trailmap/resorts/jackson-hole/regen.sh` |
 | Grand Targhee | Wyoming | 93 (87 + 6) | 1 | PDF strokes and outlined names, each name in a gap of its line | `tools/trailmap/resorts/grand-targhee/regen.sh` |
 | Schweitzer | Idaho | 103 (96 + 7) | 2 | two images, no PDF, runs painted with no line: each run's overlay along its printed name, the names and symbols from the interactive maps, the cat tracks routed on their navy lines | `tools/trailmap/resorts/schweitzer/regen.sh` |
@@ -437,7 +438,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 31,301 of 31,306 points (2026-12-31, all 86 resorts). The five misses are points where
+3. The hover check passes 31,509 of 31,514 points (2026-12-31, all 87 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

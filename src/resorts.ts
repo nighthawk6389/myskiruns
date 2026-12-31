@@ -170,6 +170,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'hellroaring', name: 'Hellroaring Basin', paths: () => import('./data/resorts/whitefish/panels/hellroaring/trailPaths.json') },
   ], ['Big Mountain', 'Whitefish']),
   oneMap('great-divide', 'Great Divide', 'Montana', () => import('./data/resorts/great-divide/trails'), () => import('./data/resorts/great-divide/trailPaths.json'), ['Great Divide Ski Area', 'Mount Belmont', 'Rawhide Gulch', 'Wild West', 'Marysville', 'Helena']),
+  oneMap('bridger-bowl', 'Bridger Bowl', 'Montana', () => import('./data/resorts/bridger-bowl/trails'), () => import('./data/resorts/bridger-bowl/trailPaths.json'), ['Bridger Bowl Ski Area', 'Bridger Mountains', 'The Ridge', 'Bozeman', 'MT']),
   panels('schweitzer', 'Schweitzer', 'Idaho', () => import('./data/resorts/schweitzer/trails'), [
     { id: 'schweitzer-bowl', name: 'Schweitzer Bowl', paths: () => import('./data/resorts/schweitzer/panels/schweitzer-bowl/trailPaths.json') },
     { id: 'outback-bowl', name: 'Outback Bowl', paths: () => import('./data/resorts/schweitzer/panels/outback-bowl/trailPaths.json') },

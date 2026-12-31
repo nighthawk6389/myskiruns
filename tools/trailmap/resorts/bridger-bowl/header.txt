@@ -1,0 +1,7 @@
+// Bridger Bowl (Bozeman, Montana), from its trail map PDF of November 2025, the one on its trail map page.
+// The lines are the PDF's own vectors, read run by run on zoomed crops (names.py). Names are spelled as the
+// map prints them. Ratings are the printed symbols: a green circle, a blue square, a black diamond, two
+// diamonds expert. Six names stand in the ridge terrain, 'experts only', with no symbol: expert. South Bowl
+// and North Bowl, below it, have none either: black, as the runs in them. The Terrain Park has no difficulty:
+// blue, as other maps' parks. The resort's grooming map (report.json) rates one run otherwise: Emil's Mile
+// blue. Areas are its lifts, and the ridge. x/y/baseY/width are unused layout fields.

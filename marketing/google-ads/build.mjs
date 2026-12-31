@@ -398,6 +398,19 @@ const RESORT_ADS = {
     // the summer and the concerts, the bike park
     negatives: ['summer', 'concert', 'blues and brews', 'mountain bike', 'bike park', 'hiking', 'wedding', 'jobs'],
   },
+  'bridger-bowl': {
+    short: 'Bridger Bowl',
+    path: 'Bridger-Bowl',
+    area: 'the Ridge to Alpine',
+    names: ['bridger bowl', 'bridger bowl ski area', 'bridger bowl montana'],
+    keywords: [
+      ['bridger bowl ski runs', 'phrase'],
+      ['bridger bowl ridge map', 'phrase'],
+      ['bozeman ski trail map', 'phrase'],
+    ],
+    negatives: ['jim bridger', 'bridger teton', 'hiking', 'hike', 'biking', 'bike', 'summer', 'wedding', 'bus schedule', 'lift tickets',
+      'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
+  },
   'great-divide': {
     short: 'Great Divide',
     path: 'Great-Divide',

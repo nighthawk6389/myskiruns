@@ -1,0 +1,526 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "alpine-easy-access": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "ALPINE EASY ACCESS",
+   "note": "its group"
+  },
+  "chalet-road": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "CHALET ROAD",
+   "note": "its group"
+  },
+  "coyote-flats": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "COYOTE FLATS",
+   "note": "its group"
+  },
+  "glenns-glade": {
+   "noLine": true,
+   "label": [
+    57.31,
+    86.17
+   ],
+   "confidence": "high"
+  },
+  "hickeys-hollow": {
+   "polylines": [
+    63,
+    64
+   ],
+   "confidence": "high",
+   "mapName": "HICKEY'S HOLLOW",
+   "note": "its group"
+  },
+  "lower-limestone": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LIMESTONE",
+   "note": "its group"
+  },
+  "mogul-mouse": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "MOGUL MOUSE",
+   "note": "its group"
+  },
+  "moose-meadows": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE MEADOWS",
+   "note": "its group"
+  },
+  "mully-road": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "MULLY ROAD",
+   "note": "its group"
+  },
+  "sawmill-gulch": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SAWMILL GULCH",
+   "note": "its group"
+  },
+  "summer-road": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "SUMMER ROAD",
+   "note": "its group"
+  },
+  "sunnyside": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "SUNNYSIDE",
+   "note": "its group"
+  },
+  "alpine-return": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "ALPINE RETURN",
+   "note": "its group"
+  },
+  "bobcat": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "BOBCAT",
+   "note": "its group"
+  },
+  "bucks-run": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "BUCK'S RUN",
+   "note": "its group"
+  },
+  "cathys-cross": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "CATHY'S CROSS",
+   "note": "its group"
+  },
+  "crazy-woman": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "CRAZY WOMAN",
+   "note": "its group"
+  },
+  "elk-run": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "ELK RUN",
+   "note": "its group"
+  },
+  "limestone": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "LIMESTONE",
+   "note": "its group"
+  },
+  "maverick": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "MAVERICK",
+   "note": "its group"
+  },
+  "montagnes-meadow": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "MONTAGNE'S MEADOW",
+   "note": "its group"
+  },
+  "porcupine": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "PORCUPINE",
+   "note": "its group"
+  },
+  "timmys-road": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "TIMMY'S ROAD",
+   "note": "its group"
+  },
+  "wasma": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "WASMA",
+   "note": "its group"
+  },
+  "wolverine": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "WOLVERINE",
+   "note": "its group"
+  },
+  "baby-bear": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "BABY BEAR",
+   "note": "its group"
+  },
+  "eagle": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE",
+   "note": "its group"
+  },
+  "powder-hog": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "POWDER HOG",
+   "note": "its group"
+  },
+  "powder-park": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "POWDER PARK",
+   "note": "its group"
+  },
+  "powder-puff": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "POWDER PUFF",
+   "note": "its group"
+  },
+  "rugrat": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "RUGRAT",
+   "note": "its group"
+  },
+  "avalanche-gulch": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "AVALANCHE GULCH",
+   "note": "its group"
+  },
+  "boot-hill": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "BOOT HILL",
+   "note": "its group"
+  },
+  "bridger-run": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "BRIDGER RUN",
+   "note": "its group"
+  },
+  "bronco": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "BRONCO",
+   "note": "its group"
+  },
+  "devils-dive": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "DEVIL'S DIVE",
+   "note": "its group"
+  },
+  "easy-money": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "EASY MONEY",
+   "note": "its group"
+  },
+  "exit-chute": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "EXIT CHUTE",
+   "note": "its group"
+  },
+  "freedom": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "FREEDOM",
+   "note": "its group"
+  },
+  "hantons-hollow": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "HANTON'S HOLLOW",
+   "note": "its group"
+  },
+  "high-traverse": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "HIGH TRAVERSE",
+   "note": "its group"
+  },
+  "lower-nose": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NOSE",
+   "note": "its group"
+  },
+  "north-bowl-road": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "NORTH BOWL ROAD",
+   "note": "its group"
+  },
+  "north-bowl-run": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "NORTH BOWL RUN",
+   "note": "its group"
+  },
+  "powder-horn": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "POWDER HORN",
+   "note": "its group"
+  },
+  "ptarmigan": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "PTARMIGAN",
+   "note": "its group"
+  },
+  "sluice-box": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SLUICE BOX",
+   "note": "its group"
+  },
+  "the-john": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "THE JOHN",
+   "note": "its group"
+  },
+  "zits": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "ZITS",
+   "note": "its group"
+  },
+  "bitterroot": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BITTERROOT",
+   "note": "its group"
+  },
+  "colters": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "COLTER'S",
+   "note": "its group"
+  },
+  "emigrant": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "EMIGRANT",
+   "note": "its group"
+  },
+  "emils-mile": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "EMIL'S MILE",
+   "note": "its group"
+  },
+  "flippers": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "FLIPPERS",
+   "note": "its group"
+  },
+  "kurts": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "KURT'S",
+   "note": "its group"
+  },
+  "last-chance": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "its group"
+  },
+  "missouri-breaks": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MISSOURI BREAKS",
+   "note": "its group"
+  },
+  "pierres-return": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "PIERRE'S RETURN",
+   "note": "its group"
+  },
+  "pierres-road": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "PIERRE'S ROAD",
+   "note": "its group"
+  },
+  "reggies-rodeo": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "REGGIE'S RODEO",
+   "note": "its group"
+  },
+  "sacajawea": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SACAJAWEA",
+   "note": "its group"
+  },
+  "southbound": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHBOUND",
+   "note": "its group"
+  },
+  "southern-drawl": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHERN DRAWL",
+   "note": "its group"
+  },
+  "thunder-road": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "THUNDER ROAD",
+   "note": "its group"
+  },
+  "white-lightning": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "WHITE LIGHTNING",
+   "note": "its group"
+  }
+ }
+}

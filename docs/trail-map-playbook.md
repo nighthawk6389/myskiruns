@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's eighty-six resorts got their overlays, written so the next resort (or the next season of one of
+How the app's eighty-seven resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the eighty-six resorts settled, so the next ones come out alike:
+What the eighty-seven resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -686,7 +686,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/carry_review.py`, `review_diff.py` | A person's review of last season's map laid on a new edition's lines, and sheets of the reviewed line under the new overlay for each trail that differs (Killington) |
 | `tools/trailmap/trail_gaps.py` | Gaps between the parts of each trail's overlay, longest first: names and bridges to trace, stray pieces; `--joined`: the stretches of an overlay on none of the trail's own pieces, where a gap was joined |
 | `tools/trailmap/ink_check.py` | Lines from one export laid on another's image: the pieces that lie on none of its ink of their colour, and (`--extra`) its line ink on no piece |
-| `tools/trailmap/mountain_live.py` | A resort's overlays, names and ratings against its own interactive map, where that is a mountain.live one (Lumiplan) that lists each trail's line |
+| `tools/trailmap/mountain_live.py` | A resort's overlays, names and ratings against its own interactive map, where that is a mountain.live one (Lumiplan) that lists each trail's line, or another map written in its form (Bridger Bowl's `grooming_map.py`) |
 | `tools/trailmap/compose_layers.cjs` | A map image from an interactive map's layers: a painting and SVGs over it, drawn in headless Chromium at any scale, scripts off and nothing fetched |
 | `tools/trailmap/line_ink_diff.py` | The same question put to two editions, before any piece: the line ink a new image has and last season's PDF hasn't, and the reverse, each drawn side by side |
 | `tools/trailmap/region_audit.py` | Every overlay tagged with its name over zoomed regions: the whole map at a glance |
@@ -782,6 +782,7 @@ give the same.
 | [Bretton Woods](#bretton-woods) | a PDF whose map is one flattened image, sharp, its lines in exact inks; an inset of glades printed under it | the map read on crops (`names.py`), lines routed down the middle of the inked ones (`prepare.py`), straight through the glades' letters | `regen.sh` | a flattened PDF with clean lines, glades marked by letters with a key |
 | [Powder Mountain](#powder-mountain) | a PDF of two flattened images (the mountain from two sides), its lines in exact inks, most of them dashed, the names printed over them | Bretton Woods' way, with a cost that rises away from the ink instead of closed gaps | `regen.sh` | a flattened PDF with dashed lines beside each other |
 | [Great Divide](#great-divide) | one flattened JPEG in exact colours; half the runs drawn as line, symbol, name, line, the others a symbol and a name with no line | the map read on numbered crops (`names.py`), the lines routed, the names' stretches straight from their symbols | `regen.sh` | a flattened map whose names stand in gaps of their lines, or alone |
+| [Bridger Bowl](#bridger-bowl) | one vector PDF: strokes whole under live text, roads in a colour of their own | Granite Peak's, with nothing to join | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a map whose lines need no joining; lines checked against the resort's grooming map |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
@@ -3087,6 +3088,31 @@ Country, Woody's World) · `tools/trailmap/resorts/powder-mountain/`.
   `check_lines.py` (stretches off their ink, inked lines without an overlay, sharp turns), every one looked at: the
   stretches pass under a lift, a sign or an area's name, the lines left are those above; hover 599 of 599; the app check; a
   rebuild from an empty work folder, byte for byte.
+
+## Bridger Bowl
+
+80 trails, 16 of them with no line (one terrain park) · Montana · one map · areas: its lifts, and the ridge · `tools/trailmap/resorts/bridger-bowl/`.
+
+- **Source:** the PDF of November 2025 on the resort's trail map page (plain curl; a second PDF there has the base's buildings and car parks only): a
+  1440 x 810 pt page, live text and strokes over James Niehues's painting (3,028 px, the same in the 2017 to 2023 editions on skimap.org). The app
+  shows the page without the legend and the notices at its right.
+- **Lines:** one stroke per run, whole under its name, so nothing is joined: a point on each (`names.py`). The six roads are purple (the key's
+  Road) and rated by the symbols at their names. White Lightning's stroke reaches back only to the middle of its name: the overlay begins at the first letters.
+- **The inset** of the base area draws Hickey's Hollow again, larger: two lines of one run. The two green lines beside the carpets have no name.
+- **Markers:** seven names with no line (Mayo's, Fox Den, Good Clean Fun, Upper Sawmill Gulch, Bridger Return, Alpine Access, Glenn's Glade), the
+  Terrain Park at the pill with its name (blue, as other maps' parks), and eight names in large black type with no symbol. Six of those stand in the
+  shaded RIDGE TERRAIN, 'EXPERTS ONLY': expert. South Bowl and North Bowl stand below it, over runs with black diamonds: black.
+- **Left out:** Bradley Meadows (outside the boundary) and Beacon Park (practice with transceivers).
+- **Truth:** the grooming map on the resort's page (`report.json`) lists 70 runs, all here, and rates one otherwise, Emil's Mile (blue; black on the print).
+  Reggie's Rodeo, the park and the ridge's names are not on its list. OpenStreetMap rates 59: 55 alike; Easy Money and Freedom black, Emil's Mile
+  blue, Sluice Box's top stretch expert.
+- **Its lines too:** that map is an SVG over the same painting with a named path per run (`grooming_map.cjs` saves it, `grooming_map.py` reads it), and
+  `mountain_live.py` lays them on ours, half a pixel off in the median: 48 of our 63 lie within 10 px of theirs (Hickey's
+  Hollow's on the main map, not the inset's). The others are drawn anew
+  there, some on the slope beside the print's name (Lower Nose, Exit Chute, Thunder Road, Avalanche Gulch, WASMA); looked at one by one, all
+  are the same runs. The print's lines are kept.
+- **Heights:** the ground at each lift's top (`lift_tops.py`); the ridge's is the map's summit.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 208 of 208; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Great Divide
 

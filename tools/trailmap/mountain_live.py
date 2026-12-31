@@ -47,6 +47,16 @@ def dense(q, step=6):
     return np.concatenate(out)
 
 
+def fit(A, B):
+    """The affine that takes A's points to B's, without the pairs far off it: (matrix, which were kept, each one's distance)."""
+    X, keep = np.c_[A, np.ones(len(A))], np.ones(len(A), bool)
+    for _ in range(12):
+        M = np.linalg.lstsq(X[keep], B[keep], rcond=None)[0]
+        e = np.hypot(*(X @ M - B).T)
+        keep = e < max(12, 2.5 * np.median(e))
+    return M, keep, e
+
+
 def check(a, src):
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
@@ -69,13 +79,16 @@ def check(a, src):
             for i, t in json.load(open(folder + '/trailPaths.json'))['trails'].items() if t.get('segments')}
 
     both = [k for k in live if len(live[k]) == 1 and len(ours.get(k, ())) == 1]
-    A = np.concatenate([live[k][0][[0, -1]] for k in both])
-    B = np.concatenate([ours[k][0][[0, -1]] for k in both])
-    X, keep = np.c_[A, np.ones(len(A))], np.ones(len(A), bool)
-    for _ in range(12):  # ends that are not each other's (a line drawn the other way) drop out
-        M = np.linalg.lstsq(X[keep], B[keep], rcond=None)[0]
-        e = np.hypot(*(X @ M - B).T)
-        keep = e < max(12, 2.5 * np.median(e))
+    # first on the lines' middles, then on their ends, each line's turned round where that is nearer (the two may be drawn either way)
+    middle = lambda q: dense(q).mean(0)  # noqa: E731
+    A, B = np.array([middle(live[k][0]) for k in both]), np.array([middle(ours[k][0]) for k in both])
+    M = fit(A, B)[0]
+    A, B = np.array([live[k][0][[0, -1]] for k in both]), np.array([ours[k][0][[0, -1]] for k in both])
+    for _ in range(3):
+        at = np.concatenate([A, np.ones((len(A), 2, 1))], axis=2) @ M
+        turn = np.hypot(*(at - B).T).sum(0) > np.hypot(*(at[:, ::-1] - B).T).sum(0)
+        A[turn] = A[turn][:, ::-1]
+        M, keep, e = fit(A.reshape(-1, 2), B.reshape(-1, 2))
     print(f'fit on {keep.sum()} of {len(e)} line ends, {np.median(e[keep]):.1f} px apart in the median')
     rows = []
     for k in sorted(set(live) & set(ours)):
