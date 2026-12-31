@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's ninety-eight resorts got their overlays, written so the next resort (or the next season of one of
+How the app's ninety-nine resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the ninety-eight resorts settled, so the next ones come out alike:
+What the ninety-nine resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -793,6 +793,7 @@ give the same.
 | [Silver Mountain](#silver-mountain) | one web image of 1920 px, lines 2 px wide, letters that touch | Cannon's with colour differences for inks, names taken whole | `lines.py` (`far`, `name_middles`), `names.py`, `prepare.py`, `trail_report.py` | a small flattened map with no larger copy |
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
 | [Bear Valley](#bear-valley) | a PDF of one flat picture holding two paintings, the lines painted in, the inks not the same on both | Red Mountain's: read on crops and routed; the runs drawn on both have a line on each | `prepare.py` (`INK` per panel, `CUT`), `trail_report.py`, `check_lines.py` | two paintings on one flat page, or a color with more than one ink |
+| [Mount Sunapee](#mount-sunapee) | one flat picture: white slopes between trees, no line drawn, names printed over the snow in a white halo | Mount Bohemia's: points read down every slope, here on an older edition of the same painting laid on it, whose names have no halo | `names.py`, `reading_crops.py`, `check_lines.py` | a painted map without lines whose overprint hides the slopes |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
@@ -3979,6 +3980,28 @@ Side · areas: the map's own bowls and sides, on the front the lifts · `tools/t
   map: Australia St, Bronco, Cliff Run, Hank's, Forest Park, Kodiak Park. OpenStreetMap (`check_lines.py`) agrees with every rating it has.
 - **Heights:** Bear Top and Koala Top as the map prints them; Super Cub's and Grizzly's tops from the ground (`lift_tops.py`).
 - **Checked:** every overlay on tiles of both panels, the corrected ones again; hover 261/261 and 64/64; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Mount Sunapee
+
+66 trails (nine of them glades) · New Hampshire · one map · areas: the parts of the mountain on the resort's trail status page · `tools/trailmap/resorts/mount-sunapee/`.
+
+- **Source:** the 2025-26 picture on the resort's trail map page (Vail Resorts' image server, `20251226_MS_winter-trail_map_001`, 3075 px wide, plain curl), SHA-256 checked, cut to the
+  painting. It is James Niehues's, with white slopes and no line for a run.
+- **No bare painting:** the 2023-24, 2021, 2019-20 and older editions on skimap.org have the names in the painting's picture too, so there is nothing to trace a slope on by machine.
+- **Read on an older edition:** the 2019-20 PDF (3750 px) has the same painting, its names with no white halo and none of the yellow slow-zone hatching: the slopes show between the letters.
+  `reading_crops.py` lays it on this season's map (half of the matches within 0.33 px) and cuts the gridded crops `names.py` was read on. What each edition names is taken from this season's.
+- **Lines:** Mount Bohemia's method: points down the middle of each slope, joined straight and smoothed (`slope_trace.py`, `straight=True`).
+- **Whose a stretch is:** `names.py` lists each decision, from OpenStreetMap's runs laid over the map by the lifts (`osm_overlay.py`; all five chairs within 1 px) and `osm_check.py topo`: Toboggan
+  Chute and Beck Brook one traverse, parted where Upper Blast-Off comes down to it; which runs end at that traverse and which begin; Upper Hansen-Chase the strip under its name.
+- **Left out:** the short links the map doesn't name (listed in `names.py`), among them the strip beside the Sunapee Express.
+- **Names:** as this season's map has them: Flying Goose (Lower Flying Goose before, and on the status page still), Eggbeater, Double Dare Ya ("Dare Ya x2" before), Smooth Sailin'.
+- **Glades:** the seven named so or painted so, and Dare Ya and Double Dare Ya: trees dotted down the strip. The key has no sign for them; OpenStreetMap has all nine as gladed.
+- **Parks:** Jet Stream and Pipeline have the key's orange pill, freestyle terrain. They keep their blue squares.
+- **Ratings:** the symbols; two diamonds, "Extremely Difficult", are the app's double black: seven runs, which the status page has as plain black.
+- **Truth:** the status page's feed (`report.json`) has every run, and South Park, which isn't on the map; it rates North Peak Pass blue, where the map has a green circle: the map's symbol stays.
+  The key counts 66 trails, as the app does. OpenStreetMap agrees with every rating.
+- **Heights:** the summit's as the map prints it, the others the ground at the tops of their chairs (`lift_tops.py`).
+- **Checked:** every overlay on close-ups of both editions, `check_lines.py`; hover 198/198; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

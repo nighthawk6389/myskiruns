@@ -141,6 +141,20 @@ const RESORT_ADS = {
     negatives: ['alpine slide', 'mountain coaster', 'water park', 'hiking', 'hike', 'biking', 'bike', 'summer', 'wedding', 'mountain village', 'condo', 'timeshare',
       'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
   },
+  'mount-sunapee': {
+    short: 'Mount Sunapee',
+    path: 'Mt-Sunapee',
+    area: 'Summit, Sun Bowl & North Peak',
+    names: ['mount sunapee', 'mt sunapee', 'sunapee mountain'],
+    keywords: [
+      ['sunapee ski map', 'phrase'],
+      ['sunapee ski trails', 'phrase'],
+      ['newbury nh ski map', 'phrase'],
+    ],
+    // the lake, its harbor and the state park beach share the name
+    negatives: ['lake', 'harbor', 'beach', 'state park', 'boat', 'cruise', 'zipline', 'aerial park', 'craft fair', 'hiking', 'hike', 'biking', 'bike', 'summer',
+      'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
+  },
   wildcat: {
     short: 'Wildcat',
     path: 'Wildcat',

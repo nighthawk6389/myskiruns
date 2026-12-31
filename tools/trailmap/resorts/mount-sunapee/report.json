@@ -1,0 +1,340 @@
+{
+ "_source": "https://www.mountsunapee.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx (FR.TerrainStatusFeed), 2026-12-31",
+ "trails": [
+  [
+   "Beck Brook",
+   "North Peak",
+   "Green"
+  ],
+  [
+   "Flyway",
+   "North Peak",
+   "Green"
+  ],
+  [
+   "Toboggan Chute",
+   "North Peak",
+   "Green"
+  ],
+  [
+   "Byway",
+   "North Peak",
+   "Blue"
+  ],
+  [
+   "Lower Flying Goose",
+   "North Peak",
+   "Blue"
+  ],
+  [
+   "North Peak Pass",
+   "North Peak",
+   "Blue"
+  ],
+  [
+   "Goosebumps",
+   "North Peak",
+   "Black"
+  ],
+  [
+   "Lynx",
+   "North Peak",
+   "Black"
+  ],
+  [
+   "Upper Flying Goose",
+   "North Peak",
+   "Black"
+  ],
+  [
+   "Upper Hansen Chase",
+   "North Peak",
+   "Black"
+  ],
+  [
+   "Calypso",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Coconut Grove",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Explorer",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Fin",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Flip Flop",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Lemon",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Lime",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Paradise",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Promenade",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Province",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Smooth Sail'n",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "South Park",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Sunnyside Down",
+   "South Peak",
+   "Green"
+  ],
+  [
+   "Paradise Glades",
+   "South Peak",
+   "Blue"
+  ],
+  [
+   "Spinnaker",
+   "South Peak",
+   "Blue"
+  ],
+  [
+   "Eggbeater",
+   "Spruce",
+   "Blue"
+  ],
+  [
+   "Guster",
+   "Spruce",
+   "Blue"
+  ],
+  [
+   "Lower Ridge",
+   "Summit",
+   "Green"
+  ],
+  [
+   "Portage",
+   "Summit",
+   "Green"
+  ],
+  [
+   "Bonanza",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Chipmunk",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Hansen Chase",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Kick Back",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Lower Blastoff",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Old Goat",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Outer Ridge",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Skyway Ledges",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Upper Ridge",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Westside",
+   "Summit",
+   "Blue"
+  ],
+  [
+   "Beck Brook Glades",
+   "Summit",
+   "Black"
+  ],
+  [
+   "Chase Ledges",
+   "Summit",
+   "Black"
+  ],
+  [
+   "Dare Ya",
+   "Summit",
+   "Black"
+  ],
+  [
+   "Double Dare Ya",
+   "Summit",
+   "Black"
+  ],
+  [
+   "Ridge Glades",
+   "Summit",
+   "Black"
+  ],
+  [
+   "Summit Glades",
+   "Summit",
+   "Black"
+  ],
+  [
+   "Upper Blastoff",
+   "Summit",
+   "Black"
+  ],
+  [
+   "Crossover",
+   "Sun Bowl",
+   "Green"
+  ],
+  [
+   "Fox Run",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Kartwheel",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Liftline",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Lower Cataract",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Lower Wingding",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Middle Wingding",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Porky's",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Skyway",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Stovepipe",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Sundance",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Upper Wingding",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Williamson",
+   "Sun Bowl",
+   "Blue"
+  ],
+  [
+   "Cataract Glades",
+   "Sun Bowl",
+   "Black"
+  ],
+  [
+   "Hawes Hideout",
+   "Sun Bowl",
+   "Black"
+  ],
+  [
+   "Sunrise Glades",
+   "Sun Bowl",
+   "Black"
+  ],
+  [
+   "Upper Cataract",
+   "Sun Bowl",
+   "Black"
+  ],
+  [
+   "East Side",
+   "Terrain Park",
+   "Blue"
+  ],
+  [
+   "Elliot Slope",
+   "Terrain Park",
+   "Blue"
+  ],
+  [
+   "Jet Stream",
+   "Terrain Park",
+   "TerrainPark"
+  ],
+  [
+   "Pipeline",
+   "Terrain Park",
+   "TerrainPark"
+  ]
+ ]
+}

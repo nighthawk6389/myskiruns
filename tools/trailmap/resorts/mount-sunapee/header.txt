@@ -1,0 +1,6 @@
+// Mount Sunapee (Newbury, New Hampshire), from its 2025-26 trail map (mountsunapee.com). The map paints its runs as
+// white slopes and draws no line for them, so each line is the middle of the run's slope, read run by run on zoomed
+// crops of the painting (names.py). Names are spelled as the map prints them; the resort's trail status page spells
+// some differently (Liftline, Upper Blastoff, Lower Flying Goose). Ratings are the printed symbols: a green circle, a
+// blue square, a black diamond, two diamonds expert. Areas are the parts of the mountain on that status page.
+// x/y/baseY/width are unused layout fields.

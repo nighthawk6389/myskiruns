@@ -1,0 +1,534 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "calypso": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "CALYPSO",
+   "note": "its group"
+  },
+  "coconut-grove": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "COCONUT GROVE",
+   "note": "its group"
+  },
+  "explorer": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "EXPLORER",
+   "note": "its group"
+  },
+  "fin": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "FIN",
+   "note": "its group"
+  },
+  "flip-flop": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "FLIP FLOP",
+   "note": "its group"
+  },
+  "lemon": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LEMON",
+   "note": "its group"
+  },
+  "lime": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LIME",
+   "note": "its group"
+  },
+  "paradise": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE",
+   "note": "its group"
+  },
+  "paradise-glades": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE GLADES",
+   "note": "its group"
+  },
+  "promenade": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "PROMENADE",
+   "note": "its group"
+  },
+  "province": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "PROVINCE",
+   "note": "its group"
+  },
+  "smooth-sailin": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SMOOTH SAILIN'",
+   "note": "its group"
+  },
+  "spinnaker": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "SPINNAKER",
+   "note": "its group"
+  },
+  "sunnyside-down": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SUNNYSIDE DOWN",
+   "note": "its group"
+  },
+  "eggbeater": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "EGGBEATER",
+   "note": "its group"
+  },
+  "elliot-slope": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "ELLIOT SLOPE",
+   "note": "its group"
+  },
+  "flyway": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "FLYWAY",
+   "note": "its group"
+  },
+  "guster": {
+   "polylines": [
+    14,
+    15
+   ],
+   "confidence": "high",
+   "mapName": "GUSTER",
+   "note": "its group"
+  },
+  "jet-stream": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "JET STREAM",
+   "note": "its group"
+  },
+  "pipeline": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "PIPELINE",
+   "note": "its group"
+  },
+  "beck-brook": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "BECK BROOK",
+   "note": "its group"
+  },
+  "byway": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BYWAY",
+   "note": "its group"
+  },
+  "chase-ledges": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "CHASE LEDGES",
+   "note": "its group"
+  },
+  "flying-goose": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "FLYING GOOSE",
+   "note": "its group"
+  },
+  "goosebumps": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "GOOSEBUMPS",
+   "note": "its group"
+  },
+  "lynx": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LYNX",
+   "note": "its group"
+  },
+  "north-peak-pass": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "NORTH PEAK PASS",
+   "note": "its group"
+  },
+  "toboggan-chute": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "TOBOGGAN CHUTE",
+   "note": "its group"
+  },
+  "upper-flying-goose": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "UPPER FLYING GOOSE",
+   "note": "its group"
+  },
+  "upper-hansen-chase": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HANSEN-CHASE",
+   "note": "its group"
+  },
+  "cataract-glades": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "CATARACT GLADES",
+   "note": "its group"
+  },
+  "crossover": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "CROSSOVER",
+   "note": "its group"
+  },
+  "eastside": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "EASTSIDE",
+   "note": "its group"
+  },
+  "fox-run": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "FOX RUN",
+   "note": "its group"
+  },
+  "hawes-hideout": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "HAWE'S HIDEOUT",
+   "note": "its group"
+  },
+  "kartwheel": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "KARTWHEEL",
+   "note": "its group"
+  },
+  "lift-line": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "LIFT LINE",
+   "note": "its group"
+  },
+  "lower-cataract": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CATARACT",
+   "note": "its group"
+  },
+  "lower-wingding": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WINGDING",
+   "note": "its group"
+  },
+  "middle-wingding": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE WINGDING",
+   "note": "its group"
+  },
+  "porkys": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "PORKY'S",
+   "note": "its group"
+  },
+  "skyway": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "SKYWAY",
+   "note": "its group"
+  },
+  "stovepipe": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "STOVEPIPE",
+   "note": "its group"
+  },
+  "sundance": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "its group"
+  },
+  "sunrise-glades": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE GLADES",
+   "note": "its group"
+  },
+  "upper-cataract": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CATARACT",
+   "note": "its group"
+  },
+  "upper-wingding": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WINGDING",
+   "note": "its group"
+  },
+  "williamson-trail": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "WILLIAMSON TRAIL",
+   "note": "its group"
+  },
+  "beck-brook-glades": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "BECK BROOK GLADES",
+   "note": "its group"
+  },
+  "bonanza": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA",
+   "note": "its group"
+  },
+  "chipmunk": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "CHIPMUNK",
+   "note": "its group"
+  },
+  "dare-ya": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "DARE YA",
+   "note": "its group"
+  },
+  "double-dare-ya": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "DOUBLE DARE YA",
+   "note": "its group"
+  },
+  "hansen-chase": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "HANSEN-CHASE",
+   "note": "its group"
+  },
+  "kick-back": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "KICK BACK",
+   "note": "its group"
+  },
+  "lower-blast-off": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BLAST-OFF",
+   "note": "its group"
+  },
+  "lower-ridge": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "LOWER RIDGE",
+   "note": "its group"
+  },
+  "old-goat": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "OLD GOAT",
+   "note": "its group"
+  },
+  "outer-ridge": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "OUTER RIDGE",
+   "note": "its group"
+  },
+  "portage": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "PORTAGE",
+   "note": "its group"
+  },
+  "ridge-glades": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE GLADES",
+   "note": "its group"
+  },
+  "skyway-ledges": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "SKYWAY LEDGES",
+   "note": "its group"
+  },
+  "summit-glades": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SUMMIT GLADES",
+   "note": "its group"
+  },
+  "upper-blast-off": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BLAST-OFF",
+   "note": "its group"
+  },
+  "upper-ridge": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RIDGE",
+   "note": "its group"
+  },
+  "westside": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "WESTSIDE",
+   "note": "its group"
+  }
+ }
+}

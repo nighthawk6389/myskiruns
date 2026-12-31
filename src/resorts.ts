@@ -119,6 +119,8 @@ export const RESORTS: ResortEntry[] = [
   oneMap('hunter', 'Hunter Mountain', 'New York', () => import('./data/resorts/hunter/trails'), () => import('./data/resorts/hunter/trailPaths.json')),
   oneMap('attitash', 'Attitash', 'New Hampshire', () => import('./data/resorts/attitash/trails'), () => import('./data/resorts/attitash/trailPaths.json'),
     ['Attitash Mountain', 'Bear Peak', 'Bartlett', 'North Conway', 'Mount Washington Valley', 'NH']),
+  oneMap('mount-sunapee', 'Mount Sunapee', 'New Hampshire', () => import('./data/resorts/mount-sunapee/trails'), () => import('./data/resorts/mount-sunapee/trailPaths.json'),
+    ['Mount Sunapee Resort', 'Mt. Sunapee', 'Lake Sunapee', 'Newbury', 'Sun Bowl', 'North Peak', 'South Peak', 'NH']),
   oneMap('wildcat', 'Wildcat Mountain', 'New Hampshire', () => import('./data/resorts/wildcat/trails'), () => import('./data/resorts/wildcat/trailPaths.json')),
   oneMap('sunday-river', 'Sunday River', 'Maine', () => import('./data/resorts/sunday-river/trails'), () => import('./data/resorts/sunday-river/trailPaths.json')),
   oneMap('sugarloaf', 'Sugarloaf', 'Maine', () => import('./data/resorts/sugarloaf/trails'), () => import('./data/resorts/sugarloaf/trailPaths.json')),
