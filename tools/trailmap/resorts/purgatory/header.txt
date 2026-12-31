@@ -1,0 +1,11 @@
+// Purgatory Resort (Durango, Colorado), from its two 2026-27 trail maps (PDFs,
+// skimap.org): the main map and the one of the new Colorado Couloir lift. The lines are
+// the PDFs' own vectors, read run by run on zoomed crops (names.py) and joined through
+// the printed names. Names are as the maps print them ("YBR" is Yellow Brick Road);
+// Upper Tinker's, a line without a name now, has its name on the 2024 map. Ratings are
+// the printed symbols: a circle easiest, a square more difficult, a diamond most
+// difficult, two diamonds expert or, with EX in them, extreme terrain; Salvation has two
+// circles and Major Fun two squares. The four terrain parks have none and are shown
+// blue. A run with only its name written down the slope is that stretch; one with a
+// level name is a marker. Areas are the map's: its two sides, the beginner area and the
+// Couloir lift's runs. x/y/baseY/width are unused layout fields.

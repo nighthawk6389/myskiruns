@@ -200,6 +200,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'main', name: 'Crested Butte', paths: () => import('./data/resorts/crested-butte/panels/main/trailPaths.json') },
     { id: 'teocalli-bowls', name: 'Teocalli Bowls', paths: () => import('./data/resorts/crested-butte/panels/teocalli-bowls/trailPaths.json') },
   ], ['Crested Butte Mountain Resort', 'CBMR', 'Mt. Crested Butte', 'The Extremes', 'North Face']),
+  panels('purgatory', 'Purgatory', 'Colorado', () => import('./data/resorts/purgatory/trails'), [
+    { id: 'main', name: 'Purgatory', paths: () => import('./data/resorts/purgatory/panels/main/trailPaths.json') },
+    { id: 'couloir', name: 'Colorado Couloir', paths: () => import('./data/resorts/purgatory/panels/couloir/trailPaths.json') },
+  ], ['Purgatory Resort', 'Durango Mountain Resort', 'Durango', 'Colorado Couloir', 'Legends', 'San Juan Mountains', 'CO']),
   panels('taos', 'Taos Ski Valley', 'New Mexico', () => import('./data/resorts/taos/trails'), [
     { id: 'main', name: 'Whole mountain', paths: () => import('./data/resorts/taos/panels/main/trailPaths.json') },
     { id: 'ridges', name: 'Kachina Peak & Ridges', paths: () => import('./data/resorts/taos/panels/ridges/trailPaths.json') },

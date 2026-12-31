@@ -620,6 +620,20 @@ const RESORT_ADS = {
     negatives: ['wildflower', 'summer', 'mountain bike', 'bike park', 'hiking', 'golf', 'hotel', 'lodging', 'rental',
       'real estate', 'airport', 'jobs', 'wedding', 'webcam', 'nordic'],
   },
+  purgatory: {
+    short: 'Purgatory',
+    path: 'Purgatory',
+    area: 'Frontside to Legends',
+    // bare "purgatory" is Dante's and the Church's, a golf course and a chasm: only with skiing or the resort
+    names: ['purgatory resort', 'purgatory ski resort', 'purgatory colorado'],
+    keywords: [
+      ['purgatory ski map', 'phrase'],
+      ['durango ski trail map', 'phrase'],
+      ['durango mountain resort trail map', 'phrase'],
+    ],
+    negatives: ['dante', 'catholic', 'bible', 'golf', 'chasm', 'creek', 'hiking', 'hike', 'hikes', 'biking', 'bike', 'summer', 'alpine slide',
+      'coaster', 'hotel', 'lodging', 'condo', 'condos', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   taos: {
     short: 'Taos',
     path: 'Taos',

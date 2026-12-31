@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-six resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-seven resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -178,7 +178,7 @@ Watch for: false double diamonds (a diamond drawn twice: Whistler Blackcomb), la
 outside their clip (last season's names left in the file: drop them), names on label boxes over their line
 (`MATCH_ENDS = False`).
 
-### C. Lines drawn as filled outlines (start from Mt. Bachelor; Copper Mountain skeletonises instead)
+### C. Lines drawn as filled outlines (start from Mt. Bachelor, or Purgatory where each line stops at its name; Copper Mountain skeletonises instead)
 
 1. Lines: read each outline's centre line from its path (`pdf_outline_lines.py`, Heavenly's method: split the
    outline at its two farthest-apart points, pair each point of one side with the nearest of the other; chain a
@@ -381,7 +381,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-six resorts settled, so the next ones come out alike:
+What the seventy-seven resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -762,6 +762,7 @@ give the same.
 | [Arapahoe Basin](#arapahoe-basin) | one PDF page of two paintings under strokes and outlined black names; most runs a name and a symbol with no line | `pdf_resort.py` per panel, glyph sheets, the stretch along each name with no line (`LABEL_LINE`) | `regen.sh` | strokes and glyph names where many runs have no line |
 | [Telluride](#telluride) | PDF strokes and outlined names in the runs' colours over a 100 dpi painting; two inset images of the hike-to terrain | `pdf_resort.py`, glyph sheets, every piece on per-piece crops; the insets read on crops (`names.py`, `route_trace.py`) | `regen.sh` | a PDF plus image insets, panels of two kinds |
 | [Crested Butte](#crested-butte) | PDF lines as filled outlines (the black runs dashed, a fill per dash), outlined names, a 72 dpi painting; an inset of numbered runs | `pdf_outline_lines.py` (`--linked`, `--undashed`), the 2022-23 PDF's painting swapped in (`--replace`), glyph sheets, every piece on per-piece crops | `regen.sh` | dashed outlined lines; a painting sharper in an older PDF |
+| [Purgatory](#purgatory) | two PDFs: filled outlines and a few strokes, broken at every name; outlined names | centre lines (recipe C), the runs read on numbered tiles and joined through their names | `lines.py`, `names.py`, `prepare.py` | hooked ends; `WHOLE_LINES` once the joins are made; one point must pick one line |
 | [Mount Snow](#mount-snow) | this season's map an image only (its PDF flattened at 72 dpi; the CDN's PNG); a 2023-24 export's strokes, a 2024-25 uphill map's text; an inset | two exports registered on the image (the inset on its own), names rated by their colour (`COLOR_SYMBOL`), the inset's names placed on crops (`EXTRA`) | `regen.sh` | lines and names from two older exports |
 | [Crystal Mountain](#crystal-mountain) | a vector PDF (the painting vector art) of 1.5 pt strokes, text and rounded symbols; the Northway inset image; an interactive map | `pdf_resort.py`, the interactive map's lines settling choices; the inset read on crops (`names.py`, `route_trace.py` on its black ink) | `regen.sh` | a PDF plus one image inset; a site behind a bot check |
 | [Stratton](#stratton) | this season's PDF, its lines and names outlined (its page rendered); the 2020-21 export of the artwork with live strokes, text and fills | registration, the changes since read on crops (`GONE`, `MOVED`, traced lines) | `regen.sh` | an export several seasons older than the map |
@@ -2407,6 +2408,35 @@ Side, Back Side, North Face, High Lift, Ten Peaks, Learning Area) · `tools/trai
   Yellow Brick Road, Schofield Road, the Championships and High Nowhere fixed and read again); `compare.py` against the
   report (every rating agrees); hover 330/330, 13/13; the app check; a rebuild from an empty work folder, byte for
   byte.
+
+## Purgatory
+
+120 trails (112 on the main map, 15 on the Colorado Couloir's, 7 of them on both) · Colorado · two panels: Purgatory,
+Colorado Couloir · areas: the map's two sides, the beginner area, the Couloir lift's runs · `tools/trailmap/resorts/purgatory/`.
+
+- **Source:** the two 2026-27 PDFs on skimap.org (views 48835 and 48836), SHA-256 checked; the resort's own site refuses
+  automated visitors. Lines, symbols and names are vectors over a painting; the names are
+  outlined letters, on the Couloir map live text.
+- **Lines** (`lines.py`): mostly filled outlines, whose centre lines `pdf_outline_lines.py` reads. Its ends hook round a
+  square cap: `straight_ends()` lays them along the line again. About twenty are strokes, and two are clip paths over a
+  colour gradient (Bank's green turning into Lower Bank's blue). Some lines are drawn twice, a point or two apart: once here.
+- **Names** (`names.py`): read run by run on numbered tiles (`checks/line_tiles.py`), each run its lines from the top down as points on
+  the page. A line stops at its name's symbol and goes on below the last letter: `prepare.py` joins the two along the letters' middles.
+  A name down a slope with no line (Ambassadors' Glade, Limbo Alley, Gateway) is that stretch.
+- **Joined there, not again:** without `WHOLE_LINES`, `trails:apply` bridged what the map leaves open: the three Monkey Launch
+  Chutes into a zigzag, Sa's Psyche's two feet, 211 px of Blackburn's Bash. Lines through more than one run's part need
+  the check in `prepare.py` that a point picks one line only (it caught Flume taking Ph.D.'s leg).
+- **What the 2024 and 2025 editions and OpenStreetMap settled:** Upper Tinker's (a line whose name went in 2025), Where past
+  Peace, Tinker's Dam below the word it shares with the Detour, where Upper Hades, Divinity and Bank end
+  (`osm_check.py topo`). Nine lines have a name on none of them (`UNNAMED`).
+- **Truth:** no trail report could be read, so the ratings are the printed symbols. OpenStreetMap agrees with 91 of the 99 it
+  has. Not with 666 (map black, there blue), Who and Salvation (green, blue), Dirty's Secret, Elevator Shaft, Upper
+  Catharsis and Gelande (double black, black), or Upper BD&M (blue, there partly green). The four terrain parks have no
+  rating: blue.
+- **Heights:** the map's own (Lift 8's top, the village) and its lift table's rises; the Couloir lift's is Lift 6's.
+- **Rebuild:** `tools/trailmap/resorts/purgatory/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on 2.2x tiles of the main map and 1.15x of the Couloir's (`overlay_tiles.py`); `trail_gaps.py`;
+  hover 375/375; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Taos Ski Valley
 

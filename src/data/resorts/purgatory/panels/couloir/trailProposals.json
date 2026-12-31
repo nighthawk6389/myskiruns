@@ -1,0 +1,118 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "brimstone": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BRIMSTONE",
+   "note": "its group"
+  },
+  "styx": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "STYX",
+   "note": "its group"
+  },
+  "abandon-hope": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "ABANDON HOPE",
+   "note": "its group"
+  },
+  "charon": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "CHARON",
+   "note": "its group"
+  },
+  "dark-wood": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "DARK WOOD",
+   "note": "its group"
+  },
+  "ferryman": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "FERRYMAN",
+   "note": "its group"
+  },
+  "gelande": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GELANDE",
+   "note": "its group"
+  },
+  "grand-colorado-couloir": {
+   "polylines": [
+    13,
+    14
+   ],
+   "confidence": "high",
+   "mapName": "GRAND COLORADO COULOIR",
+   "note": "its group"
+  },
+  "monkey-brains": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "MONKEY BRAINS",
+   "note": "its group"
+  },
+  "monkey-gully": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "MONKEY GULLY",
+   "note": "its group"
+  },
+  "redemption": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "REDEMPTION",
+   "note": "its group"
+  },
+  "sun-dog": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SUN DOG",
+   "note": "its group"
+  },
+  "treachery": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "TREACHERY",
+   "note": "its group"
+  },
+  "virgils-traverse": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "VIRGIL'S TRAVERSE",
+   "note": "its group"
+  }
+ }
+}

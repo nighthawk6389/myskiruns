@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "pauls-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T01:18:56.000Z",
+   "by": "claude",
+   "labelAt": [
+    77.78,
+    25.21
+   ]
+  },
+  "harris-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T01:18:56.000Z",
+   "by": "claude",
+   "labelAt": [
+    56.44,
+    69.29
+   ]
+  }
+ }
+}
