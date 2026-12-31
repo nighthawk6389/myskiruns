@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's ninety-four resorts got their overlays, written so the next resort (or the next season of one of
+How the app's ninety-five resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the ninety-four resorts settled, so the next ones come out alike:
+What the ninety-five resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -789,6 +789,7 @@ give the same.
 | [Great Divide](#great-divide) | one flattened JPEG in exact colours; half the runs drawn as line, symbol, name, line, the others a symbol and a name with no line | the map read on numbered crops (`names.py`), the lines routed, the names' stretches straight from their symbols | `regen.sh` | a flattened map whose names stand in gaps of their lines, or alone |
 | [Bridger Bowl](#bridger-bowl) | one vector PDF: strokes whole under live text, roads in a colour of their own | Granite Peak's, with nothing to join | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a map whose lines need no joining; lines checked against the resort's grooming map |
 | [Red Lodge Mountain](#red-lodge-mountain) | a PDF of flat pictures, twice as sharp in the edition before, three inks with room around lines, symbols and names | Cannon's: `ink_lines.py`, then `join_names.py` | `lines.py`, `names.py`, `prepare.py` | a flattened map whose lines stand clear of names; an older edition's sharper painting |
+| [Sunlight](#sunlight) | one JPEG of 3000 px, flat inks, lines 8 px wide broken at every name | Cannon's: `ink_lines.py` on a smaller copy, then `join_names.py` | `lines.py` (`THIN`), `names.py`, `prepare.py`, `trail_report.py` | a flattened map with thick lines and many short ones beside names |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
@@ -2563,6 +2564,31 @@ Colorado Couloir · areas: the map's two sides, the beginner area, the Couloir l
 - **Rebuild:** `tools/trailmap/resorts/purgatory/regen.sh` (`IMAGES=1` for the images).
 - **Checked:** every overlay on 2.2x tiles of the main map and 1.15x of the Couloir's (`overlay_tiles.py`); `trail_gaps.py`;
   hover 375/375; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Sunlight
+
+75 trails, one a marker (a glade) · Colorado · one map · areas: its three chairs, Primo, Segundo and Tercero, and the East Ridge ·
+`tools/trailmap/resorts/sunlight/`.
+
+- **Source:** the map on the resort's own page (`https://sunlightmtn.com/explore/trail-maps/`), a JPEG of 3000x1515 px, dated 2024-25 and still the one shown in 2026-27. The page
+  links a copy scaled to 2560 px; the address without `-scaled` is the full one. The uphill-route map there is on an older drawing.
+- **Lines (`lines.py`):** Cannon's method (`ink_lines.py`), in four inks (green, blue, black, the terrain park's orange). The lines are 8 px wide, twice what the tool expects,
+  and black ones came apart where they meet: they are found on a copy 0.7 times the size (`THIN`).
+- **Joined (`names.py`, `join_names.py`):** 41 short lines beside a name or a symbol are read by hand (`SHORT_LINES`), their places measured on gridded crops: read off
+  the plain tiles at first, many lay up to a line's width beside the ink, which the audit tiles showed. A name on a bend (Blue Catwalk, Sundance, Ferret's Hollow, Segundo
+  Road) or beside another run's name (Holiday Hill) is followed letter by letter there too: the joiner alone cut the corner.
+- **No symbol:** ten runs have none beside them; theirs is the level of the resort's list (Midland Traverse, Que Pasa, Rapid Transit, The Heathen, Teeds Run, Banzai, Tod's Ride,
+  Devil's Dare, Gnarly Knob, Tom J's Glades). A1, A2 and A3 have the two diamonds of "Aligator Alleys" (the map's spelling), the name of the three together, not a run.
+- **Two of a name:** Columbine is green, then blue from where its line turns: two trails (`DISPLAY`); the list calls the first Upper Columbine. Defiance is one trail of two lines, above
+  and below Grizzly Road, each with one diamond; the list has them apart, the lower as expert.
+- **Whose line:** the traverse behind the words "Gilberto Glades" is A1's, as in OpenStreetMap; Grizzly Road's ends at the Primo chair, where Midway begins; the Loop's goes on to Midway.
+- **No line:** Gilberto Glades is two diamonds in the trees: a marker. Cassanova Glades and Blue Tango are a name and a symbol down an open slope: the stretch along them. "Hike-out
+  only", the brown way back from the East Ridge, and the dashed uphill routes are not runs.
+- **Truth:** the resort's status page (`trail_report.py`, `report.json`) lists 75, though its text says 77. It has all but Lower Beaujolais and The Alamo, and Cedar Glades twice; every rating
+  is the same but lower Defiance's. OpenStreetMap has 62 of the names; three are rated otherwise (Fliprock, Gnarly Knob, Perry's Plunge), where the map and the resort's list agree.
+- **Heights:** Compass Peak's from the map; the other two chairs' tops, and Defiance's for the East Ridge, from the ground (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), redrawn after the corrections; ink under all but three dashed glades (`ink_check.py`); hover 223 of 223; the app
+  check; a rebuild from an empty work folder, byte for byte.
 
 ## Wolf Creek
 

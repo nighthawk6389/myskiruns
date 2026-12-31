@@ -1,0 +1,607 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "beaujolais": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BEAUJOLAIS",
+   "note": "its group"
+  },
+  "blue-catwalk": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "BLUE CATWALK",
+   "note": "its group"
+  },
+  "blue-finger": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BLUE FINGER",
+   "note": "its group"
+  },
+  "blue-tango": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "BLUE TANGO",
+   "note": "its group"
+  },
+  "ferrets-hollow": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "FERRET'S HOLLOW",
+   "note": "its group"
+  },
+  "gibson-glades": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "GIBSON GLADES",
+   "note": "its group"
+  },
+  "grizzly": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY",
+   "note": "its group"
+  },
+  "grizzly-face": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY FACE",
+   "note": "its group"
+  },
+  "grizzly-road": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY ROAD",
+   "note": "its group"
+  },
+  "joslin": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "JOSLIN",
+   "note": "its group"
+  },
+  "joslin-glades": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "JOSLIN GLADES",
+   "note": "its group"
+  },
+  "little-max": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE MAX",
+   "note": "its group"
+  },
+  "midway": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "MIDWAY",
+   "note": "its group"
+  },
+  "primo": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "PRIMO",
+   "note": "its group"
+  },
+  "rebel": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "REBEL",
+   "note": "its group"
+  },
+  "sun-king": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SUN KING",
+   "note": "its group"
+  },
+  "sundance": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "its group"
+  },
+  "the-parks": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "THE PARKS",
+   "note": "its group"
+  },
+  "tom-js-glades": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "TOM J'S GLADES",
+   "note": "its group"
+  },
+  "ute": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "UTE",
+   "note": "its group"
+  },
+  "zephyr": {
+   "polylines": [
+    17,
+    18
+   ],
+   "confidence": "high",
+   "mapName": "ZEPHYR",
+   "note": "its group"
+  },
+  "zephyr-glades": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "ZEPHYR GLADES",
+   "note": "its group"
+  },
+  "buckmaster": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "BUCKMASTER",
+   "note": "its group"
+  },
+  "cassanova-glades": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "CASSANOVA GLADES",
+   "note": "its group"
+  },
+  "charlies-glades": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "CHARLIE'S GLADES",
+   "note": "its group"
+  },
+  "columbine": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "COLUMBINE",
+   "note": "its group"
+  },
+  "columbine-blue": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "COLUMBINE (BLUE)",
+   "note": "its group"
+  },
+  "cornice": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "CORNICE",
+   "note": "its group"
+  },
+  "crystal": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "CRYSTAL",
+   "note": "its group"
+  },
+  "dawson": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "DAWSON",
+   "note": "its group"
+  },
+  "e-wishbone-alley": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "E. WISHBONE ALLEY",
+   "note": "its group"
+  },
+  "fliprock": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "FLIPROCK",
+   "note": "its group"
+  },
+  "frying-pan-alley": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "FRYING PAN ALLEY",
+   "note": "its group"
+  },
+  "holiday-hill": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "HOLIDAY HILL",
+   "note": "its group"
+  },
+  "ivys-run": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "IVY'S RUN",
+   "note": "its group"
+  },
+  "peace-pipe": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "PEACE PIPE",
+   "note": "its group"
+  },
+  "segundo": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "SEGUNDO",
+   "note": "its group"
+  },
+  "segundo-road": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "SEGUNDO ROAD",
+   "note": "its group"
+  },
+  "sherman-forest": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "SHERMAN FOREST",
+   "note": "its group"
+  },
+  "showdown": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "SHOWDOWN",
+   "note": "its group"
+  },
+  "sunburst": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SUNBURST",
+   "note": "its group"
+  },
+  "ute-cutoff": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "UTE CUTOFF",
+   "note": "its group"
+  },
+  "w-wishbone": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "W. WISHBONE",
+   "note": "its group"
+  },
+  "white-river": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "WHITE RIVER",
+   "note": "its group"
+  },
+  "dotsero": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "DOTSERO",
+   "note": "its group"
+  },
+  "enchanted-forest": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "ENCHANTED FOREST",
+   "note": "its group"
+  },
+  "loop": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LOOP",
+   "note": "its group"
+  },
+  "lower-beaujolais": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BEAUJOLAIS",
+   "note": "its group"
+  },
+  "sherick-park": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "SHERICK PARK",
+   "note": "its group"
+  },
+  "sundown": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "SUNDOWN",
+   "note": "its group"
+  },
+  "tercero": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "TERCERO",
+   "note": "its group"
+  },
+  "a1": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "A1",
+   "note": "its group"
+  },
+  "a2": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "A2",
+   "note": "its group"
+  },
+  "a3": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "A3",
+   "note": "its group"
+  },
+  "banzai": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "BANZAI",
+   "note": "its group"
+  },
+  "cedar-glades": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR GLADES",
+   "note": "its group"
+  },
+  "deception": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "DECEPTION",
+   "note": "its group"
+  },
+  "defiance": {
+   "polylines": [
+    52,
+    53
+   ],
+   "confidence": "high",
+   "mapName": "DEFIANCE",
+   "note": "its group"
+  },
+  "devils-dare": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "DEVIL'S DARE",
+   "note": "its group"
+  },
+  "gilberto-glades": {
+   "noLine": true,
+   "label": [
+    30.6,
+    38.42
+   ],
+   "confidence": "high"
+  },
+  "gnarly-knob": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "GNARLY KNOB",
+   "note": "its group"
+  },
+  "inspiration": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "INSPIRATION",
+   "note": "its group"
+  },
+  "lower-deception": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DECEPTION",
+   "note": "its group"
+  },
+  "lower-defiance": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DEFIANCE",
+   "note": "its group"
+  },
+  "lower-que-pasa": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "LOWER QUE PASA",
+   "note": "its group"
+  },
+  "midland-traverse": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "MIDLAND TRAVERSE",
+   "note": "its group"
+  },
+  "perrys-plunge": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "PERRY'S PLUNGE",
+   "note": "its group"
+  },
+  "que-pasa": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "QUE PASA",
+   "note": "its group"
+  },
+  "rapid-transit": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "RAPID TRANSIT",
+   "note": "its group"
+  },
+  "sundown-glades": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "SUNDOWN GLADES",
+   "note": "its group"
+  },
+  "teeds-run": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "TEEDS RUN",
+   "note": "its group"
+  },
+  "the-alamo": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "THE ALAMO",
+   "note": "its group"
+  },
+  "the-heathen": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "THE HEATHEN",
+   "note": "its group"
+  },
+  "tods-ride": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "TOD'S RIDE",
+   "note": "its group"
+  },
+  "vortex": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "VORTEX",
+   "note": "its group"
+  }
+ }
+}

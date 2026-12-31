@@ -1,0 +1,6 @@
+// Sunlight Mountain Resort (Glenwood Springs, Colorado), from its 2024-25 trail map, the one its site shows in
+// 2026-27. The lines are the map's drawn ones, found by their ink (lines.py) and read run by run on zoomed crops
+// (names.py). Names are spelled as the map prints them. Ratings are the printed symbols: a green circle, a blue
+// square, a black diamond, two black diamonds; a run printed with none has the level of the resort's own list
+// (report.json). Columbine is printed twice, green above and blue below: two trails of one name. Areas are the
+// three chairs and the East Ridge. x/y/baseY/width are unused layout fields.

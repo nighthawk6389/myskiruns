@@ -697,6 +697,21 @@ const RESORT_ADS = {
     negatives: ['dante', 'catholic', 'bible', 'golf', 'chasm', 'creek', 'hiking', 'hike', 'hikes', 'biking', 'bike', 'summer', 'alpine slide',
       'coaster', 'hotel', 'lodging', 'condo', 'condos', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  sunlight: {
+    short: 'Sunlight',
+    path: 'Sunlight',
+    area: 'Primo to East Ridge',
+    // bare "sunlight" is daylight, a dish soap and a camper maker, "sunlight mountain" a peak too: only with skiing or the resort
+    names: ['sunlight mountain resort', 'sunlight ski resort', 'sunlight ski area'],
+    keywords: [
+      ['ski sunlight trail map', 'phrase'],
+      ['sunlight ski map', 'phrase'],
+      ['glenwood springs ski map', 'phrase'],
+    ],
+    negatives: ['soap', 'detergent', 'dish', 'lamp', 'solar', 'camper', 'campervan', 'motorhome', 'peak', 'basin', 'wyoming', 'hot springs', 'caverns',
+      'summer', 'hiking', 'hike', 'biking', 'bike', 'snowmobile', 'nordic', 'cross country', 'lodging', 'hotel', 'condo', 'condos', 'real estate',
+      'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
+  },
   'wolf-creek': {
     short: 'Wolf Creek',
     path: 'Wolf-Creek',
