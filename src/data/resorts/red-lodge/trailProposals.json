@@ -1,0 +1,563 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bear-paw": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "BEAR PAW",
+   "note": "its group"
+  },
+  "bigfoot": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "BIGFOOT",
+   "note": "its group"
+  },
+  "bobcat": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "BOBCAT",
+   "note": "its group"
+  },
+  "cariboo": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "CARIBOO",
+   "note": "its group"
+  },
+  "chases": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "CHASE'S",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "hancock": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "HANCOCK",
+   "note": "its group"
+  },
+  "lower-continental": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CONTINENTAL",
+   "note": "its group"
+  },
+  "lower-royals": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ROYAL'S",
+   "note": "its group"
+  },
+  "north-40": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "NORTH 40",
+   "note": "its group"
+  },
+  "otto-bahn": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "OTTO-BAHN",
+   "note": "its group"
+  },
+  "pine-ridge": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "PINE RIDGE",
+   "note": "its group"
+  },
+  "royals": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "ROYAL'S",
+   "note": "its group"
+  },
+  "tipi-trail": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "TIPI TRAIL",
+   "note": "its group"
+  },
+  "turnpike": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TURNPIKE",
+   "note": "its group"
+  },
+  "big-silver": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "BIG SILVER",
+   "note": "its group"
+  },
+  "little-silver": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE SILVER",
+   "note": "its group"
+  },
+  "lower-limited": {
+   "polylines": [
+    57,
+    58,
+    59
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LIMITED",
+   "note": "its group"
+  },
+  "silver": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SILVER",
+   "note": "its group"
+  },
+  "big-freds": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "BIG FREDS",
+   "note": "its group"
+  },
+  "ladies-aid": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "LADIES AID",
+   "note": "its group"
+  },
+  "lower-miami-beach": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MIAMI BEACH",
+   "note": "its group"
+  },
+  "miami-beach": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "MIAMI BEACH",
+   "note": "its group"
+  },
+  "misfit-toys": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "MISFIT TOYS",
+   "note": "its group"
+  },
+  "rabbit-trails": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "RABBIT TRAILS",
+   "note": "its group"
+  },
+  "show-off-alley": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "SHOW OFF ALLEY",
+   "note": "its group"
+  },
+  "4-road": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "#4 ROAD",
+   "note": "its group"
+  },
+  "1st-street": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "1ST STREET",
+   "note": "its group"
+  },
+  "2nd-street": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "2ND STREET",
+   "note": "its group"
+  },
+  "3rd-street": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "3RD STREET",
+   "note": "its group"
+  },
+  "barriers": {
+   "polylines": [
+    0,
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BARRIERS",
+   "note": "its group"
+  },
+  "berrys": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BERRY'S",
+   "note": "its group"
+  },
+  "boomerang": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "its group"
+  },
+  "buckin-chute": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "BUCKIN CHUTE",
+   "note": "its group"
+  },
+  "chicken-trail": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "CHICKEN TRAIL",
+   "note": "its group"
+  },
+  "drainage": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "DRAINAGE",
+   "note": "its group"
+  },
+  "east-side-mine": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "EAST SIDE MINE",
+   "note": "its group"
+  },
+  "face-of-m": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "FACE OF M",
+   "note": "its group"
+  },
+  "jones-park": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "JONES PARK",
+   "note": "its group"
+  },
+  "lazy-m": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "LAZY M",
+   "note": "its group"
+  },
+  "little-forest": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE FOREST",
+   "note": "its group"
+  },
+  "little-tree": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE TREE",
+   "note": "its group"
+  },
+  "lodge-trail": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LODGE TRAIL",
+   "note": "its group"
+  },
+  "lynns-run": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LYNN'S RUN",
+   "note": "its group"
+  },
+  "ringers-run": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "RINGER'S RUN",
+   "note": "its group"
+  },
+  "thompsons": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "THOMPSON'S",
+   "note": "its group"
+  },
+  "upper-continental": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CONTINENTAL",
+   "note": "its group"
+  },
+  "upper-limited": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "UPPER LIMITED",
+   "note": "its group"
+  },
+  "west-side-mine": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "WEST SIDE MINE",
+   "note": "its group"
+  },
+  "widow-maker": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "WIDOW MAKER",
+   "note": "its group"
+  },
+  "big-bear-gulch": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "BIG BEAR GULCH",
+   "note": "its group"
+  },
+  "black-powder": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "BLACK POWDER",
+   "note": "its group"
+  },
+  "coal-chute": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "COAL CHUTE",
+   "note": "its group"
+  },
+  "drifter": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "DRIFTER",
+   "note": "its group"
+  },
+  "headwaters": {
+   "polylines": [
+    36,
+    37,
+    38
+   ],
+   "confidence": "high",
+   "mapName": "HEADWATERS",
+   "note": "its group"
+  },
+  "hellroaring": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "HELLROARING",
+   "note": "its group"
+  },
+  "hellroaring-traverse": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "HELLROARING TRAVERSE",
+   "note": "its group"
+  },
+  "latigo": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LATIGO",
+   "note": "its group"
+  },
+  "latigo-traverse": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LATIGO TRAVERSE",
+   "note": "its group"
+  },
+  "sidesaddle": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SIDESADDLE",
+   "note": "its group"
+  },
+  "sluice-box": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "SLUICE BOX",
+   "note": "its group"
+  },
+  "true-grit": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "TRUE GRIT",
+   "note": "its group"
+  },
+  "columbine": {
+   "polylines": [
+    71,
+    72
+   ],
+   "confidence": "high",
+   "mapName": "COLUMBINE",
+   "note": "its group"
+  },
+  "flintlock": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "FLINTLOCK",
+   "note": "its group"
+  },
+  "lobo": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "LOBO",
+   "note": "its group"
+  },
+  "meeteetse-trail": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "MEETEETSE TRAIL",
+   "note": "its group"
+  },
+  "palisades-park-glade-area": {
+   "noLine": true,
+   "label": [
+    64.19,
+    53.64
+   ],
+   "confidence": "high"
+  },
+  "paradise": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE",
+   "note": "its group"
+  },
+  "winchester": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "WINCHESTER",
+   "note": "its group"
+  }
+ }
+}

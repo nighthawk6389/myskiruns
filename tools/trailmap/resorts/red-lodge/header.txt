@@ -1,0 +1,7 @@
+// Red Lodge Mountain (Red Lodge, Montana), from its 2025-26 trail map, the one on its mountain page, shown
+// from the 2024 edition's sharper copy of the same artwork. The lines are the map's painted ones (lines.py),
+// read run by run on zoomed crops (names.py); runs with a name and a symbol but no line lie along them.
+// Names are spelled as the map prints them, with 1st., 2nd. and 3rd. St. written out as in the resort's snow
+// report (report.json). Ratings are the printed symbols: a green circle, a blue square, a black diamond, two
+// black diamonds; the report has the same for every run it lists. Areas are the chairs of the report.
+// x/y/baseY/width are unused layout fields.

@@ -99,7 +99,7 @@ def main() -> None:
     props = collections.defaultdict(lambda: {'polylines': [], 'share': [], 'sure': [], 'mapName': None, 'notes': []})
     for pid, c in votes.items():
         (name, rid), w = c.most_common(1)[0]
-        if name.startswith('#') or pid in unnamed:
+        if (name.startswith('#') and not rid) or pid in unnamed:  # a verdict; Red Lodge's '#4 Road' is a run
             continue
         tid = rid or 'new-' + slug(name)
         if not rid:
