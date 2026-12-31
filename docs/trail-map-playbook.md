@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's ninety-seven resorts got their overlays, written so the next resort (or the next season of one of
+How the app's ninety-eight resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the ninety-seven resorts settled, so the next ones come out alike:
+What the ninety-eight resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -792,6 +792,7 @@ give the same.
 | [Sunlight](#sunlight) | one JPEG of 3000 px, flat inks, lines 8 px wide broken at every name | Cannon's: `ink_lines.py` on a smaller copy, then `join_names.py` | `lines.py` (`THIN`), `names.py`, `prepare.py`, `trail_report.py` | a flattened map with thick lines and many short ones beside names |
 | [Silver Mountain](#silver-mountain) | one web image of 1920 px, lines 2 px wide, letters that touch | Cannon's with colour differences for inks, names taken whole | `lines.py` (`far`, `name_middles`), `names.py`, `prepare.py`, `trail_report.py` | a small flattened map with no larger copy |
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
+| [Bear Valley](#bear-valley) | a PDF of one flat picture holding two paintings, the lines painted in, the inks not the same on both | Red Mountain's: read on crops and routed; the runs drawn on both have a line on each | `prepare.py` (`INK` per panel, `CUT`), `trail_report.py`, `check_lines.py` | two paintings on one flat page, or a color with more than one ink |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
@@ -3955,6 +3956,29 @@ three panels: Front Side, Back Side, Silver Chief · areas: the resort's lifts, 
   Stage Right, and agrees with every rating it has.
 - **Heights:** the lifts' tops as the maps print them; Easy's, which they don't, from the ground (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the three panels, the corrected ones again on close-ups; hover 190/190; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Bear Valley
+
+106 trails (89 on the mountain, 22 on the side that drops to the village; Bono's Alley, Corral Ridge, Home Run, Lunch Run and Tuck's Traverse on both) · California · two panels: Mountain, Village
+Side · areas: the map's own bowls and sides, on the front the lifts · `tools/trailmap/resorts/bear-valley/`.
+
+- **Source:** the 2025-26 PDF linked on the resort's trail map page (`https://www.bearvalley.com/trail-map`), SHA-256 checked: one flat JPEG of 3600x1440 px with both paintings, which
+  `prepare.py` cuts out (`CUT`). At the end of 2026 the page still linked it.
+- **Lines:** Red Mountain's method: every line read top to foot on gridded crops (`names.py`) and routed between the points along its ink. The blue has two inks on the mountain (darker on the yellow
+  groomed ground), and the village painting has its own, so `INK` is per panel, with a list per color. A leading or middle `[(x, y)]` carries a line under what hides it: the bowls' big names, the
+  "not patrolled" sign over Mayan Ruins, the lodge's name.
+- **Whose a stretch is:** the line goes on from a run's name to the next run's symbol, and is the first one's as far as that; where lines meet, OpenStreetMap's runs say which one goes on (Freefall, Flying
+  Serpent, Bruc's Run, Single Tree Slot, School House Ridge). `names.py` lists each.
+- **Orvis Saddle** is printed beside the long black line round Snow Valley's rim, with no symbol; the resort's list and OpenStreetMap agree that it is that line.
+- **Two Lift Lines:** the map prints the name at Koala and at Mokelumne; the resort's list has them as Lift Line Koala and Lift Line Mokelumne, and so does the app.
+- **Rodeo** has a line and no name on this edition: the resort's list, OpenStreetMap and an older edition have it. Two short lines into Ego Alley have no name anywhere: they're left out.
+- **No line:** Inner Space (a name in the trees) and the three terrain parks (an orange pill in an oval) are markers; Mikey's Meadow is the stretch along its name.
+- **Names:** as printed. The list spells four of them otherwise (`ELSEWHERE`): Porrige Bowl, Red Barron, Goat's Trail, Sea of Hunt.
+- **Ratings:** the symbols; two diamonds (Cece's, Hari Kari, Uptight, West Ridge) are the app's double black.
+- **Truth:** the status page's list (`trail_report.py`, `report.json`) has no rating that differs. Only there: Upper and Lower Mokelumne (this edition has one Mokelumne, black, and Mokelumne West). Only on the
+  map: Australia St, Bronco, Cliff Run, Hank's, Forest Park, Kodiak Park. OpenStreetMap (`check_lines.py`) agrees with every rating it has.
+- **Heights:** Bear Top and Koala Top as the map prints them; Super Cub's and Grizzly's tops from the ground (`lift_tops.py`).
+- **Checked:** every overlay on tiles of both panels, the corrected ones again; hover 261/261 and 64/64; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

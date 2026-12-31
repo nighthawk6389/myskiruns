@@ -1,0 +1,173 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "tucks-traverse": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "TUCK'S TRAVERSE",
+   "note": "its group"
+  },
+  "bonos-alley": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BONO'S ALLEY",
+   "note": "its group"
+  },
+  "corral-ridge": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "CORRAL RIDGE",
+   "note": "its group"
+  },
+  "applebonkers-east": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "APPLEBONKERS EAST",
+   "note": "its group"
+  },
+  "applebonkers-west": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "APPLEBONKERS WEST",
+   "note": "its group"
+  },
+  "brucs-run": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BRUC'S RUN",
+   "note": "its group"
+  },
+  "mayan-ruins": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "MAYAN RUINS",
+   "note": "its group"
+  },
+  "outer-space": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "OUTER SPACE",
+   "note": "its group"
+  },
+  "sea-hunt": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SEA HUNT",
+   "note": "its group"
+  },
+  "single-tree-slot": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SINGLE TREE SLOT",
+   "note": "its group"
+  },
+  "west-finger": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "WEST FINGER",
+   "note": "its group"
+  },
+  "east-ridge": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "EAST RIDGE",
+   "note": "its group"
+  },
+  "gregs-way": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "GREG'S WAY",
+   "note": "its group"
+  },
+  "pattys-way": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "PATTY'S WAY",
+   "note": "its group"
+  },
+  "schimkes": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SCHIMKE'S",
+   "note": "its group"
+  },
+  "school-house-ridge": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "SCHOOL HOUSE RIDGE",
+   "note": "its group"
+  },
+  "sea-of-holes": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SEA OF HOLES",
+   "note": "its group"
+  },
+  "sunrise": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE",
+   "note": "its group"
+  },
+  "home-run": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "its group"
+  },
+  "lunch-run": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LUNCH RUN",
+   "note": "its group"
+  },
+  "wild-wild-west": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "WILD WILD WEST",
+   "note": "its group"
+  }
+ }
+}

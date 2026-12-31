@@ -1,0 +1,43 @@
+{
+ "reviews": {
+  "kodiak-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A terrain park: its orange pill and name in an oval, with no line drawn: marker at the pill",
+   "at": "2026-12-31T21:56:15.000Z",
+   "by": "claude",
+   "labelAt": [
+    31.28,
+    19.24
+   ]
+  },
+  "forest-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A terrain park: its orange pill and name in an oval, with no line drawn: marker at the pill",
+   "at": "2026-12-31T21:56:15.000Z",
+   "by": "claude",
+   "labelAt": [
+    34.67,
+    24.17
+   ]
+  },
+  "cub-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A terrain park: its orange pill and name in an oval, with no line drawn: marker at the pill",
+   "at": "2026-12-31T21:56:15.000Z",
+   "by": "claude",
+   "labelAt": [
+    33.49,
+    32.75
+   ]
+  }
+ }
+}

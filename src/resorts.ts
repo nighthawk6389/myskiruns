@@ -190,6 +190,10 @@ export const RESORTS: ResortEntry[] = [
   ], ['Schweitzer Mountain', 'Sandpoint']),
   oneMap('alta', 'Alta', 'Utah', () => import('./data/resorts/alta/trails'), () => import('./data/resorts/alta/trailPaths.json'), ['Alta Ski Area', 'Little Cottonwood Canyon']),
   oneMap('kirkwood', 'Kirkwood', 'California', () => import('./data/resorts/kirkwood/trails'), () => import('./data/resorts/kirkwood/trailPaths.json'), ['Kirkwood Mountain Resort', 'Lake Tahoe', 'Carson Pass', 'Timber Creek', 'The Cirque']),
+  panels('bear-valley', 'Bear Valley', 'California', () => import('./data/resorts/bear-valley/trails'), [
+    { id: 'mountain', name: 'Mountain', paths: () => import('./data/resorts/bear-valley/panels/mountain/trailPaths.json') },
+    { id: 'village', name: 'Village Side', paths: () => import('./data/resorts/bear-valley/panels/village/trailPaths.json') },
+  ], ['Bear Valley Mountain Resort', 'Mount Reba', 'Mt. Reba', 'Koala', 'Mokelumne', 'Grizzly Bowl', 'Arnold', 'Lake Alpine', 'CA']),
   oneMap('sugar-bowl', 'Sugar Bowl', 'California', () => import('./data/resorts/sugar-bowl/trails'), () => import('./data/resorts/sugar-bowl/trailPaths.json'), ['Sugar Bowl Resort', 'Mt. Judah', 'Mt. Lincoln', 'Mt. Disney', "Crow's Nest", 'Donner Summit', 'Norden', 'Lake Tahoe', 'Truckee']),
   oneMap('northstar', 'Northstar', 'California', () => import('./data/resorts/northstar/trails'), () => import('./data/resorts/northstar/trailPaths.json'), ['Northstar California', 'Lake Tahoe', 'Truckee']),
   oneMap('beaver-creek', 'Beaver Creek', 'Colorado', () => import('./data/resorts/beaver-creek/trails'), () => import('./data/resorts/beaver-creek/trailPaths.json'), ['Beaver Creek Resort', 'Bachelor Gulch', 'Arrowhead', 'Avon', 'Vail Valley']),

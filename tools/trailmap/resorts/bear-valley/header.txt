@@ -1,0 +1,12 @@
+// Bear Valley (California), from its 2025-26 trail map PDF (bearvalley.com), whose
+// two paintings hold every line and name: the mountain, and the side that drops to
+// Bear Valley Village. Every line was read on zoomed crops (names.py) and routed
+// along the drawn one. Names are as the map prints them; the two runs it both calls
+// Lift Line are told apart as the resort's own list of runs does. Rodeo's line has
+// no name on this edition: the list, the earlier maps and OpenStreetMap give it.
+// Ratings are the printed symbols: a circle beginner, a square intermediate, a
+// diamond advanced, two diamonds expert; the terrain parks, orange on the map, are
+// shown blue. Inner Space, printed with no symbol, is black in the list. Areas are
+// the map's own bowls and sides, and on the front the lift; their tops are the map's
+// (Bear Top, Koala Top), Super Cub's and Grizzly's from the USGS elevation model at
+// OpenStreetMap's tops. x/y/baseY/width are unused layout fields.

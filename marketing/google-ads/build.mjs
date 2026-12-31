@@ -548,6 +548,20 @@ const RESORT_ADS = {
       'community college', 'highway', 'mall', 'high school', 'school district', 'cross country', 'nordic', 'summer',
       'hiking', 'mountain bike', 'jobs', 'real estate', 'cabin', 'webcam', 'weather'],
   },
+  'bear-valley': {
+    short: 'Bear Valley',
+    path: 'Bear-Valley',
+    area: 'Mokelumne & Grizzly Bowl',
+    // bare "bear valley" is also a town in the Tehachapis, a visitor center at Point Reyes and half of Big Bear: only with skiing
+    names: ['bear valley ski resort', 'bear valley ski area', 'bear valley mountain resort'],
+    keywords: [
+      ['bear valley ski map', 'phrase'],
+      ['bear valley ski trail map', 'phrase'],
+      ['bear valley california ski map', 'phrase'],
+    ],
+    negatives: ['big bear', 'springs', 'point reyes', 'visitor center', 'electric', 'school', 'hospital', 'hiking', 'hike', 'biking', 'bike', 'snowmobile', 'nordic',
+      'cross country', 'golf', 'summer', 'music festival', 'lift tickets', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
+  },
   'sugar-bowl': {
     short: 'Sugar Bowl',
     path: 'Sugar-Bowl',
