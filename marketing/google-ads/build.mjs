@@ -975,6 +975,21 @@ const RESORT_ADS = {
     negatives: ['road conditions', 'pass report', 'cameras', 'webcam', 'closure', 'highway', 'wsdot', 'pct', 'hiking',
       'bike park', 'summer', 'lodging', 'jobs'],
   },
+  snoqualmie: {
+    short: 'Snoqualmie',
+    path: 'Snoqualmie',
+    area: 'Summit West to Alpental',
+    // bare "snoqualmie" is a town, a falls, a casino and a valley: only with skiing or the resort's name
+    names: ['summit at snoqualmie', 'snoqualmie ski', 'snoqualmie ski resort', 'alpental'],
+    keywords: [
+      ['snoqualmie ski map', 'phrase'],
+      ['snoqualmie pass ski map', 'phrase'],
+      ['summit central trail map', 'phrase'],
+    ],
+    negatives: ['falls', 'casino', 'lodge spa', 'railway', 'train museum', 'pass report', 'road conditions', 'cameras', 'webcam', 'closure', 'wsdot', 'pct', 'tunnel',
+      'hiking', 'hike', 'biking', 'bike', 'tubing', 'nordic', 'cross country', 'summer', 'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'weather', 'snow report',
+      'season pass'],
+  },
   '49-degrees-north': {
     short: '49 North',
     path: '49-North',
@@ -1728,7 +1743,7 @@ const groups = [];
 for (const r of resorts) {
   const name = r.name;
   const headlines = [
-    { text: fit('headline', `${name} Trail Map`), pin: 1 },
+    { text: fit('headline', `${name} Trail Map`, `${r.short} Trail Map`), pin: 1 },
     {
       text: fit('headline', `Interactive ${name} Trail Map`, `Interactive ${r.short} Trail Map`, `Interactive ${r.short} Map`),
       pin: 1,

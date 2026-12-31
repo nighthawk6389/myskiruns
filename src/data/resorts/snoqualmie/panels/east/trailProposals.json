@@ -1,0 +1,183 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "central-to-east": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "CENTRAL TO EAST",
+   "note": "its group"
+  },
+  "east-to-central": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "EAST TO CENTRAL",
+   "note": "its group"
+  },
+  "blowdown": {
+   "polylines": [
+    6,
+    7
+   ],
+   "confidence": "high",
+   "mapName": "BLOWDOWN",
+   "note": "its group"
+  },
+  "chikamin": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "CHIKAMIN",
+   "note": "its group"
+  },
+  "creek-run": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "CREEK RUN",
+   "note": "its group"
+  },
+  "cutoff": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "CUTOFF",
+   "note": "its group"
+  },
+  "dinos-revenge": {
+   "polylines": [
+    1,
+    2
+   ],
+   "confidence": "high",
+   "mapName": "DINO'S REVENGE",
+   "note": "its group"
+  },
+  "east-peak": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "EAST PEAK",
+   "note": "its group"
+  },
+  "easy-gold": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "EASY GOLD",
+   "note": "its group"
+  },
+  "hyak-face": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "HYAK FACE",
+   "note": "its group"
+  },
+  "kendall": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "KENDALL",
+   "note": "its group"
+  },
+  "lower-sarrahs": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SARRAH'S",
+   "note": "its group"
+  },
+  "milwaukee-ridge": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "MILWAUKEE RIDGE",
+   "note": "its group"
+  },
+  "moms": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MOM'S",
+   "note": "its group"
+  },
+  "new-cut": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "NEW CUT",
+   "note": "its group"
+  },
+  "norms": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "NORM'S",
+   "note": "its group"
+  },
+  "rampart": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "RAMPART",
+   "note": "its group"
+  },
+  "rozs": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "ROZ'S",
+   "note": "its group"
+  },
+  "sarrahs": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SARRAH'S",
+   "note": "its group"
+  },
+  "sissys": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SISSY'S",
+   "note": "its group"
+  },
+  "skiboggan": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SKIBOGGAN",
+   "note": "its group"
+  },
+  "vics": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "VIC'S",
+   "note": "its group"
+  }
+ }
+}

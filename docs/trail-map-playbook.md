@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's ninety-nine resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the ninety-nine resorts settled, so the next ones come out alike:
+What the one hundred resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -794,6 +794,7 @@ give the same.
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
 | [Bear Valley](#bear-valley) | a PDF of one flat picture holding two paintings, the lines painted in, the inks not the same on both | Red Mountain's: read on crops and routed; the runs drawn on both have a line on each | `prepare.py` (`INK` per panel, `CUT`), `trail_report.py`, `check_lines.py` | two paintings on one flat page, or a color with more than one ink |
 | [Mount Sunapee](#mount-sunapee) | one flat picture: white slopes between trees, no line drawn, names printed over the snow in a white halo | Mount Bohemia's: points read down every slope, here on an older edition of the same painting laid on it, whose names have no halo | `names.py`, `reading_crops.py`, `check_lines.py` | a painted map without lines whose overprint hides the slopes |
+| [The Summit at Snoqualmie](#the-summit-at-snoqualmie) | four flat JPEGs of six paintings: some runs drawn as lines, the others only a name and a symbol on the slope | Bear Valley's for the drawn lines, Mount Bohemia's for the slopes, read on the bare paintings older PDFs of the resort's hold | `names.py` (`down(...)`), `reading_crops.py` (`BARE`), `check_lines.py` | a map that draws only part of its runs, or whose older PDFs have the painting without the printing |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
@@ -4002,6 +4003,35 @@ Side · areas: the map's own bowls and sides, on the front the lifts · `tools/t
   The key counts 66 trails, as the app does. OpenStreetMap agrees with every rating.
 - **Heights:** the summit's as the map prints it, the others the ground at the tops of their chairs (`lift_tops.py`).
 - **Checked:** every overlay on close-ups of both editions, `check_lines.py`; hover 198/198; the app check; a rebuild from an empty work folder, byte for byte.
+
+## The Summit at Snoqualmie
+
+102 trails (18 at Summit West, 35 at Summit Central, 27 at Summit East with its Hidden Valley, 22 at Alpental) · Washington · six panels: Summit West, Summit Central, Summit East, Hidden Valley,
+Alpental Frontside, Edelweiss Bowl · areas: the four ski areas · `tools/trailmap/resorts/snoqualmie/`.
+
+- **Source:** the four JPEGs of 2700x1357 px on the resort's trail maps page (`https://www.summitatsnoqualmie.com/trail-maps`; `cdn.sanity.io`, plain curl), SHA-256 checked, the 2026-27 edition.
+  `CUT` in `resort.py` has the six paintings on them: Hidden Valley is an inset of East's map, the Edelweiss Bowl one of Alpental's.
+- **Two kinds of run:** a third of the runs has a drawn line; the others are a name and a symbol on the painted slope. The drawn ones are routed along their ink between points read on gridded
+  crops (Bear Valley's method, `INK` per panel); the others have points read down the middle of the slope, joined and smoothed (Mount Bohemia's): `down(...)` in `names.py`.
+- **Bare paintings:** three older PDFs of the resort's on skimap.org hold the paintings of West, Central and Alpental as images without lines, symbols or names, their overprint being vectors.
+  They are the same paintings, and lie on this season's within a px (`BARE` in `reading_crops.py`): the slopes under the names can be read, and `check_lines.py` looks for points on dark ground (GROUND).
+  Worth trying wherever an artist's painting is kept from edition to edition. East and Hidden Valley were painted new for 2026 (signed so): read between the names.
+- **Whose a stretch is:** `names.py` lists each decision, from OpenStreetMap's runs laid over the panels by the lifts (`osm_overlay.py`; every lift within 2 px) and from older editions.
+- **Crossovers:** the maps head them Upper Crossovers and Lower Crossover, with "To West" and "To Central" by the roads: the app has them as Upper Crossover to West and so on. The dashed blue line
+  from the ridge across Wildside has no name on the maps; it is the resort's list's Central to West Upper.
+- **Repeated runs:** Central and West print each other's nearest runs at their edges, on the same painting: one reading, carried over by the affine between the two (`_carried` in `names.py`).
+  Rip Cord is the stretch along its name on West, where the edge cuts its slope off.
+- **Unnamed symbols:** Lower Wildside is the blue square below the crossover (an older edition prints Wildside there again; the list has it). Left out: a blue square between two of Central's lifts, a
+  green circle by its carpet, and on East two blue squares.
+- **Blowdown** is black, and its foot a short blue line with a square and no name: OpenStreetMap has it as Blowdown's.
+- **Not runs:** the names in orange, "Non-designated run - Name for reference only" by the key (Shot Six, Felsen, Central Forest...), and the Back Bowls.
+- **Names:** as printed; the list spells some otherwise (`ELSEWHERE`: Adrenaline, Freefall, Hog Wild, Upper and Lower International...). Sunnyside is spelt as in the list: the map has an N too many.
+- **Parks:** Central Park and Greenhorn Acres, orange areas on the map: a line down the middle of each.
+- **Ratings:** the symbols; two diamonds are the app's double black.
+- **Truth:** the conditions page's feed (`report.json`, `feed_trails.py`): 100 runs and the two parks. Three ratings differ, and the map's symbols stay: Lower Internationale (blue there), Snake Dance (one diamond there),
+  the Lower Crossover (black there). Only there: Lower Outback (Outback is printed twice, one run in the app), Lower Thunderbird, Short Cut. Only on the maps: Norm's, Reggie's, Upper Crossover to West.
+- **Heights:** as the maps print them; the ground at the top of each area's highest lift agrees within about 45 ft (`lift_tops.py`).
+- **Checked:** every overlay on all six panels, on the maps and on the bare paintings, the corrected ones again; `check_lines.py`; hover 360/360; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

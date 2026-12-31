@@ -1,0 +1,213 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "360-bowl": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "360 BOWL",
+   "note": "its group"
+  },
+  "beaver-lake": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BEAVER LAKE",
+   "note": "its group"
+  },
+  "big-bill": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "BIG BILL",
+   "note": "its group"
+  },
+  "canyon-road": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "CANYON ROAD",
+   "note": "its group"
+  },
+  "dodge-ridge": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "DODGE RIDGE",
+   "note": "its group"
+  },
+  "easy-rider": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "EASY RIDER",
+   "note": "its group"
+  },
+  "freeriders": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "FREERIDERS",
+   "note": "its group"
+  },
+  "julies": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "JULIE'S",
+   "note": "its group"
+  },
+  "little-thunder": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE THUNDER",
+   "note": "its group"
+  },
+  "lower-crossover-to-central": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CROSSOVER TO CENTRAL",
+   "note": "its group"
+  },
+  "lower-wildside": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WILDSIDE",
+   "note": "its group"
+  },
+  "monster-alley": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "MONSTER ALLEY",
+   "note": "its group"
+  },
+  "racers-row": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "RACER'S ROW",
+   "note": "its group"
+  },
+  "rodeo": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "RODEO",
+   "note": "its group"
+  },
+  "thunderbird": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "THUNDERBIRD",
+   "note": "its group"
+  },
+  "thunderbolt": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "THUNDERBOLT",
+   "note": "its group"
+  },
+  "upper-crossover-to-central": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CROSSOVER TO CENTRAL",
+   "note": "its group"
+  },
+  "wildside": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "WILDSIDE",
+   "note": "its group"
+  },
+  "central-to-west-upper": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CENTRAL TO WEST UPPER",
+   "note": "its group"
+  },
+  "gallery": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "GALLERY",
+   "note": "its group"
+  },
+  "greenhorn-acres": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "GREENHORN ACRES",
+   "note": "its group"
+  },
+  "holiday": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "HOLIDAY",
+   "note": "its group"
+  },
+  "mountaineers": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MOUNTAINEERS",
+   "note": "its group"
+  },
+  "parachute": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "PARACHUTE",
+   "note": "its group"
+  },
+  "rip-cord": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "RIP CORD",
+   "note": "its group"
+  },
+  "upper-crossover-to-west": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CROSSOVER TO WEST",
+   "note": "its group"
+  }
+ }
+}

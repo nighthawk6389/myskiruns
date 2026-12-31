@@ -1,0 +1,78 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "edelweiss-bowl": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "EDELWEISS BOWL",
+   "note": "its group"
+  },
+  "edelweiss-valley": {
+   "polylines": [
+    1,
+    2
+   ],
+   "confidence": "high",
+   "mapName": "EDELWEISS VALLEY",
+   "note": "its group"
+  },
+  "gunmount": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "GUNMOUNT",
+   "note": "its group"
+  },
+  "kante": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "KANTE",
+   "note": "its group"
+  },
+  "lower-internationale": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LOWER INTERNATIONALE",
+   "note": "its group"
+  },
+  "rollen": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "ROLLEN",
+   "note": "its group"
+  },
+  "schluct": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SCHLUCT",
+   "note": "its group"
+  },
+  "the-fan": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "THE FAN",
+   "note": "its group"
+  },
+  "upper-internationale": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "UPPER INTERNATIONALE",
+   "note": "its group"
+  }
+ }
+}

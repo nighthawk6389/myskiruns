@@ -1,0 +1,12 @@
+// The Summit at Snoqualmie (Washington), from its 2026-27 trail maps
+// (summitatsnoqualmie.com): four flat pictures, for Summit West, Summit Central,
+// Summit East with its Hidden Valley, and Alpental with its Edelweiss Bowl. A run
+// the maps draw was read on zoomed crops (names.py) and routed along its line; one
+// they only name has points read down the middle of its painted slope. Names are as
+// the maps print them; Sunnyside, one N too many there, as the resort's list has it,
+// and so is Central to West Upper, a blue line the maps leave without a name. The
+// crossovers have the maps' two headings before their labels. Ratings are the printed
+// symbols: a circle easiest, a square more difficult, a diamond most difficult, two
+// diamonds experts only. The two terrain parks, orange on the map, are shown blue.
+// Areas are the four ski areas, their tops as the maps print them. x/y/baseY/width
+// are unused layout fields.

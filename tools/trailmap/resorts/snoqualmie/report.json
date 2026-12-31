@@ -1,0 +1,515 @@
+{
+ "_source": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true (the feed of its conditions page), 2026-12-31, without its Uphill Travel and Nordic rows",
+ "trails": [
+  [
+   "Adrenaline",
+   "Alpental",
+   "DoubleBlack"
+  ],
+  [
+   "Cascade Traverse",
+   "Alpental",
+   "Blue"
+  ],
+  [
+   "Debbie's Gold",
+   "Alpental",
+   "Blue"
+  ],
+  [
+   "Dom",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Edelweiss Bowl",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Edelweiss Valley",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Eisfallen",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Gala",
+   "Alpental",
+   "Blue"
+  ],
+  [
+   "Gunmount",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Ingrid's Inspiration",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Kante",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Lower International",
+   "Alpental",
+   "Blue"
+  ],
+  [
+   "Meister",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Poma",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Rollen",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "Schluct",
+   "Alpental",
+   "DoubleBlack"
+  ],
+  [
+   "Sessel",
+   "Alpental",
+   "Blue"
+  ],
+  [
+   "Snake Dance",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "St. Bernard",
+   "Alpental",
+   "Green"
+  ],
+  [
+   "Strawberry",
+   "Alpental",
+   "Black"
+  ],
+  [
+   "The Fan",
+   "Alpental",
+   "DoubleBlack"
+  ],
+  [
+   "Upper International",
+   "Alpental",
+   "DoubleBlack"
+  ],
+  [
+   "360 Bowl",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "Beaver Lake",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "Big Bill",
+   "Summit West",
+   "Blue"
+  ],
+  [
+   "Canyon Road",
+   "Summit West",
+   "Blue"
+  ],
+  [
+   "Dodge Ridge",
+   "Summit West",
+   "Blue"
+  ],
+  [
+   "Easy Rider",
+   "Summit West",
+   "Blue"
+  ],
+  [
+   "Freeriders",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "Julie's",
+   "Summit West",
+   "Green"
+  ],
+  [
+   "Little Thunder",
+   "Summit West",
+   "Green"
+  ],
+  [
+   "Lower Thunderbird",
+   "Summit West",
+   "Blue"
+  ],
+  [
+   "Lower Wildside",
+   "Summit West",
+   "Blue"
+  ],
+  [
+   "Monster Alley",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "Racers Row",
+   "Summit West",
+   "Blue"
+  ],
+  [
+   "Rodeo",
+   "Summit West",
+   "Blue"
+  ],
+  [
+   "Thunderbird",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "Thunderbolt",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "Upper Wildside",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "West to Central Lower",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "West to Central Upper",
+   "Summit West",
+   "Black"
+  ],
+  [
+   "Alpine",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Bonanza Face",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Broadway",
+   "Summit Central",
+   "Green"
+  ],
+  [
+   "Central to East",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Central to West Upper",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Freefall",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Gallery",
+   "Summit Central",
+   "Green"
+  ],
+  [
+   "Golden Nugget",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Hog Wild",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Holiday",
+   "Summit Central",
+   "Green"
+  ],
+  [
+   "Inspiration",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Lower Outback",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Mountaineers",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Nose Dive",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Parachute",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Pigs In Space",
+   "Summit Central",
+   "Green"
+  ],
+  [
+   "Revenge",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Rip Cord",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Short Cut",
+   "Summit Central",
+   "Green"
+  ],
+  [
+   "Show Off",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Silver Fir Face",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Silver Fir -Lower",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Silver Nugget",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Sluice Box",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Sunrise",
+   "Summit Central",
+   "Green"
+  ],
+  [
+   "Tanner's Pass",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Top Traverse",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Triple 60",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Triple 60 Face",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Upper Outback",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Wayback",
+   "Summit Central",
+   "Blue"
+  ],
+  [
+   "Wildcat",
+   "Summit Central",
+   "Black"
+  ],
+  [
+   "Blowdown",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "Chikamin",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Creek Run",
+   "Summit East",
+   "Green"
+  ],
+  [
+   "Cutoff",
+   "Summit East",
+   "Green"
+  ],
+  [
+   "Dino's Revenge",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "East Peak",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "East to Central",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Easy Gold",
+   "Summit East",
+   "Green"
+  ],
+  [
+   "Eclipse",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "Epiphany",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Hidden Valley",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "Hyak Face",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "Kendall",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Lower Sarrah's",
+   "Summit East",
+   "Green"
+  ],
+  [
+   "Milwaukee Ridge",
+   "Summit East",
+   "Green"
+  ],
+  [
+   "Mom's",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "New Cut",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "Rampart",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Revelation",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Roz's",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "Sarrah's",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Sissy's",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Skiboggan",
+   "Summit East",
+   "Black"
+  ],
+  [
+   "Solitude",
+   "Summit East",
+   "Green"
+  ],
+  [
+   "Sundown",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Sunnyside",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Vic's",
+   "Summit East",
+   "Blue"
+  ],
+  [
+   "Central Park",
+   "Terrain Parks",
+   "TerrainPark"
+  ],
+  [
+   "Greenhorn Acres",
+   "Terrain Parks",
+   "TerrainPark"
+  ]
+ ]
+}

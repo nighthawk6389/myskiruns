@@ -1,0 +1,126 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "adrenalin": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "ADRENALIN",
+   "note": "its group"
+  },
+  "cascade-traverse": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE TRAVERSE",
+   "note": "its group"
+  },
+  "debbies-gold": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "DEBBIE'S GOLD",
+   "note": "its group"
+  },
+  "dom": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "DOM",
+   "note": "its group"
+  },
+  "eisfallen": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "EISFALLEN",
+   "note": "its group"
+  },
+  "gala": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GALA",
+   "note": "its group"
+  },
+  "ingrids-inspiration": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "INGRID'S INSPIRATION",
+   "note": "its group"
+  },
+  "lower-internationale": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LOWER INTERNATIONALE",
+   "note": "its group"
+  },
+  "meister": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "MEISTER",
+   "note": "its group"
+  },
+  "poma": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "POMA",
+   "note": "its group"
+  },
+  "sessel": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SESSEL",
+   "note": "its group"
+  },
+  "snake-dance": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SNAKE DANCE",
+   "note": "its group"
+  },
+  "st-bernard": {
+   "polylines": [
+    14,
+    15
+   ],
+   "confidence": "high",
+   "mapName": "ST. BERNARD",
+   "note": "its group"
+  },
+  "strawberry": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "STRAWBERRY",
+   "note": "its group"
+  },
+  "upper-internationale": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "UPPER INTERNATIONALE",
+   "note": "its group"
+  }
+ }
+}

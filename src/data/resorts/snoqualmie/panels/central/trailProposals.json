@@ -1,0 +1,317 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "lower-crossover-to-central": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CROSSOVER TO CENTRAL",
+   "note": "its group"
+  },
+  "thunderbird": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "THUNDERBIRD",
+   "note": "its group"
+  },
+  "upper-crossover-to-central": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CROSSOVER TO CENTRAL",
+   "note": "its group"
+  },
+  "wildside": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "WILDSIDE",
+   "note": "its group"
+  },
+  "alpine": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "ALPINE",
+   "note": "its group"
+  },
+  "bonanza-face": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA FACE",
+   "note": "its group"
+  },
+  "broadway": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "BROADWAY",
+   "note": "its group"
+  },
+  "central-park": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "CENTRAL PARK",
+   "note": "its group"
+  },
+  "central-to-east": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "CENTRAL TO EAST",
+   "note": "its group"
+  },
+  "central-to-west-upper": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "CENTRAL TO WEST UPPER",
+   "note": "its group"
+  },
+  "east-to-central": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "EAST TO CENTRAL",
+   "note": "its group"
+  },
+  "free-fall": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "FREE FALL",
+   "note": "its group"
+  },
+  "gallery": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "GALLERY",
+   "note": "its group"
+  },
+  "golden-nugget": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN NUGGET",
+   "note": "its group"
+  },
+  "greenhorn-acres": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "GREENHORN ACRES",
+   "note": "its group"
+  },
+  "hogwild": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "HOGWILD",
+   "note": "its group"
+  },
+  "holiday": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "HOLIDAY",
+   "note": "its group"
+  },
+  "inspiration": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "INSPIRATION",
+   "note": "its group"
+  },
+  "mountaineers": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "MOUNTAINEERS",
+   "note": "its group"
+  },
+  "nose-dive": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "NOSE DIVE",
+   "note": "its group"
+  },
+  "outback": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK",
+   "note": "its group"
+  },
+  "parachute": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "PARACHUTE",
+   "note": "its group"
+  },
+  "pigs-in-space": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "PIGS IN SPACE",
+   "note": "its group"
+  },
+  "reggies": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "REGGIE'S",
+   "note": "its group"
+  },
+  "revenge": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "REVENGE",
+   "note": "its group"
+  },
+  "rip-cord": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "RIP CORD",
+   "note": "its group"
+  },
+  "show-off": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "SHOW OFF",
+   "note": "its group"
+  },
+  "silver-fir": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SILVER FIR",
+   "note": "its group"
+  },
+  "silver-fir-face": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SILVER FIR FACE",
+   "note": "its group"
+  },
+  "silver-nugget": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SILVER NUGGET",
+   "note": "its group"
+  },
+  "sluice-box": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SLUICE BOX",
+   "note": "its group"
+  },
+  "sunrise": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE",
+   "note": "its group"
+  },
+  "tanners-pass": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "TANNER'S PASS",
+   "note": "its group"
+  },
+  "top-traverse": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "TOP TRAVERSE",
+   "note": "its group"
+  },
+  "triple-60": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE 60",
+   "note": "its group"
+  },
+  "triple-60-face": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE 60 FACE",
+   "note": "its group"
+  },
+  "upper-crossover-to-west": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CROSSOVER TO WEST",
+   "note": "its group"
+  },
+  "wayback": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "WAYBACK",
+   "note": "its group"
+  },
+  "wildcat": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "WILDCAT",
+   "note": "its group"
+  }
+ }
+}

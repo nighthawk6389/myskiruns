@@ -1,0 +1,77 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "eclipse": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "ECLIPSE",
+   "note": "its group"
+  },
+  "epiphany": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "EPIPHANY",
+   "note": "its group"
+  },
+  "hidden-valley": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "HIDDEN VALLEY",
+   "note": "its group"
+  },
+  "milwaukee-ridge": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "MILWAUKEE RIDGE",
+   "note": "its group"
+  },
+  "revelation": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "REVELATION",
+   "note": "its group"
+  },
+  "solitude": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SOLITUDE",
+   "note": "its group"
+  },
+  "sundown": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SUNDOWN",
+   "note": "its group"
+  },
+  "sunnyside": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SUNNYSIDE",
+   "note": "its group"
+  },
+  "vics": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "VIC'S",
+   "note": "its group"
+  }
+ }
+}
