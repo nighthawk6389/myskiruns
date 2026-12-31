@@ -1,0 +1,149 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bear-trap": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BEAR TRAP",
+   "note": "its group"
+  },
+  "boomtown-face": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BOOMTOWN FACE",
+   "note": "its group"
+  },
+  "broadway": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BROADWAY",
+   "note": "its group"
+  },
+  "do-drop-inn": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "DO DROP INN",
+   "note": "its group"
+  },
+  "downtown": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "DOWNTOWN",
+   "note": "its group"
+  },
+  "gold-avenue": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "GOLD AVENUE",
+   "note": "its group"
+  },
+  "gold-rush": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "GOLD RUSH",
+   "note": "its group"
+  },
+  "landing-strip": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LANDING STRIP",
+   "note": "its group"
+  },
+  "lariat": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LARIAT",
+   "note": "its group"
+  },
+  "little-blue": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE BLUE",
+   "note": "its group"
+  },
+  "pasture-ability": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "PASTURE ABILITY",
+   "note": "its group"
+  },
+  "platinum-way": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "PLATINUM WAY",
+   "note": "its group"
+  },
+  "pot-o-gold": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "POT O' GOLD",
+   "note": "its group"
+  },
+  "prospectors-lane": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTORS LANE",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "snappers": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SNAPPERS",
+   "note": "its group"
+  },
+  "the-face": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "THE FACE",
+   "note": "its group"
+  },
+  "tonis-twist": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "TONI'S TWIST",
+   "note": "its group"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+// Red River Ski & Summer Area's three winter trail maps (redriverskiarea.com, a PDF each, 2025), on three panels: the
+// front side, the backside and Base Camp, a closer look at the foot of the front. Names as the maps print them (in
+// capitals there). There are no symbols by the names: the rating is the colour of a run's line and name, green easier,
+// blue more difficult, black most difficult. Its two terrain parks (orange on the map) are shown blue. Popo, Sluice Box
+// Glades and the parks have no line: a stretch along the name. The black line down from Lariat below Powder Keg has no
+// name on the map and is left out. A run on the front's map is listed there, though Re-Run and five more are on both.
+// Both sides start at the Silver Chair's top, the resort's top elevation.
+// x/y/baseY/width are unused layout fields.

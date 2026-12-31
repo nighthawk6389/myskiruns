@@ -1,0 +1,174 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "catskinner": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "CATSKINNER",
+   "note": "its group"
+  },
+  "cowpokes-cruise": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "COWPOKES CRUISE",
+   "note": "its group"
+  },
+  "last-chance": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "its group"
+  },
+  "main-street": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "MAIN STREET",
+   "note": "its group"
+  },
+  "re-run": {
+   "polylines": [
+    8,
+    9
+   ],
+   "confidence": "high",
+   "mapName": "RE-RUN",
+   "note": "its group"
+  },
+  "ute-chute": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "UTE CHUTE",
+   "note": "its group"
+  },
+  "backslider": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "BACKSLIDER",
+   "note": "its group"
+  },
+  "bobcat": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "BOBCAT",
+   "note": "its group"
+  },
+  "buffalo": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO",
+   "note": "its group"
+  },
+  "cow-patty-lane": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "COW PATTY LANE",
+   "note": "its group"
+  },
+  "cracker-jack": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "CRACKER JACK",
+   "note": "its group"
+  },
+  "dipsy-doodle": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "DIPSY DOODLE",
+   "note": "its group"
+  },
+  "golden-treasure": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN TREASURE",
+   "note": "its group"
+  },
+  "green-acres": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "GREEN ACRES",
+   "note": "its group"
+  },
+  "jayhawk": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "JAYHAWK",
+   "note": "its group"
+  },
+  "la-belle": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LA BELLE",
+   "note": "its group"
+  },
+  "moon-shadow": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "MOON SHADOW",
+   "note": "its group"
+  },
+  "moon-star": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "MOON STAR",
+   "note": "its group"
+  },
+  "purkapiles-secret-trail": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "PURKAPILES SECRET TRAIL",
+   "note": "its group"
+  },
+  "sunnyside": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SUNNYSIDE",
+   "note": "its group"
+  },
+  "whoopdedoo-haven": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "WHOOPDEDOO HAVEN",
+   "note": "its group"
+  }
+ }
+}

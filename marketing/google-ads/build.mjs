@@ -808,6 +808,19 @@ const RESORT_ADS = {
     negatives: ['bike', 'mountain bike', 'biking', 'zipline', 'golf', 'tubing', 'hiking', 'summer', 'fishing', 'memorial', 'balloon',
       'cabin', 'lodging', 'hotel', 'condo', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions', 'lyrics'],
   },
+  'red-river': {
+    short: 'Red River',
+    path: 'Red-River',
+    area: 'Front Side and Backside',
+    // bare "red river" is the river, the town, a film and a gorge: only with skiing
+    names: ['red river ski area', 'red river ski', 'ski red river'],
+    keywords: [
+      ['red river nm trail map', 'phrase'],
+      ['red river new mexico ski map', 'phrase'],
+    ],
+    negatives: ['gorge', 'college', 'valley', 'texas', 'louisiana', 'fishing', 'atv', 'jeep', 'hiking', 'tubing', 'zip line', 'summer', 'disc golf', 'cabin',
+      'cabins', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions', 'mardi gras'],
+  },
   'mount-snow': {
     short: 'Mount Snow',
     path: 'Mount-Snow',

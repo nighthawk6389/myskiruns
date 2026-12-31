@@ -232,6 +232,11 @@ export const RESORTS: ResortEntry[] = [
   ], ['Taos', 'TSV', 'Kachina Peak', 'Highline Ridge', 'West Basin', 'Sangre de Cristo', 'NM']),
   oneMap('ski-santa-fe', 'Ski Santa Fe', 'New Mexico', () => import('./data/resorts/ski-santa-fe/trails'), () => import('./data/resorts/ski-santa-fe/trailPaths.json'), ['Santa Fe Ski Basin', 'Santa Fe', 'Tesuque Peak', 'Millennium', 'Hyde Park', 'Sangre de Cristo', 'NM']),
   oneMap('angel-fire', 'Angel Fire', 'New Mexico', () => import('./data/resorts/angel-fire/trails'), () => import('./data/resorts/angel-fire/trailPaths.json'), ['Angel Fire Resort', 'Agua Fria Peak', 'Moreno Valley', 'Enchanted Circle', 'Sangre de Cristo', 'NM']),
+  panels('red-river', 'Red River', 'New Mexico', () => import('./data/resorts/red-river/trails'), [
+    { id: 'front-side', name: 'Front Side', paths: () => import('./data/resorts/red-river/panels/front-side/trailPaths.json') },
+    { id: 'backside', name: 'Backside', paths: () => import('./data/resorts/red-river/panels/backside/trailPaths.json') },
+    { id: 'base-camp', name: 'Base Camp', paths: () => import('./data/resorts/red-river/panels/base-camp/trailPaths.json') },
+  ], ['Red River Ski & Summer Area', 'Red River Ski Area', 'Ski Tip', 'Enchanted Circle', 'Sangre de Cristo', 'NM']),
   oneMap('mount-snow', 'Mount Snow', 'Vermont', () => import('./data/resorts/mount-snow/trails'), () => import('./data/resorts/mount-snow/trailPaths.json'),
     ['Mt. Snow', 'Carinthia', 'Sunbrook', 'North Face', 'West Dover']),
   oneMap('stratton', 'Stratton', 'Vermont', () => import('./data/resorts/stratton/trails'), () => import('./data/resorts/stratton/trailPaths.json'),

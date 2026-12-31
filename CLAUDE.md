@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Ski-run tracker for one hundred and one resorts (React 19 + TS + Vite). The hard part is
+Ski-run tracker for one hundred and two resorts (React 19 + TS + Vite). The hard part is
 putting a clickable, correctly *named* overlay on each trail of each resort's
 map (`public/maps/<id>.jpg`, or `<id>-<panel>.jpg` for a map in several panels
 such as Vail's). Read `docs/trail-map-playbook.md` before labeling another
@@ -75,7 +75,7 @@ the already-assigned path (that is circular).
   Blackcomb, Palisades Tahoe, Big Sky, Heavenly, Mammoth, Snowmass, Aspen Mountain, Aspen Highlands, Whitefish (a PDF per side,
   some names outlined), Schweitzer (no PDF: its interactive maps' groups and a
   `names.py` read on crops), Big Bear (no PDF: one print's own lines, the others' interactive-map
-  lines, its `names.py` read on crops), Arapahoe Basin and Stevens Pass (one PDF of two paintings), Sun Peaks and Revelstoke (one PDF and its inset; Revelstoke's inset painting is last season's sharper copy), Banff Sunshine (a PDF per mountain, their runs numbered alike), Lutsen (a PDF per pair of mountains, its base on both), Panorama (one PDF of two paintings), Kicking Horse (one PDF: the painting and a sheet of ridge photographs, every run a number in its key; its painting swapped for an older PDF's sharper copy), Mont-Tremblant (one PDF of two paintings, its artwork placed twice), Mont-Sainte-Anne (a PDF of the south side, and one of the others with a plan of the summit: three panels, each line named by the letters on it), Bromont (one PDF of two paintings and a summit inset, every run a number in its key), Telluride (a PDF
+  lines, its `names.py` read on crops), Arapahoe Basin and Stevens Pass (one PDF of two paintings), Sun Peaks and Revelstoke (one PDF and its inset; Revelstoke's inset painting is last season's sharper copy), Banff Sunshine (a PDF per mountain, their runs numbered alike), Lutsen (a PDF per pair of mountains, its base on both), Panorama (one PDF of two paintings), Kicking Horse (one PDF: the painting and a sheet of ridge photographs, every run a number in its key; its painting swapped for an older PDF's sharper copy), Mont-Tremblant (one PDF of two paintings, its artwork placed twice), Mont-Sainte-Anne (a PDF of the south side, and one of the others with a plan of the summit: three panels, each line named by the letters on it), Bromont (one PDF of two paintings and a summit inset, every run a number in its key), Red River (three PDFs of one drawing, no text or symbols in them: a point per printed name in its `names.py`), Telluride (a PDF
   and two inset images, their `names.py` read on crops), Purgatory (two PDFs, the main map and one lift's, their lines joined through the names of a `names.py` read on crops) and Crested Butte (a PDF and its inset of numbered
   runs; its painting swapped for an older PDF's sharper copy, as Northstar's and Kimberley's are), Crystal Mountain (a PDF and its Northway
   inset image, its `names.py` read on crops), Sun Valley (two images, each with an older export registered

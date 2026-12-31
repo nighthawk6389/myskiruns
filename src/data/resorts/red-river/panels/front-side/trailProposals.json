@@ -1,0 +1,422 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "airplane": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "AIRPLANE",
+   "note": "its group"
+  },
+  "bad-medicine": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "BAD MEDICINE",
+   "note": "its group"
+  },
+  "bear-trap": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "BEAR TRAP",
+   "note": "its group"
+  },
+  "boomtown": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "BOOMTOWN",
+   "note": "its group"
+  },
+  "boomtown-face": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "BOOMTOWN FACE",
+   "note": "its group"
+  },
+  "broadway": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "BROADWAY",
+   "note": "its group"
+  },
+  "bumps-r-us": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "BUMPS R US",
+   "note": "its group"
+  },
+  "catskinner": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "CATSKINNER",
+   "note": "its group"
+  },
+  "chicken-drop": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "CHICKEN DROP",
+   "note": "its group"
+  },
+  "copper-toll-road": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "COPPER TOLL ROAD",
+   "note": "its group"
+  },
+  "cowboys-gulch": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "COWBOYS GULCH",
+   "note": "its group"
+  },
+  "cowpokes-cruise": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "COWPOKES CRUISE",
+   "note": "its group"
+  },
+  "do-drop-inn": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "DO DROP INN",
+   "note": "its group"
+  },
+  "downtown": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "DOWNTOWN",
+   "note": "its group"
+  },
+  "dropout": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "DROPOUT",
+   "note": "its group"
+  },
+  "ems": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "EMS",
+   "note": "its group"
+  },
+  "gold-avenue": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "GOLD AVENUE",
+   "note": "its group"
+  },
+  "gold-rush": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "GOLD RUSH",
+   "note": "its group"
+  },
+  "hollywood": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "HOLLYWOOD",
+   "note": "its group"
+  },
+  "kit-carson": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "KIT CARSON",
+   "note": "its group"
+  },
+  "landing-strip": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LANDING STRIP",
+   "note": "its group"
+  },
+  "lariat": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LARIAT",
+   "note": "its group"
+  },
+  "last-chance": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "its group"
+  },
+  "liftline": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "LIFTLINE",
+   "note": "its group"
+  },
+  "lintons": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LINTON'S",
+   "note": "its group"
+  },
+  "lintons-leap": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LINTON'S LEAP",
+   "note": "its group"
+  },
+  "little-blue": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE BLUE",
+   "note": "its group"
+  },
+  "lucky-strike": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "LUCKY STRIKE",
+   "note": "its group"
+  },
+  "main-street": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MAIN STREET",
+   "note": "its group"
+  },
+  "maverick": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "MAVERICK",
+   "note": "its group"
+  },
+  "miners-alley": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "MINERS ALLEY",
+   "note": "its group"
+  },
+  "mineshaft": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "MINESHAFT",
+   "note": "its group"
+  },
+  "no-name": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "NO NAME",
+   "note": "its group"
+  },
+  "pasture-ability": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "PASTURE ABILITY",
+   "note": "its group"
+  },
+  "platinum-way": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "PLATINUM WAY",
+   "note": "its group"
+  },
+  "popo": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "POPO",
+   "note": "its group"
+  },
+  "pot-o-gold": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "POT O' GOLD",
+   "note": "its group"
+  },
+  "powder-keg": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "POWDER KEG",
+   "note": "its group"
+  },
+  "prospectors-lane": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTORS LANE",
+   "note": "its group"
+  },
+  "rainbows-end": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "RAINBOW'S END",
+   "note": "its group"
+  },
+  "re-run": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "RE-RUN",
+   "note": "its group"
+  },
+  "ricochet": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "RICOCHET",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "silverado": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SILVERADO",
+   "note": "its group"
+  },
+  "sluice-box-glades": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "SLUICE BOX GLADES",
+   "note": "its group"
+  },
+  "snappers": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SNAPPERS",
+   "note": "its group"
+  },
+  "tailings": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TAILINGS",
+   "note": "its group"
+  },
+  "the-face": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "THE FACE",
+   "note": "its group"
+  },
+  "tonis-twist": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "TONI'S TWIST",
+   "note": "its group"
+  },
+  "true-grit": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "TRUE GRIT",
+   "note": "its group"
+  },
+  "ute-chute": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "UTE CHUTE",
+   "note": "its group"
+  },
+  "wild-turkey": {
+   "polylines": [
+    36,
+    37
+   ],
+   "confidence": "high",
+   "mapName": "WILD TURKEY",
+   "note": "its group"
+  }
+ }
+}
