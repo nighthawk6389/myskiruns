@@ -5,14 +5,14 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Eighty-one resorts so far, 10,526 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Eighty-two resorts so far, 10,601 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Sunday River,
 Sugarloaf, Snowshoe, Mount Bohemia, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Taos, Ski Santa Fe, Angel Fire, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Palisades Tahoe, Sugar Bowl, Northstar, Heavenly, Kirkwood, Mammoth Mountain, Big Bear, Mt. Bachelor, Mt.
 Hood Meadows, Crystal Mountain, Stevens Pass, 49 Degrees North, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar, Red Mountain,
-Panorama, Kicking Horse, Fernie, Kimberley, Banff Sunshine, Lake Louise, Castle Mountain, Marmot Basin, Mont-Tremblant and Bromont.
+Panorama, Kicking Horse, Fernie, Kimberley, Banff Sunshine, Lake Louise, Castle Mountain, Marmot Basin, Nakiska, Mont-Tremblant and Bromont.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
 drawn line, with the right name, on maps that were never made to be machine-read. How it is done, resort by
@@ -161,6 +161,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Lake Louise | Alberta | 171 (133 + 38) | 2 | two JPEGs, the front and the back: every name read on crops against the resort's own run list, each drawn line routed; a run with a level name under its symbol is a marker | `tools/trailmap/resorts/lake-louise/regen.sh` |
 | Castle Mountain | Alberta | 123 (72 + 31 + 6 + 14) | 4 | two JPEGs of two aerial photographs each: every name read on crops against the snow report, each line routed along the painted one, across the photographs' dimmed parts too | `tools/trailmap/resorts/castle-mountain/regen.sh` |
 | Marmot Basin | Alberta | 99 | 1 | the map image, a flattened JPEG; the 2017-18 vector PDF of the same artwork registered on it (strokes, every run a number), the lines redrawn since routed on the image | `tools/trailmap/resorts/marmot-basin/regen.sh` |
+| Nakiska | Alberta | 75 | 1 | the 2025 vector PDF, whose artwork the 2026-27 map (an image) still is: every line a filled outline, runs named only by the numbers in their symbols and a key; this season's boxes of text laid on | `tools/trailmap/resorts/nakiska/regen.sh` |
 | Mont-Tremblant | Quebec | 110 | 2 | one vector PDF of two paintings: strokes, names in outlined letters with their numbers | `tools/trailmap/resorts/mont-tremblant/regen.sh` |
 | Bromont | Quebec | 122 (96 + 26) | 3 | one vector PDF of two paintings and a summit inset: strokes, names as text, every run a number in its symbol and in a key | `tools/trailmap/resorts/bromont/regen.sh` |
 
@@ -432,7 +433,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 30,119 of 30,124 points (2026-12-31, all 81 resorts). The five misses are points where
+3. The hover check passes 30,344 of 30,349 points (2026-12-31, all 82 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

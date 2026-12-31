@@ -1,0 +1,8 @@
+// Nakiska (Kananaskis, Alberta), from the resort's trail map PDF of December 2025, whose
+// artwork the 2026-27 map on its site still is (only its boxes of text have changed; those
+// are this season's). Runs are thin lines in their rating's colour with no name on them:
+// each carries its number in its symbol (green circle, blue square, black diamond, two
+// diamonds expert), and the names are the map's own key. The areas are the four chairs the
+// runs start from and the key's Monster Glades. The four glades numbered in two ratings are
+// Upper (black) and Lower (blue).
+// x/y/baseY/width are unused layout fields.

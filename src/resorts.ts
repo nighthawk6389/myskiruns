@@ -307,6 +307,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'haig', name: 'Mount Haig', paths: () => import('./data/resorts/castle-mountain/panels/haig/trailPaths.json') },
   ], ['Castle Mountain Resort', 'Ski Castle', 'CMR', 'Westcastle', 'Gravenstafel', 'Gravenstafel Peak', 'Haig Ridge', 'North Peak', 'Pincher Creek', 'Canada', 'AB']),
   oneMap('marmot-basin', 'Marmot Basin', 'Alberta', () => import('./data/resorts/marmot-basin/trails'), () => import('./data/resorts/marmot-basin/trailPaths.json'), ['Ski Marmot', 'Marmot', 'Marmot Peak', 'Eagle Ridge', 'Tres Hombres', 'Jasper', 'Jasper National Park', 'Canadian Rockies', 'Canada', 'AB']),
+  oneMap('nakiska', 'Nakiska', 'Alberta', () => import('./data/resorts/nakiska/trails'), () => import('./data/resorts/nakiska/trailPaths.json'), ['Nakiska Ski Area', 'Mount Allan', 'Monster Glades', 'Kananaskis', 'Canmore', 'Calgary', '1988 Olympics', 'Canada', 'AB']),
   panels('mont-tremblant', 'Mont-Tremblant', 'Quebec', () => import('./data/resorts/mont-tremblant/trails'), [
     { id: 'south', name: 'South Side & Soleil', paths: () => import('./data/resorts/mont-tremblant/panels/south/trailPaths.json') },
     { id: 'north', name: 'North Side & Edge', paths: () => import('./data/resorts/mont-tremblant/panels/north/trailPaths.json') },

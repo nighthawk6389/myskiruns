@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's eighty-one resorts got their overlays, written so the next resort (or the next season of one of
+How the app's eighty-two resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -385,7 +385,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the eighty-one resorts settled, so the next ones come out alike:
+What the eighty-two resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -784,6 +784,7 @@ give the same.
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
 | [Marmot Basin](#marmot-basin) | this season's map a flattened JPEG; the 2017-18 vector PDF of the artwork (skimap.org): whole 3 pt strokes, every run a number on its line | registration, each stroke named by the number on it, the redrawn lines routed on the image | `prepare.py`, `checks/redrawn.py`, `status_report.py` | an older PDF with whole, numbered lines: no auto-match, the names read once per number |
+| [Nakiska](#nakiska) | a PNG; last season's vector PDF of the same artwork, its lines filled outlines with round ends; runs named only by the number in their symbol | Kimberley's route, with the numbers read on crops and the changed boxes laid on | `prepare.py` (`ends`, `smooth`, `SPLICES`) | an image whose older PDF is the same drawing; numbered maps |
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
 | [Grand Targhee](#grand-targhee) | PDF strokes and outlined names, each in a gap of its own line; the resort's live report | `pdf_resort.py`, Mt. Hood Meadows' `letters.json` | `regen.sh` | the plainest VistaMap PDF: strokes, glyph names, nothing to register |
 | [Sun Peaks](#sun-peaks) | PDF strokes and text, each line drawn on whole under its name; an inset of the West Bowl; the resort's live report | `pdf_resort.py` per panel, matched by the letters over each line; OpenStreetMap's network (`osm_check.py topo`) for the links | `regen.sh` | strokes that go on under their names, an inset showing part of the map again |
@@ -3643,6 +3644,37 @@ resort's run list (Front Side, West Bowl, Back Bowls, Larch, Richardson's Ridge)
 - **Rebuild:** `tools/trailmap/resorts/marmot-basin/regen.sh` (`IMAGES=1` for the image).
 - **Checked:** every overlay on 1.7x tiles of the whole map (`overlay_tiles.py`), the redrawn ones closer; `trail_gaps.py`;
   hover 297/297; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Nakiska
+
+75 trails (23 of them glades) · Alberta · one map · areas: the four chairs and the key's Monster Glades ·
+`tools/trailmap/resorts/nakiska/`.
+
+- **Source:** the 2026-27 map on skinakiska.com's resort-map page is a PNG, 2239 x 1859 px. It is the artboard of the resort's December 2025 PDF
+  (skimap.org 45426) at 150 dpi (registered: 2822 inliers, median residual 0.15 px), and compared pixel by pixel the two differ only in three
+  boxes of text: the day lodge's dining options, the responsibility code and the table of lifts. So the PDF is the map.
+- **Image:** the PDF's page is a drawing all in vectors, painting included, so it is rendered at three times its size; this season's three boxes come from
+  the PNG (`BOXES`).
+- **Lines:** as Kimberley: each a filled outline about 1.6 pt wide, whole under its symbols (`pdf_outline_lines.py --caps --rings`). The signs and boxes
+  are left out by place (`SIGNS`), and the light blue, black and green snowshoe trails are no runs: the black one is the only one in a
+  run's colour and width (`UNNAMED`). The outlines have round ends, where a centre line hooks to one side, and it stumbles
+  at sharp corners: `ends()` and `smooth()` put that right, within half a pixel of the ink's middle.
+- **Read from the outline's own points** (`SPLICES`): Gold Road's two ends and a hairpin, Ralley Alley's two halves at their ends;
+  Chiniki Cut-Off and Goodstoney By-Pass, drawn as one forked outline.
+- **Names:** no run is named on the map: a number in its symbol, and the key. With 80 symbols the numbers were read on crops
+  (`NUMBERS`: each with its place); a symbol with no number read, or a number with no symbol there, stops the build. The PDF also holds stray
+  numbers (75, 87, 107) under the boxes: live text is no evidence of what shows.
+- **Two ratings:** 40, 47, 48 and 49 are black above Gold Road and blue below it, on the map and in the key: Upper and Lower (`KEY_IN`).
+- **Decisions:** Lower Homesteader's green line goes on in blue below the slow zone, to the day lodge: one run, green as its symbol.
+  Lower Legacy and Ralley Alley are two outlines each. Rye Whiskey (52, blue) and Rye Whisky (61, black) are two runs.
+- **Under a sign:** Crowfoot's, Bull's Head's and Red Crow's lower ends lie under the lodge's yellow box; the outlines go on there.
+- **Truth:** the open runs report (31 runs that day): 27 of the 28 ratings agree, not Lower Homesteader's (blue there). It halves Sundance, and
+  has a Little Bear, numbered 29 as Big Bear, that the map doesn't print.
+- **OpenStreetMap** rates 74 of the 75 (all but Sweetgrass) and agrees with 73; Boundary is black and blue there, black here. It also has Bearspaw,
+  Rabbit Track and Silver Glades, which the map doesn't print.
+- **Heights:** the Gold Chair's top is printed (2,260 m); the others from the ground (`lift_tops.py --dataset srtm30m`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); every line on its ink but under the lodge's box (`ink_check.py`); hover 225/225;
+  the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Castle Mountain
 

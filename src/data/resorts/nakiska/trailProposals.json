@@ -1,0 +1,609 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "arrow": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "ARROW",
+   "note": "under the symbol of Arrow"
+  },
+  "bobtail": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BOBTAIL",
+   "note": "under the symbol of Bobtail"
+  },
+  "bulls-head": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "BULL'S HEAD",
+   "note": "under the symbol of Bull's Head"
+  },
+  "crowfoot": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CROWFOOT",
+   "note": "under the symbol of Crowfoot"
+  },
+  "eagle-tail": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE TAIL",
+   "note": "under the symbol of Eagle Tail"
+  },
+  "eagle-tail-connector": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE TAIL CONNECTOR",
+   "note": "under the symbol of Eagle Tail Connector"
+  },
+  "gold-road": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "GOLD ROAD",
+   "note": "under the symbol of Gold Road"
+  },
+  "gold-rush": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "GOLD RUSH",
+   "note": "under the symbol of Gold Rush"
+  },
+  "little-hunter": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE HUNTER",
+   "note": "under the symbol of Little Hunter"
+  },
+  "lower-eagle-tail": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LOWER EAGLE TAIL",
+   "note": "under the symbol of Lower Eagle Tail"
+  },
+  "middle-mapmaker": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE MAPMAKER",
+   "note": "under the symbol of Middle Mapmaker"
+  },
+  "old-sun": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "OLD SUN",
+   "note": "under the symbol of Old Sun"
+  },
+  "red-crow": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "RED CROW",
+   "note": "under the symbol of Red Crow"
+  },
+  "rustler": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "RUSTLER",
+   "note": "under the symbol of Rustler"
+  },
+  "turbo-traverse": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "TURBO TRAVERSE",
+   "note": "under the symbol of Turbo Traverse"
+  },
+  "upper-mapmaker": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "UPPER MAPMAKER",
+   "note": "under the symbol of Upper Mapmaker"
+  },
+  "walking-buffalo": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "WALKING BUFFALO",
+   "note": "under the symbol of Walking Buffalo"
+  },
+  "whiskey-gap": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "WHISKEY GAP",
+   "note": "under the symbol of Whiskey Gap"
+  },
+  "whoop-up": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "WHOOP-UP",
+   "note": "under the symbol of Whoop-Up"
+  },
+  "boundary": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "BOUNDARY",
+   "note": "under the symbol of Boundary"
+  },
+  "cutthroat": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "CUTTHROAT",
+   "note": "under the symbol of Cutthroat"
+  },
+  "goat": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "GOAT",
+   "note": "under the symbol of Goat"
+  },
+  "grizzly-paw": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY PAW",
+   "note": "under the symbol of Grizzly Paw"
+  },
+  "gully": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "GULLY",
+   "note": "under the symbol of Gully"
+  },
+  "hallo": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "HALLO",
+   "note": "under the symbol of Hallo"
+  },
+  "lower-cougar": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "LOWER COUGAR",
+   "note": "under the symbol of Lower Cougar"
+  },
+  "lower-highway-40": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HIGHWAY 40",
+   "note": "under the symbol of Lower Highway 40"
+  },
+  "lower-north-boundary": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NORTH BOUNDARY",
+   "note": "under the symbol of Lower North Boundary"
+  },
+  "lower-osprey-alley": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "LOWER OSPREY ALLEY",
+   "note": "under the symbol of Lower Osprey Alley"
+  },
+  "m-9": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "M-9",
+   "note": "under the symbol of M-9"
+  },
+  "magpie": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "MAGPIE",
+   "note": "under the symbol of Magpie"
+  },
+  "marmot": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "MARMOT",
+   "note": "under the symbol of Marmot"
+  },
+  "ribbon-creek": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "RIBBON CREEK",
+   "note": "under the symbol of Ribbon Creek"
+  },
+  "rye-whiskey": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "RYE WHISKEY",
+   "note": "under the symbol of Rye Whiskey"
+  },
+  "rye-whisky": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "RYE WHISKY",
+   "note": "under the symbol of Rye Whisky"
+  },
+  "sparrowhawk": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SPARROWHAWK",
+   "note": "under the symbol of Sparrowhawk"
+  },
+  "switchback": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "SWITCHBACK",
+   "note": "under the symbol of Switchback"
+  },
+  "upper-cougar": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "UPPER COUGAR",
+   "note": "under the symbol of Upper Cougar"
+  },
+  "upper-gully": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GULLY",
+   "note": "under the symbol of Upper Gully"
+  },
+  "upper-highway-40": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HIGHWAY 40",
+   "note": "under the symbol of Upper Highway 40"
+  },
+  "upper-north-boundary": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "UPPER NORTH BOUNDARY",
+   "note": "under the symbol of Upper North Boundary"
+  },
+  "upper-osprey-alley": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "UPPER OSPREY ALLEY",
+   "note": "under the symbol of Upper Osprey Alley"
+  },
+  "amphitheater": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "AMPHITHEATER",
+   "note": "under the symbol of Amphitheater"
+  },
+  "big-bear": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BIG BEAR",
+   "note": "under the symbol of Big Bear"
+  },
+  "lower-mapmaker": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MAPMAKER",
+   "note": "under the symbol of Lower Mapmaker"
+  },
+  "morley-flats": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "MORLEY FLATS",
+   "note": "under the symbol of Morley Flats"
+  },
+  "olympic-easy-way": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "OLYMPIC EASY WAY",
+   "note": "under the symbol of Olympic Easy Way"
+  },
+  "chiniki-cut-off": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "CHINIKI CUT-OFF",
+   "note": "under the circle of Chiniki Cut-Off"
+  },
+  "easy-street": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "under the symbol of Easy Street"
+  },
+  "eye-opener-connector": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "EYE OPENER CONNECTOR",
+   "note": "under the symbol of Eye Opener Connector"
+  },
+  "goodstoney-by-pass": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "GOODSTONEY BY-PASS",
+   "note": "under the symbol of Goodstoney By-Pass"
+  },
+  "grand-trunk": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "GRAND TRUNK",
+   "note": "under the symbol of Grand Trunk"
+  },
+  "homesteader-easy-way": {
+   "polylines": [
+    76,
+    78
+   ],
+   "confidence": "high",
+   "mapName": "HOMESTEADER EASY WAY",
+   "note": "under the symbol of Homesteader Easy Way"
+  },
+  "homesteader-pitch": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "HOMESTEADER PITCH",
+   "note": "under the symbol of Homesteader Pitch"
+  },
+  "legacy": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LEGACY",
+   "note": "under the symbol of Legacy"
+  },
+  "legacy-connector": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LEGACY CONNECTOR",
+   "note": "under the symbol of Legacy Connector"
+  },
+  "lower-elbow": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ELBOW",
+   "note": "under the symbol of Lower Elbow"
+  },
+  "lower-eye-opener": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LOWER EYE OPENER",
+   "note": "under the symbol of Lower Eye Opener"
+  },
+  "lower-homesteader": {
+   "polylines": [
+    69,
+    70
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HOMESTEADER",
+   "note": "checked on a crop | under the symbol of Lower Homesteader"
+  },
+  "lower-legacy": {
+   "polylines": [
+    13,
+    68
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LEGACY",
+   "note": "under the symbol of Lower Legacy | checked on a crop"
+  },
+  "lower-mighty-peace": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MIGHTY PEACE",
+   "note": "under the symbol of Lower Mighty Peace"
+  },
+  "lower-north-axe": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NORTH AXE",
+   "note": "under the symbol of Lower North Axe"
+  },
+  "maverick": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "MAVERICK",
+   "note": "under the symbol of Maverick"
+  },
+  "north-axe": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "NORTH AXE",
+   "note": "under the symbol of North Axe"
+  },
+  "passmore-pass": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "PASSMORE PASS",
+   "note": "under the symbol of Passmore Pass"
+  },
+  "ralley-alley": {
+   "polylines": [
+    29,
+    30
+   ],
+   "confidence": "high",
+   "mapName": "RALLEY ALLEY",
+   "note": "under the symbol of Ralley Alley | checked on a crop"
+  },
+  "rue-rado": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "RUE RADO",
+   "note": "under the symbol of Rue Rado"
+  },
+  "upper-elbow": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "UPPER ELBOW",
+   "note": "under the symbol of Upper Elbow"
+  },
+  "upper-eye-opener": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "UPPER EYE OPENER",
+   "note": "under the symbol of Upper Eye Opener"
+  },
+  "upper-homesteader": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HOMESTEADER",
+   "note": "under the symbol of Upper Homesteader"
+  },
+  "upper-mighty-peace": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "UPPER MIGHTY PEACE",
+   "note": "under the symbol of Upper Mighty Peace"
+  },
+  "chinook": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "CHINOOK",
+   "note": "under the symbol of Chinook"
+  },
+  "powderface": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "POWDERFACE",
+   "note": "under the symbol of Powderface"
+  },
+  "sundance": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "under the symbol of Sundance"
+  },
+  "sweetgrass": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "SWEETGRASS",
+   "note": "under the symbol of Sweetgrass"
+  }
+ }
+}

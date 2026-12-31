@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North and Kimberley keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North, Kimberley and Nakiska keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -367,8 +367,20 @@ python3 -I tools/trailmap/reports/rcr_grooming_pdf.py work/kimberley/rep/groomre
   --out tools/trailmap/resorts/kimberley/report.json
 ```
 
-2026-12-30: 77 rows, 70 numbers. The glades (32a to 59a) and Downshot (30a) are not in it. Nakiska, of the same company, may
-have the same PDF.
+2026-12-30: 77 rows, 70 numbers. The glades (32a to 59a) and Downshot (30a) are not in it.
+
+## Nakiska
+
+Neither page has every run: the grooming report's PDF lists the runs groomed that day, and the open runs report (plain curl; its tables
+on the page itself) the runs open that day, with their numbers and ratings.
+
+```bash
+curl -sSL -A Mozilla/5.0 https://skinakiska.com/conditions/open-runs-report/ -o work/nakiska/rep/open.html
+python3 -I tools/trailmap/reports/rcr_grooming.py nakiska work/nakiska/rep/open.html \
+  --out tools/trailmap/resorts/nakiska/report.json --date 2026-12-31
+```
+
+2026-12-31: 31 runs, none of them in Monster Glades. Read again later in the season for the rest.
 
 ## Big White
 

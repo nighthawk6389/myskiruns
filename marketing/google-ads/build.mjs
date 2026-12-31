@@ -1086,6 +1086,19 @@ const RESORT_ADS = {
     negatives: ['jacket', 'jackets', 'tent', 'sleeping bag', 'hiking', 'summer', 'wildfire', 'hotel', 'lodge', 'cabins',
       'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  nakiska: {
+    short: 'Nakiska',
+    path: 'Nakiska',
+    area: 'Gold Chair & Monster Glades',
+    names: ['nakiska', 'nakiska ski hill', 'nakiska ski resort'],
+    keywords: [
+      ['nakiska runs', 'phrase'],
+      ['kananaskis ski map', 'phrase'],
+    ],
+    // the tube park is as much searched as the hill
+    negatives: ['tube park', 'tubing', 'snowshoe', 'snowshoeing', 'hiking', 'summer', 'olympics', 'kananaskis village', 'nordic spa', 'hotel',
+      'lodge', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   'mont-tremblant': {
     short: 'Mont-Tremblant',
     path: 'Tremblant',
