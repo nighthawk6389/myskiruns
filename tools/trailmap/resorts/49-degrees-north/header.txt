@@ -1,0 +1,9 @@
+// 49 Degrees North (Chewelah, Washington), from the interactive trail map on the
+// resort's own site for 2026-27: its painting, a line per run and the printed names and
+// symbols, composed into one image. The lines are the map's vectors, each grouped under
+// its run's name; Boothill, which only the downloadable map draws, is traced from it.
+// Ratings are the printed symbols, or the line's colour where a run has none: a green
+// circle, a blue square, a black diamond, two diamonds expert. The glades are outlined in
+// white dots, and so is their overlay. Runs the map prints as one name in two parts are
+// Upper and Lower, as in the resort's run list. Areas are the list's three basins.
+// x/y/baseY/width are unused layout fields.

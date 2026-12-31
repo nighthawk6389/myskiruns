@@ -1,0 +1,485 @@
+{
+ "_source": "49 Degrees North's trail status page (https://www.ski49n.com/mountain-info/trail-status), fetched 2026-12-31: every run under its basin; the page gives no ratings",
+ "trails": [
+  [
+   "4800 Road",
+   "West Basin",
+   null
+  ],
+  [
+   "Angel Heart Lower",
+   "West Basin",
+   null
+  ],
+  [
+   "Angel Heart Upper",
+   "West Basin",
+   null
+  ],
+  [
+   "Bakken",
+   "West Basin",
+   null
+  ],
+  [
+   "Central Basin Glades",
+   "West Basin",
+   null
+  ],
+  [
+   "Concentrator",
+   "West Basin",
+   null
+  ],
+  [
+   "Upper Concentrator",
+   "West Basin",
+   null
+  ],
+  [
+   "Cherub",
+   "West Basin",
+   null
+  ],
+  [
+   "Crusher",
+   "West Basin",
+   null
+  ],
+  [
+   "Gold Rush",
+   "West Basin",
+   null
+  ],
+  [
+   "Green Beret",
+   "West Basin",
+   null
+  ],
+  [
+   "Griz",
+   "West Basin",
+   null
+  ],
+  [
+   "Last Chance",
+   "West Basin",
+   null
+  ],
+  [
+   "Lost Dutchman",
+   "West Basin",
+   null
+  ],
+  [
+   "Cys Glades Lower",
+   "West Basin",
+   null
+  ],
+  [
+   "Cys Glades Upper",
+   "West Basin",
+   null
+  ],
+  [
+   "Lower Dutchman",
+   "West Basin",
+   null
+  ],
+  [
+   "New Prospector",
+   "West Basin",
+   null
+  ],
+  [
+   "Northeast Ridge",
+   "West Basin",
+   null
+  ],
+  [
+   "Outer Dutchman",
+   "West Basin",
+   null
+  ],
+  [
+   "Pipeline",
+   "West Basin",
+   null
+  ],
+  [
+   "Quartzite Ridge",
+   "West Basin",
+   null
+  ],
+  [
+   "Separate Reality",
+   "West Basin",
+   null
+  ],
+  [
+   "Sluice Box",
+   "West Basin",
+   null
+  ],
+  [
+   "Stockholders",
+   "West Basin",
+   null
+  ],
+  [
+   "Stope",
+   "West Basin",
+   null
+  ],
+  [
+   "Tailings",
+   "West Basin",
+   null
+  ],
+  [
+   "West Basin Glades",
+   "West Basin",
+   null
+  ],
+  [
+   "Wolf",
+   "West Basin",
+   null
+  ],
+  [
+   "Wolfs Den",
+   "West Basin",
+   null
+  ],
+  [
+   "Asgard",
+   "West Basin",
+   null
+  ],
+  [
+   "Left Wing",
+   "West Basin",
+   null
+  ],
+  [
+   "Right Wing",
+   "West Basin",
+   null
+  ],
+  [
+   "Alpine Steel Lower",
+   "Central Basin",
+   null
+  ],
+  [
+   "Alpine Steel Upper",
+   "Central Basin",
+   null
+  ],
+  [
+   "Beaver Slide",
+   "Central Basin",
+   null
+  ],
+  [
+   "Ben Andrus Way",
+   "Central Basin",
+   null
+  ],
+  [
+   "Bishop",
+   "Central Basin",
+   null
+  ],
+  [
+   "Carpet Bagger",
+   "Central Basin",
+   null
+  ],
+  [
+   "Claim Jumper",
+   "Central Basin",
+   null
+  ],
+  [
+   "Double Jack",
+   "Central Basin",
+   null
+  ],
+  [
+   "Easy Slide",
+   "Central Basin",
+   null
+  ],
+  [
+   "Fools Gold",
+   "Central Basin",
+   null
+  ],
+  [
+   "Gambler",
+   "Central Basin",
+   null
+  ],
+  [
+   "Gambit",
+   "Central Basin",
+   null
+  ],
+  [
+   "Gold Chute",
+   "Central Basin",
+   null
+  ],
+  [
+   "Gold Pan Alley",
+   "Central Basin",
+   null
+  ],
+  [
+   "Gunslinger Lower",
+   "Central Basin",
+   null
+  ],
+  [
+   "Gunslinger Upper",
+   "Central Basin",
+   null
+  ],
+  [
+   "Hans Highway",
+   "Central Basin",
+   null
+  ],
+  [
+   "Hobbit Forest",
+   "Central Basin",
+   null
+  ],
+  [
+   "Hole in the Wall",
+   "Central Basin",
+   null
+  ],
+  [
+   "Klondike",
+   "Central Basin",
+   null
+  ],
+  [
+   "Knight",
+   "Central Basin",
+   null
+  ],
+  [
+   "Mahres Gold",
+   "Central Basin",
+   null
+  ],
+  [
+   "Mine Shaft",
+   "Central Basin",
+   null
+  ],
+  [
+   "Moosetrack Corner",
+   "Central Basin",
+   null
+  ],
+  [
+   "Lower Peacemaker",
+   "Central Basin",
+   null
+  ],
+  [
+   "Portal",
+   "Central Basin",
+   null
+  ],
+  [
+   "Rook",
+   "Central Basin",
+   null
+  ],
+  [
+   "Silver Drift",
+   "Central Basin",
+   null
+  ],
+  [
+   "Silver Dollar",
+   "Central Basin",
+   null
+  ],
+  [
+   "Silver Jack",
+   "Central Basin",
+   null
+  ],
+  [
+   "Silver King",
+   "Central Basin",
+   null
+  ],
+  [
+   "Silver Queen",
+   "Central Basin",
+   null
+  ],
+  [
+   "Silver Spur",
+   "Central Basin",
+   null
+  ],
+  [
+   "Silver Ridge",
+   "Central Basin",
+   null
+  ],
+  [
+   "Single Jack",
+   "Central Basin",
+   null
+  ],
+  [
+   "Tamarack",
+   "Central Basin",
+   null
+  ],
+  [
+   "Temptation",
+   "Central Basin",
+   null
+  ],
+  [
+   "Tin Star Lower",
+   "Central Basin",
+   null
+  ],
+  [
+   "Tin Star Upper",
+   "Central Basin",
+   null
+  ],
+  [
+   "Tombstone",
+   "Central Basin",
+   null
+  ],
+  [
+   "Treasure Hill",
+   "Central Basin",
+   null
+  ],
+  [
+   "Alpine Road",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Big Bear",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Broadway",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Bugaboo",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Blastface",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Classifier",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Dreamline",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Huckleberry Ridge",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Left Wing",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Valhalla",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Little Bear",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Powder Keg",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Right Wing",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Roller Coaster",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Scimitar",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Single Malt",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Sunrise",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Chilkoot Pass",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Sabre",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Lost Dutchman",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Trolley Car",
+   "Sunrise Basin",
+   null
+  ],
+  [
+   "Upper Peacemaker",
+   "Sunrise Basin",
+   null
+  ]
+ ]
+}

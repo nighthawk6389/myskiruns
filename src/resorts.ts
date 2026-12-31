@@ -243,6 +243,7 @@ export const RESORTS: ResortEntry[] = [
     { id: 'front-side', name: 'Front Side', paths: () => import('./data/resorts/stevens-pass/panels/front-side/trailPaths.json') },
     { id: 'mill-valley', name: 'Mill Valley', paths: () => import('./data/resorts/stevens-pass/panels/mill-valley/trailPaths.json') },
   ], ['Stevens Pass Resort', 'Mill Valley', 'Seventh Heaven', 'Skykomish', 'Leavenworth']),
+  oneMap('49-degrees-north', '49 Degrees North', 'Washington', () => import('./data/resorts/49-degrees-north/trails'), () => import('./data/resorts/49-degrees-north/trailPaths.json'), ['49° North', '49 North', '49N', 'Forty-Nine Degrees North', 'Chewelah Peak', 'Chewelah', 'Angel Peak', 'Spokane', 'WA']),
   oneMap('loon', 'Loon Mountain', 'New Hampshire', () => import('./data/resorts/loon/trails'), () => import('./data/resorts/loon/trailPaths.json'),
     ['Loon', 'Loon Mountain Resort', 'South Peak', 'North Peak', 'Lincoln', 'White Mountains']),
   panels('bretton-woods', 'Bretton Woods', 'New Hampshire', () => import('./data/resorts/bretton-woods/trails'), [

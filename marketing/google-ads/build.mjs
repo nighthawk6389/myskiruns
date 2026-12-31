@@ -814,6 +814,19 @@ const RESORT_ADS = {
     negatives: ['road conditions', 'pass report', 'cameras', 'webcam', 'closure', 'highway', 'wsdot', 'pct', 'hiking',
       'bike park', 'summer', 'lodging', 'jobs'],
   },
+  '49-degrees-north': {
+    short: '49 North',
+    path: '49-North',
+    area: 'Chewelah and Angel Peak',
+    // bare "49 degrees north" is also a latitude: only with skiing
+    names: ['49 degrees north ski', '49 north ski', '49 degrees north ski resort'],
+    keywords: [
+      ['49 degrees north trail map', 'phrase'],
+      ['49 north trail map', 'phrase'],
+    ],
+    negatives: ['latitude', 'parallel', 'border', 'countries', 'cities', 'restaurant', 'summer', 'hiking', 'bike', 'real estate',
+      'cabins', 'lodging', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   loon: {
     short: 'Loon',
     path: 'Loon',

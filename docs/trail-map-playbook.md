@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-eight resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-nine resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -385,7 +385,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-eight resorts settled, so the next ones come out alike:
+What the seventy-nine resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -762,6 +762,7 @@ give the same.
 | [Schweitzer](#schweitzer) | two images, runs painted with no line; two interactive maps | the groups' names and symbols on the prints, the stretch along each name, `names.py` | `regen.sh` | an image-only map of runs with no lines |
 | [Kirkwood](#kirkwood) | a PDF with live names and symbols and no lines at all; the 2022-23 one has the same painting four times as sharp, bare | every run's slope from points read on crops (`slopes.py`): cuts between trees by `slope_trace.py`, open slopes the points themselves; `osm_overlay.py` for which cut is whose | `regen.sh` | runs painted with no line anywhere, and OpenStreetMap's runs to say where they go |
 | [Sugar Bowl](#sugar-bowl) | this season's print only a small flattened image; the resort's own interactive map, two SVGs over a painting, a group per run numbered as its conditions page numbers it | `compose_layers.cjs` for the image (the painting from last season's PDF), `prepare.py` reads each group's line, name and symbol, `GROUPED`; `LABEL_LINE` for names with no line | `regen.sh` | an interactive map that is the resort's own SVG (not Alterra's), run ids shared with the snow report |
+| [49 Degrees North](#49-degrees-north) | the resort's own interactive map: a painting, an SVG with a group per run, an image of the names; a small downloadable JPEG with one run more | Sugar Bowl's composing and `GROUPED`, the names and symbols read on the image | `names.py`, `prepare.py`, `trail_status.py`, `checks/symbols.py` | an interactive map whose names are an image |
 | [Northstar](#northstar) | PDF lines as filled outlines holding several runs, names as white glyphs haloed in the line's colour | `pdf_outline_lines.py` centre lines, the halo's colour as the rating, cuts at each junction | `regen.sh` | one outline for several runs |
 | [Beaver Creek](#beaver-creek) | a vector PDF (strokes, outlined names and symbols) with an inset on the same page | glyph names, symbols on the lines (`SYMBOL_ON_LINE`), the inset's lines as more pieces of the same trails | `regen.sh` | a Vail Resorts map with a PDF; an inset in its own frame |
 | [Big Bear](#big-bear) | three images, no PDF: one print drawing the lines, two painting the runs with none; three interactive maps | the print's own lines named by their symbols; the interactive maps' lines and stretches along the names elsewhere; `names.py` | `regen.sh` | an image-only map whose panels differ in kind |
@@ -2093,6 +2094,32 @@ areas too) · `tools/trailmap/resorts/schweitzer/`.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 102 cells); every line on its ink (`ink_check.py`; the bands
   and the black-on-yellow Trolley Lane by eye); `symbol_audit.py` (three off, beside their line as printed); hover 278 of 278;
   the app check; a rebuild from an empty work folder, byte for byte.
+
+## 49 Degrees North
+
+95 trails (8 of them glades) · Washington · one map · areas: the run list's three basins · `tools/trailmap/resorts/49-degrees-north/`.
+
+- **Source:** the interactive map in the page trail-map-stats: a painting (JPEG), an SVG with a named group per run and lift, and
+  an image of the names and symbols (GIF), all one frame. This season's (Dreamer #3, Virtue, Temptation), and three times as
+  wide as the downloadable 2026-27 JPEG (1309 px of map), which draws the same runs but one: **Boothill**, a new cut, is only on the
+  JPEG. SHA-256s checked for the three images and, of the page, for its SVG alone (its weather changes daily).
+- **Image** (`prepare.py`): painting, SVG and names composed at 3.5 px a unit (`compose_layers.cjs`), Boothill's line, name and diamond
+  laid on the painting from the JPEG. The SVG's `viewBox` is 0.7 x 0.8 units smaller than the images: set to theirs, or the
+  browser scales the lines to fit and they drift, by 2 px at the map's right edge.
+- **Lines and names:** each run's from its own group (`GROUPED`), whose id is nearly its name (`CysGlades_Upper`); `names.py` pairs each
+  with the name read on the map, its symbols and its basin. `checks/symbols.py` finds the symbols on the names image: 83, all recorded, none twice.
+- **Glades:** seven dotted white outlines, each with a stretch through its name and symbol; Hobbit Forest is a name alone (marker).
+- **Truth:** the run list (`report.json`): no ratings. On it and not on the map: Silver Spur, West Basin Glades, Central Basin
+  Glades. On the map and not on it: Virtue, Ursula's Alley, Sara's Lane, Boothill, and Peacemaker between its
+  Upper and Lower. Names as the map prints them (Ben Andras Way: the
+  list has Ben Andrus). Runs drawn in another basin than the list's are put where the map draws them (`names.py`).
+- **OpenStreetMap** agrees with 78 of the 82 ratings it has: not Gold Pan Alley (map black, there green), Silver Jack (blue, there
+  both blue and green), Upper Peacemaker and Asgard (double black, there black; it calls Asgard Tatanka).
+- **Heights:** Chewelah Peak's as printed; the Sunrise Quad's top from the ground (`lift_tops.py`).
+- **Rebuild:** `tools/trailmap/resorts/49-degrees-north/regen.sh` (`IMAGES=1` needs Playwright); its work folder is `$FORTYNINE_WORK`, as a
+  shell variable can't start with a digit.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); every line on its ink (`ink_check.py --reach 1`: bare only
+  under names and lifts, and the glades' white dots); hover 283 of 283; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Northstar
 
