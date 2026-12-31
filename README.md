@@ -400,12 +400,16 @@ picture and the badge in a map picture's corner). To see what a service will sho
 
 ## Analytics
 
-Vercel Web Analytics counts page views, with no cookies (so no consent banner), and a few events (`src/analytics.ts`):
+Vercel Web Analytics counts page views, with no cookies, and a few events (`src/analytics.ts`):
 Resort opened, Run marked, Trail found, Problem reported, Trip created, Summary opened, Share dialog opened, Recap shared (how: image, image saved,
 link, link copied, text), Recap viewed, Recap: track your own. A shared day's link has its trip taken out of the URL
 before it is counted. Only builds made on Vercel send anything, so local builds and the browser checks don't.
 
-To turn it on: Vercel dashboard → the project → **Analytics** → **Enable** (Web Analytics), then redeploy. Page views
+The Google tag (`scripts/googleTag.ts`: Tag Manager container GTM-P7M3VBMK, for Google Ads) is in the `<head>` of the app
+and of every landing page, also only in builds made on Vercel. What it counts, and which cookies it sets, is decided by the
+tags published in that container; it sees a page's whole address, a shared day's too.
+
+To turn Vercel's counts on: Vercel dashboard → the project → **Analytics** → **Enable** (Web Analytics), then redeploy. Page views
 show on every plan; the custom events show on Vercel's Pro plan (on Hobby they are dropped).
 
 ## Deploying

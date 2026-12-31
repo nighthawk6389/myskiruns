@@ -8,6 +8,7 @@ import { handleConditions, memoryStores } from './api/_lib/conditions'
 import { memoryRedis } from './api/_lib/redis'
 import { handleMarks, handleSeason, recordVote } from './api/_lib/season'
 import { handleReport, handleReports } from './api/_lib/reports'
+import { googleTag } from './scripts/googleTag'
 import { indexPage, pagePath, resortPage, robots, sitemap } from './scripts/landingPages'
 
 // `vite` / `vite preview` serve /api/conditions, /api/marks, /api/season and /api/report(s) from memory so the shared
@@ -189,6 +190,11 @@ function resortCount(): Plugin {
   }
 }
 
+// index.html's <!-- google tag -->: the Google tag, in builds made on Vercel (scripts/googleTag.ts)
+function googleTagInPage(): Plugin {
+  return { name: 'google-tag', transformIndexHtml: { order: 'post', handler: (html) => html.replace('<!-- google tag -->', () => googleTag()) } }
+}
+
 // the Supabase project for accounts: VITE_SUPABASE_* or, as Vercel's Supabase
 // integration names them, NEXT_PUBLIC_SUPABASE_* (src/account/account.ts)
 const ENV_PREFIX = ['VITE_', 'NEXT_PUBLIC_']
@@ -208,6 +214,7 @@ export default defineConfig(({ mode }) => {
       },
       previewData(),
       resortCount(),
+      googleTagInPage(),
       // without accounts the Supabase client is never loaded
       serviceWorkerBuild(accounts ? null : /^assets\/supabase-/),
     ],

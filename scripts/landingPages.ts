@@ -7,6 +7,8 @@
 // People searching "<resort> trail map" land on a page about that resort, with
 // a way into the interactive map. tests/landingPages.test.ts checks them.
 
+import { googleTag } from './googleTag.ts';
+
 export const SITE = 'https://www.myskiruns.app';
 const ORDER = ['green', 'blue', 'black', 'double-black'] as const;
 const LABEL: Record<string, string> = { green: 'Easy', blue: 'Intermediate', black: 'Advanced', 'double-black': 'Expert' };
@@ -77,6 +79,7 @@ function shell(o: { title: string; description: string; path: string; image: str
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+${googleTag()}
 <title>${esc(o.title)}</title>
 <meta name="description" content="${esc(o.description)}" />
 <link rel="canonical" href="${esc(url)}" />

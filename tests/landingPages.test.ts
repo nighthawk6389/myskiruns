@@ -1,6 +1,7 @@
 // Run with `npm test`. The resorts' landing pages (scripts/landingPages.ts).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { GOOGLE_TAG } from '../scripts/googleTag.ts';
 import { indexPage, pagePath, resortPage, robots, sitemap, type LandingResort } from '../scripts/landingPages.ts';
 
 const stowe: LandingResort = {
@@ -48,4 +49,20 @@ test('the index, the sitemap and robots.txt list every resort page', () => {
   assert.ok(xml.includes('<loc>https://www.myskiruns.app/smugglers-notch-trail-map/</loc>'));
   assert.match(robots(), /Sitemap: https:\/\/www.myskiruns.app\/sitemap.xml/);
   assert.match(robots(), /Allow: \/api\/og\nDisallow: \/api\//);
+});
+
+test('the Google tag is in the head of every landing page built on Vercel, and in no other build', () => {
+  const was = process.env.VERCEL;
+  try {
+    process.env.VERCEL = '1';
+    for (const html of [resortPage(stowe, [stowe, smuggs]), indexPage([stowe, smuggs])]) {
+      assert.equal(html.split(GOOGLE_TAG).length, 2, 'once');
+      assert.ok(html.indexOf(GOOGLE_TAG) < html.indexOf('</head>'));
+    }
+    delete process.env.VERCEL;
+    assert.ok(!resortPage(stowe, [stowe, smuggs]).includes('googletagmanager'));
+  } finally {
+    if (was === undefined) delete process.env.VERCEL;
+    else process.env.VERCEL = was;
+  }
 });
