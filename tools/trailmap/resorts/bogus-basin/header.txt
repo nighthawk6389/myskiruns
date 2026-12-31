@@ -1,0 +1,7 @@
+// Bogus Basin (Boise, Idaho), from its 2026-27 trail map PDF (November 24, 2026). The lines are the
+// PDF's own vectors, read run by run on zoomed crops (names.py): the runs' strokes and the cat
+// tracks' bands of arrows. Names are spelled as the map prints them, and ratings are the printed
+// symbols: a green circle, a blue square, a black diamond, two diamonds expert. The resort's trail
+// report (report.json) rates three otherwise: B-3 black, Lightning one diamond, Lulu blue; its
+// Sleepy Connector is a Sleepy Hollow on the map. Areas are the lifts it lists the runs under.
+// x/y/baseY/width are unused layout fields.

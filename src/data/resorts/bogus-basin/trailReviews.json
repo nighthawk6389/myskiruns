@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "pine-creek-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A bowl: its symbol and name, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T14:42:17.000Z",
+   "by": "claude",
+   "labelAt": [
+    37.14,
+    53.73
+   ]
+  }
+ }
+}

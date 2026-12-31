@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's eighty-three resorts got their overlays, written so the next resort (or the next season of one of
+How the app's eighty-four resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -200,7 +200,8 @@ outside their clip (last season's names left in the file: drop them), names on l
 
 A map whose every line stops at its run's name and goes on after it, whether outlines (Purgatory) or strokes (Ski Santa Fe, Apex):
 don't match names to pieces. Number the lines on tiles (`line_tiles.py`), read each run's own from the top down into a
-`names.py`, and let `join_names.py` draw them on through the letters.
+`names.py`, and let `join_names.py` draw them on through the letters. The same reading does where the lines run whole under the names (Bogus Basin):
+each run is then one line, or a few to be joined.
 
 ### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Ski Santa Fe, Angel Fire, Apex; Deer Valley's web export on its print)
 
@@ -385,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the eighty-three resorts settled, so the next ones come out alike:
+What the eighty-four resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -802,6 +803,7 @@ give the same.
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Kimberley](#kimberley) | one vector PDF, its lines filled outlines; runs named only by the number in their symbol; a low-resolution painting; the grooming report a PDF | Fernie's route on one panel, the digits read by shape, the painting from an older PDF | `prepare.py`, `letters.json`, `reports/rcr_grooming_pdf.py` | numbered maps in vectors; Resorts of the Canadian Rockies hills |
 | [Apex Mountain](#apex-mountain) | the newest PDF printed flat; the year before's of the same drawing: whole 1 pt strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py` | two PDFs of one drawing, only the older with live lines |
+| [Bogus Basin](#bogus-basin) | one large vector PDF: strokes whole under outlined names, cat tracks as bands of arrows | A's strokes, Purgatory's reading | `lines.py`, `names.py`, `prepare.py` | cat tracks drawn as tiles; names over unbroken lines |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Lake Louise](#lake-louise) | two JPEGs of about 1,900 px, the front and the back; every run a number in its symbol, and the resort's own numbered run list | the map read on numbered crops (`names.py`), the lines routed; two panels | `regen.sh` | small images with numbered runs and a list to check them against |
 | [Castle Mountain](#castle-mountain) | two 7200 px JPEGs of two aerial photographs each, lines 5 to 14 px wide, two photographs partly dimmed | SilverStar's reading and routing at the images' own size | `prepare.py`, `check_lines.py`, `snow_report.py` | a colour's dimmed tone needs its own ink; one line with two names cut by the master plan's heights |
@@ -3582,6 +3584,30 @@ map's six bowls and the report's Lower Mountain · `tools/trailmap/resorts/ferni
   ratings: 97 is black there, blue here, and Grandmother's Trail starts black there; Wishbone is an easy upper and a blue lower run there.
 - **Heights:** Beaconsfield Mountain's is printed; the other lifts' tops from the ground (`lift_tops.py --dataset srtm30m`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 236 of 236; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Bogus Basin
+
+92 trails (8 of them tree skiing) · Idaho · one map · areas: the lifts of the trail report ·
+`tools/trailmap/resorts/bogus-basin/`.
+
+- **Source:** this season's PDF (November 24, 2026), linked from the resort's maps page and fetched with plain curl: one 5040 x 3456 pt page, every
+  line and letter a vector over a 9,000 px painting. The night map and the 2025 map are not needed.
+- **Units:** `lines.py` works in quarters of a point, so that the tools' tolerances fit a page this large.
+- **Lines:** strokes of 4.5 to 4.9 pt, drawn whole **under** their names: nothing to join, only to read (`line_tiles.py`, then `names.py`). Six strokes
+  carry two or three runs one after the other: cut in `lines.CUTS` where another run comes in, as OpenStreetMap has them.
+- **Cat tracks:** a band of white tiles, an arrowhead on each. `lines.tracks` chains the tiles through the middles of the edges they share; the
+  arrowheads give the colour. A corner tile has up to 40 sides: with a limit of 24 the bands came out in pieces.
+- **Ratings:** the printed symbols. The legend calls the blue arrows the easiest traverse and the green ones the more difficult: swapped, as each
+  cat track has its own square or diamond, and no arrow is green.
+- **One name in several places:** Wildcat is a black line and the black cat track down to it; Lightning goes both ways round a stand of trees; Cabin
+  Traverse is printed on both sides of Shafer Butte, one band. Sleepy Hollow is printed on the way over from Smuggler too: the trail report's
+  and OpenStreetMap's Sleepy Connector. The map's name stays.
+- **No line:** the eight names with a green tree sign and Pine Creek Bowl: markers at their diamonds (The Triangle is printed twice: the upper one).
+- **Left out:** the Uphill Skin Track (a way up), a blue link from the parking lot to Smuggler with no name, the orange freestyle ovals with none either.
+- **Truth:** the trail report counts 93 trails: the map's 92 and Sleepy Connector. It rates three otherwise: B-3 black, Lightning one diamond, Lulu blue
+  (OpenStreetMap too). OpenStreetMap has 86 of the 92 by name and agrees with the map on 85.
+- **Heights:** Deer Point's, Shafer Butte's and Pioneer Lodge's are printed; Superior Express's and Coach's tops from the ground (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 258 of 258; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

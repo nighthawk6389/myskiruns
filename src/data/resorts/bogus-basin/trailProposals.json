@@ -1,0 +1,736 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "alpine": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "ALPINE",
+   "note": "its group"
+  },
+  "bowl": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "BOWL",
+   "note": "its group"
+  },
+  "cascade": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "its group"
+  },
+  "claim-jumper": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "CLAIM JUMPER",
+   "note": "its group"
+  },
+  "landos-mojo": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LANDO'S MOJO",
+   "note": "its group"
+  },
+  "lower-ridge": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LOWER RIDGE",
+   "note": "its group"
+  },
+  "mambo-meadows": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "MAMBO MEADOWS",
+   "note": "its group"
+  },
+  "mikes-mambo": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MIKE'S MAMBO",
+   "note": "its group"
+  },
+  "northslope": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "NORTHSLOPE",
+   "note": "its group"
+  },
+  "playground": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "PLAYGROUND",
+   "note": "its group"
+  },
+  "shaker-ridge": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SHAKER RIDGE",
+   "note": "its group"
+  },
+  "showcase": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SHOWCASE",
+   "note": "its group"
+  },
+  "sourdough": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "SOURDOUGH",
+   "note": "its group"
+  },
+  "stewarts-bowl": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "STEWART'S BOWL",
+   "note": "its group"
+  },
+  "sunset": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "its group"
+  },
+  "upper-ridge": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RIDGE",
+   "note": "its group"
+  },
+  "widowmaker": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "WIDOWMAKER",
+   "note": "its group"
+  },
+  "blackbird": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BLACKBIRD",
+   "note": "its group"
+  },
+  "bonanza": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA",
+   "note": "its group"
+  },
+  "comeback": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "COMEBACK",
+   "note": "its group"
+  },
+  "corn-patch": {
+   "noLine": true,
+   "label": [
+    50.15,
+    26.58
+   ],
+   "confidence": "high"
+  },
+  "greenies-run": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "GREENIE'S RUN",
+   "note": "its group"
+  },
+  "grooming-trail": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "GROOMING TRAIL",
+   "note": "its group"
+  },
+  "independence": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "INDEPENDENCE",
+   "note": "its group"
+  },
+  "last-chance": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "its group"
+  },
+  "liberty": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "LIBERTY",
+   "note": "its group"
+  },
+  "lodge-cat-track": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "LODGE CAT TRACK",
+   "note": "its group"
+  },
+  "lower-bonanza": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BONANZA",
+   "note": "its group"
+  },
+  "lower-majestic": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MAJESTIC",
+   "note": "its group"
+  },
+  "majestic": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "MAJESTIC",
+   "note": "its group"
+  },
+  "matchless": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "MATCHLESS",
+   "note": "its group"
+  },
+  "mid-paradise-cut-off": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "MID-PARADISE CUT-OFF",
+   "note": "its group"
+  },
+  "night-hawk": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "NIGHT HAWK",
+   "note": "its group"
+  },
+  "night-hawk-cut-off": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "NIGHT HAWK CUT-OFF",
+   "note": "its group"
+  },
+  "omars-inspiration": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "OMAR'S INSPIRATION",
+   "note": "its group"
+  },
+  "paradise-cat-track": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE CAT TRACK",
+   "note": "its group"
+  },
+  "power-line": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "POWER LINE",
+   "note": "its group"
+  },
+  "shindig": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "SHINDIG",
+   "note": "its group"
+  },
+  "smuggler": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "SMUGGLER",
+   "note": "its group"
+  },
+  "smuggler-cut-off": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "SMUGGLER CUT-OFF",
+   "note": "its group"
+  },
+  "sunbeam": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "SUNBEAM",
+   "note": "its group"
+  },
+  "superior": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "SUPERIOR",
+   "note": "its group"
+  },
+  "tempest": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "TEMPEST",
+   "note": "its group"
+  },
+  "the-triangle": {
+   "noLine": true,
+   "label": [
+    39.79,
+    61.23
+   ],
+   "confidence": "high"
+  },
+  "tiger": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "TIGER",
+   "note": "its group"
+  },
+  "triumph": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "TRIUMPH",
+   "note": "its group"
+  },
+  "upper-triumph": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "UPPER TRIUMPH",
+   "note": "its group"
+  },
+  "war-eagle": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "WAR EAGLE",
+   "note": "its group"
+  },
+  "war-eagle-cat-track": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "WAR EAGLE CAT TRACK",
+   "note": "its group"
+  },
+  "buckhorn": {
+   "noLine": true,
+   "label": [
+    7.32,
+    63.49
+   ],
+   "confidence": "high"
+  },
+  "cabin-traverse": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "CABIN TRAVERSE",
+   "note": "its group"
+  },
+  "deadwood": {
+   "noLine": true,
+   "label": [
+    17.25,
+    50.72
+   ],
+   "confidence": "high"
+  },
+  "easy-way-down": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "EASY WAY DOWN",
+   "note": "its group"
+  },
+  "emerys-bowls": {
+   "noLine": true,
+   "label": [
+    33.7,
+    27.37
+   ],
+   "confidence": "high"
+  },
+  "eureka": {
+   "noLine": true,
+   "label": [
+    12.35,
+    55.38
+   ],
+   "confidence": "high"
+  },
+  "good-enough": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "GOOD ENOUGH",
+   "note": "its group"
+  },
+  "lightning": {
+   "polylines": [
+    79,
+    80
+   ],
+   "confidence": "high",
+   "mapName": "LIGHTNING",
+   "note": "its group"
+  },
+  "lower-nugget": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NUGGET",
+   "note": "its group"
+  },
+  "lower-paradise": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PARADISE",
+   "note": "its group"
+  },
+  "lucky-friday": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "LUCKY FRIDAY",
+   "note": "its group"
+  },
+  "marys-ridge": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "MARY'S RIDGE",
+   "note": "its group"
+  },
+  "mother-lode": {
+   "noLine": true,
+   "label": [
+    16.45,
+    73.17
+   ],
+   "confidence": "high"
+  },
+  "nugget-cat-track": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "NUGGET CAT TRACK",
+   "note": "its group"
+  },
+  "paradise": {
+   "polylines": [
+    83
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE",
+   "note": "its group"
+  },
+  "second-chance": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "SECOND CHANCE",
+   "note": "its group"
+  },
+  "stump-bowl": {
+   "noLine": true,
+   "label": [
+    34.66,
+    73.24
+   ],
+   "confidence": "high"
+  },
+  "upper-nugget": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "UPPER NUGGET",
+   "note": "its group"
+  },
+  "upper-paradise": {
+   "polylines": [
+    81
+   ],
+   "confidence": "high",
+   "mapName": "UPPER PARADISE",
+   "note": "its group"
+  },
+  "utopia": {
+   "polylines": [
+    76
+   ],
+   "confidence": "high",
+   "mapName": "UTOPIA",
+   "note": "its group"
+  },
+  "wildcat": {
+   "polylines": [
+    77,
+    78
+   ],
+   "confidence": "high",
+   "mapName": "WILDCAT",
+   "note": "its group"
+  },
+  "bogus-creek-trail": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "BOGUS CREEK TRAIL",
+   "note": "its group"
+  },
+  "connector": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "CONNECTOR",
+   "note": "its group"
+  },
+  "hogsback": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "HOGSBACK",
+   "note": "its group"
+  },
+  "lulu": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LULU",
+   "note": "its group"
+  },
+  "morning-star": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "MORNING STAR",
+   "note": "its group"
+  },
+  "pioneer-trail": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "PIONEER TRAIL",
+   "note": "its group"
+  },
+  "silver-queen": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "SILVER QUEEN",
+   "note": "its group"
+  },
+  "sunshine": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SUNSHINE",
+   "note": "its group"
+  },
+  "b-2": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "B-2",
+   "note": "its group"
+  },
+  "b-3": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "B-3",
+   "note": "its group"
+  },
+  "bear-paw": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "BEAR PAW",
+   "note": "its group"
+  },
+  "bitterroot-basin": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "BITTERROOT BASIN",
+   "note": "its group"
+  },
+  "buttercup-trail": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "BUTTERCUP TRAIL",
+   "note": "its group"
+  },
+  "lazy-mary": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "LAZY MARY",
+   "note": "its group"
+  },
+  "nitro": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "NITRO",
+   "note": "its group"
+  },
+  "shamrock": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "SHAMROCK",
+   "note": "its group"
+  },
+  "sleepy-hollow": {
+   "polylines": [
+    59,
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPY HOLLOW",
+   "note": "its group"
+  },
+  "snoozer": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "SNOOZER",
+   "note": "its group"
+  },
+  "wake-up-jim": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "WAKE UP JIM",
+   "note": "its group"
+  },
+  "coachs-corner": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "COACH'S CORNER",
+   "note": "its group"
+  },
+  "ida-belle": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "IDA BELLE",
+   "note": "its group"
+  }
+ }
+}

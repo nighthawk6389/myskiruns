@@ -1044,6 +1044,19 @@ const RESORT_ADS = {
     negatives: ['legends', 'apex legends', 'nc', 'north carolina', 'summer', 'hiking', 'mountain bike', 'nordic', 'cross country', 'skating',
       'tube park', 'hotel', 'cabin', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'bogus-basin': {
+    short: 'Bogus Basin',
+    path: 'Bogus-Basin',
+    area: 'Shafer Butte & Deer Point',
+    names: ['bogus basin', 'bogus basin ski resort', 'bogus basin idaho'],
+    keywords: [
+      ['bogus basin ski runs', 'phrase'],
+      ['boise ski map', 'phrase'],
+    ],
+    // the road up, the summer coaster and the hiking and bike trails are searched as "bogus basin" too
+    negatives: ['summer', 'hiking', 'mountain bike', 'bike', 'nordic', 'cross country', 'snowshoe', 'coaster', 'tubing', 'road', 'jobs',
+      'webcam', 'weather', 'season pass', 'real estate', 'concert'],
+  },
   'banff-sunshine': {
     short: 'Banff Sunshine',
     path: 'Banff-Sunshine',
