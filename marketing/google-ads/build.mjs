@@ -147,6 +147,19 @@ const RESORT_ADS = {
     area: "Maine's Sunday River",
     names: ['sunday river'],
   },
+  saddleback: {
+    short: 'Saddleback',
+    path: 'Saddleback',
+    area: 'Kennebago Steeps to Hudson Hwy',
+    names: ['saddleback maine', 'saddleback mountain maine', 'saddleback ski'],
+    keywords: [
+      ['saddleback ski runs', 'phrase'],
+      ['saddleback mountain ski map', 'phrase'],
+      ['rangeley maine ski map', 'phrase'],
+    ],
+    negatives: ['hiking', 'hike', 'appalachian trail', 'biking', 'bike', 'snowmobile', 'nordic', 'cross country', 'summer', 'wedding', 'leather', 'caterpillar', 'pig', 'church',
+      'lift tickets', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
+  },
   sugarloaf: {
     short: 'Sugarloaf',
     path: 'Sugarloaf',

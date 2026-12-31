@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's ninety-one resorts got their overlays, written so the next resort (or the next season of one of
+How the app's ninety-two resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -77,7 +77,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
   sharper copy of the painting (Breckenridge, from Vail Resorts' image CDN), a sharper image of the whole map
   (Keystone), or a smooth upscale of the embedded painting (Copper Mountain, Sugarloaf, Smugglers' Notch; Park City
   with `--resample`), or the same painting embedded sharper in an older PDF (Crested Butte, `--replace`: compare the
-  two blurred first, so a repainted area is not swapped in). A sharper image of the whole map is flattened: it already shows the PDF's translucent layers
+  two blurred first, so a repainted area is not swapped in), or the parts of a sharper flat map nothing was printed on (Saddleback's `painting.py`). A sharper image of the whole map is flattened: it already shows the PDF's translucent layers
   (washes, Multiply bands, slow zones), so leave them to it (`--flattened`; Breckenridge's `matte.py` does the same).
 - **This season's PDF has flattened lines or outlined names, an older one has them live:** skimap.org keeps past
   exports of the same artwork. Register the two pages (`register_pages.py`), check that every old name lands on the
@@ -306,7 +306,7 @@ names really are paint:
 | a gap in the print, but the stroke runs on whole under the name (its white halo hides it: a piece's points lie inside the name's box) | `MATCH_ENDS = False` with `ALONG_FIRST`, `ALONG_NEAREST`, `ALONG_SHORT` and `SYMBOL_ON_LINE`: the line under the letters is the name's; matching by line ends here names a run after its neighbour. Add `WHOLE_LINES` so `trails:apply` joins only ends that touch: it otherwise bridges the tops of two branches | Sun Peaks, Banff Sunshine |
 | symbols holding the run's number, some beside another run's name | `symbols.json` with each symbol's `group` (the number looked up in the map's key) and `GROUPED = True`: a symbol rates its own run, not the nearest name | Banff Sunshine |
 | overlays a constant step off the lines, or every line and name listed twice: the page places its artwork twice, each time cropped to another part, and the PDF lists both in full | `--seq A,B` (`extract_pdf_vectors.py`, `pdf_glyphs.py collect`) and the labels' `seq`: each panel from its own placing. Test it: line points against the render's colour | Mont-Tremblant |
-| runs painted as white slopes between trees, with no line, and the painting to be had without its overprint | `slope_trace.py` down each slope from a few points; the paths go in as pieces with their run's `name` and `GROUPED = True`; a slope as wide as it is long takes the points themselves | Gore |
+| runs painted as white slopes between trees, with no line, and the painting to be had without its overprint | `slope_trace.py` down each slope from a few points; the paths go in as pieces with their run's `name` and `GROUPED = True`; a slope as wide as it is long takes the points themselves | Gore, Saddleback |
 | names printed beside their line as well as in gaps | `NO_STRETCH_BESIDE = True` | Park City, Big Sky |
 | names between parallel lines | `ALONG_NEAREST = True` | Sunday River's inset |
 | the name's own line is the one it runs along, symbol at one end | `ALONG_FIRST = True` | Big Sky, Heavenly |
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the ninety-one resorts settled, so the next ones come out alike:
+What the ninety-two resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -764,6 +764,7 @@ give the same.
 | [Snowbird](#snowbird) | one JPEG (its PDF the same image), two views in one; lines among blue-painted trees | the map read on crops (`names.py`), lines routed on the painting | `regen.sh` | a map whose PDF is only its image |
 | [Schweitzer](#schweitzer) | two images, runs painted with no line; two interactive maps | the groups' names and symbols on the prints, the stretch along each name, `names.py` | `regen.sh` | an image-only map of runs with no lines |
 | [Kirkwood](#kirkwood) | a PDF with live names and symbols and no lines at all; the 2022-23 one has the same painting four times as sharp, bare | every run's slope from points read on crops (`slopes.py`): cuts between trees by `slope_trace.py`, open slopes the points themselves; `osm_overlay.py` for which cut is whose | `regen.sh` | runs painted with no line anywhere, and OpenStreetMap's runs to say where they go |
+| [Saddleback](#saddleback) | a PDF with live names and symbols, its painting bare, no lines but three dotted traverses; last season's picture has the painting twice as sharp under its overprint | Kirkwood's: points read on crops, `slope_trace.py`; the sharper picture used where nothing was printed on it | `painting.py`, `names.py`, `printed_list.py` | a sharper copy of the painting that is only to be had printed over |
 | [Sugar Bowl](#sugar-bowl) | this season's print only a small flattened image; the resort's own interactive map, two SVGs over a painting, a group per run numbered as its conditions page numbers it | `compose_layers.cjs` for the image (the painting from last season's PDF), `prepare.py` reads each group's line, name and symbol, `GROUPED`; `LABEL_LINE` for names with no line | `regen.sh` | an interactive map that is the resort's own SVG (not Alterra's), run ids shared with the snow report |
 | [49 Degrees North](#49-degrees-north) | the resort's own interactive map: a painting, an SVG with a group per run, an image of the names; a small downloadable JPEG with one run more | Sugar Bowl's composing and `GROUPED`, the names and symbols read on the image | `names.py`, `prepare.py`, `trail_status.py`, `checks/symbols.py` | an interactive map whose names are an image |
 | [Northstar](#northstar) | PDF lines as filled outlines holding several runs, names as white glyphs haloed in the line's colour | `pdf_outline_lines.py` centre lines, the halo's colour as the rating, cuts at each junction | `regen.sh` | one outline for several runs |
@@ -2047,6 +2048,32 @@ areas too) · `tools/trailmap/resorts/schweitzer/`.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 6 and 7 sheets, every cell read; the Outback cat tracks
   routed again where they had strayed onto the trees' shadows and the boundary's yellow line); `compare.py` against
   the report; hover 136/136, 180/180.
+
+## Saddleback
+
+74 trails, two of them markers (glades) · Maine · one map · areas: the lift that serves them (Kennebago Steeps is the map's own name for one) ·
+`tools/trailmap/resorts/saddleback/`.
+
+- **Source:** the 2026-27 trail map PDF on skimap.org (map 51058; the resort's own site turns automated visitors away). The leaflet's second page: James
+  Niehues's painting as an image of its own with nothing on it, the names, symbols and lifts over it as text and vectors, and no line for a run.
+- **Sharper painting (`painting.py`):** last season's map, a flat 7350 x 3150 px picture (map 49303), is the same painting at twice the size, under its
+  overprint. Registered on this one (60 points, median 0.19 px) and matched in colour, it is used wherever the two agree; under last season's print, the
+  PDF's own painting enlarged. `matte_pdf_layer.py --replace` puts it in the PDF.
+- **Route (Kirkwood's):** points read down each run on crops of the bare painting (`reading_crops.py`, `names.py`): `S` for the middle of a cut between
+  trees (`slope_trace.py`), `P` for the points themselves, smoothed, on wide, shaded or treed slopes. The tracer hooked round stands of trees at the
+  forks (Governor, Jane Craig, Parmachenee Belle, Golden Smelt): `P` there. Dazzler, Firefly and NW Pass are dotted traverses, the PDF's own strokes.
+- **Which cut is whose:** OpenStreetMap (`osm_check.py topo`, `osm_overlay.py`) and three older editions; `names.py` lists what they settled: Governor's
+  two ways, where Hudson Highway becomes Lower Hudson Highway, Lower Green Weaver's fork into Green Hornet, Golden Smelt's top.
+- **Glades:** Dark Wizard, Intimidator, Nightmare, Thrombosis, Garrison and Mrs. Duley Glades are strips of thin trees: a line down each. Casablanca and
+  Woolly Bugger Glades are stretches of forest without a way through: markers.
+- **Names:** as printed beside the runs. The map's list of trails writes six in full: Candlestick Maker, Rooster's Regret, Squirrel's Tail, Happy Garrison
+  Glades, Rock Pond Trail and Colonel Bates.
+- **Truth:** that list (`printed_list.py`): its 70 runs are all here with the same ratings. The other four are pitches named on the painting alone: Black
+  Beauty, Frostbite and Dark Wizard Headwalls, Upper Governor. 74 is the leaflet's own count. OpenStreetMap has 59 of the names and rates three otherwise:
+  Bea Wee Pass green, Dazzler and Thrombosis Glades black.
+- **Left out:** The Judge (Upper and Lower) and Blackcat, the uphill routes.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 218 of 218; the app check; a rebuild from an empty work folder, byte for
+  byte.
 
 ## Kirkwood
 

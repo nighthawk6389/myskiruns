@@ -1,0 +1,601 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "candlestick": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "CANDLESTICK",
+   "note": "its group"
+  },
+  "dusty-miller": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "DUSTY MILLER",
+   "note": "its group"
+  },
+  "garrison-glades": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "GARRISON GLADES",
+   "note": "its group"
+  },
+  "gee-whiz": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "GEE WHIZ",
+   "note": "its group"
+  },
+  "gnat": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "GNAT",
+   "note": "its group"
+  },
+  "hornberg": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "HORNBERG",
+   "note": "its group"
+  },
+  "hummer": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "HUMMER",
+   "note": "its group"
+  },
+  "little-inky-boy": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE INKY BOY",
+   "note": "its group"
+  },
+  "lower-green-hornet": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GREEN HORNET",
+   "note": "its group"
+  },
+  "montreal": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "MONTREAL",
+   "note": "its group"
+  },
+  "morning-glory": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "MORNING GLORY",
+   "note": "its group"
+  },
+  "mrs-duley-glades": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "MRS. DULEY GLADES",
+   "note": "its group"
+  },
+  "rock-pond": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "ROCK POND",
+   "note": "its group"
+  },
+  "roosters": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "ROOSTER'S",
+   "note": "its group"
+  },
+  "royal-tiger": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "ROYAL TIGER",
+   "note": "its group"
+  },
+  "smelt-streamer": {
+   "polylines": [
+    74,
+    75
+   ],
+   "confidence": "high",
+   "mapName": "SMELT STREAMER",
+   "note": "its group"
+  },
+  "squirrel": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SQUIRREL",
+   "note": "its group"
+  },
+  "wheeler-slope": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "WHEELER SLOPE",
+   "note": "its group"
+  },
+  "bea-wee-pass": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "BEA WEE PASS",
+   "note": "its group"
+  },
+  "blue-devil": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "BLUE DEVIL",
+   "note": "its group"
+  },
+  "doodlebug": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "DOODLEBUG",
+   "note": "its group"
+  },
+  "hudson-highway": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "HUDSON HIGHWAY",
+   "note": "its group"
+  },
+  "lower-hudson-highway": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HUDSON HIGHWAY",
+   "note": "its group"
+  },
+  "muddler": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "MUDDLER",
+   "note": "its group"
+  },
+  "parmachenee-belle": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "PARMACHENEE BELLE",
+   "note": "its group"
+  },
+  "red-devil": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "RED DEVIL",
+   "note": "its group"
+  },
+  "silver-doctor": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "SILVER DOCTOR",
+   "note": "its group"
+  },
+  "woolly-bugger-glades": {
+   "noLine": true,
+   "label": [
+    72.5,
+    52.5
+   ],
+   "confidence": "high"
+  },
+  "col-bates": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "COL. BATES",
+   "note": "its group"
+  },
+  "golden-smelt": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN SMELT",
+   "note": "its group"
+  },
+  "green-hornet": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "GREEN HORNET",
+   "note": "its group"
+  },
+  "green-weaver": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "GREEN WEAVER",
+   "note": "its group"
+  },
+  "grey-ghost": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "GREY GHOST",
+   "note": "its group"
+  },
+  "jane-craig": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "JANE CRAIG",
+   "note": "its group"
+  },
+  "jitterbug": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "JITTERBUG",
+   "note": "its group"
+  },
+  "lower-green-weaver": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GREEN WEAVER",
+   "note": "its group"
+  },
+  "lower-grey-ghost": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GREY GHOST",
+   "note": "its group"
+  },
+  "lower-jane-craig": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LOWER JANE CRAIG",
+   "note": "its group"
+  },
+  "lower-peachys-peril": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PEACHY'S PERIL",
+   "note": "its group"
+  },
+  "lower-professor": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PROFESSOR",
+   "note": "its group"
+  },
+  "lower-royal-coachman": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ROYAL COACHMAN",
+   "note": "its group"
+  },
+  "lower-tight-line": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TIGHT LINE",
+   "note": "its group"
+  },
+  "mickey-finn": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "MICKEY FINN",
+   "note": "its group"
+  },
+  "nightmare-glades": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "NIGHTMARE GLADES",
+   "note": "its group"
+  },
+  "peachys-peril": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "PEACHY'S PERIL",
+   "note": "its group"
+  },
+  "professor": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "PROFESSOR",
+   "note": "its group"
+  },
+  "royal-coachman": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "ROYAL COACHMAN",
+   "note": "its group"
+  },
+  "sneaky-pete": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "SNEAKY PETE",
+   "note": "its group"
+  },
+  "the-pass": {
+   "polylines": [
+    46,
+    47
+   ],
+   "confidence": "high",
+   "mapName": "THE PASS",
+   "note": "its group"
+  },
+  "thrombosis-glades": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "THROMBOSIS GLADES",
+   "note": "its group"
+  },
+  "america": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "AMERICA",
+   "note": "its group"
+  },
+  "black-beauty": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAUTY",
+   "note": "its group"
+  },
+  "black-beauty-headwall": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAUTY HEADWALL",
+   "note": "its group"
+  },
+  "casablanca-glades": {
+   "noLine": true,
+   "label": [
+    22.94,
+    23.81
+   ],
+   "confidence": "high"
+  },
+  "dark-wizard-glades": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "DARK WIZARD GLADES",
+   "note": "its group"
+  },
+  "dark-wizard-headwall": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "DARK WIZARD HEADWALL",
+   "note": "its group"
+  },
+  "dazzler": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "DAZZLER",
+   "note": "its group"
+  },
+  "family-secret": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "FAMILY SECRET",
+   "note": "its group"
+  },
+  "firefly": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "FIREFLY",
+   "note": "its group"
+  },
+  "frostbite": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "FROSTBITE",
+   "note": "its group"
+  },
+  "frostbite-headwall": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "FROSTBITE HEADWALL",
+   "note": "its group"
+  },
+  "governor": {
+   "polylines": [
+    17,
+    18,
+    19
+   ],
+   "confidence": "high",
+   "mapName": "GOVERNOR",
+   "note": "its group"
+  },
+  "intimidator-glades": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "INTIMIDATOR GLADES",
+   "note": "its group"
+  },
+  "muleskinner": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MULESKINNER",
+   "note": "its group"
+  },
+  "nw-pass": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "NW PASS",
+   "note": "its group"
+  },
+  "nymph": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "NYMPH",
+   "note": "its group"
+  },
+  "supervisor": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "SUPERVISOR",
+   "note": "its group"
+  },
+  "supervisor-headwall": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SUPERVISOR HEADWALL",
+   "note": "its group"
+  },
+  "tight-line": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "TIGHT LINE",
+   "note": "its group"
+  },
+  "tight-line-headwall": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "TIGHT LINE HEADWALL",
+   "note": "its group"
+  },
+  "tri-color": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "TRI-COLOR",
+   "note": "its group"
+  },
+  "upper-governor": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GOVERNOR",
+   "note": "its group"
+  },
+  "wardens-worry": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "WARDEN'S WORRY",
+   "note": "its group"
+  },
+  "wardens-worry-headwall": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "WARDEN'S WORRY HEADWALL",
+   "note": "its group"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+// Saddleback (Rangeley, Maine), from its 2026-27 trail map PDF (on skimap.org). The map paints its runs as white
+// slopes and draws no line for them, so each line is the middle of the run's slope, read run by run on zoomed crops
+// of the painting (names.py). Names are spelled as the map prints them beside the runs; its list of trails has
+// fuller names for some (Candlestick Maker, Rooster's Regret, Squirrel's Tail, Happy Garrison Glades). Ratings are
+// the printed symbols: a green circle, a blue square, a black diamond, two diamonds expert. Areas are the lifts
+// that serve them. x/y/baseY/width are unused layout fields.
