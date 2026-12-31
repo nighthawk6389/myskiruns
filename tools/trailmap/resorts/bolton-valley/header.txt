@@ -1,0 +1,7 @@
+// Bolton Valley (Bolton, Vermont), from its 2024-25 trail map PDF, still the one on its trail map page. The
+// lines are the PDF's own strokes and, where it draws none, the middle of the run's painted slope, read run by
+// run on zoomed crops (names.py). Names are spelled as the map prints them. Ratings are the printed symbols: a
+// green circle, a blue square, a black diamond, two diamonds expert, and the glades' round signs. The parks
+// have no difficulty: blue, as other maps' parks. The resort's interactive map (report.json) lists 71 of the 80
+// with the same ratings; the other nine are glades only the print names. Areas are the lifts that serve them.
+// x/y/baseY/width are unused layout fields.

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Ski-run tracker for eighty-nine resorts (React 19 + TS + Vite). The hard part is
+Ski-run tracker for ninety resorts (React 19 + TS + Vite). The hard part is
 putting a clickable, correctly *named* overlay on each trail of each resort's
 map (`public/maps/<id>.jpg`, or `<id>-<panel>.jpg` for a map in several panels
 such as Vail's). Read `docs/trail-map-playbook.md` before labeling another
@@ -48,7 +48,7 @@ the already-assigned path (that is circular).
   runs painted as slopes with no line, the stretch along each printed name
   (Heavenly, Schweitzer: its names from its interactive maps' groups), or
   the middle of each slope where the painting comes without its overprint (`slope_trace.py`, Gore; Kirkwood, every run, with OpenStreetMap's
-  runs laid over the map: `osm_overlay.py`; Mount Bohemia, whose printed names cover the slopes: points read down each one). The
+  runs laid over the map: `osm_overlay.py`; Bolton Valley, whose PDF has each slope as a shape of its own; Mount Bohemia, whose printed names cover the slopes: points read down each one). The
   printed symbol is the difficulty.
 - Works: naming the pieces by reading them. Either numbered-tile readers
   (Claude sub-agents) or Claude itself on review tiles, recording each

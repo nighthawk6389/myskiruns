@@ -96,6 +96,19 @@ const RESORT_ADS = {
     names: ['jay peak'],
     negatives: ['pump house', 'long trail'],
   },
+  'bolton-valley': {
+    short: 'Bolton Valley',
+    path: 'Bolton-Valley',
+    area: 'Vista Peak to Timberline',
+    names: ['bolton valley', 'bolton valley resort'],
+    keywords: [
+      ['bolton valley ski runs', 'phrase'],
+      ['bolton valley glades', 'phrase'],
+      ['bolton valley night skiing map', 'phrase'],
+    ],
+    negatives: ['nordic', 'cross country', 'backcountry', 'bike park', 'mountain biking', 'bike', 'summer', 'hiking', 'falls', 'potholes', 'uphill', 'wedding',
+      'lift tickets', 'lodging', 'hotel', 'condo', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
+  },
   'smugglers-notch': {
     short: 'Smuggs',
     path: 'Smugglers-Notch',

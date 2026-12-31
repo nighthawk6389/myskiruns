@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's eighty-nine resorts got their overlays, written so the next resort (or the next season of one of
+How the app's ninety resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the eighty-nine resorts settled, so the next ones come out alike:
+What the ninety resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -781,6 +781,7 @@ give the same.
 | [Loon](#loon) | an image that draws no lines (each run a cut through the trees); the interactive map's SVG | Solitude's `prepare.py`, the lines as they are, `GROUPED`; the report's ratings checked against the print | `regen.sh` | an Alterra map whose print has no trail lines |
 | [Bretton Woods](#bretton-woods) | a PDF whose map is one flattened image, sharp, its lines in exact inks; an inset of glades printed under it | the map read on crops (`names.py`), lines routed down the middle of the inked ones (`prepare.py`), straight through the glades' letters | `regen.sh` | a flattened PDF with clean lines, glades marked by letters with a key |
 | [Cannon Mountain](#cannon-mountain) | one JPEG of a painting, thin lines, symbols and names each a mark of its own in three inks | lines found by their ink, then Purgatory's `join_names.py` | `lines.py`, `names.py`, `prepare.py` | a flattened map whose lines stand clear of names and symbols |
+| [Bolton Valley](#bolton-valley) | a vector PDF: strokes down the easier runs only, every slope a shape of its own, names as outlines | PDF strokes, and `slope_trace.py` on each run's own shape | `lines.py` (`slope`), `names.py` (`S`), `prepare.py` | a vector map that paints its slopes and draws few lines |
 | [Powder Mountain](#powder-mountain) | a PDF of two flattened images (the mountain from two sides), its lines in exact inks, most of them dashed, the names printed over them | Bretton Woods' way, with a cost that rises away from the ink instead of closed gaps | `regen.sh` | a flattened PDF with dashed lines beside each other |
 | [Great Divide](#great-divide) | one flattened JPEG in exact colours; half the runs drawn as line, symbol, name, line, the others a symbol and a name with no line | the map read on numbered crops (`names.py`), the lines routed, the names' stretches straight from their symbols | `regen.sh` | a flattened map whose names stand in gaps of their lines, or alone |
 | [Bridger Bowl](#bridger-bowl) | one vector PDF: strokes whole under live text, roads in a colour of their own | Granite Peak's, with nothing to join | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a map whose lines need no joining; lines checked against the resort's grooming map |
@@ -3103,6 +3104,34 @@ Mountain, Mid-Mountain, Front Five, Tuckerbrook Family Area, Mittersill), its gl
 - **Heights:** the summit's is the map's, the others the ground at the top of each part's lift (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), every one at least 60% on ink (`ink_check.py`); hover 272 of 272; the app check;
   a rebuild from an empty work folder, byte for byte.
+
+## Bolton Valley
+
+80 trails, 9 of them markers (glades) · Vermont · one map · areas: the lift that serves them (the map and the list name no parts) ·
+`tools/trailmap/resorts/bolton-valley/`.
+
+- **Source:** the 2024-25 trail map PDF, still the one on the resort's trail map page (plain curl): one page of 1170 x 864 pt, vector artwork with the
+  names as outlines; only the glades' patches and the trees are images. The app shows it at 3.4 px a point, cut below Timberline's base: most of the legend is left out.
+- **Lines (`lines.py`):** the easier runs and the parks have a thin stroke in their colour down the middle, broken for the name; the black runs,
+  and the ends of many others, have none. Every run is painted as a white shape of its own (yellow where it is lit at night), one drawing step each,
+  so where there is no stroke its line is the middle of that shape alone: `S(step, ...)` in `names.py`, followed by `slope_trace.py`. On the whole
+  painting the slopes run into each other at every fork, and the middle wanders into the neighbour (Spillway, Lower Showoff): use the one shape.
+  45 runs are read this way whole, 12 in part; ten are strokes alone. `lines.py` draws the shapes with their steps (`slopes.png`).
+- **Joins:** a stroke's part is turned by its nearest end, wrong where a run doubles back (Peggy Dow's, Swing): a stretch of points or slope between
+  the two strokes settles it.
+- **Whose line:** by the interactive map and OpenStreetMap (`osm_check.py topo`): Peggy Dow's goes on along the link to the lift's midstation, Old Turnpike
+  begins there; Primer Loop begins beside Bear Run; one stroke is Upper and Lower Villager's.
+- **Glades:** Glades and Deer Path are slopes. Vista Glades, TNT, Lost Boyz and Adam's Solitude are gray patches with a line down each on the
+  interactive map: that line, carried on to the patch's ends. The other nine are only on the print, a patch with a name and a sign: markers. Wilderness
+  Woods is printed twice, a black glade and a blue one below it: two trails, as in OpenStreetMap.
+- **No difficulty:** Hide Away, Moonlight Park and Valley Road have the park's orange pill: blue, as on other maps.
+- **Truth:** the resort's interactive map (`interactive_map.py`, `report.json`) lists 71 runs, all on the print, every rating the same; its lines
+  lie on the overlays (`mountain_live.py check`). It writes Mousehole, Lower Bently and Show Off - Upper and Lower: the print's spellings are kept.
+  OpenStreetMap has all 80, 76 rated alike: the parks are green there, Adam's Solitude black.
+- **Left out:** the links with no name, beside Lower Showoff, between Lower Wilderness and Old Turnpike and between Spellbinder and Showtime; the uphill
+  routes (green bands) and the Nordic trails.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 222 of 222; the app check; a rebuild from an empty work folder, byte for
+  byte.
 
 ## Powder Mountain
 

@@ -1,0 +1,646 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "foxy": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "FOXY",
+   "note": "its group"
+  },
+  "lower-bentley": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BENTLEY",
+   "note": "its group"
+  },
+  "lower-foxy": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FOXY",
+   "note": "its group"
+  },
+  "lower-villager": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LOWER VILLAGER",
+   "note": "its group"
+  },
+  "moonlight-park": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "MOONLIGHT PARK",
+   "note": "its group"
+  },
+  "snowflake-bentley": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "SNOWFLAKE BENTLEY",
+   "note": "its group"
+  },
+  "sprig-o-pine": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SPRIG O' PINE",
+   "note": "its group"
+  },
+  "timberline-lane": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "TIMBERLINE LANE",
+   "note": "its group"
+  },
+  "valley-road": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "VALLEY ROAD",
+   "note": "its group"
+  },
+  "bear-run": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BEAR RUN",
+   "note": "its group"
+  },
+  "beech-seal": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BEECH SEAL",
+   "note": "its group"
+  },
+  "enchanted-forest": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "ENCHANTED FOREST",
+   "note": "its group"
+  },
+  "glades": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "GLADES",
+   "note": "its group"
+  },
+  "hide-away": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "HIDE AWAY",
+   "note": "its group"
+  },
+  "mighty-mite": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MIGHTY MITE",
+   "note": "its group"
+  },
+  "primer-loop": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "PRIMER LOOP",
+   "note": "its group"
+  },
+  "tfr": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "TFR",
+   "note": "its group"
+  },
+  "adams-solitude": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "ADAM'S SOLITUDE",
+   "note": "its group"
+  },
+  "brandywine": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "BRANDYWINE",
+   "note": "its group"
+  },
+  "dougs-woods": {
+   "noLine": true,
+   "label": [
+    90.08,
+    65.03
+   ],
+   "confidence": "high"
+  },
+  "intro": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "INTRO",
+   "note": "its group"
+  },
+  "lost-boyz": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LOST BOYZ",
+   "note": "its group"
+  },
+  "lower-brandywine": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BRANDYWINE",
+   "note": "its group"
+  },
+  "lower-tattle-tale": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TATTLE TALE",
+   "note": "its group"
+  },
+  "showtime": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SHOWTIME",
+   "note": "its group"
+  },
+  "spellbinder": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SPELLBINDER",
+   "note": "its group"
+  },
+  "spur": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "SPUR",
+   "note": "its group"
+  },
+  "sure-shot": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SURE SHOT",
+   "note": "its group"
+  },
+  "timberline-run": {
+   "polylines": [
+    19,
+    20
+   ],
+   "confidence": "high",
+   "mapName": "TIMBERLINE RUN",
+   "note": "its group"
+  },
+  "twice-as-nice": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "TWICE AS NICE",
+   "note": "its group"
+  },
+  "twice-as-nice-woods": {
+   "noLine": true,
+   "label": [
+    87.66,
+    69.73
+   ],
+   "confidence": "high"
+  },
+  "upper-tattle-tale": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "UPPER TATTLE TALE",
+   "note": "its group"
+  },
+  "upper-villager": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "UPPER VILLAGER",
+   "note": "its group"
+  },
+  "woods-hole": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "WOOD'S HOLE",
+   "note": "its group"
+  },
+  "abenaki-trail": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "ABENAKI TRAIL",
+   "note": "its group"
+  },
+  "bolton-outlaw": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "BOLTON OUTLAW",
+   "note": "its group"
+  },
+  "cougar": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "COUGAR",
+   "note": "its group"
+  },
+  "coyote": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "COYOTE",
+   "note": "its group"
+  },
+  "fanny-hill": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "FANNY HILL",
+   "note": "its group"
+  },
+  "lower-crossover": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CROSSOVER",
+   "note": "its group"
+  },
+  "lower-fanny-hill": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FANNY HILL",
+   "note": "its group"
+  },
+  "lower-turnpike": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TURNPIKE",
+   "note": "its group"
+  },
+  "lower-wilderness": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WILDERNESS",
+   "note": "its group"
+  },
+  "moose-woods": {
+   "noLine": true,
+   "label": [
+    26.6,
+    40.2
+   ],
+   "confidence": "high"
+  },
+  "old-turnpike": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "OLD TURNPIKE",
+   "note": "its group"
+  },
+  "outlaw-woods": {
+   "noLine": true,
+   "label": [
+    14.73,
+    13.07
+   ],
+   "confidence": "high"
+  },
+  "peggy-dows": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "PEGGY DOW'S",
+   "note": "its group"
+  },
+  "sleepy-hollow": {
+   "noLine": true,
+   "label": [
+    27.77,
+    33.91
+   ],
+   "confidence": "high"
+  },
+  "upper-crossover": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CROSSOVER",
+   "note": "its group"
+  },
+  "upper-fanny-hill": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "UPPER FANNY HILL",
+   "note": "its group"
+  },
+  "wilderness-liftline": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "WILDERNESS LIFTLINE",
+   "note": "its group"
+  },
+  "wilderness-woods": {
+   "noLine": true,
+   "label": [
+    10.2,
+    23.0
+   ],
+   "confidence": "high"
+  },
+  "wilderness-woods-lower": {
+   "noLine": true,
+   "label": [
+    14.6,
+    43.14
+   ],
+   "confidence": "high"
+  },
+  "work-road": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "WORK ROAD",
+   "note": "its group"
+  },
+  "alta-vista": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "ALTA VISTA",
+   "note": "its group"
+  },
+  "bull-run": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "BULL RUN",
+   "note": "its group"
+  },
+  "cobrass": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "COBRASS",
+   "note": "its group"
+  },
+  "cobrass-lane": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "COBRASS LANE",
+   "note": "its group"
+  },
+  "cobrass-run": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "COBRASS RUN",
+   "note": "its group"
+  },
+  "cobrass-woods": {
+   "noLine": true,
+   "label": [
+    59.63,
+    21.73
+   ],
+   "confidence": "high"
+  },
+  "deer-path": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "DEER PATH",
+   "note": "its group"
+  },
+  "deer-run": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "DEER RUN",
+   "note": "its group"
+  },
+  "devils-playground": {
+   "noLine": true,
+   "label": [
+    54.48,
+    20.92
+   ],
+   "confidence": "high"
+  },
+  "five-corners": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "FIVE CORNERS",
+   "note": "its group"
+  },
+  "hard-luck": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "HARD LUCK",
+   "note": "its group"
+  },
+  "hard-luck-lane": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "HARD LUCK LANE",
+   "note": "its group"
+  },
+  "lower-showoff": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SHOWOFF",
+   "note": "its group"
+  },
+  "moose-run": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE RUN",
+   "note": "its group"
+  },
+  "mouse-hole": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "MOUSE HOLE",
+   "note": "its group"
+  },
+  "preacher": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "PREACHER",
+   "note": "its group"
+  },
+  "schuss": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "SCHUSS",
+   "note": "its group"
+  },
+  "shermans-pass": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SHERMAN'S PASS",
+   "note": "its group"
+  },
+  "spillway": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "SPILLWAY",
+   "note": "its group"
+  },
+  "spillway-exit": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "SPILLWAY EXIT",
+   "note": "its group"
+  },
+  "spillway-lane": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "SPILLWAY LANE",
+   "note": "its group"
+  },
+  "swing": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SWING",
+   "note": "its group"
+  },
+  "tnt": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "TNT",
+   "note": "its group"
+  },
+  "upper-showoff": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SHOWOFF",
+   "note": "its group"
+  },
+  "vermont-200": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "VERMONT 200",
+   "note": "its group"
+  },
+  "vista-glades": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "VISTA GLADES",
+   "note": "its group"
+  }
+ }
+}

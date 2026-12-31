@@ -5,7 +5,7 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-Eighty-nine resorts so far, 11,293 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Mount Snow,
+Ninety resorts so far, 11,373 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Wildcat Mountain, Loon Mountain, Bretton Woods, Cannon Mountain, Sunday River,
 Sugarloaf, Snowshoe, Mount Bohemia, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
@@ -88,6 +88,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Sugarbush | Vermont | 138 (111 + 27) | 1 | PDF strokes, outlined labels; readers | `tools/trailmap/resorts/sugarbush/regen.sh` |
 | Jay Peak | Vermont | 88 (65 + 23) | 1 | a painting with no lines, names as text; trace pass | `tools/trailmap/resorts/jay-peak/regen.sh` |
 | Smugglers' Notch | Vermont | 82 (68 + 14) | 1 | PDF strokes, outlined names on label boxes | `tools/trailmap/resorts/smugglers-notch/regen.sh` |
+| Bolton Valley | Vermont | 80 | 1 | a vector PDF: strokes down the easier runs, a white shape of its own for every slope; the middle of the slope where no line is drawn | `tools/trailmap/resorts/bolton-valley/regen.sh` |
 | Mount Snow | Vermont | 85 (78 + 7) | 1 | this season's map an image only; the 2023-24 export's strokes and the 2024-25 uphill map's names as text registered on it, each run rated by its name's colour | `tools/trailmap/resorts/mount-snow/regen.sh` |
 | Stratton | Vermont | 116 (97 + 19) | 1 | the 2026-27 PDF's page rendered (its lines and names outlined); the 2020-21 export's strokes, text and symbols registered on it, the changes since read on crops | `tools/trailmap/resorts/stratton/regen.sh` |
 | Whiteface | New York | 98 (95 + 3) | 1 | PDF strokes and text (skimap.org) | `tools/trailmap/resorts/whiteface/regen.sh` |
@@ -440,7 +441,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 32,064 of 32,069 points (2026-12-31, all 89 resorts). The five misses are points where
+3. The hover check passes 32,286 of 32,291 points (2026-12-31, all 90 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its
