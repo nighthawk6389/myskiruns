@@ -1,12 +1,14 @@
 # Google Ads campaign
 
-A Google Search campaign for www.myskiruns.app, ready to import into Google
-Ads Editor. It has three campaigns, with one ad group per resort in the app
-plus five for people looking for a way to track their runs
+Google Search ads for www.myskiruns.app, as Google Ads Editor import files.
+**Trail Maps**, one ad group per resort in the app, has been running since
+Dec 31, 2026, at $5 a day. **Ski Run Tracker**, five ad groups for people
+looking for a way to track their runs, has never been loaded into the account
 (`npm run ads:build` prints the current counts). Each ad group has a
 responsive search ad, and each campaign has sitelinks, callouts and a
-structured snippet. Everything imports **paused**: nothing runs or costs
-anything until you enable it.
+structured snippet. The files import campaigns **paused**, so a new one costs
+nothing until you enable it, but importing `1-campaigns.csv` again would
+pause the one that's running (Importing, below).
 
 | file | what |
 |---|---|
@@ -20,8 +22,7 @@ anything until you enable it.
 
 | campaign | ad groups | typical search | where the ad goes |
 |---|---|---|---|
-| **Trail Maps - East** | one per resort in Vermont, New York, New Hampshire, Maine, Quebec, West Virginia, Michigan and Minnesota | "stowe trail map" | that resort's map: `?resort=stowe` |
-| **Trail Maps - West** | one per resort everywhere else, from Colorado to Alberta and British Columbia | "whistler piste map" | `?resort=whistler-blackcomb` |
+| **Trail Maps** | one per resort, from Vermont to British Columbia and Alaska | "stowe trail map", "whistler piste map" | that resort's map: `?resort=stowe` |
 | **Ski Run Tracker** | Ski Run Tracker, Ski Trail Checklist, Ski Trip Log, Interactive Trail Maps, Brand | "app to track ski runs" | the home page |
 
 Most of the budget goes to **resort trail-map searches**, where the site has
@@ -34,6 +35,12 @@ The **tracker** campaign competes with GPS apps such as Slopes, so its ads
 say plainly that the app works differently: "No GPS, Just Tap the Map". That
 way people who want automatic tracking don't click. Searches about GPS,
 watches, speed or other apps by name are blocked with negative keywords.
+
+Trail Maps was planned as two campaigns, East and West. They had the same
+settings and searches, and one small budget goes further when it can follow
+whichever resorts people search for that day, so they are one campaign. An
+eastern resort's ad group has its own sitelinks and snippet
+(`EAST_SITELINKS`), so its ad shows other eastern resorts, not the Rockies.
 
 ### Keywords and negatives
 
@@ -93,17 +100,17 @@ callout. Run counts come from each resort's `trails.ts`.
 `1-campaigns.csv` and `2-locations.csv` set these values. The rows marked
 "by hand" have no CSV column, so set them in Editor before posting.
 
-| setting | Trail Maps - East | Trail Maps - West | Ski Run Tracker |
-|---|---|---|---|
-| type, networks | Search; Google Search only (no Search Partners, no Display Network) | same | same |
-| locations | United States, Canada | same | same |
-| location option (by hand) | Presence or interest (the default) | same; brings in trip planners from abroad, e.g. the UK and Australia for Whistler | **Presence**: people in the US or Canada |
-| languages | English, French (Quebec skiers) | English | English |
-| budget | $5/day | $8/day (over twice as many resorts) | $2/day |
-| bidding | Maximize clicks, max CPC $1.00 | same | Maximize clicks, max CPC $1.50 |
-| final URL suffix | `utm_source=google&utm_medium=cpc&utm_campaign=trail-maps-east` | `…trail-maps-west` | `…ski-run-tracker` |
-| EU political ads (by hand) | No | No | No |
-| AI Max, automatically created assets, broad match (by hand) | Off | Off | Off |
+| setting | Trail Maps | Ski Run Tracker |
+|---|---|---|
+| type, networks | Search; Google Search only (no Search Partners, no Display Network) | same |
+| locations | United States, Canada | same |
+| location option (by hand) | Presence or interest (the default); brings in trip planners from abroad, e.g. the UK and Australia for Whistler | **Presence**: people in the US or Canada |
+| languages | English | English |
+| budget | $5/day | $2/day |
+| bidding | Maximize clicks, max CPC $1.00 | Maximize clicks, max CPC $1.50 |
+| final URL suffix | `utm_source=google&utm_medium=cpc&utm_campaign=trail-maps-west`: the campaign's first name, kept so its visits stay under one name | `…ski-run-tracker` |
+| EU political ads (by hand) | No | No |
+| AI Max, automatically created assets, broad match (by hand) | Off | Off |
 
 AI Max and automatically created assets let Google write its own headlines
 and choose its own landing pages. Leave them off so no ad promises GPS
@@ -115,22 +122,23 @@ keywords or change the bidding without asking.
 
 | dates | what | budget |
 |---|---|---|
-| now to about Jan 3 | create the account; verify the advertiser; import everything (paused); wait for ad review | $0 |
-| about Jan 4 to Jan 17 | launch, in peak season; learn which resorts and searches work before MLK weekend (Jan 16-18) | $15/day (West $8, East $5, Tracker $2) |
-| Jan 18 to Mar 14 | peak: Presidents' Day week (Feb 13-21), Quebec's spring break (early March) | $15/day, or up to $30/day if click-through rate holds (give the extra to whichever campaign shows "Limited by budget") |
-| Mar 15 to Apr 18 | spring; pause each resort's ad group when the resort closes | $15/day |
-| late April | pause all three campaigns until next season | $0 |
+| Dec 31 to Jan 17 | running, in peak season; learn which resorts and searches work before MLK weekend (Jan 16-18) | $5/day |
+| Jan 18 to Mar 14 | peak: Presidents' Day week (Feb 13-21), Quebec's spring break (early March) | $5/day, or more if click-through rate holds and the campaign shows "Limited by budget" |
+| Mar 15 to Apr 18 | spring; pause each resort's ad group when the resort closes | $5/day |
+| late April | pause the campaign until next season | $0 |
 
-From Jan 4 to Apr 18 that's about $1,575 at a flat $15/day, or at most about
-$2,415 with the peak increase. If ad review finishes sooner, launch sooner:
-each day costs $15. Maximize clicks spends less when there are fewer
+From Dec 31 to Apr 18 that's about $545 at a flat $5/day. Ski Run Tracker
+would add $2 a day. Maximize clicks spends less when there are fewer
 searches. Google can spend up to twice the daily budget on a busy day, but
 never more than 30.4 days' worth in a month. Automated rules (**Tools →
-Rules**) can change the budgets on these dates for you.
+Rules**) can change the budget on these dates for you.
 
 Next season, launch in mid-November as resorts open.
 
 ## Launch checklist
+
+Trail Maps is already loaded and running. These steps are for Ski Run
+Tracker, or for starting over in another account.
 
 The site's side is done: each resort's page names the resort in its tab
 title, and the map says "My Ski Runs is an independent app, not affiliated
@@ -146,7 +154,7 @@ use a trademark (the resort's name) in ad text, so keep it.
    paused.
 3. **Wait for ad review** (usually about a business day). Fix anything shown
    as disapproved or limited (Policy notes, below).
-4. **Enable the three campaigns.**
+4. **Enable the campaigns.**
 5. Optional: add **business name and logo** assets ("My Ski Runs" and
    `public/icon-512.png`) once the advertiser is verified.
 
@@ -161,14 +169,17 @@ recognizes.
    Editor previews the rows. If it shows a column it didn't recognize, choose
    the matching field in the preview's column list. Accept the changes.
 3. Import the other files in order, 2 to 9. Locations and ad groups attach
-   to the campaigns from file 1, so keep the campaign names as they are.
+   to the campaigns from file 1, so keep the campaign names as they are. In
+   files 7 and 9, a row with an ad group belongs to that ad group, and a row
+   without one to the whole campaign.
 4. Check each campaign in the edit panel: Search type, **Google Search only**
    (untick Display Network if it's ticked), budget, Maximize clicks with its
    CPC limit, locations, languages, and the "by hand" settings above.
 5. Click **Check changes**, fix anything it flags, then **Post**.
 
 To change something later, edit `build.mjs`, run `npm run ads:build`, and
-import the changed files again. Editor adds what's new, but it never deletes
+import the changed files again. Leave out `1-campaigns.csv` while a campaign
+is running: its rows say Paused. Editor adds what's new, but it never deletes
 anything, so remove dropped keywords, callouts and sitelinks in Editor. An
 ad can't be edited in place, either: a changed ad imports as a new one
 alongside the old, so remove the old ad.
@@ -230,8 +241,9 @@ ad visits can be told apart from the rest there too.
 
 Everything comes from `build.mjs`:
 
-- `CAMPAIGNS`: budgets, CPC limits, languages.
+- `CAMPAIGNS`: budgets, CPC limits, languages, the name in the ad links.
 - `MAX_SITELINKS`: how many sitelinks a campaign gets, biggest resorts first.
+- `EAST_SITELINKS`: which resorts an eastern resort's ad links to.
 - `RESORT_ADS`: each resort's short name, terrain headline, keyword names
   and negatives.
 - The shared headlines and descriptions.
@@ -243,7 +255,8 @@ Run counts and the resort list come from the app (`src/resorts.ts`,
 of its campaign's own keywords stops the build. So does a resort added to the
 app without an entry in `RESORT_ADS`, and the error names it. Add the entry,
 run `npm run ads:build`, and import the files again (Importing, above). The
-run totals in the callouts and the tracker ads change too.
+run totals in the tracker ads change too, and the rounded ones in the callouts
+now and then.
 
 Not included, and worth considering later:
 

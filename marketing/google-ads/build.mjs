@@ -28,21 +28,20 @@ const SITE = 'https://www.myskiruns.app/';
 // What the CSVs can't set (location option, AI Max, automatically created
 // assets, EU political ads) is set by hand: README.md, "Settings".
 
+// the eastern resorts' ads get links to one another (EAST_SITELINKS), not to the Rockies
 const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Michigan', 'Minnesota',
   'Quebec']);
 // states and provinces east to west, for lists in ads (others go last)
 const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'Quebec', 'West Virginia', 'Michigan', 'Minnesota', 'Colorado',
   'New Mexico', 'Wyoming', 'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'Alberta', 'British Columbia', 'Alaska'];
 
-// budget: dollars a day. West gets the most: it has over twice East's resorts
+// budget: dollars a day. utm: the campaign's name in its ad links (utm_campaign)
 const CAMPAIGNS = [
-  // resort trail-map searches in the EAST states;
-  // French too: Quebec skiers fill Jay Peak, Stowe and the rest
-  { key: 'east', name: 'Trail Maps - East', budget: 5, cpcLimit: 1, languages: 'en;fr' },
-  // the same everywhere else, Alberta and British Columbia included
-  { key: 'west', name: 'Trail Maps - West', budget: 8, cpcLimit: 1, languages: 'en' },
+  // resort trail-map searches, one ad group per resort. The links keep the name
+  // the campaign started with, so its visits stay under one name in the reports
+  { key: 'maps', name: 'Trail Maps', budget: 5, cpcLimit: 1, languages: 'en', utm: 'trail-maps-west' },
   // people looking for a way to track their runs, at any resort
-  { key: 'tracker', name: 'Ski Run Tracker', budget: 2, cpcLimit: 1.5, languages: 'en' },
+  { key: 'tracker', name: 'Ski Run Tracker', budget: 2, cpcLimit: 1.5, languages: 'en', utm: 'ski-run-tracker' },
 ];
 
 const LOCATIONS = [
@@ -1319,7 +1318,7 @@ function keywordsFor(names) {
   return kws;
 }
 
-// Searches the trail-map campaigns don't want (both campaigns): what else
+// Searches the trail-map campaign doesn't want: what else
 // people look for with a resort's name. Negative keywords don't match plurals
 // or misspellings, so those are listed too.
 const TRAIL_MAP_NEGATIVES = [
@@ -1504,7 +1503,7 @@ const CALLOUTS = (total, resorts) => [
   'No GPS Needed',
   'Trip Recaps to Share',
   'Skier-Rated Conditions',
-  `${total} Runs on ${resorts} Maps`,
+  `${total}+ Runs on ${resorts}+ Maps`,
   'Phone, Tablet or Computer',
   'Add to Your Home Screen',
 ];
@@ -1513,6 +1512,21 @@ const CALLOUTS = (total, resorts) => [
 // most 6 with an ad on a computer (support.google.com/google-ads/answer/2375416),
 // so a longer list adds nothing, and Google Ads may refuse one.
 const MAX_SITELINKS = 20;
+
+// An eastern resort's own sitelinks, in place of the campaign's (its biggest
+// resorts, all western): others in its region first, then the best known.
+// Google shows at most 6.
+const EAST_SITELINKS = {
+  Vermont: ['killington', 'stowe', 'okemo', 'sugarbush', 'jay-peak', 'stratton'],
+  'New Hampshire': ['bretton-woods', 'cannon', 'attitash'],
+  Maine: ['sunday-river', 'sugarloaf'],
+  'New York': ['whiteface', 'gore'],
+  Quebec: ['mont-tremblant', 'bromont'],
+  Michigan: ['mount-bohemia', 'lutsen'],
+  Minnesota: ['mount-bohemia', 'lutsen'],
+};
+const EAST_BEST_KNOWN = ['killington', 'stowe', 'sunday-river', 'sugarloaf', 'okemo', 'sugarbush', 'mont-tremblant'];
+const MAX_EAST_SITELINKS = 6;
 
 // sitelinks of the "Ski Run Tracker" campaign: the best-known resorts
 const TRACKER_SITELINKS = ['killington', 'stowe', 'vail', 'breckenridge', 'park-city', 'whistler-blackcomb'];
@@ -1581,7 +1595,7 @@ for (const entry of RESORTS) {
   }
   const { trails, peaks } = await import(`../../src/data/resorts/${entry.id}/trails.ts`);
   const perPeak = Object.fromEntries(peaks.map((p) => [p.id, trails.filter((t) => t.peak === p.id).length]));
-  resorts.push({ ...entry, ...ads, count: trails.length, perPeak, campaign: EAST.has(entry.region) ? 'east' : 'west' });
+  resorts.push({ ...entry, ...ads, count: trails.length, perPeak, east: EAST.has(entry.region) });
 }
 for (const id of Object.keys(RESORT_ADS)) {
   if (!RESORTS.some((r) => r.id === id)) errors.push(`RESORT_ADS has "${id}", which isn't in src/resorts.ts`);
@@ -1617,7 +1631,27 @@ const TRACKER_SHARED_HEADLINES = [
   'My Ski Runs',
 ];
 
-/** One ad group: its responsive search ad, keywords and negatives. */
+const sitelinkFor = (r) => ({
+  text: fit('sitelink', `${r.name} Trail Map`, `${r.name} Map`, `${r.short} Trail Map`),
+  line1: `${r.count} runs to check off`,
+  line2: r.area,
+  url: resortUrl(r.id),
+});
+const byId = (id) => resorts.find((r) => r.id === id);
+// the most runs first (snippets show 10 at most)
+const biggest = [...resorts].sort((a, b) => b.count - a.count);
+const eastern = biggest.filter((r) => r.east);
+const western = biggest.filter((r) => !r.east);
+const names = (list) => list.map((r) => r.name).slice(0, 10);
+
+/** An eastern resort's sitelinks: its neighbors, then the best known. */
+const eastSitelinks = (r) =>
+  [...new Set([...(EAST_SITELINKS[r.region] ?? []), ...EAST_BEST_KNOWN])]
+    .filter((id) => id !== r.id)
+    .slice(0, MAX_EAST_SITELINKS)
+    .map((id) => sitelinkFor(byId(id)));
+
+/** One ad group: its responsive search ad, keywords, negatives and (eastern resorts) own sitelinks and snippet. */
 const groups = [];
 
 for (const r of resorts) {
@@ -1654,7 +1688,7 @@ for (const r of resorts) {
     fit('description', `Rate today's conditions on any ${r.short} run and see what other skiers report.`),
   ];
   groups.push({
-    campaign: r.campaign,
+    campaign: 'maps',
     name,
     url: resortUrl(r.id),
     path1: r.path,
@@ -1663,6 +1697,8 @@ for (const r of resorts) {
     descriptions,
     keywords: [...keywordsFor(r.names), ...(r.keywords ?? [])],
     negatives: r.negatives ?? [],
+    sitelinks: r.east ? eastSitelinks(r) : [],
+    snippet: r.east ? names(eastern) : [],
   });
 }
 
@@ -1681,26 +1717,19 @@ for (const g of TRACKER_GROUPS) {
     descriptions: [g.lead, FREE_LINE, TRIPS_LINE, resortsLine],
     keywords: g.keywords,
     negatives: [],
+    sitelinks: [],
+    snippet: [],
   });
 }
 
 const campaignNegatives = {
-  east: TRAIL_MAP_NEGATIVES,
-  west: TRAIL_MAP_NEGATIVES,
+  maps: TRAIL_MAP_NEGATIVES,
   tracker: TRACKER_NEGATIVES,
 };
 
-const sitelinkFor = (r) => ({
-  text: fit('sitelink', `${r.name} Trail Map`, `${r.name} Map`, `${r.short} Trail Map`),
-  line1: `${r.count} runs to check off`,
-  line2: r.area,
-  url: resortUrl(r.id),
-});
-// a campaign's resorts, the most runs first (snippets show 10 at most)
-const inCampaign = (key) => resorts.filter((r) => r.campaign === key).sort((a, b) => b.count - a.count);
+// the campaigns' own; an ad group with its own shows those instead
 const sitelinks = {
-  east: inCampaign('east').map(sitelinkFor).slice(0, MAX_SITELINKS),
-  west: inCampaign('west').flatMap((r) => [
+  maps: western.flatMap((r) => [
     sitelinkFor(r),
     ...(PANEL_SITELINKS[r.id] ?? []).map((p) => ({
       text: p.text,
@@ -1709,15 +1738,15 @@ const sitelinks = {
       url: resortUrl(r.id, p.panel),
     })),
   ]).slice(0, MAX_SITELINKS),
-  tracker: TRACKER_SITELINKS.map((id) => sitelinkFor(resorts.find((r) => r.id === id))),
+  tracker: TRACKER_SITELINKS.map((id) => sitelinkFor(byId(id))),
 };
 
-const callouts = CALLOUTS(total.toLocaleString('en-US'), resorts.length);
+// rounded down, so the callout stays true as resorts are added
+const callouts = CALLOUTS((Math.floor(total / 1000) * 1000).toLocaleString('en-US'), Math.floor(resorts.length / 10) * 10);
 
 // Structured snippets: Google shows at most 10 values
 const snippets = {
-  east: inCampaign('east').map((r) => r.name).slice(0, 10),
-  west: inCampaign('west').map((r) => r.name).slice(0, 10),
+  maps: names(western),
   tracker: regions.slice(0, 10),
 };
 
@@ -1756,8 +1785,11 @@ for (const g of groups) {
     }
   }
 }
-for (const [key, list] of Object.entries(sitelinks)) {
-  const where = `${campaignName[key]} sitelinks`;
+const sitelinkLists = [
+  ...Object.entries(sitelinks).map(([key, list]) => [`${campaignName[key]} sitelinks`, list]),
+  ...groups.filter((g) => g.sitelinks.length).map((g) => [`${campaignName[g.campaign]} > ${g.name} sitelinks`, g.sitelinks]),
+];
+for (const [where, list] of sitelinkLists) {
   for (const s of list) {
     checkText('sitelink', s.text, where);
     checkText('sitelinkLine', s.line1, where);
@@ -1771,6 +1803,7 @@ for (const [key, values] of Object.entries(snippets)) {
   if (values.length < 3) errors.push(`${campaignName[key]}: a structured snippet needs 3 values`);
   for (const v of values) checkText('snippet', v, `${campaignName[key]} snippet`);
 }
+for (const g of groups) for (const v of g.snippet) checkText('snippet', v, `${campaignName[g.campaign]} > ${g.name} snippet`);
 
 if (errors.length) {
   console.error(`Not written: ${errors.length} problem(s)\n  ${errors.join('\n  ')}`);
@@ -1802,7 +1835,7 @@ const files = {
       'Bid strategy type': 'Maximize clicks',
       'Maximum CPC bid limit': c.cpcLimit.toFixed(2),
       Languages: c.languages,
-      'Final URL suffix': `utm_source=google&utm_medium=cpc&utm_campaign=${c.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
+      'Final URL suffix': `utm_source=google&utm_medium=cpc&utm_campaign=${c.utm}`,
     })),
   ),
   '2-locations.csv': csv(
@@ -1858,11 +1891,16 @@ const files = {
       ...Object.fromEntries(g.descriptions.map((d, i) => [`Description ${i + 1}`, d])),
     })),
   ),
+  // an empty Ad group: the whole campaign's
   '7-sitelinks.csv': csv(
-    ['Campaign', 'Link text', 'Description line 1', 'Description line 2', 'Final URL'],
-    CAMPAIGNS.flatMap((c) =>
-      sitelinks[c.key].map((s) => ({
-        Campaign: c.name,
+    ['Campaign', 'Ad group', 'Link text', 'Description line 1', 'Description line 2', 'Final URL'],
+    [
+      ...CAMPAIGNS.map((c) => ({ campaign: c.key, sitelinks: sitelinks[c.key] })),
+      ...groups,
+    ].flatMap((x) =>
+      x.sitelinks.map((s) => ({
+        Campaign: campaignName[x.campaign],
+        'Ad group': x.name,
         'Link text': s.text,
         'Description line 1': s.line1,
         'Description line 2': s.line2,
@@ -1875,8 +1913,16 @@ const files = {
     CAMPAIGNS.flatMap((c) => callouts.map((t) => ({ Campaign: c.name, 'Callout text': t }))),
   ),
   '9-structured-snippets.csv': csv(
-    ['Campaign', 'Header', 'Snippet values'],
-    CAMPAIGNS.map((c) => ({ Campaign: c.name, Header: 'Destinations', 'Snippet values': snippets[c.key].join(';') })),
+    ['Campaign', 'Ad group', 'Header', 'Snippet values'],
+    [
+      ...CAMPAIGNS.map((c) => ({ campaign: c.key, snippet: snippets[c.key] })),
+      ...groups.filter((g) => g.snippet.length),
+    ].map((x) => ({
+      Campaign: campaignName[x.campaign],
+      'Ad group': x.name,
+      Header: 'Destinations',
+      'Snippet values': x.snippet.join(';'),
+    })),
   ),
 };
 
@@ -1910,6 +1956,8 @@ for (const c of CAMPAIGNS) {
     const kws = g.keywords.map(([t, m]) => (m === 'exact' ? `[${t}]` : `"${t}"`));
     md.push('', `Keywords: ${kws.join(', ')}`);
     if (g.negatives.length) md.push('', `Negative keywords (this ad group): ${g.negatives.join(', ')}`);
+    if (g.sitelinks.length) md.push('', `Sitelinks (this ad group): ${g.sitelinks.map((s) => s.text).join(', ')}`);
+    if (g.snippet.length) md.push('', `Structured snippet (this ad group, Destinations): ${g.snippet.join(', ')}`);
     md.push('');
   }
   md.push(`**Negative keywords (whole campaign, phrase match):** ${campaignNegatives[c.key].join(', ')}`, '');
@@ -1924,5 +1972,5 @@ console.log(
   `Wrote ${Object.keys(files).length} files to ${OUT} and preview.md: ${CAMPAIGNS.length} campaigns, ` +
     `${groups.length} ad groups, ${count('keywords')} keywords, ` +
     `${Object.values(campaignNegatives).reduce((n, l) => n + l.length, 0) + count('negatives')} negative keywords, ` +
-    `${groups.length} ads, ${Object.values(sitelinks).reduce((n, l) => n + l.length, 0)} sitelinks.`,
+    `${groups.length} ads, ${sitelinkLists.reduce((n, [, l]) => n + l.length, 0)} sitelinks.`,
 );

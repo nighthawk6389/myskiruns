@@ -435,9 +435,10 @@ on the commit before until the next push to `main`.
 
 ## Marketing
 
-`marketing/google-ads/` is a Google Search campaign ready to import into Google Ads Editor (everything imports
-paused): an ad group per resort plus general run-tracker searches. `npm run ads:build` generates it from
-`build.mjs`, where each resort has an entry (names, keywords, negatives); its README has the plan.
+`marketing/google-ads/` is the Google Search ads as Google Ads Editor import files: Trail Maps, the campaign that's
+running, with an ad group per resort, and one for general run-tracker searches that isn't loaded.
+`npm run ads:build` generates them from `build.mjs`, where each resort has an entry (names, keywords, negatives); its
+README has the plan.
 
 ## History
 
