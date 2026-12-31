@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { COOKIE_SETTINGS, GOOGLE_TAG } from '../scripts/googleTag.ts';
-import { indexPage, pagePath, privacyPage, resortPage, robots, sitemap, type LandingResort } from '../scripts/landingPages.ts';
+import { CONTACT, indexPage, pagePath, privacyPage, resortPage, robots, sitemap, type LandingResort } from '../scripts/landingPages.ts';
 
 const stowe: LandingResort = {
   id: 'stowe',
@@ -57,6 +57,8 @@ test('the privacy page says how ads are measured, and every page links to it', (
   assert.match(html, /<link rel="canonical" href="https:\/\/www.myskiruns.app\/privacy\/" \/>/);
   assert.match(html, /Google's tag shows us which ads/);
   assert.match(html, /outside Quebec, the tag runs unless you turn it off/);
+  assert.match(CONTACT, /^[^@\s]+@[^@\s]+\.[a-z]+$/);
+  assert.ok(html.includes(`<a href="mailto:${CONTACT}">${CONTACT}</a>`), 'and where to write');
   for (const page of [html, resortPage(stowe, [stowe, smuggs]), indexPage([stowe, smuggs])]) assert.ok(page.includes('<a href="/privacy/">Privacy</a>'));
   assert.ok(sitemap([stowe], '2026-10-12').includes('<loc>https://www.myskiruns.app/privacy/</loc>'));
 });

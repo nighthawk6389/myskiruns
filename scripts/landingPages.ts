@@ -11,6 +11,8 @@
 import { cookieSettings, googleTag } from './googleTag.ts';
 
 export const SITE = 'https://www.myskiruns.app';
+/** Where people write about their privacy, shown on /privacy/. */
+export const CONTACT = 'bluecobaltstudios@gmail.com';
 const ORDER = ['green', 'blue', 'black', 'double-black'] as const;
 const LABEL: Record<string, string> = { green: 'Easy', blue: 'Intermediate', black: 'Advanced', 'double-black': 'Expert' };
 const PLURAL: Record<string, string> = { green: 'green', blue: 'blue', black: 'black', 'double-black': 'double black' };
@@ -219,6 +221,8 @@ export function privacyPage(): string {
 <p>We advertise on Google, and Google's tag shows us which ads bring people who use the app. It sets cookies, and Google receives the address of the page you open and details such as your browser and IP address. When you mark your first run in a visit, the tag tells Google that a run was marked, and that message doesn't say which one. We tell Google not to use any of this to personalize the ads you see. The tag doesn't run on the page of a shared day.</p>
 <p>In the United States, and in Canada outside Quebec, the tag runs unless you turn it off. Everywhere else we ask first, and nothing loads from Google unless you allow it. If your browser sends the Global Privacy Control signal, we take that as a no. To tell which applies to you, we look up the country and the state or province of your IP address, and keep nothing from that lookup.</p>
 <p>You can change your answer at any time${cookieSettings() && ` in ${cookieSettings()}`}, at the bottom of every page. It is kept on your device for a year. Saying no also deletes the cookies the tag has set on this site. The app works the same either way.</p>
+<h2>Questions</h2>
+<p>If you have a question about any of this, or want something of yours deleted, write to <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
 </main>`;
   return shell({ title, description, path: '/privacy/', image: `${SITE}/og/default.jpg`, body, jsonLd: [] });
 }
