@@ -768,6 +768,21 @@ const RESORT_ADS = {
       'biking', 'summer', 'hiking', 'nordic', 'cross country', 'snowshoe', 'lodging', 'hotel', 'condo', 'condos', 'tiny homes', 'real estate', 'jobs',
       'webcam', 'weather', 'snow report', 'season pass'],
   },
+  monarch: {
+    short: 'Monarch',
+    path: 'Monarch',
+    area: 'No Name to Mirkwood',
+    // bare "monarch" is a butterfly, a king, a TV series and a casino in Black Hawk: only with the mountain, its pass or skiing
+    names: ['monarch mountain', 'monarch ski area', 'ski monarch', 'monarch ski resort'],
+    keywords: [
+      ['monarch colorado trail map', 'phrase'],
+      ['monarch pass ski map', 'phrase'],
+      ['salida ski map', 'phrase'],
+    ],
+    negatives: ['butterfly', 'butterflies', 'casino', 'black hawk', 'series', 'godzilla', 'king', 'money', 'crest trail', 'bike', 'biking', 'summer',
+      'hiking', 'hike', 'tram', 'cat skiing', 'tubing', 'lodge', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report',
+      'road conditions', 'season pass'],
+  },
   'wolf-creek': {
     short: 'Wolf Creek',
     path: 'Wolf-Creek',

@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "genos-meadow": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name in the trees, with no line drawn: marker at its diamond",
+   "at": "2026-12-31T23:26:16.000Z",
+   "by": "claude",
+   "labelAt": [
+    66.32,
+    62.08
+   ]
+  }
+ }
+}

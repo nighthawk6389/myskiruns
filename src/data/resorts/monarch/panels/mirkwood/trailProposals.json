@@ -1,0 +1,126 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bs-bash": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "B'S BASH",
+   "note": "its group"
+  },
+  "docs-run": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "DOC'S RUN",
+   "note": "its group"
+  },
+  "little-mo": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE MO",
+   "note": "its group"
+  },
+  "outback": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK",
+   "note": "its group"
+  },
+  "ramble-on": {
+   "polylines": [
+    14,
+    15
+   ],
+   "confidence": "high",
+   "mapName": "RAMBLE ON",
+   "note": "its group"
+  },
+  "shagnasty": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SHAGNASTY",
+   "note": "its group"
+  },
+  "upper-halls-alley": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HALL'S ALLEY",
+   "note": "its group"
+  },
+  "east-trees": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "EAST TREES",
+   "note": "its group"
+  },
+  "elation-ridge": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "ELATION RIDGE",
+   "note": "its group"
+  },
+  "lodgeview": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LODGEVIEW",
+   "note": "its group"
+  },
+  "mirkwood-bowl": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MIRKWOOD BOWL",
+   "note": "its group"
+  },
+  "mirkwood-trees": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "MIRKWOOD TREES",
+   "note": "its group"
+  },
+  "orcs": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "ORCS",
+   "note": "its group"
+  },
+  "southbound": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHBOUND",
+   "note": "its group"
+  },
+  "staircase": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "STAIRCASE",
+   "note": "its group"
+  }
+ }
+}

@@ -15,7 +15,6 @@ import pymupdf
 INK = {'green': (0, 0.65, 0.4), 'blue': (0.11, 0.46, 0.74), 'black': (0.14, 0.12, 0.13)}
 WIDTH = 2  # pt
 MAP = (0, 330, 1000, 860)  # the page's points: above it the title and the key, below it the village
-HATCH = (385, 685, 455, 815)  # the learning area's hatching: straight black strokes, all one slope
 
 
 def colour(c):

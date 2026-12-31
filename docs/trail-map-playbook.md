@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and three resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and four resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and three resorts settled, so the next ones come out alike:
+What the one hundred and four resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -791,6 +791,7 @@ give the same.
 | [Red Lodge Mountain](#red-lodge-mountain) | a PDF of flat pictures, twice as sharp in the edition before, three inks with room around lines, symbols and names | Cannon's: `ink_lines.py`, then `join_names.py` | `lines.py`, `names.py`, `prepare.py` | a flattened map whose lines stand clear of names; an older edition's sharper painting |
 | [Sunlight](#sunlight) | one JPEG of 3000 px, flat inks, lines 8 px wide broken at every name | Cannon's: `ink_lines.py` on a smaller copy, then `join_names.py` | `lines.py` (`THIN`), `names.py`, `prepare.py`, `trail_report.py` | a flattened map with thick lines and many short ones beside names |
 | [Powderhorn](#powderhorn) | a vector PDF: strokes in the ratings' colours, broken at every name, the names outlines; an older one with the painting sharper and the names as text | Ski Santa Fe's reading and joining on the PDF itself | `lines.py`, `names.py`, `painting.py`, `check_names.py` | strokes broken at every name; an older edition's text as a check of the reading |
+| [Monarch Mountain](#monarch-mountain) | three PDFs, one flat picture each, flat inks, lines 2 to 3 px wide broken at every name; one way down is a row of green arrows | Cannon's: `ink_lines.py` on a doubled copy, then `join_names.py`; three panels | `lines.py` (`ZOOM`, `arrows`), `names.py`, `prepare.py`, `trail_report.py`, `check_lines.py` | a flattened map with thin lines, or a run marked by arrows |
 | [Silver Mountain](#silver-mountain) | one web image of 1920 px, lines 2 px wide, letters that touch | Cannon's with colour differences for inks, names taken whole | `lines.py` (`far`, `name_middles`), `names.py`, `prepare.py`, `trail_report.py` | a small flattened map with no larger copy |
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
 | [Bear Valley](#bear-valley) | a PDF of one flat picture holding two paintings, the lines painted in, the inks not the same on both | Red Mountain's: read on crops and routed; the runs drawn on both have a line on each | `prepare.py` (`INK` per panel, `CUT`), `trail_report.py`, `check_lines.py` | two paintings on one flat page, or a color with more than one ink |
@@ -2616,6 +2617,32 @@ Colorado Couloir · areas: the map's two sides, the beginner area, the Couloir l
 - **Heights:** the chairs' tops from the ground (`lift_tops.py`); the map prints one summit, 9,850 ft, without saying whose.
 - **Rebuild:** `tools/trailmap/resorts/powderhorn/regen.sh` (`IMAGES=1` for the image).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_names.py`; hover 159/159; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Monarch Mountain
+
+79 trails (4 of them glades), three of them markers · Colorado · three panels: the front side, No Name Basin and Mirkwood Basin · areas: the snow report's six parts ·
+`tools/trailmap/resorts/monarch/`.
+
+- **Source:** the three PDFs on the resort's maps page (`https://skimonarch.com/mountain-maps/`), made in September 2025 for the winter No Name Basin opened and still the ones shown at the
+  end of 2026. skimap.org has the same files (maps 36835 to 36837). SHA-256 checked.
+- **Image:** each PDF is one JPEG and nothing else, 3311, 3588 and 2424 px wide: taken out as it is.
+- **Lines (`lines.py`):** Cannon's method (`ink_lines.py`), in green, blue and black. The lines are only 2 to 3 px wide, less than the tool expects: they are found on a copy twice the size (`ZOOM`).
+- **Arrows:** Skywalker, Sleepy Hollow and Glade, the easiest way down from the Panorama chair, are one row of green arrows with no line. `arrows()` strings their middles together, a
+  step of 5.5 units each; `names.py` cuts the row where one name gives way to the next, at the hairpin by the Pioneer chair and the corner above Freeway, as in OpenStreetMap. The
+  arrows below Glade's name carry no other: Glade's to the base, as on the 2021 map.
+- **Joined (`names.py`, `join_names.py`):** numbered tiles, read from the top down. Great Divide is on two of the maps, and seven of the front side's runs on the Mirkwood map too (Doc's Run there
+  with a line and no name): one trail each.
+- **White Pine** goes on past the sign of a walker carrying skis to its arrowhead, where North Star Glades begins. The other black arrows with such a sign or a skater's (to Curecanti, up
+  Mirkwood, back to the lifts) have no run's name and are not runs.
+- **No line:** Quickdraw and Mirkwood Basin's eight are a symbol and a name down the slope: the stretch along them. Geno's Meadow, Sunset Glades and North Star Glades are a name in the trees: markers.
+  The three terrain parks are orange bands: the line down the middle, with no rating of their own, shown blue.
+- **Truth:** the snow report (`trail_report.py`, `report.json`) lists 80, as many as the resort counts. The maps have all but Safari (lessons only), there only as a lift. Every rating is the
+  same. It spells three otherwise (Zoro, Upper Tango, Elation for Zorro, Tango, Elation Ridge): the map's stand. OpenStreetMap has 77 of the names, 75 rated alike: Shagnasty and
+  Ricochet are black there.
+- **Heights:** Panorama's and Mirkwood's tops are printed; the others from the ground (`lift_tops.py`).
+- **Rebuild:** `tools/trailmap/resorts/monarch/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on tiles of the three maps (`overlay_tiles.py`); `check_lines.py`, which leaves only the walkers' and skaters' arrows uncovered; hover 255/255; the app check;
+  a rebuild from an empty work folder, byte for byte.
 
 ## Wolf Creek
 

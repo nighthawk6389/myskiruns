@@ -1,0 +1,111 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "great-divide": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GREAT DIVIDE",
+   "note": "its group"
+  },
+  "ambush": {
+   "polylines": [
+    3,
+    4
+   ],
+   "confidence": "high",
+   "mapName": "AMBUSH",
+   "note": "its group"
+  },
+  "bonanza": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA",
+   "note": "its group"
+  },
+  "buckhorn": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BUCKHORN",
+   "note": "its group"
+  },
+  "eureka": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "EUREKA",
+   "note": "its group"
+  },
+  "mule-train": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "MULE TRAIN",
+   "note": "its group"
+  },
+  "north-star-glades": {
+   "noLine": true,
+   "label": [
+    84.5,
+    53.26
+   ],
+   "confidence": "high"
+  },
+  "prospector": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR",
+   "note": "its group"
+  },
+  "riches": {
+   "polylines": [
+    9,
+    10
+   ],
+   "confidence": "high",
+   "mapName": "RICHES",
+   "note": "its group"
+  },
+  "snowblind": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SNOWBLIND",
+   "note": "its group"
+  },
+  "sunset-glades": {
+   "noLine": true,
+   "label": [
+    15.44,
+    54.14
+   ],
+   "confidence": "high"
+  },
+  "wapiti": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "WAPITI",
+   "note": "its group"
+  },
+  "white-pine": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "WHITE PINE",
+   "note": "its group"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+// Monarch Mountain (Salida, Colorado), from its 2025-26 trail maps, a PDF each for the
+// front side, No Name Basin (new that winter) and Mirkwood Basin: a panel each. The
+// lines are the maps' own, found by their inks; the easiest way down from the Panorama
+// chair (Skywalker, Sleepy Hollow, Glade) is green arrows. Names are the maps': the
+// snow report has Zorro as Zoro, Tango as Upper Tango and Elation Ridge as Elation.
+// Ratings are the printed symbols: a green circle, a blue square, a black diamond, two
+// in Mirkwood Basin. The three terrain parks have an orange pill and no rating, and are
+// shown blue. Quickdraw and Mirkwood Basin's eight have no line: a stretch along the
+// name. Geno's Meadow, Sunset Glades and North Star Glades are markers. Safari, the
+// report's 80th run (lessons only), is on the map only as its lift. Areas are the
+// report's parts of the mountain. x/y/baseY/width are unused layout fields.

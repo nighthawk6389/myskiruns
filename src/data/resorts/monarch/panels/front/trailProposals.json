@@ -1,0 +1,474 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "ajax": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "AJAX",
+   "note": "its group"
+  },
+  "beeline": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BEELINE",
+   "note": "its group"
+  },
+  "berrys": {
+   "polylines": [
+    48,
+    49
+   ],
+   "confidence": "high",
+   "mapName": "BERRY'S",
+   "note": "its group"
+  },
+  "christmas-tree": {
+   "polylines": [
+    25,
+    26
+   ],
+   "confidence": "high",
+   "mapName": "CHRISTMAS TREE",
+   "note": "its group"
+  },
+  "cleanzer": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "CLEANZER",
+   "note": "its group"
+  },
+  "drifter": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "DRIFTER",
+   "note": "its group"
+  },
+  "examiner": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "EXAMINER",
+   "note": "its group"
+  },
+  "freeway": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "FREEWAY",
+   "note": "its group"
+  },
+  "glade": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "GLADE",
+   "note": "its group"
+  },
+  "gunbarrel": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "GUNBARREL",
+   "note": "its group"
+  },
+  "kc-cutoff": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "KC CUTOFF",
+   "note": "its group"
+  },
+  "kanonen": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "KANONEN",
+   "note": "its group"
+  },
+  "little-jo": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE JO",
+   "note": "its group"
+  },
+  "lobo": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LOBO",
+   "note": "its group"
+  },
+  "lower-tango": {
+   "polylines": [
+    35,
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TANGO",
+   "note": "its group"
+  },
+  "north-forty": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "NORTH FORTY",
+   "note": "its group"
+  },
+  "pinball": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "PINBALL",
+   "note": "its group"
+  },
+  "powderline": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "POWDERLINE",
+   "note": "its group"
+  },
+  "ricochet": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "RICOCHET",
+   "note": "its group"
+  },
+  "romp": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "ROMP",
+   "note": "its group"
+  },
+  "rookie": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "ROOKIE",
+   "note": "its group"
+  },
+  "roundabout": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "ROUNDABOUT",
+   "note": "its group"
+  },
+  "serendipity": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "SERENDIPITY",
+   "note": "its group"
+  },
+  "short-circuit": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SHORT CIRCUIT",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "sleepy-hollow": {
+   "polylines": [
+    38,
+    39
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPY HOLLOW",
+   "note": "its group"
+  },
+  "tango": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "TANGO",
+   "note": "its group"
+  },
+  "tele-alley": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "TELE ALLEY",
+   "note": "its group"
+  },
+  "tenderfoot": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "TENDERFOOT",
+   "note": "its group"
+  },
+  "tilt": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "TILT",
+   "note": "its group"
+  },
+  "toddler": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "TODDLER",
+   "note": "its group"
+  },
+  "zorro": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "ZORRO",
+   "note": "its group"
+  },
+  "butterfly": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "BUTTERFLY",
+   "note": "its group"
+  },
+  "snowflake": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "SNOWFLAKE",
+   "note": "its group"
+  },
+  "curecanti": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "CURECANTI",
+   "note": "its group"
+  },
+  "dire-straits": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "DIRE STRAITS",
+   "note": "its group"
+  },
+  "great-divide": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GREAT DIVIDE",
+   "note": "its group"
+  },
+  "high-anxiety": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "HIGH ANXIETY",
+   "note": "its group"
+  },
+  "j-r-s": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "J.R.'S",
+   "note": "its group"
+  },
+  "mirage": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MIRAGE",
+   "note": "its group"
+  },
+  "picante": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "PICANTE",
+   "note": "its group"
+  },
+  "quickdraw": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "QUICKDRAW",
+   "note": "its group"
+  },
+  "sheer-rocko": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SHEER-ROCKO",
+   "note": "its group"
+  },
+  "short-n-sweet": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SHORT-N-SWEET",
+   "note": "its group"
+  },
+  "skywalker": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SKYWALKER",
+   "note": "its group"
+  },
+  "snowburn": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "SNOWBURN",
+   "note": "its group"
+  },
+  "ticaboo": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "TICABOO",
+   "note": "its group"
+  },
+  "turbo": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "TURBO",
+   "note": "its group"
+  },
+  "zipper": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "ZIPPER",
+   "note": "its group"
+  },
+  "bs-bash": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "B'S BASH",
+   "note": "its group"
+  },
+  "docs-run": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "DOC'S RUN",
+   "note": "its group"
+  },
+  "little-mo": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE MO",
+   "note": "its group"
+  },
+  "lower-halls-alley": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HALL'S ALLEY",
+   "note": "its group"
+  },
+  "outback": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK",
+   "note": "its group"
+  },
+  "ramble-on": {
+   "polylines": [
+    60,
+    61
+   ],
+   "confidence": "high",
+   "mapName": "RAMBLE ON",
+   "note": "its group"
+  },
+  "shagnasty": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SHAGNASTY",
+   "note": "its group"
+  },
+  "steel-city": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "STEEL CITY",
+   "note": "its group"
+  },
+  "upper-halls-alley": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HALL'S ALLEY",
+   "note": "its group"
+  }
+ }
+}

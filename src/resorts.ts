@@ -226,6 +226,11 @@ export const RESORTS: ResortEntry[] = [
   ], ['Purgatory Resort', 'Durango Mountain Resort', 'Durango', 'Colorado Couloir', 'Legends', 'San Juan Mountains', 'CO']),
   oneMap('sunlight', 'Sunlight', 'Colorado', () => import('./data/resorts/sunlight/trails'), () => import('./data/resorts/sunlight/trailPaths.json'), ['Sunlight Mountain Resort', 'Sunlight Mountain', 'Ski Sunlight', 'Compass Peak', 'East Ridge', 'Glenwood Springs', 'Roaring Fork Valley', 'CO']),
   oneMap('powderhorn', 'Powderhorn', 'Colorado', () => import('./data/resorts/powderhorn/trails'), () => import('./data/resorts/powderhorn/trailPaths.json'), ['Powderhorn Mountain Resort', 'Ski Powderhorn', 'Grand Mesa', 'Flat Top Flyer', 'West End', 'Mesa', 'Grand Junction', 'CO']),
+  panels('monarch', 'Monarch Mountain', 'Colorado', () => import('./data/resorts/monarch/trails'), [
+    { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/monarch/panels/front/trailPaths.json') },
+    { id: 'noname', name: 'No Name Basin', paths: () => import('./data/resorts/monarch/panels/noname/trailPaths.json') },
+    { id: 'mirkwood', name: 'Mirkwood Basin', paths: () => import('./data/resorts/monarch/panels/mirkwood/trailPaths.json') },
+  ], ['Monarch', 'Monarch Ski Area', 'Ski Monarch', 'Monarch Pass', 'No Name Basin', 'Mirkwood Basin', 'Tomichi', 'Salida', 'Sawatch Range', 'CO']),
   oneMap('wolf-creek', 'Wolf Creek', 'Colorado', () => import('./data/resorts/wolf-creek/trails'), () => import('./data/resorts/wolf-creek/trailPaths.json'), ['Wolf Creek Ski Area', 'Wolf Creek Pass', 'Alberta Peak', 'Knife Ridge', 'Pagosa Springs', 'South Fork', 'San Juan Mountains', 'CO']),
   panels('taos', 'Taos Ski Valley', 'New Mexico', () => import('./data/resorts/taos/trails'), [
     { id: 'main', name: 'Whole mountain', paths: () => import('./data/resorts/taos/panels/main/trailPaths.json') },
