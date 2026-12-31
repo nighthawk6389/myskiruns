@@ -994,6 +994,19 @@ const RESORT_ADS = {
       'fairmont', 'chateau', 'hotel', 'hostel', 'camping', 'campground', 'skating', 'sleigh', 'tennessee', 'webcam',
       'weather', 'jobs'],
   },
+  'castle-mountain': {
+    short: 'Castle Mtn',
+    path: 'Castle-Mountain',
+    area: 'The Chutes & Mount Haig',
+    // bare "castle mountain" is the peak by Banff, its hikes and chalets: only with skiing or the resort
+    names: ['castle mountain resort', 'castle mountain ski resort', 'ski castle mountain'],
+    keywords: [
+      ['castle mountain ski map', 'phrase'],
+      ['castle mountain alberta trail map', 'phrase'],
+    ],
+    negatives: ['hiking', 'hike', 'hikes', 'climbing', 'lookout', 'junction', 'banff', 'chalet', 'chalets', 'hostel', 'camping',
+      'campground', 'summer', 'huckleberry festival', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   'mont-tremblant': {
     short: 'Mont-Tremblant',
     path: 'Tremblant',

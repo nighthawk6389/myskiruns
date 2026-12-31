@@ -1,0 +1,600 @@
+{
+ "_source": "Castle Mountain's snow report (https://www.skicastle.ca/snowreport/), fetched 2026-12-31: every trail by zone",
+ "trails": [
+  [
+   "Cinch Fork",
+   "Chutes Far Chutes",
+   "Green"
+  ],
+  [
+   "Cinch Traverse",
+   "Chutes Far Chutes",
+   "Blue"
+  ],
+  [
+   "Blazing Saddle",
+   "Chutes Far Chutes",
+   "Black"
+  ],
+  [
+   "Saddle Up",
+   "Chutes Far Chutes",
+   "Black"
+  ],
+  [
+   "Desperado",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Full House",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Gambler",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Gambler Glades",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Haavy's Dream",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "High Rustler",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Lone Star",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Minus One",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Minus Two",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Murphy's Law",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Zero",
+   "Chutes Far Chutes",
+   "DoubleBlack"
+  ],
+  [
+   "Flap Jack",
+   "Green Chair",
+   "Green"
+  ],
+  [
+   "Jackalope",
+   "Green Chair",
+   "Green"
+  ],
+  [
+   "Rabbit Flat",
+   "Green Chair",
+   "Green"
+  ],
+  [
+   "Buffalo Flats",
+   "Huckleberry Chair",
+   "Green"
+  ],
+  [
+   "Round-Up Traverse",
+   "Huckleberry Chair",
+   "Green"
+  ],
+  [
+   "Stagecoach Alley",
+   "Huckleberry Chair",
+   "Green"
+  ],
+  [
+   "Tumbleweed",
+   "Huckleberry Chair",
+   "Green"
+  ],
+  [
+   "Almost Perfect",
+   "Huckleberry Chair",
+   "Blue"
+  ],
+  [
+   "Lone Ranger",
+   "Huckleberry Chair",
+   "Blue"
+  ],
+  [
+   "Outrider",
+   "Huckleberry Chair",
+   "Blue"
+  ],
+  [
+   "Pony Express",
+   "Huckleberry Chair",
+   "Blue"
+  ],
+  [
+   "Sidewinder",
+   "Huckleberry Chair",
+   "Blue"
+  ],
+  [
+   "Stage Coach",
+   "Huckleberry Chair",
+   "Blue"
+  ],
+  [
+   "Ambush Glades",
+   "Huckleberry Chair",
+   "Black"
+  ],
+  [
+   "Ghost Rider Glades",
+   "Huckleberry Chair",
+   "Black"
+  ],
+  [
+   "Quick Draw",
+   "Huckleberry Chair",
+   "Black"
+  ],
+  [
+   "Tumbleweed Terrain Park",
+   "Huckleberry Chair",
+   "Park"
+  ],
+  [
+   "Mountainside Road",
+   "Stagecoach Express",
+   "Green"
+  ],
+  [
+   "Ski Daddle Traverse",
+   "Stagecoach Express",
+   "Green"
+  ],
+  [
+   "Boundary Road",
+   "Stagecoach Express",
+   "Blue"
+  ],
+  [
+   "Dirty Dozen",
+   "Stagecoach Express",
+   "Blue"
+  ],
+  [
+   "Giddy Up",
+   "Stagecoach Express",
+   "Blue"
+  ],
+  [
+   "Paradise",
+   "Stagecoach Express",
+   "Blue"
+  ],
+  [
+   "Avenger",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Bear's Paw",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Bronco",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Haig Bowl",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Hobbit Hollow",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Larch",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Magnificent 7",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Maverick",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Picture Perfect",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Rock-It",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Timber Time",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Westcastle",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Whitebark Bowl",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Wild West",
+   "Stagecoach Express",
+   "Black"
+  ],
+  [
+   "Easy Way",
+   "Sundance Blue Chair",
+   "Green"
+  ],
+  [
+   "North Road",
+   "Sundance Blue Chair",
+   "Green"
+  ],
+  [
+   "Centre",
+   "Sundance Blue Chair",
+   "Blue"
+  ],
+  [
+   "Dawn",
+   "Sundance Blue Chair",
+   "Blue"
+  ],
+  [
+   "Easy Street",
+   "Sundance Blue Chair",
+   "Blue"
+  ],
+  [
+   "Sun Down",
+   "Sundance Blue Chair",
+   "Blue"
+  ],
+  [
+   "Twilight",
+   "Sundance Blue Chair",
+   "Blue"
+  ],
+  [
+   "Whiskey Jack",
+   "Sundance Blue Chair",
+   "Blue"
+  ],
+  [
+   "9 to 5",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Backwoods",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Duke",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Dusk",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Enchanted Forest",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Jelly Roll",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Lynx",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Mouse Trap",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "North Shotgun",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Outrigger",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Ricochet",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "South Shotgun",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Sun Up",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "The Burn",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "The Q",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Trapper",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Weasel",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Wolverine",
+   "Sundance Blue Chair",
+   "Black"
+  ],
+  [
+   "Goat Glades",
+   "Sundance Blue Chair",
+   "DoubleBlack"
+  ],
+  [
+   "Meadows S/M Park",
+   "Sundance Blue Chair",
+   "Park"
+  ],
+  [
+   "Bandito",
+   "Tamarack Red Chair",
+   "Blue"
+  ],
+  [
+   "Easy Ramp",
+   "Tamarack Red Chair",
+   "Blue"
+  ],
+  [
+   "Harker's Highway",
+   "Tamarack Red Chair",
+   "Blue"
+  ],
+  [
+   "High Noon",
+   "Tamarack Red Chair",
+   "Blue"
+  ],
+  [
+   "Skyline Traverse North",
+   "Tamarack Red Chair",
+   "Blue"
+  ],
+  [
+   "South Bowl",
+   "Tamarack Red Chair",
+   "Blue"
+  ],
+  [
+   "Being There",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Chinook",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Cinch Sluffs",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Deputy",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Double Exposure",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Drifter",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Easy Out",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Funk's Bowl",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Goat Bowl",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Goat Run",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "High Plains",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Huckleberry Bowl",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Huckleberry Ridge",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Last 100 Turns",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Lower Chinook",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "North Bowl",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "North Star",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Northern Delight",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Northern Exposure",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "OK Corral",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Off Ramp",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Outlaw",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Powder Horns",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Sheriff",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Show Girl",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Showboat",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Showdown",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Side Show",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Skyline Traverse South",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Tamarack",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Tamarack Bowl",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Ugly Face",
+   "Tamarack Red Chair",
+   "Black"
+  ],
+  [
+   "Wammy",
+   "Tamarack Red Chair",
+   "Black"
+  ]
+ ]
+}

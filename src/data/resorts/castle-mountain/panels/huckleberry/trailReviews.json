@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "whitebark-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:48.000Z",
+   "by": "claude",
+   "labelAt": [
+    31.52,
+    5.08
+   ]
+  }
+ }
+}

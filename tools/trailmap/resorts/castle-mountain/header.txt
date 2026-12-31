@@ -1,0 +1,13 @@
+// Castle Mountain Resort (Pincher Creek, Alberta), from its 2025-26 trail map, two
+// images (skimap.org; the resort's own page shows the same ones, smaller) of two aerial
+// photographs each: Gravenstafel Peak's front side and The Chutes, and Mount Haig and
+// the Huckleberry Chair's side. Every line was read on zoomed crops (names.py) and
+// routed along the drawn one. Names are as the map prints them; -2, -1, 9-5 and N. and
+// S. Shotgun are spelled out, and the two Skyline Traverses told apart, as in the
+// resort's snow report. Ratings are the printed symbols: a circle beginner, a square
+// intermediate, a diamond advanced, two diamonds expert. The traverses, drawn in red
+// with no symbol, have the report's; the two terrain parks have none and are shown
+// blue. A run with only its name written down the slope is that stretch; one with a
+// symbol and a level name is a marker. Areas are the report's zones, the chairlifts and
+// The Chutes, their tops from the resort's 2026 master plan. x/y/baseY/width are unused
+// layout fields.

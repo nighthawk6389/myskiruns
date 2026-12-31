@@ -292,6 +292,12 @@ export const RESORTS: ResortEntry[] = [
     { id: 'front-side', name: 'Front Side & Larch', paths: () => import('./data/resorts/lake-louise/panels/front-side/trailPaths.json') },
     { id: 'back-side', name: 'Back Side', paths: () => import('./data/resorts/lake-louise/panels/back-side/trailPaths.json') },
   ], ['The Lake Louise Ski Resort', 'Lake Louise Ski Area', 'Whitehorn Mountain', 'West Bowl', 'Back Bowls', 'Larch', 'Ptarmigan', 'Paradise', "Richardson's Ridge", 'Banff', 'SkiBig3', 'Canada', 'AB']),
+  panels('castle-mountain', 'Castle Mountain', 'Alberta', () => import('./data/resorts/castle-mountain/trails'), [
+    { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/castle-mountain/panels/front/trailPaths.json') },
+    { id: 'chutes', name: 'The Chutes', paths: () => import('./data/resorts/castle-mountain/panels/chutes/trailPaths.json') },
+    { id: 'huckleberry', name: 'Huckleberry', paths: () => import('./data/resorts/castle-mountain/panels/huckleberry/trailPaths.json') },
+    { id: 'haig', name: 'Mount Haig', paths: () => import('./data/resorts/castle-mountain/panels/haig/trailPaths.json') },
+  ], ['Castle Mountain Resort', 'Ski Castle', 'CMR', 'Westcastle', 'Gravenstafel', 'Gravenstafel Peak', 'Haig Ridge', 'North Peak', 'Pincher Creek', 'Canada', 'AB']),
   panels('mont-tremblant', 'Mont-Tremblant', 'Quebec', () => import('./data/resorts/mont-tremblant/trails'), [
     { id: 'south', name: 'South Side & Soleil', paths: () => import('./data/resorts/mont-tremblant/panels/south/trailPaths.json') },
     { id: 'north', name: 'North Side & Edge', paths: () => import('./data/resorts/mont-tremblant/panels/north/trailPaths.json') },

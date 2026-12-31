@@ -1,0 +1,108 @@
+{
+ "reviews": {
+  "huckleberry-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    40.96,
+    13.18
+   ]
+  },
+  "high-plains": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Named on the map with no line drawn: marker at its name",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    35.53,
+    17.48
+   ]
+  },
+  "tamarack-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    42.35,
+    19.94
+   ]
+  },
+  "deputy": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    48.84,
+    20.07
+   ]
+  },
+  "goat-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    67.81,
+    20.46
+   ]
+  },
+  "funks-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    59.32,
+    29.97
+   ]
+  },
+  "south-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    39.27,
+    30.15
+   ]
+  },
+  "northern-delight": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    67.35,
+    43.15
+   ]
+  }
+ }
+}

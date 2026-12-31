@@ -1,0 +1,414 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bandito": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "BANDITO",
+   "note": "its group"
+  },
+  "being-there": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "BEING THERE",
+   "note": "its group"
+  },
+  "drifter": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "DRIFTER",
+   "note": "its group"
+  },
+  "easy-out": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "EASY OUT",
+   "note": "its group"
+  },
+  "harkers-highway": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "HARKERS HIGHWAY",
+   "note": "its group"
+  },
+  "high-noon": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "HIGH NOON",
+   "note": "its group"
+  },
+  "high-plains": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "HIGH PLAINS",
+   "note": "its group"
+  },
+  "huckleberry-ridge": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY RIDGE",
+   "note": "its group"
+  },
+  "ok-corral": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "OK CORRAL",
+   "note": "its group"
+  },
+  "outlaw": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "OUTLAW",
+   "note": "its group"
+  },
+  "sheriff": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "SHERIFF",
+   "note": "its group"
+  },
+  "show-girl": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SHOW GIRL",
+   "note": "its group"
+  },
+  "showdown": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SHOWDOWN",
+   "note": "its group"
+  },
+  "side-show": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SIDE SHOW",
+   "note": "its group"
+  },
+  "skyline-traverse-north": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SKYLINE TRAVERSE NORTH",
+   "note": "its group"
+  },
+  "skyline-traverse-south": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SKYLINE TRAVERSE SOUTH",
+   "note": "its group"
+  },
+  "blazing-saddle": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "BLAZING SADDLE",
+   "note": "its group"
+  },
+  "cinch-fork": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "CINCH FORK",
+   "note": "its group"
+  },
+  "cinch-traverse": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "CINCH TRAVERSE",
+   "note": "its group"
+  },
+  "desperado": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "DESPERADO",
+   "note": "its group"
+  },
+  "full-house": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "FULL HOUSE",
+   "note": "its group"
+  },
+  "gambler": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "GAMBLER",
+   "note": "its group"
+  },
+  "gambler-glades": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GAMBLER GLADES",
+   "note": "its group"
+  },
+  "haavys-dream": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "HAAVY'S DREAM",
+   "note": "its group"
+  },
+  "high-rustler": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "HIGH RUSTLER",
+   "note": "its group"
+  },
+  "lone-star": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LONE STAR",
+   "note": "its group"
+  },
+  "minus-one": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MINUS ONE",
+   "note": "its group"
+  },
+  "minus-two": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MINUS TWO",
+   "note": "its group"
+  },
+  "murphys-law": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "MURPHY'S LAW",
+   "note": "its group"
+  },
+  "saddle-up": {
+   "polylines": [
+    9,
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SADDLE UP",
+   "note": "its group"
+  },
+  "zero": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "ZERO",
+   "note": "its group"
+  },
+  "bears-paw": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "BEAR'S PAW",
+   "note": "its group"
+  },
+  "giddy-up": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "GIDDY UP",
+   "note": "its group"
+  },
+  "maverick": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "MAVERICK",
+   "note": "its group"
+  },
+  "mountainside-road": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "MOUNTAINSIDE ROAD",
+   "note": "its group"
+  },
+  "mustang-glades": {
+   "noLine": true,
+   "label": [
+    18.54,
+    88.24
+   ],
+   "confidence": "high"
+  },
+  "jelly-roll": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "JELLY ROLL",
+   "note": "its group"
+  },
+  "north-road": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "NORTH ROAD",
+   "note": "its group"
+  },
+  "sun-down": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "SUN DOWN",
+   "note": "its group"
+  },
+  "the-burn": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "THE BURN",
+   "note": "its group"
+  },
+  "trapper": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "TRAPPER",
+   "note": "its group"
+  },
+  "almost-perfect": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "ALMOST PERFECT",
+   "note": "its group"
+  },
+  "ambush-glades": {
+   "noLine": true,
+   "label": [
+    47.17,
+    91.99
+   ],
+   "confidence": "high"
+  },
+  "buffalo-flats": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO FLATS",
+   "note": "its group"
+  },
+  "ghost-rider-glades": {
+   "noLine": true,
+   "label": [
+    32.03,
+    89.62
+   ],
+   "confidence": "high"
+  },
+  "lone-ranger": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "LONE RANGER",
+   "note": "its group"
+  },
+  "outrider": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "OUTRIDER",
+   "note": "its group"
+  },
+  "pony-express": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "PONY EXPRESS",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "stagecoach-alley": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "STAGECOACH ALLEY",
+   "note": "its group"
+  },
+  "tumbleweed": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "TUMBLEWEED",
+   "note": "its group"
+  }
+ }
+}

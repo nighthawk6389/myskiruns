@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-four resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-five resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -381,7 +381,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-four resorts settled, so the next ones come out alike:
+What the seventy-five resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -790,6 +790,7 @@ give the same.
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Lake Louise](#lake-louise) | two JPEGs of about 1,900 px, the front and the back; every run a number in its symbol, and the resort's own numbered run list | the map read on numbered crops (`names.py`), the lines routed; two panels | `regen.sh` | small images with numbered runs and a list to check them against |
+| [Castle Mountain](#castle-mountain) | two 7200 px JPEGs of two aerial photographs each, lines 5 to 14 px wide, two photographs partly dimmed | SilverStar's reading and routing at the images' own size | `prepare.py`, `check_lines.py`, `snow_report.py` | a colour's dimmed tone needs its own ink; one line with two names cut by the master plan's heights |
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
 | [Bromont](#bromont) | one PDF of two paintings and a summit inset: strokes, names as text, every run numbered in its symbol and in a key; the resort's report | `prepare.py` reads the white numbers in the symbols, `GROUPED`, `ON_CIRCLE`, `MATCH_ENDS`; pointed names kept to check the numbers (`check_lines.py`) | `regen.sh` | runs numbered in their symbols, their names in gaps of their lines or at the end of a pointer |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
@@ -3454,6 +3455,35 @@ resort's run list (Front Side, West Bowl, Back Bowls, Larch, Richardson's Ridge)
 - **Checked:** every overlay, on 4x tiles of the two maps (`overlay_tiles.py`); `check_lines.py`: no routed stretch off
   its ink but where a lift, a sign or a symbol covers it, each looked at on a crop; hover 443 of 443; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Castle Mountain
+
+123 trails (72 on the front, 52 in The Chutes, 40 at Huckleberry, 44 on Mount Haig; 60 of them on more than one) · Alberta ·
+four panels: Front Side, The Chutes, Huckleberry, Mount Haig · areas: the snow report's zones ·
+`tools/trailmap/resorts/castle-mountain/`.
+
+- **Source:** the 2025-26 maps "Gravenstafel Peak" and "Mount Haig" from skimap.org (maps 38072 and 38071), 7200 x 3600 px
+  JPEGs, SHA-256 checked. The resort's page (`https://www.skicastle.ca/wintermaps/`, uploaded October 2026) shows the same
+  two as 2048 x 1024. Each is two aerial photographs side by side, every line, symbol and name painted in: a panel per
+  photograph (`resort.PHOTO`), the title and legend cut off.
+- **Route (SilverStar's), at the photographs' own size.** Lines are 5 to 9 px wide, the red traverses 10 to 14 px, whose
+  cost needs a wider blur or the route wanders inside the line. The Chutes and Mount Haig are partly dimmed (terrain of the
+  other map): `INK` has each colour's dimmed tone too.
+- **Points read on overlapping crops:** a stretch read on two crops gives the same place twice, a few px apart, and the
+  route turns back on itself: `check_lines.py` finds these (`KINK`).
+- **Truth:** the snow report (`report.json`, 119 trails by zone): every rating agrees. Only on the map: Bowl Access, Coach,
+  Mid-Traverse, Mustang Glades, Stage; only there: Stage Coach. OpenStreetMap agrees with 96 of the 102 ratings it has.
+  The 2023 PDF of The Chutes (skimap.org map 28029) is the same photograph with the lines as strokes: the 31 runs both
+  editions draw are a median 0 to 1 px from it, 99% or more of each within 4 px.
+- **Ratings:** the symbols; the red traverses have none, and take the report's; the terrain parks have none anywhere.
+- **Where one run ends and the next begins:** `names.py` lists each decision. Wammy and Ugly Face are one unbroken line
+  with two names: the resort's 2026 master plan (skimap.org map 45435) has a table of runs with their top and bottom
+  heights, which puts the change about halfway.
+- **Two runs under one name:** Skyline Traverse South and North, as the report has them.
+- **Heights:** the lifts' tops from the master plan's lift table; The Chutes' is the highest run's top.
+- **Rebuild:** `tools/trailmap/resorts/castle-mountain/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on 1.5x tiles of the four photographs (`overlay_tiles.py`); `check_lines.py`: off the ink only
+  under lifts and other runs' names; hover 200/200, 148/148, 114/114 and 122/122; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Mont-Tremblant
 

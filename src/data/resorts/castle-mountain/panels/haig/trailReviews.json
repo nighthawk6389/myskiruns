@@ -1,0 +1,43 @@
+{
+ "reviews": {
+  "haig-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:48.000Z",
+   "by": "claude",
+   "labelAt": [
+    35.84,
+    39.53
+   ]
+  },
+  "whitebark-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:48.000Z",
+   "by": "claude",
+   "labelAt": [
+    44.36,
+    42.76
+   ]
+  },
+  "paradise": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:48.000Z",
+   "by": "claude",
+   "labelAt": [
+    19.65,
+    78.34
+   ]
+  }
+ }
+}

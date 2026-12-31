@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "cinch-sluffs": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name on the slope, with no line drawn: marker at the symbol",
+   "at": "2026-12-31T00:32:47.000Z",
+   "by": "claude",
+   "labelAt": [
+    53.94,
+    65.63
+   ]
+  }
+ }
+}

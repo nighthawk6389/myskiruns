@@ -1,0 +1,317 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "being-there": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "BEING THERE",
+   "note": "its group"
+  },
+  "drifter": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "DRIFTER",
+   "note": "its group"
+  },
+  "easy-out": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "EASY OUT",
+   "note": "its group"
+  },
+  "cinch-fork": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "CINCH FORK",
+   "note": "its group"
+  },
+  "cinch-traverse": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "CINCH TRAVERSE",
+   "note": "its group"
+  },
+  "giddy-up": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "GIDDY UP",
+   "note": "its group"
+  },
+  "mountainside-road": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MOUNTAINSIDE ROAD",
+   "note": "its group"
+  },
+  "mustang-glades": {
+   "noLine": true,
+   "label": [
+    21.93,
+    19.98
+   ],
+   "confidence": "high"
+  },
+  "skidaddle-traverse": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "SKIDADDLE TRAVERSE",
+   "note": "its group"
+  },
+  "centre": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "CENTRE",
+   "note": "its group"
+  },
+  "dawn": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "DAWN",
+   "note": "its group"
+  },
+  "dusk": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "DUSK",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "jelly-roll": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "JELLY ROLL",
+   "note": "its group"
+  },
+  "mouse-trap": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "MOUSE TRAP",
+   "note": "its group"
+  },
+  "outrigger": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "OUTRIGGER",
+   "note": "its group"
+  },
+  "sun-down": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SUN DOWN",
+   "note": "its group"
+  },
+  "sun-up": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "SUN UP",
+   "note": "its group"
+  },
+  "trapper": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "TRAPPER",
+   "note": "its group"
+  },
+  "twilight": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "TWILIGHT",
+   "note": "its group"
+  },
+  "whiskey-jack": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "WHISKEY JACK",
+   "note": "its group"
+  },
+  "almost-perfect": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "ALMOST PERFECT",
+   "note": "its group"
+  },
+  "ambush-glades": {
+   "noLine": true,
+   "label": [
+    17.71,
+    45.56
+   ],
+   "confidence": "high"
+  },
+  "buffalo-flats": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO FLATS",
+   "note": "its group"
+  },
+  "coach": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "COACH",
+   "note": "its group"
+  },
+  "ghost-rider-glades": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "GHOST RIDER GLADES",
+   "note": "its group"
+  },
+  "lone-ranger": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "LONE RANGER",
+   "note": "its group"
+  },
+  "outrider": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "OUTRIDER",
+   "note": "its group"
+  },
+  "pony-express": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "PONY EXPRESS",
+   "note": "its group"
+  },
+  "quick-draw": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "QUICK DRAW",
+   "note": "its group"
+  },
+  "round-up-traverse": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "ROUND-UP TRAVERSE",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "stage": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "STAGE",
+   "note": "its group"
+  },
+  "stagecoach-alley": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "STAGECOACH ALLEY",
+   "note": "its group"
+  },
+  "tumbleweed": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "TUMBLEWEED",
+   "note": "its group"
+  },
+  "tumbleweed-terrain-park": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "TUMBLEWEED TERRAIN PARK",
+   "note": "its group"
+  },
+  "flap-jack": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "FLAP JACK",
+   "note": "its group"
+  },
+  "jackalope": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "JACKALOPE",
+   "note": "its group"
+  },
+  "rabbit-flats": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "RABBIT FLATS",
+   "note": "its group"
+  }
+ }
+}
