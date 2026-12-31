@@ -1,4 +1,28 @@
-Campaign,Header,Snippet values
-Trail Maps - East,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
-Trail Maps - West,Destinations,Park City Mountain;Big Sky;Palisades Tahoe;Whistler Blackcomb;Deer Valley;Breckenridge;Vail;Steamboat;Mammoth Mountain;Snowbird
-Ski Run Tracker,Destinations,Vermont;New York;New Hampshire;Maine;Quebec;West Virginia;Michigan;Minnesota;Colorado;New Mexico
+Campaign,Ad group,Header,Snippet values
+Trail Maps,,Destinations,Park City Mountain;Big Sky;Palisades Tahoe;Whistler Blackcomb;Deer Valley;Breckenridge;Vail;Steamboat;Mammoth Mountain;Snowbird
+Ski Run Tracker,,Destinations,Vermont;New York;New Hampshire;Maine;Quebec;West Virginia;Michigan;Minnesota;Colorado;New Mexico
+Trail Maps,Killington,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Stowe,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Okemo,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Sugarbush,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Jay Peak,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Whiteface,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Hunter Mountain,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Attitash,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Wildcat Mountain,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Sunday River,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Sugarloaf,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Saddleback,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Bolton Valley,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Smugglers' Notch,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Mount Snow,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Stratton,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Snowshoe,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Mount Bohemia,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Lutsen Mountains,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Loon Mountain,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Bretton Woods,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Cannon Mountain,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Mont-Tremblant,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Bromont,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
+Trail Maps,Gore Mountain,Destinations,Mount Bohemia;Sugarloaf;Killington;Sugarbush;Sunday River;Okemo;Stowe;Bromont;Stratton;Mont-Tremblant
