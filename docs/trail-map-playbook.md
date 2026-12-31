@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's ninety-three resorts got their overlays, written so the next resort (or the next season of one of
+How the app's ninety-four resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the ninety-three resorts settled, so the next ones come out alike:
+What the ninety-four resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -805,6 +805,7 @@ give the same.
 | [Ski Santa Fe](#ski-santa-fe) | this season's PDF one flattened image; the 2019-20 vector PDF of the artwork: whole strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | a flattened map with an older vector export whose names are outlines |
 | [Angel Fire](#angel-fire) | this season's map an image; a vector PDF of the artwork two years older: whole strokes, names as text on bars in the run's colour | registration (recipe D); the lines changed since routed along the image's own | `prepare.py` (`Way`) | an image whose older PDF differs in some lines |
 | [Red Mountain](#red-mountain) | a PDF of three flattened paintings that show the same mountain from the front, the south and the north; a third of the runs on more than one | SilverStar's reading and routing; a run has its line on every painting that draws it, and a marker on one that only names it | `prepare.py` (`XREF`), `MARK_ON_EACH`, `MARK_DRAWN`, `check_lines.py` (`KINK`) | a map whose insets show the main map's runs again |
+| [Whitewater](#whitewater) | two PNGs of aerial photographs, every line and every name label in one of three exact inks, the labels laid on the lines | lines and labels by their ink, a label's middle line a part of its run; `join_names.py`; four panels | `lines.py`, `names.py`, `check_lines.py` | names on pills of the line's own colour; a photograph with shadows as black as the ink |
 | [Mount Bohemia](#mount-bohemia) | four JPEGs (6200 px wide) of white slopes between trees, no line drawn, each run's name printed over the snow | points read down the middle of every slope on grid crops, joined straight and smoothed; no tracer, as the names hide what it would follow | `names.py` (`READING`), `prepare.py`, `check_lines.py` (`OFF`, `KINK`) | a map of painted slopes without lines whose names cover them |
 | [Granite Peak](#granite-peak) | one vector PDF: strokes broken for their names, outlined letters; terrain parks orange, fun slopes teal | Purgatory's: read by number, joined through the names | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a run that changes its colour; every line checked against the resort's interactive map |
 | [Lutsen Mountains](#lutsen-mountains) | two vector PDFs, a painting each: 1.5 and 2 pt strokes broken for their names, letters as outlines, glades in brown | strokes and glyphs, auto-match, a dozen pieces a map read on crops | `prepare.py`, `mountain_report.py` | the same mountain drawn from both sides, its runs named on one map only |
@@ -3651,6 +3652,32 @@ lifts' · `tools/trailmap/resorts/red-mountain/`.
 - **Checked:** every overlay on 3x to 5x tiles of the three maps (`overlay_tiles.py`); `check_lines.py`: off the ink only
   under lifts, names and symbols, no `KINK` but the hairpin the map draws; hover 206/206, 101/101 and 84/84; the app check; a rebuild from an
   empty work folder, byte for byte.
+
+## Whitewater
+
+119 trails (46 on Raven, 36 on Summit, 37 on Glory, 7 on the Short Side; six of them on more than one), twelve of them markers · British Columbia ·
+four panels: Raven, Summit, Glory, Short Side · areas: the three sides of the mountain, as on the resort's grooming page ·
+`tools/trailmap/resorts/whitewater/`.
+
+- **Source:** the 2026-27 map on the resort's own page (`https://whitewatermountainresort.com/trail-maps/`), two PNGs, not PDFs: 3600x5400 px with three aerial
+  photographs, each beside a printed list of its runs, and 6667x6667 px for the Short Side. skimap.org has the same files (maps 48860 and 48861). robots.txt asks
+  for ten seconds between requests. They are the newest and sharpest there.
+- **Lines and labels (`lines.py`):** every line and every label is flat ink: green 0,164,86, blue 45,165,222, black 2,3,4. A name is a pill of the ink with
+  white letters, laid on its line, so the pill's middle line is a part of the run too. The photographs have shadows as black as the ink: marks under 250 px
+  are dropped, then letters are filled as holes, pills found by opening, and side-by-side pills parted by the distance from their edge. What is left is thinned
+  to lines.
+- **Which piece is whose (`names.py`):** read on numbered tiles, line, label, line; a double diamond between a label and its line is bridged
+  (`join_names.py`). Two were settled by the 2019 edition: the black line that ends at the label "Summit Ski Way" is Dynamite's top (map 14792), and the lower
+  traverse under the Glory Chair is Backside Ski Way as well as the upper (map 14790).
+- **No line:** a name with no dash at its ends is a marker, at its two diamonds or just above the name. Jann's Gully, False Signal and the green Yankee Girl have short
+  dashes: lines.
+- **Names:** the printed lists'. Yankee Girl is there twice, green above and blue below: two trails of one name (`DISPLAY`). The label "Nickle & Dime" is a slip: the list and the grooming page
+  have "Nickel & Dime".
+- **Truth:** the resort counts 119 runs, 10 green, 34 blue, 56 black and 19 double black (`/faq/`): the same as here. Its grooming page (`report.json`,
+  `status_report.py`) lists 45, six runs in an upper and a lower part, every rating the same. OpenStreetMap has 90 of the names, every rating the same.
+- **Heights:** the tops of the Raven, Summit and Glory chairs, from `/faq/`.
+- **Checked:** every overlay on 1.5x tiles of the four photographs (`overlay_tiles.py`); `check_lines.py`: off the ink only where a run passes under a lift, a symbol or another run, and no
+  drawn line left over; hover 134/134, 88/88, 111/111 and 21/21; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Panorama
 

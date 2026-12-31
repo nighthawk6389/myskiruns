@@ -1075,6 +1075,19 @@ const RESORT_ADS = {
       'mountain bike', 'hiking', 'summer', 'tubing', 'skating', 'nordic', 'cross country', 'webcam', 'hotel', 'condo',
       'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
   },
+  whitewater: {
+    short: 'Whitewater',
+    path: 'Whitewater',
+    area: 'Raven, Summit & Glory',
+    // bare "whitewater" is rafting everywhere, a city in Wisconsin, a park and a canal: only with skiing or Nelson
+    names: ['whitewater ski resort', 'whitewater mountain resort', 'whitewater bc'],
+    keywords: [
+      ['whitewater ski map', 'phrase'],
+      ['nelson bc ski map', 'phrase'],
+    ],
+    negatives: ['rafting', 'raft', 'kayak', 'kayaking', 'canoe', 'river', 'rapids', 'wisconsin', 'uw', 'university', 'water park', 'preserve', 'canyon',
+      'hiking', 'biking', 'summer', 'nordic', 'cross country', 'webcam', 'hotel', 'lodging', 'real estate', 'jobs', 'weather', 'cookbook'],
+  },
   'red-mountain': {
     short: 'Red Mountain',
     path: 'Red-Mountain',

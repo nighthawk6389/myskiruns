@@ -1,0 +1,304 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "summit-ski-way": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SUMMIT SKI WAY",
+   "note": "its group"
+  },
+  "back-burner": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "BACK BURNER",
+   "note": "its group"
+  },
+  "backside": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "BACKSIDE",
+   "note": "its group"
+  },
+  "backside-bowl": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "BACKSIDE BOWL",
+   "note": "its group"
+  },
+  "backside-ski-out": {
+   "polylines": [
+    4,
+    5,
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BACKSIDE SKI OUT",
+   "note": "its group"
+  },
+  "backside-ski-way": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BACKSIDE SKI WAY",
+   "note": "its group"
+  },
+  "black-dog": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "BLACK DOG",
+   "note": "its group"
+  },
+  "bound-for-glory": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BOUND FOR GLORY",
+   "note": "its group"
+  },
+  "brake-line": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "BRAKE LINE",
+   "note": "its group"
+  },
+  "buckshot": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BUCKSHOT",
+   "note": "its group"
+  },
+  "claim-jumper": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CLAIM JUMPER",
+   "note": "its group"
+  },
+  "copper-corner": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "COPPER CORNER",
+   "note": "its group"
+  },
+  "det-cord": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "DET CORD",
+   "note": "its group"
+  },
+  "faceplant": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "FACEPLANT",
+   "note": "its group"
+  },
+  "fuse": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "FUSE",
+   "note": "its group"
+  },
+  "giddy-up-gully": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "GIDDY UP GULLY",
+   "note": "its group"
+  },
+  "glory-ski-way": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "GLORY SKI WAY",
+   "note": "its group"
+  },
+  "gnarl-factor": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "GNARL FACTOR",
+   "note": "its group"
+  },
+  "golddigger": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "GOLDDIGGER",
+   "note": "its group"
+  },
+  "gus-bus-gully": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "GUS BUS GULLY",
+   "note": "its group"
+  },
+  "jack-leg": {
+   "polylines": [
+    22,
+    23
+   ],
+   "confidence": "high",
+   "mapName": "JACK LEG",
+   "note": "its group"
+  },
+  "jack-leg-glades": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "JACK LEG GLADES",
+   "note": "its group"
+  },
+  "knee-deep-glades": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "KNEE DEEP GLADES",
+   "note": "its group"
+  },
+  "leave-some": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LEAVE SOME",
+   "note": "its group"
+  },
+  "lower-jack-leg-glades": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "LOWER JACK LEG GLADES",
+   "note": "its group"
+  },
+  "morning-glory": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "MORNING GLORY",
+   "note": "its group"
+  },
+  "nickel-dime": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "NICKEL & DIME",
+   "note": "its group"
+  },
+  "old-growth-glades": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "OLD GROWTH GLADES",
+   "note": "its group"
+  },
+  "ramble-on": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "RAMBLE ON",
+   "note": "its group"
+  },
+  "ramble-on-glades": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "RAMBLE ON GLADES",
+   "note": "its group"
+  },
+  "shrine-ski-way": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SHRINE SKI WAY",
+   "note": "its group"
+  },
+  "silverline": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "SILVERLINE",
+   "note": "its group"
+  },
+  "single-malt": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "SINGLE MALT",
+   "note": "its group"
+  },
+  "tailings": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "TAILINGS",
+   "note": "its group"
+  },
+  "take-some": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "TAKE SOME",
+   "note": "its group"
+  },
+  "trash-glades": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "TRASH GLADES",
+   "note": "its group"
+  },
+  "trash-traverse": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "TRASH TRAVERSE",
+   "note": "its group"
+  }
+ }
+}

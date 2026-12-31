@@ -1,0 +1,10 @@
+// Whitewater Mountain Resort (Nelson, British Columbia), from its 2026-27 trail map,
+// two images on its own site: three aerial photographs with their runs drawn on them
+// (Raven, Summit, Glory) and a larger one of the Short Side, a panel each. The lines
+// are the map's own, found by their inks. Names and ratings are the map's printed
+// lists beside the photographs: 119 runs, as many and in the same ratings as the
+// resort counts itself (10 green, 34 blue, 56 black, 19 double black). Yankee Girl is
+// listed twice, green above and blue below: two trails of one name. A run on two
+// photographs is one trail. A name written on a slope with no line is a marker. Areas
+// are the three sides, as on the resort's lift and grooming page, their tops the
+// resort's own. x/y/baseY/width are unused layout fields.

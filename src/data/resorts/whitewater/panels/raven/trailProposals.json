@@ -1,0 +1,373 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "base-area-ski-way": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BASE AREA SKI WAY",
+   "note": "its group"
+  },
+  "booster": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BOOSTER",
+   "note": "its group"
+  },
+  "canadian-belle": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "CANADIAN BELLE",
+   "note": "its group"
+  },
+  "concentrator-trees": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "CONCENTRATOR TREES",
+   "note": "its group"
+  },
+  "crystal-ski-way": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "CRYSTAL SKI WAY",
+   "note": "its group"
+  },
+  "fall-line": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "FALL LINE",
+   "note": "its group"
+  },
+  "false-signal": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "FALSE SIGNAL",
+   "note": "its group"
+  },
+  "goat-trees": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "GOAT TREES",
+   "note": "its group"
+  },
+  "goats-corner": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "GOAT'S CORNER",
+   "note": "its group"
+  },
+  "goats-ski-out": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "GOAT'S SKI OUT",
+   "note": "its group"
+  },
+  "grizzly-glades": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY GLADES",
+   "note": "its group"
+  },
+  "hummingbird-ski-way": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "HUMMINGBIRD SKI WAY",
+   "note": "its group"
+  },
+  "hummingbird-trees": {
+   "noLine": true,
+   "label": [
+    5.67,
+    74.81
+   ],
+   "confidence": "high"
+  },
+  "jackpot": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "JACKPOT",
+   "note": "its group"
+  },
+  "janns-gully": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "JANN'S GULLY",
+   "note": "its group"
+  },
+  "kootenay-belle": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "KOOTENAY BELLE",
+   "note": "its group"
+  },
+  "kootenay-flats": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "KOOTENAY FLATS",
+   "note": "its group"
+  },
+  "little-mucker": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE MUCKER",
+   "note": "its group"
+  },
+  "lower-concentrator": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CONCENTRATOR",
+   "note": "its group"
+  },
+  "lower-goats": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GOAT'S",
+   "note": "its group"
+  },
+  "lower-goats-ski-way": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GOAT'S SKI WAY",
+   "note": "its group"
+  },
+  "lower-huckleberry-trail": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HUCKLEBERRY TRAIL",
+   "note": "its group"
+  },
+  "lower-sluice-box": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SLUICE BOX",
+   "note": "its group"
+  },
+  "monkey-trees": {
+   "noLine": true,
+   "label": [
+    73.29,
+    48.67
+   ],
+   "confidence": "high"
+  },
+  "nugget": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "NUGGET",
+   "note": "its group"
+  },
+  "nugget-trees": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "NUGGET TREES",
+   "note": "its group"
+  },
+  "racers-line": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "RACER'S LINE",
+   "note": "its group"
+  },
+  "ravens-nest": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "RAVEN'S NEST",
+   "note": "its group"
+  },
+  "rockers": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "ROCKERS",
+   "note": "its group"
+  },
+  "secret-chutes": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SECRET CHUTES",
+   "note": "its group"
+  },
+  "silver-king-ski-way": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SILVER KING SKI WAY",
+   "note": "its group"
+  },
+  "silverledge": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SILVERLEDGE",
+   "note": "its group"
+  },
+  "tramline": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "TRAMLINE",
+   "note": "its group"
+  },
+  "tramline-trees": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "TRAMLINE TREES",
+   "note": "its group"
+  },
+  "trolley-tracks": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "TROLLEY TRACKS",
+   "note": "its group"
+  },
+  "upper-concentrator": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CONCENTRATOR",
+   "note": "its group"
+  },
+  "upper-goats": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GOAT'S",
+   "note": "its group"
+  },
+  "upper-goats-ski-way": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GOAT'S SKI WAY",
+   "note": "its group"
+  },
+  "upper-huckleberry-trail": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HUCKLEBERRY TRAIL",
+   "note": "its group"
+  },
+  "upper-sluice-box": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SLUICE BOX",
+   "note": "its group"
+  },
+  "white-queen-ski-way": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "WHITE QUEEN SKI WAY",
+   "note": "its group"
+  },
+  "whole-lotta-love": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "WHOLE LOTTA LOVE",
+   "note": "its group"
+  },
+  "worth-it": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "WORTH IT",
+   "note": "its group"
+  },
+  "yankee-girl": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "YANKEE GIRL",
+   "note": "its group"
+  },
+  "yankee-girl-blue": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "YANKEE GIRL (BLUE)",
+   "note": "its group"
+  },
+  "ymir-ski-way": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "YMIR SKI WAY",
+   "note": "its group"
+  }
+ }
+}

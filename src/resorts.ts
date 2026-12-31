@@ -293,6 +293,12 @@ export const RESORTS: ResortEntry[] = [
     { id: 'south', name: 'Granite South & Paradise', paths: () => import('./data/resorts/red-mountain/panels/south/trailPaths.json') },
     { id: 'north', name: 'Granite North', paths: () => import('./data/resorts/red-mountain/panels/north/trailPaths.json') },
   ], ['RED Mountain Resort', 'RED Resort', 'Rossland', 'Granite Mountain', 'Grey Mountain', 'Mount Kirkup', 'Topping Creek', 'Paradise', 'Monashees', 'Kootenays', 'Canada', 'BC']),
+  panels('whitewater', 'Whitewater', 'British Columbia', () => import('./data/resorts/whitewater/trails'), [
+    { id: 'raven', name: 'Raven', paths: () => import('./data/resorts/whitewater/panels/raven/trailPaths.json') },
+    { id: 'summit', name: 'Summit', paths: () => import('./data/resorts/whitewater/panels/summit/trailPaths.json') },
+    { id: 'glory', name: 'Glory', paths: () => import('./data/resorts/whitewater/panels/glory/trailPaths.json') },
+    { id: 'short-side', name: 'Short Side', paths: () => import('./data/resorts/whitewater/panels/short-side/trailPaths.json') },
+  ], ['Whitewater Mountain Resort', 'Whitewater Ski Resort', 'Ski Whitewater', 'Ymir', 'Silver King', 'Glory Ridge', 'Nelson', 'Selkirks', 'Kootenays', 'Canada', 'BC']),
   panels('panorama', 'Panorama', 'British Columbia', () => import('./data/resorts/panorama/trails'), [
     { id: 'main', name: 'Full map', paths: () => import('./data/resorts/panorama/panels/main/trailPaths.json') },
     { id: 'taynton-bowl', name: 'Taynton Bowl', paths: () => import('./data/resorts/panorama/panels/taynton-bowl/trailPaths.json') },

@@ -1,0 +1,229 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "a-shaft": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "A SHAFT",
+   "note": "its group"
+  },
+  "b-shaft": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "B SHAFT",
+   "note": "its group"
+  },
+  "blast": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "BLAST",
+   "note": "its group"
+  },
+  "blast-ski-way": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "BLAST SKI WAY",
+   "note": "its group"
+  },
+  "bonanza": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA",
+   "note": "its group"
+  },
+  "c-shaft": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "C SHAFT",
+   "note": "its group"
+  },
+  "catch-basin-ski-way": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "CATCH BASIN SKI WAY",
+   "note": "its group"
+  },
+  "diamond-drill": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "DIAMOND DRILL",
+   "note": "its group"
+  },
+  "diamond-glades": {
+   "noLine": true,
+   "label": [
+    78.33,
+    41.63
+   ],
+   "confidence": "high"
+  },
+  "dynamite": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "DYNAMITE",
+   "note": "its group"
+  },
+  "enchanted-forest": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "ENCHANTED FOREST",
+   "note": "its group"
+  },
+  "galena": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "GALENA",
+   "note": "its group"
+  },
+  "gold-pan": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "GOLD PAN",
+   "note": "its group"
+  },
+  "high-grade": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "HIGH GRADE",
+   "note": "its group"
+  },
+  "hummer": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "HUMMER",
+   "note": "its group"
+  },
+  "ignitor": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "IGNITOR",
+   "note": "its group"
+  },
+  "joker": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "JOKER",
+   "note": "its group"
+  },
+  "motherlode": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "MOTHERLODE",
+   "note": "its group"
+  },
+  "parking-lot-ski-way": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "PARKING LOT SKI WAY",
+   "note": "its group"
+  },
+  "paydirt": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "PAYDIRT",
+   "note": "its group"
+  },
+  "planet-dano": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "PLANET DANO",
+   "note": "its group"
+  },
+  "quicksilver-glades": {
+   "noLine": true,
+   "label": [
+    50.79,
+    47.7
+   ],
+   "confidence": "high"
+  },
+  "sleeper": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPER",
+   "note": "its group"
+  },
+  "sleeper-ski-way": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SLEEPER SKI WAY",
+   "note": "its group"
+  },
+  "stanger-steeps": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "STANGER STEEPS",
+   "note": "its group"
+  },
+  "summit-chair-ski-way": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SUMMIT CHAIR SKI WAY",
+   "note": "its group"
+  },
+  "summit-ski-way": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SUMMIT SKI WAY",
+   "note": "its group"
+  },
+  "backside-ski-out": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "BACKSIDE SKI OUT",
+   "note": "its group"
+  }
+ }
+}

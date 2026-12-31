@@ -1,0 +1,108 @@
+{
+ "reviews": {
+  "powder-keg-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name on the slope, with no line drawn: marker at its symbol, or above its name",
+   "at": "2026-12-31T17:23:58.000Z",
+   "by": "claude",
+   "labelAt": [
+    40.92,
+    29.26
+   ]
+  },
+  "glory-basin": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name on the slope, with no line drawn: marker at its symbol, or above its name",
+   "at": "2026-12-31T17:23:58.000Z",
+   "by": "claude",
+   "labelAt": [
+    72.42,
+    31.11
+   ]
+  },
+  "pipeline": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name on the slope, with no line drawn: marker at its symbol, or above its name",
+   "at": "2026-12-31T17:23:58.000Z",
+   "by": "claude",
+   "labelAt": [
+    12.42,
+    31.26
+   ]
+  },
+  "white-lightning": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name on the slope, with no line drawn: marker at its symbol, or above its name",
+   "at": "2026-12-31T17:23:58.000Z",
+   "by": "claude",
+   "labelAt": [
+    14.67,
+    32.59
+   ]
+  },
+  "catch-basin": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name on the slope, with no line drawn: marker at its symbol, or above its name",
+   "at": "2026-12-31T17:23:58.000Z",
+   "by": "claude",
+   "labelAt": [
+    17.42,
+    37.33
+   ]
+  },
+  "sproulers": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name on the slope, with no line drawn: marker at its symbol, or above its name",
+   "at": "2026-12-31T17:23:58.000Z",
+   "by": "claude",
+   "labelAt": [
+    84.75,
+    40.15
+   ]
+  },
+  "kubas-corners": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name on the slope, with no line drawn: marker at its symbol, or above its name",
+   "at": "2026-12-31T17:23:58.000Z",
+   "by": "claude",
+   "labelAt": [
+    91.92,
+    43.04
+   ]
+  },
+  "terra-ratta": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name on the slope, with no line drawn: marker at its symbol, or above its name",
+   "at": "2026-12-31T17:25:58.000Z",
+   "by": "claude",
+   "labelAt": [
+    60.96,
+    47.63
+   ]
+  }
+ }
+}

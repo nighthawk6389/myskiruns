@@ -1,0 +1,61 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "air-puppy": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "AIR PUPPY",
+   "note": "its group"
+  },
+  "backside-ski-out": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BACKSIDE SKI OUT",
+   "note": "its group"
+  },
+  "black-dog": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BLACK DOG",
+   "note": "its group"
+  },
+  "gnarl-factor": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "GNARL FACTOR",
+   "note": "its group"
+  },
+  "gus-bus-gully": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "GUS BUS GULLY",
+   "note": "its group"
+  },
+  "short-side": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SHORT SIDE",
+   "note": "its group"
+  },
+  "shrine-ski-way": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SHRINE SKI WAY",
+   "note": "its group"
+  }
+ }
+}
