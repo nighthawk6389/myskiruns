@@ -1,0 +1,307 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "big-bunny": {
+   "polylines": [
+    23,
+    24,
+    64
+   ],
+   "confidence": "high",
+   "mapName": "BIG BUNNY",
+   "note": "end of Big Bunny | symbol of Big Bunny | along its printed name"
+  },
+  "chick-a-dee": {
+   "polylines": [
+    20,
+    21,
+    22,
+    71,
+    81
+   ],
+   "confidence": "high",
+   "mapName": "CHICK-A-DEE",
+   "note": "end of Chick-A-Dee | symbol of Chick-A-Dee | along its printed name"
+  },
+  "flapjack": {
+   "polylines": [
+    25,
+    26,
+    78
+   ],
+   "confidence": "high",
+   "mapName": "FLAPJACK",
+   "note": "end of Flapjack | symbol of Flapjack | along its printed name"
+  },
+  "karens-corner": {
+   "polylines": [
+    31,
+    32,
+    49,
+    82
+   ],
+   "confidence": "high",
+   "mapName": "KAREN'S CORNER",
+   "note": "end of Karen's Corner | symbol of Karen's Corner | checked on a crop | along its printed name"
+  },
+  "mollys-folly": {
+   "noLine": true,
+   "label": [
+    19.26,
+    32.16
+   ],
+   "confidence": "high"
+  },
+  "tonys-tango": {
+   "polylines": [
+    18,
+    19,
+    55,
+    69
+   ],
+   "confidence": "high",
+   "mapName": "TONY'S TANGO",
+   "note": "end of Tony's Tango | symbol of Tony's Tango | checked on a crop | along its printed name"
+  },
+  "ullr": {
+   "polylines": [
+    29,
+    30,
+    72
+   ],
+   "confidence": "high",
+   "mapName": "ULLR",
+   "note": "end of Ullr | symbol of Ullr | along its printed name"
+  },
+  "ullr-headwall": {
+   "polylines": [
+    27,
+    28,
+    80
+   ],
+   "confidence": "high",
+   "mapName": "ULLR HEADWALL",
+   "note": "end of Ullr Headwall | symbol of Ullr Headwall | along its printed name"
+  },
+  "brule": {
+   "polylines": [
+    11,
+    12,
+    56,
+    57,
+    58,
+    59,
+    60,
+    83,
+    88
+   ],
+   "confidence": "high",
+   "mapName": "BRULE",
+   "note": "end of Brule | symbol of Brule | checked on a crop | along its printed name | traced along the drawn line"
+  },
+  "carolines-challenge": {
+   "polylines": [
+    39,
+    53,
+    54,
+    73
+   ],
+   "confidence": "high",
+   "mapName": "CAROLINE'S CHALLENGE",
+   "note": "end of Caroline's Challenge | symbol of Caroline's Challenge | checked on a crop | along its printed name"
+  },
+  "charlottes-web": {
+   "noLine": true,
+   "label": [
+    51.27,
+    30.92
+   ],
+   "confidence": "high"
+  },
+  "chris-couloir": {
+   "polylines": [
+    33,
+    34,
+    61
+   ],
+   "confidence": "high",
+   "mapName": "CHRIS' COULOIR",
+   "note": "end of Chris' Couloir | symbol of Chris' Couloir | along its printed name"
+  },
+  "cliff-run": {
+   "polylines": [
+    35,
+    36,
+    63
+   ],
+   "confidence": "high",
+   "mapName": "CLIFF RUN",
+   "note": "end of Cliff Run | symbol of Cliff Run | along its printed name"
+  },
+  "dipsy-doodle": {
+   "noLine": true,
+   "label": [
+    49.14,
+    25.76
+   ],
+   "confidence": "high"
+  },
+  "experts-cutoff": {
+   "polylines": [
+    46,
+    47,
+    74
+   ],
+   "confidence": "high",
+   "mapName": "EXPERT'S CUTOFF",
+   "note": "end of Expert's Cutoff | symbol of Expert's Cutoff | along its printed name"
+  },
+  "georges-run": {
+   "polylines": [
+    37,
+    38,
+    66
+   ],
+   "confidence": "high",
+   "mapName": "GEORGE'S RUN",
+   "note": "end of George's Run | symbol of George's Run | along its printed name"
+  },
+  "koo-koo": {
+   "polylines": [
+    40,
+    41,
+    70
+   ],
+   "confidence": "high",
+   "mapName": "KOO KOO",
+   "note": "end of Koo Koo | symbol of Koo Koo | along its printed name"
+  },
+  "lift-line": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "LIFT LINE",
+   "note": "checked on a crop"
+  },
+  "lodge-run": {
+   "polylines": [
+    15,
+    16,
+    17,
+    75,
+    79
+   ],
+   "confidence": "high",
+   "mapName": "LODGE RUN",
+   "note": "end of Lodge Run | symbol of Lodge Run | along its printed name"
+  },
+  "lower-bridge-run": {
+   "polylines": [
+    2,
+    85
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BRIDGE RUN",
+   "note": "end of Lower Bridge Run | along its printed name"
+  },
+  "lower-hari-kari": {
+   "polylines": [
+    42,
+    76
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HARI KARI",
+   "note": "end of Lower Hari Kari | along its printed name"
+  },
+  "mogen": {
+   "polylines": [
+    0,
+    1,
+    62
+   ],
+   "confidence": "high",
+   "mapName": "MOGEN",
+   "note": "end of Mogen | symbol of Mogen | along its printed name"
+  },
+  "moose-access": {
+   "polylines": [
+    13,
+    14,
+    86
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE ACCESS",
+   "note": "end of Moose Access | symbol of Moose Access | along its printed name"
+  },
+  "raven": {
+   "polylines": [
+    48,
+    52,
+    67
+   ],
+   "confidence": "high",
+   "mapName": "RAVEN",
+   "note": "end of Raven | symbol of Raven | along its printed name"
+  },
+  "river-run": {
+   "polylines": [
+    8,
+    9,
+    84
+   ],
+   "confidence": "high",
+   "mapName": "RIVER RUN",
+   "note": "end of River Run | symbol of River Run | along its printed name"
+  },
+  "shortshot": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SHORTSHOT",
+   "note": "checked on a crop"
+  },
+  "split-rock": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "SPLIT ROCK",
+   "note": "checked on a crop"
+  },
+  "timberjack": {
+   "polylines": [
+    6,
+    7,
+    50,
+    87
+   ],
+   "confidence": "high",
+   "mapName": "TIMBERJACK",
+   "note": "end of Timberjack | checked on a crop | along its printed name"
+  },
+  "upper-bridge-run": {
+   "polylines": [
+    3,
+    4,
+    5,
+    65,
+    77
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BRIDGE RUN",
+   "note": "end of Upper Bridge Run | symbol of Upper Bridge Run | along its printed name"
+  },
+  "upper-hari-kari": {
+   "polylines": [
+    43,
+    44,
+    68
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HARI KARI",
+   "note": "end of Upper Hari Kari | symbol of Upper Hari Kari | along its printed name"
+  }
+ }
+}

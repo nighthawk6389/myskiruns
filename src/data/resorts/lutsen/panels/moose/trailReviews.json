@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "first-cut": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A short cut between Moose Meadows and Moose Glade, no line: marker at the name",
+   "at": "2026-12-30T23:59:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    35.62,
+    37.39
+   ]
+  }
+ }
+}

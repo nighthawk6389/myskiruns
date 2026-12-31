@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-two resorts got their overlays, written so the next resort (or the next season of one of
+How the app's seventy-three resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -376,7 +376,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-two resorts settled, so the next ones come out alike:
+What the seventy-three resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -778,6 +778,7 @@ give the same.
 | [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
 | [Red Mountain](#red-mountain) | a PDF of three flattened paintings that show the same mountain from the front, the south and the north; a third of the runs on more than one | SilverStar's reading and routing; a run has its line on every painting that draws it, and a marker on one that only names it | `prepare.py` (`XREF`), `MARK_ON_EACH`, `MARK_DRAWN`, `check_lines.py` (`KINK`) | a map whose insets show the main map's runs again |
 | [Mount Bohemia](#mount-bohemia) | four JPEGs (6200 px wide) of white slopes between trees, no line drawn, each run's name printed over the snow | points read down the middle of every slope on grid crops, joined straight and smoothed; no tracer, as the names hide what it would follow | `names.py` (`READING`), `prepare.py`, `check_lines.py` (`OFF`, `KINK`) | a map of painted slopes without lines whose names cover them |
+| [Lutsen Mountains](#lutsen-mountains) | two vector PDFs, a painting each: 1.5 and 2 pt strokes broken for their names, letters as outlines, glades in brown | strokes and glyphs, auto-match, a dozen pieces a map read on crops | `prepare.py`, `mountain_report.py` | the same mountain drawn from both sides, its runs named on one map only |
 | [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
@@ -2730,6 +2731,34 @@ Voodoo's two peaks · `tools/trailmap/resorts/mount-bohemia/`.
 - **Rebuild:** `tools/trailmap/resorts/mount-bohemia/regen.sh` (`IMAGES=1` for the images).
 - **Checked:** every overlay on tiles of the four maps (`overlay_tiles.py`), and every stretch `OFF` lists on closer crops;
   hover 538/538; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Lutsen Mountains
+
+85 trails (32 on the Ullr and Eagle map, 63 on the Moose and Mystery one, 10 on both) · Minnesota · two panels: Ullr &
+Eagle, Moose & Mystery · areas: the report's four mountains · `tools/trailmap/resorts/lutsen/`.
+
+- **Source:** the two PDFs lutsen.com's trail map page links (exported September 2025, the maps it shows in the 2026-27
+  season), one page each, SHA-256 checked. The page also embeds an interactive map, not needed.
+- **Lines:** strokes in the runs' colours, 2 pt on the Ullr and Eagle map, 1.5 to 2 pt on the other, dashed on roads and
+  catwalks; Caribou Curve teal ("fun slope"), Timberjack orange. Lifts, the shuttle (purple) and closed areas (red) are
+  other colours. Each line breaks for its name, with the symbol at the name's upper end.
+- **Names:** outlined letters (`letters.json`), seeded from other resorts' same typeface; the gladed areas' brown slab
+  letters read on contact sheets. Spelled by the report: "Bridge Run" is its Upper Bridge Run, "George's" George's Run.
+  Names on two lines are in `TWO_LINE`; Middle Meadows, Lower Meadows and others are one line with a wide space, and need
+  their stretch.
+- **Ratings:** the symbols; Timberjack's is an orange park sign (the report: intermediate). The report differs on five:
+  Fall Line (map double black, report black), Moose Crossing, Valley Run, White Wolf and The Stash (map black, report blue).
+- **Truth:** the mountain report (`report.json`, 87 rows). Only there: Crosscut, Huff and Puff, Catwalk (Return to Eagle
+  Ridge); its Bull Run is the map's Upper and Lower. OpenStreetMap (`osm_check.py`) agrees with 77 of the 82 ratings it has.
+- **Whose a stretch is:** the Moose map draws Eagle Mountain's back without names: the outer line is Mogen, the inner Upper
+  Bridge Run (the other map, and OpenStreetMap's Mogen further east). "Easiest Way Down" is a dashed loop off Brule and
+  back, part of Brule's overlay. Second arms go to their run (Karen's Corner, Tony's Tango, Timberjack, Caroline's
+  Challenge, Cascade, Moose Glade, White Birch).
+- **No line:** Manitou Bowl, Fall Line, First Cut and the glades (markers); Highline, Sugar Maple and Dave's Glade have
+  one. Adrenaline and Freefall are cut slopes with no line: a stretch along each name.
+- **Rebuild:** `tools/trailmap/resorts/lutsen/regen.sh` (`IMAGES=1` for the images).
+- **Checked:** every overlay on tiles of both maps (`overlay_tiles.py`); hover 86/86 and 161/161; the app check; a rebuild from an
+  empty work folder, byte for byte.
 
 ## Loon
 

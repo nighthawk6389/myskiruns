@@ -28,10 +28,11 @@ const SITE = 'https://www.myskiruns.app/';
 // What the CSVs can't set (location option, AI Max, automatically created
 // assets, EU political ads) is set by hand: README.md, "Settings".
 
-const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Michigan', 'Quebec']);
+const EAST = new Set(['Vermont', 'New York', 'New Hampshire', 'Maine', 'West Virginia', 'Michigan', 'Minnesota',
+  'Quebec']);
 // states and provinces east to west, for lists in ads (others go last)
-const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'Quebec', 'West Virginia', 'Michigan', 'Colorado', 'New Mexico',
-  'Wyoming', 'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'Alberta', 'British Columbia'];
+const REGION_ORDER = ['Vermont', 'New York', 'New Hampshire', 'Maine', 'Quebec', 'West Virginia', 'Michigan', 'Minnesota', 'Colorado',
+  'New Mexico', 'Wyoming', 'Montana', 'Utah', 'Idaho', 'California', 'Oregon', 'Washington', 'Alberta', 'British Columbia'];
 
 // budget: dollars a day. West gets the most: it has over twice East's resorts
 const CAMPAIGNS = [
@@ -740,6 +741,19 @@ const RESORT_ADS = {
     // the Czech Bohemia, the summer, the spa and lodging, the webcams
     negatives: ['czech', 'prague', 'crystal', 'hiking', 'mountain bike', 'summer', 'spa', 'nordic', 'cabin', 'hostel', 'yurt',
       'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
+  lutsen: {
+    short: 'Lutsen',
+    path: 'Lutsen',
+    area: 'Moose to Eagle Mountain',
+    names: ['lutsen mountains', 'lutsen', 'lutsen ski resort'],
+    keywords: [
+      ['lutsen ski runs', 'phrase'],
+      ['minnesota ski trail map', 'phrase'],
+    ],
+    // the town on Lake Superior, its lodges, the summer: hiking, the alpine slide, golf, the snowmobile trails
+    negatives: ['hiking', 'superior hiking trail', 'mountain bike', 'alpine slide', 'snowmobile', 'summer', 'golf', 'lodge',
+      'cabin', 'condo', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
   'mt-hood-meadows': {
     short: 'Hood Meadows',

@@ -227,6 +227,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'little-boho', name: 'Little Boho', paths: () => import('./data/resorts/mount-bohemia/panels/little-boho/trailPaths.json') },
     { id: 'voodoo', name: 'Voodoo Mountain', paths: () => import('./data/resorts/mount-bohemia/panels/voodoo/trailPaths.json') },
   ], ['Mt. Bohemia', 'Boho', 'Haunted Valley', 'Middle Earth', 'Bear Den', 'Pirates Cove', 'Voodoo Mountain', 'Lac La Belle', 'Keweenaw', 'Upper Peninsula', 'Midwest', 'MI']),
+  panels('lutsen', 'Lutsen Mountains', 'Minnesota', () => import('./data/resorts/lutsen/trails'), [
+    { id: 'eagle', name: 'Ullr & Eagle', paths: () => import('./data/resorts/lutsen/panels/eagle/trailPaths.json') },
+    { id: 'moose', name: 'Moose & Mystery', paths: () => import('./data/resorts/lutsen/panels/moose/trailPaths.json') },
+  ], ['Lutsen', 'Eagle Mountain', 'Moose Mountain', 'Ullr Mountain', 'Mystery Mountain', 'Lake Superior', 'North Shore', 'Midwest', 'MN']),
   oneMap('mt-hood-meadows', 'Mt. Hood Meadows', 'Oregon', () => import('./data/resorts/mt-hood-meadows/trails'), () => import('./data/resorts/mt-hood-meadows/trailPaths.json'),
     ['Mount Hood Meadows', 'Mt. Hood', 'Heather Canyon', 'Hood River Meadows', 'Portland']),
   panels('stevens-pass', 'Stevens Pass', 'Washington', () => import('./data/resorts/stevens-pass/trails'), [

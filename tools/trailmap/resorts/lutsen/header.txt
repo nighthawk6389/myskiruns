@@ -1,0 +1,15 @@
+// Lutsen Mountains' trail maps (the season's two PDFs, September 2025): Ullr
+// and Eagle Mountains from one side, Moose and Mystery Mountains from the
+// other, a panel each; the runs around the base are on both. Runs are strokes
+// in their colours, broken for their names; the gladed areas are brown names
+// with a tree sign, most with no line. Eagle Mountain's back is drawn on the
+// Moose map without names: Mogen and Upper Bridge Run there are named from
+// the other map. Names are spelled as on the resort's report; "Bridge Run" on
+// the map is its Upper Bridge Run, "George's" its George's Run. Ratings are
+// the printed symbols (Timberjack's, an orange park sign, the report's). The
+// report rates five runs otherwise: Fall Line black, double black here, and
+// Moose Crossing, Valley Run, White Wolf and The Stash blue, black here. On
+// the report and not on the maps: Crosscut, Huff and Puff and the Catwalk
+// back to Eagle Ridge. Areas are the report's four mountains, each with its
+// height as printed.
+// x/y/baseY/width are unused layout fields.

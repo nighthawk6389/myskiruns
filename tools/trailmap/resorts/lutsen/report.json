@@ -1,0 +1,471 @@
+{
+ "_source": "Lutsen Mountains' mountain report (https://www.lutsen.com/mountain-info/mountain-report), fetched 2026-12-30: every run by mountain, sidecountry the gladed ones",
+ "trails": [
+  [
+   "Big Bunny",
+   "Ullr Mountain",
+   "Green"
+  ],
+  [
+   "Flapjack",
+   "Ullr Mountain",
+   "Green"
+  ],
+  [
+   "Karen's Corner",
+   "Ullr Mountain",
+   "Green"
+  ],
+  [
+   "Ullr",
+   "Ullr Mountain",
+   "Green"
+  ],
+  [
+   "Chick-A-Dee",
+   "Ullr Mountain",
+   "Blue"
+  ],
+  [
+   "Tony's Tango",
+   "Ullr Mountain",
+   "Blue"
+  ],
+  [
+   "Ullr Headwall",
+   "Ullr Mountain",
+   "Blue"
+  ],
+  [
+   "Molly's Folly",
+   "Ullr Mountain",
+   "Blue"
+  ],
+  [
+   "Catwalk (Return to Eagle Ridge)",
+   "Eagle Mountain",
+   "Green"
+  ],
+  [
+   "Brule",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Lodge Run",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Lower Bridge Run",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Mogen",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Moose Access",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "River Run",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Shortshot",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Timberjack",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Upper Bridge Run",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Caroline's Challenge",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Chris' Couloir",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Cliff Run",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Expert's Cutoff",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "George's Run",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Koo Koo",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Lower Hari Kari",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Manitou Bowl",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Raven",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Upper Hari Kari",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Split Rock",
+   "Eagle Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Charlotte's Web",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Dipsy Doodle",
+   "Eagle Mountain",
+   "Blue"
+  ],
+  [
+   "Fall Line",
+   "Eagle Mountain",
+   "Black"
+  ],
+  [
+   "Lift Line",
+   "Eagle Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Antler Alley",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Caribou",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Caribou Curve",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Caribou Return",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Caribou Sneak",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Cascade",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Coyote",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "First Cut",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Glade Access",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Holy Cow",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Lighthouse",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Lower Meadows",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Mark's Run",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Middle Meadows",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Moose Crossing",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Moose Glade",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Moose Meadows",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Ridgeline",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Second Cut",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Timberwolf",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Valley Run",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Bull Run",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Cougar",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Lower Grizzly",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Moose Drop",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Upper Grizzly",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Adrenaline",
+   "Moose Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Freefall",
+   "Moose Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Crosscut",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Highline",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Pup",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "The Stash",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "White Wolf",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Wolf Den",
+   "Moose Mountain",
+   "Blue"
+  ],
+  [
+   "Buckshot",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Line of Bull",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Lynx",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Moose Tracks",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Red Rider",
+   "Moose Mountain",
+   "Black"
+  ],
+  [
+   "Bear's Den",
+   "Moose Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Bobcat",
+   "Moose Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Cedar Ridge",
+   "Moose Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Huff and Puff",
+   "Moose Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Moose Maze",
+   "Moose Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Red Fox",
+   "Moose Mountain",
+   "DoubleBlack"
+  ],
+  [
+   "Log Chute",
+   "Mystery Mountain",
+   "Blue"
+  ],
+  [
+   "White Birch",
+   "Mystery Mountain",
+   "Blue"
+  ],
+  [
+   "Grouse Gully",
+   "Mystery Mountain",
+   "Blue"
+  ],
+  [
+   "Maple Glade",
+   "Mystery Mountain",
+   "Blue"
+  ],
+  [
+   "Sugar Maple",
+   "Mystery Mountain",
+   "Blue"
+  ],
+  [
+   "Tap",
+   "Mystery Mountain",
+   "Blue"
+  ],
+  [
+   "White Pine",
+   "Mystery Mountain",
+   "Blue"
+  ],
+  [
+   "Black Spruce",
+   "Mystery Mountain",
+   "Black"
+  ],
+  [
+   "Dave's Glade",
+   "Mystery Mountain",
+   "Black"
+  ]
+ ],
+ "sidecountry": [
+  "Molly's Folly",
+  "Charlotte's Web",
+  "Dipsy Doodle",
+  "Fall Line",
+  "Lift Line",
+  "Crosscut",
+  "Highline",
+  "Pup",
+  "The Stash",
+  "White Wolf",
+  "Wolf Den",
+  "Buckshot",
+  "Line of Bull",
+  "Lynx",
+  "Moose Tracks",
+  "Red Rider",
+  "Bear's Den",
+  "Bobcat",
+  "Cedar Ridge",
+  "Huff and Puff",
+  "Moose Maze",
+  "Red Fox",
+  "Grouse Gully",
+  "Maple Glade",
+  "Sugar Maple",
+  "Tap",
+  "White Pine",
+  "Black Spruce",
+  "Dave's Glade"
+ ]
+}

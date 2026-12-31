@@ -1,0 +1,597 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "flapjack": {
+   "polylines": [
+    96,
+    97,
+    143
+   ],
+   "confidence": "high",
+   "mapName": "FLAPJACK",
+   "note": "symbol of Flapjack | end of Flapjack | along its printed name"
+  },
+  "brule": {
+   "polylines": [
+    5,
+    89,
+    90,
+    91,
+    92,
+    141,
+    144
+   ],
+   "confidence": "high",
+   "mapName": "BRULE",
+   "note": "end of Brule | checked on a crop | along its printed name | traced along the drawn line"
+  },
+  "lodge-run": {
+   "polylines": [
+    83,
+    84,
+    142
+   ],
+   "confidence": "high",
+   "mapName": "LODGE RUN",
+   "note": "end of Lodge Run | symbol of Lodge Run | along its printed name"
+  },
+  "lower-bridge-run": {
+   "polylines": [
+    1,
+    140
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BRIDGE RUN",
+   "note": "end of Lower Bridge Run | along its printed name"
+  },
+  "mogen": {
+   "polylines": [
+    98
+   ],
+   "confidence": "high",
+   "mapName": "MOGEN",
+   "note": "checked on a crop"
+  },
+  "moose-access": {
+   "polylines": [
+    6,
+    7,
+    8,
+    9,
+    136,
+    138
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE ACCESS",
+   "note": "end of Moose Access | symbol of Moose Access | checked on a crop | along its printed name"
+  },
+  "river-run": {
+   "polylines": [
+    3,
+    4,
+    139
+   ],
+   "confidence": "high",
+   "mapName": "RIVER RUN",
+   "note": "symbol of River Run | end of River Run | along its printed name"
+  },
+  "shortshot": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SHORTSHOT",
+   "note": "end of Shortshot"
+  },
+  "timberjack": {
+   "polylines": [
+    85,
+    86,
+    137
+   ],
+   "confidence": "high",
+   "mapName": "TIMBERJACK",
+   "note": "end of Timberjack | along its printed name"
+  },
+  "upper-bridge-run": {
+   "polylines": [
+    0,
+    77
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BRIDGE RUN",
+   "note": "checked on a crop"
+  },
+  "adrenaline": {
+   "polylines": [
+    111
+   ],
+   "confidence": "high",
+   "mapName": "ADRENALINE",
+   "note": "along its printed name"
+  },
+  "antler-alley": {
+   "polylines": [
+    34,
+    35,
+    120
+   ],
+   "confidence": "high",
+   "mapName": "ANTLER ALLEY",
+   "note": "end of Antler Alley | symbol of Antler Alley | along its printed name"
+  },
+  "bears-den": {
+   "noLine": true,
+   "label": [
+    44.45,
+    44.92
+   ],
+   "confidence": "high"
+  },
+  "bobcat": {
+   "noLine": true,
+   "label": [
+    32.02,
+    44.59
+   ],
+   "confidence": "high"
+  },
+  "buckshot": {
+   "noLine": true,
+   "label": [
+    43.16,
+    29.11
+   ],
+   "confidence": "high"
+  },
+  "caribou": {
+   "polylines": [
+    28,
+    29,
+    30,
+    106,
+    130
+   ],
+   "confidence": "high",
+   "mapName": "CARIBOU",
+   "note": "end of Caribou | symbol of Caribou | along its printed name"
+  },
+  "caribou-curve": {
+   "polylines": [
+    36,
+    37,
+    102
+   ],
+   "confidence": "high",
+   "mapName": "CARIBOU CURVE",
+   "note": "end of Caribou Curve | symbol of Caribou Curve | along its printed name"
+  },
+  "caribou-return": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "CARIBOU RETURN",
+   "note": "checked on a crop"
+  },
+  "caribou-sneak": {
+   "polylines": [
+    31,
+    32,
+    131
+   ],
+   "confidence": "high",
+   "mapName": "CARIBOU SNEAK",
+   "note": "end of Caribou Sneak | symbol of Caribou Sneak | along its printed name"
+  },
+  "cascade": {
+   "polylines": [
+    20,
+    21,
+    82,
+    108
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "end of Cascade | checked on a crop | symbol of Cascade | along its printed name"
+  },
+  "cedar-ridge": {
+   "noLine": true,
+   "label": [
+    49.35,
+    39.45
+   ],
+   "confidence": "high"
+  },
+  "cougar": {
+   "polylines": [
+    64,
+    65,
+    124
+   ],
+   "confidence": "high",
+   "mapName": "COUGAR",
+   "note": "end of Cougar | symbol of Cougar | along its printed name"
+  },
+  "coyote": {
+   "polylines": [
+    25,
+    26,
+    27,
+    117,
+    125
+   ],
+   "confidence": "high",
+   "mapName": "COYOTE",
+   "note": "end of Coyote | symbol of Coyote | along its printed name"
+  },
+  "freefall": {
+   "polylines": [
+    105
+   ],
+   "confidence": "high",
+   "mapName": "FREEFALL",
+   "note": "along its printed name"
+  },
+  "glade-access": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GLADE ACCESS",
+   "note": "checked on a crop"
+  },
+  "highline": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "HIGHLINE",
+   "note": "checked on a crop"
+  },
+  "holy-cow": {
+   "polylines": [
+    10,
+    11,
+    104
+   ],
+   "confidence": "high",
+   "mapName": "HOLY COW",
+   "note": "end of Holy Cow | symbol of Holy Cow | along its printed name"
+  },
+  "lighthouse": {
+   "polylines": [
+    22,
+    23,
+    99
+   ],
+   "confidence": "high",
+   "mapName": "LIGHTHOUSE",
+   "note": "symbol of Lighthouse | end of Lighthouse | along its printed name"
+  },
+  "line-of-bull": {
+   "polylines": [
+    62,
+    63,
+    109
+   ],
+   "confidence": "high",
+   "mapName": "LINE OF BULL",
+   "note": "end of Line of Bull | symbol of Line of Bull | along its printed name"
+  },
+  "lower-bull-run": {
+   "polylines": [
+    54,
+    55,
+    129
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BULL RUN",
+   "note": "end of Lower Bull Run | symbol of Lower Bull Run | along its printed name"
+  },
+  "lower-grizzly": {
+   "polylines": [
+    58,
+    59,
+    133
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GRIZZLY",
+   "note": "end of Lower Grizzly | symbol of Lower Grizzly | along its printed name"
+  },
+  "lower-meadows": {
+   "polylines": [
+    16,
+    134
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MEADOWS",
+   "note": "end of Lower Meadows | along its printed name"
+  },
+  "lynx": {
+   "noLine": true,
+   "label": [
+    47.23,
+    30.47
+   ],
+   "confidence": "high"
+  },
+  "marks-run": {
+   "polylines": [
+    49,
+    50,
+    113
+   ],
+   "confidence": "high",
+   "mapName": "MARK'S RUN",
+   "note": "end of Mark's Run | symbol of Mark's Run | along its printed name"
+  },
+  "middle-meadows": {
+   "polylines": [
+    17,
+    121
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE MEADOWS",
+   "note": "end of Middle Meadows | along its printed name"
+  },
+  "moose-crossing": {
+   "polylines": [
+    80,
+    81,
+    122
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE CROSSING",
+   "note": "end of Moose Crossing | symbol of Moose Crossing | along its printed name"
+  },
+  "moose-drop": {
+   "polylines": [
+    56,
+    57,
+    132
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE DROP",
+   "note": "end of Moose Drop | symbol of Moose Drop | along its printed name"
+  },
+  "moose-glade": {
+   "polylines": [
+    51,
+    52,
+    53,
+    88,
+    112,
+    123
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE GLADE",
+   "note": "end of Moose Glade | checked on a crop | along its printed name"
+  },
+  "moose-maze": {
+   "noLine": true,
+   "label": [
+    46.68,
+    46.39
+   ],
+   "confidence": "high"
+  },
+  "moose-meadows": {
+   "polylines": [
+    18,
+    19,
+    107
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE MEADOWS",
+   "note": "end of Moose Meadows | symbol of Moose Meadows | along its printed name"
+  },
+  "moose-tracks": {
+   "noLine": true,
+   "label": [
+    38.24,
+    36.04
+   ],
+   "confidence": "high"
+  },
+  "pup": {
+   "polylines": [
+    78,
+    79,
+    103
+   ],
+   "confidence": "high",
+   "mapName": "PUP",
+   "note": "end of Pup | symbol of Pup | along its printed name"
+  },
+  "red-fox": {
+   "noLine": true,
+   "label": [
+    48.14,
+    38.45
+   ],
+   "confidence": "high"
+  },
+  "red-rider": {
+   "noLine": true,
+   "label": [
+    35.08,
+    21.56
+   ],
+   "confidence": "high"
+  },
+  "ridgeline": {
+   "polylines": [
+    14,
+    15,
+    100
+   ],
+   "confidence": "high",
+   "mapName": "RIDGELINE",
+   "note": "end of Ridgeline | symbol of Ridgeline | along its printed name"
+  },
+  "second-cut": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "SECOND CUT",
+   "note": "checked on a crop"
+  },
+  "the-stash": {
+   "noLine": true,
+   "label": [
+    24.13,
+    37.12
+   ],
+   "confidence": "high"
+  },
+  "timberwolf": {
+   "polylines": [
+    38,
+    39,
+    101
+   ],
+   "confidence": "high",
+   "mapName": "TIMBERWOLF",
+   "note": "end of Timberwolf | symbol of Timberwolf | along its printed name"
+  },
+  "upper-bull-run": {
+   "polylines": [
+    48,
+    95,
+    114
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BULL RUN",
+   "note": "symbol of Upper Bull Run | end of Upper Bull Run | along its printed name"
+  },
+  "upper-grizzly": {
+   "polylines": [
+    60,
+    61,
+    116
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GRIZZLY",
+   "note": "checked on a crop | symbol of Upper Grizzly | along its printed name"
+  },
+  "valley-run": {
+   "polylines": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    119,
+    128
+   ],
+   "confidence": "high",
+   "mapName": "VALLEY RUN",
+   "note": "end of Valley Run | checked on a crop | symbol of Valley Run | continuation | along its printed name"
+  },
+  "white-wolf": {
+   "noLine": true,
+   "label": [
+    32.65,
+    28.03
+   ],
+   "confidence": "high"
+  },
+  "wolf-den": {
+   "polylines": [
+    40,
+    41,
+    115
+   ],
+   "confidence": "high",
+   "mapName": "WOLF DEN",
+   "note": "end of Wolf Den | symbol of Wolf Den | along its printed name"
+  },
+  "black-spruce": {
+   "noLine": true,
+   "label": [
+    81.86,
+    31.33
+   ],
+   "confidence": "high"
+  },
+  "daves-glade": {
+   "polylines": [
+    94
+   ],
+   "confidence": "high",
+   "mapName": "DAVE'S GLADE",
+   "note": "symbol of Dave's Glade"
+  },
+  "grouse-gully": {
+   "polylines": [
+    71,
+    72,
+    135
+   ],
+   "confidence": "high",
+   "mapName": "GROUSE GULLY",
+   "note": "end of Grouse Gully | symbol of Grouse Gully | along its printed name"
+  },
+  "log-chute": {
+   "polylines": [
+    67,
+    68,
+    127
+   ],
+   "confidence": "high",
+   "mapName": "LOG CHUTE",
+   "note": "end of Log Chute | symbol of Log Chute | along its printed name"
+  },
+  "maple-glade": {
+   "noLine": true,
+   "label": [
+    79.8,
+    36.65
+   ],
+   "confidence": "high"
+  },
+  "sugar-maple": {
+   "polylines": [
+    73,
+    74
+   ],
+   "confidence": "high",
+   "mapName": "SUGAR MAPLE",
+   "note": "symbol of Sugar Maple | end of Sugar Maple"
+  },
+  "tap": {
+   "polylines": [
+    75,
+    76,
+    118
+   ],
+   "confidence": "high",
+   "mapName": "TAP",
+   "note": "end of Tap | symbol of Tap | along its printed name"
+  },
+  "white-birch": {
+   "polylines": [
+    69,
+    70,
+    87,
+    126
+   ],
+   "confidence": "high",
+   "mapName": "WHITE BIRCH",
+   "note": "end of White Birch | symbol of White Birch | checked on a crop | along its printed name"
+  },
+  "white-pine": {
+   "polylines": [
+    66,
+    93,
+    110
+   ],
+   "confidence": "high",
+   "mapName": "WHITE PINE",
+   "note": "symbol of White Pine | end of White Pine | along its printed name"
+  }
+ }
+}

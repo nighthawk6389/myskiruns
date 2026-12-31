@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "manitou-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its two-line name and symbol in the open bowl above Koo Koo, no line: marker at the name",
+   "at": "2026-12-30T23:58:52.000Z",
+   "by": "claude",
+   "labelAt": [
+    40.73,
+    29.37
+   ]
+  },
+  "fall-line": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name and symbol in the trees between Koo Koo and Lower Hari Kari, no line: marker at the name",
+   "at": "2026-12-30T23:58:52.000Z",
+   "by": "claude",
+   "labelAt": [
+    37.83,
+    40.75
+   ]
+  }
+ }
+}
