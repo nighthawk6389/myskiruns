@@ -1,0 +1,9 @@
+// Kimberley Alpine Resort (Kimberley, British Columbia), from the trail map PDF on the
+// resort's own site, made in June 2023 and still the map it shows for 2026-27, over the
+// sharper copy of its painting in the 2018 PDF. Runs are thin lines in their rating's
+// colour with no name on them: each carries its number in its symbol (green circle, blue
+// square, black diamond, two diamonds expert), and the names are the map's own key, whose
+// four mountain faces are the areas. A number in two ratings is Upper and Lower. A glade
+// is a number on its slope with no line, and so is Main, under the North Star Express.
+// Easy Way Down and Home Run Ski Way are printed on the map itself.
+// x/y/baseY/width are unused layout fields.

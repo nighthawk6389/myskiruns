@@ -1,0 +1,663 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "back-track": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "BACK TRACK",
+   "note": "under the symbol of Back Track"
+  },
+  "blast-off": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BLAST OFF",
+   "note": "under the symbol of Blast Off"
+  },
+  "blueberry": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BLUEBERRY",
+   "note": "under the symbol of Blueberry"
+  },
+  "boundary": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "BOUNDARY",
+   "note": "under the symbol of Boundary"
+  },
+  "bradford-blvd": {
+   "polylines": [
+    8,
+    83
+   ],
+   "confidence": "high",
+   "mapName": "BRADFORD BLVD",
+   "note": "under the symbol of Bradford Blvd"
+  },
+  "buckhorn": {
+   "polylines": [
+    80
+   ],
+   "confidence": "high",
+   "mapName": "BUCKHORN",
+   "note": "under the symbol of Buckhorn"
+  },
+  "canada-way": {
+   "polylines": [
+    78,
+    86
+   ],
+   "confidence": "high",
+   "mapName": "CANADA WAY",
+   "note": "under the symbol of Canada Way"
+  },
+  "dinkum": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "DINKUM",
+   "note": "under the symbol of Dinkum"
+  },
+  "dreadnaught": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "DREADNAUGHT",
+   "note": "under the symbol of Dreadnaught"
+  },
+  "easy-way": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "EASY WAY",
+   "note": "under the symbol of Easy Way"
+  },
+  "easy-way-down": {
+   "polylines": [
+    88,
+    89
+   ],
+   "confidence": "high",
+   "mapName": "EASY WAY DOWN",
+   "note": "traced along the drawn line"
+  },
+  "ego-alley": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "EGO ALLEY",
+   "note": "under the symbol of Ego Alley"
+  },
+  "jack-the-bear": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "JACK THE BEAR",
+   "note": "under the symbol of Jack the Bear"
+  },
+  "lodge-face": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "LODGE FACE",
+   "note": "under the symbol of Lodge Face"
+  },
+  "mambo": {
+   "polylines": [
+    79
+   ],
+   "confidence": "high",
+   "mapName": "MAMBO",
+   "note": "under the symbol of Mambo"
+  },
+  "midwinder": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "MIDWINDER",
+   "note": "under the symbol of Midwinder"
+  },
+  "moes": {
+   "polylines": [
+    84
+   ],
+   "confidence": "high",
+   "mapName": "MOE'S",
+   "note": "under the symbol of Moe's"
+  },
+  "north-star-trail": {
+   "polylines": [
+    85
+   ],
+   "confidence": "high",
+   "mapName": "NORTH STAR TRAIL",
+   "note": "under the symbol of North Star Trail"
+  },
+  "robinsons-ridge": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "ROBINSON'S RIDGE",
+   "note": "under the symbol of Robinson's Ridge"
+  },
+  "rosa": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "ROSA",
+   "note": "under the symbol of Rosa"
+  },
+  "school-house": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SCHOOL HOUSE",
+   "note": "under the symbol of School House"
+  },
+  "stemwinder": {
+   "polylines": [
+    3,
+    14
+   ],
+   "confidence": "high",
+   "mapName": "STEMWINDER",
+   "note": "under the symbol of Stemwinder | checked on a crop"
+  },
+  "twilight": {
+   "polylines": [
+    12,
+    13
+   ],
+   "confidence": "high",
+   "mapName": "TWILIGHT",
+   "note": "under the symbol of Twilight | checked on a crop"
+  },
+  "utopia": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "UTOPIA",
+   "note": "under the symbol of Utopia"
+  },
+  "waldies-trail": {
+   "polylines": [
+    82
+   ],
+   "confidence": "high",
+   "mapName": "WALDIE'S TRAIL",
+   "note": "under the symbol of Waldie's Trail"
+  },
+  "white-pine": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "WHITE PINE",
+   "note": "under the symbol of White Pine"
+  },
+  "bunker-hill": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "BUNKER HILL",
+   "note": "under the symbol of Bunker Hill"
+  },
+  "coppings-corner": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "COPPING'S CORNER",
+   "note": "under the symbol of Copping's Corner"
+  },
+  "coppings-glades": {
+   "noLine": true,
+   "label": [
+    52.03,
+    42.69
+   ],
+   "confidence": "high"
+  },
+  "downshot": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "DOWNSHOT",
+   "note": "under the symbol of Downshot"
+  },
+  "eureka": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "EUREKA",
+   "note": "under the symbol of Eureka"
+  },
+  "good-luck": {
+   "polylines": [
+    19,
+    20
+   ],
+   "confidence": "high",
+   "mapName": "GOOD LUCK",
+   "note": "under the symbol of Good Luck | checked on a crop"
+  },
+  "hoots-way": {
+   "polylines": [
+    75
+   ],
+   "confidence": "high",
+   "mapName": "HOOT'S WAY",
+   "note": "under the symbol of Hoot's Way"
+  },
+  "nates-way": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "NATE'S WAY",
+   "note": "under the symbol of Nate's Way"
+  },
+  "pyre": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "PYRE",
+   "note": "under the symbol of Pyre"
+  },
+  "pyx": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "PYX",
+   "note": "checked on a crop"
+  },
+  "pyx-glades": {
+   "noLine": true,
+   "label": [
+    56.94,
+    49.34
+   ],
+   "confidence": "high"
+  },
+  "rung": {
+   "polylines": [
+    10,
+    11
+   ],
+   "confidence": "high",
+   "mapName": "RUNG",
+   "note": "under the symbol of Rung | checked on a crop"
+  },
+  "runt": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "RUNT",
+   "note": "under the symbol of Runt"
+  },
+  "runt-glades": {
+   "noLine": true,
+   "label": [
+    50.1,
+    35.0
+   ],
+   "confidence": "high"
+  },
+  "rush": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "RUSH",
+   "note": "under the symbol of Rush"
+  },
+  "shooter": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SHOOTER",
+   "note": "under the symbol of Shooter"
+  },
+  "tamarack": {
+   "polylines": [
+    15,
+    16
+   ],
+   "confidence": "high",
+   "mapName": "TAMARACK",
+   "note": "under the circle of Tamarack | checked on a crop"
+  },
+  "tusk": {
+   "polylines": [
+    17,
+    18
+   ],
+   "confidence": "high",
+   "mapName": "TUSK",
+   "note": "under the symbol of Tusk | checked on a crop"
+  },
+  "upshot": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "UPSHOT",
+   "note": "under the symbol of Upshot"
+  },
+  "all-over": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "ALL OVER",
+   "note": "under the symbol of All Over"
+  },
+  "all-over-glades": {
+   "noLine": true,
+   "label": [
+    52.84,
+    15.94
+   ],
+   "confidence": "high"
+  },
+  "b-j-s-run": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "B.J.'S RUN",
+   "note": "under the symbol of B.J.'s Run"
+  },
+  "caper": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "CAPER",
+   "note": "under the symbol of Caper"
+  },
+  "flapper": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "FLAPPER",
+   "note": "under the symbol of Flapper"
+  },
+  "flush": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "FLUSH",
+   "note": "under the symbol of Flush"
+  },
+  "fuzzy": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "FUZZY",
+   "note": "under the symbol of Fuzzy"
+  },
+  "purl": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "PURL",
+   "note": "under the symbol of Purl"
+  },
+  "vimy-ridge": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "VIMY RIDGE",
+   "note": "under the symbol of Vimy Ridge"
+  },
+  "angus": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "ANGUS",
+   "note": "under the symbol of Angus"
+  },
+  "angus-glades": {
+   "noLine": true,
+   "label": [
+    71.56,
+    63.92
+   ],
+   "confidence": "high"
+  },
+  "comet": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "COMET",
+   "note": "under the symbol of Comet"
+  },
+  "dean-glades": {
+   "noLine": true,
+   "label": [
+    67.06,
+    17.03
+   ],
+   "confidence": "high"
+  },
+  "dean-left": {
+   "polylines": [
+    21,
+    22,
+    68
+   ],
+   "confidence": "high",
+   "mapName": "DEAN LEFT",
+   "note": "under the symbol of Dean Left"
+  },
+  "dean-right": {
+   "polylines": [
+    24,
+    25,
+    67
+   ],
+   "confidence": "high",
+   "mapName": "DEAN RIGHT",
+   "note": "checked on a crop | under the symbol of Dean Right"
+  },
+  "dorval": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "DORVAL",
+   "note": "under the symbol of Dorval"
+  },
+  "full-house": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "FULL HOUSE",
+   "note": "under the symbol of Full House"
+  },
+  "geneva": {
+   "polylines": [
+    31,
+    32
+   ],
+   "confidence": "high",
+   "mapName": "GENEVA",
+   "note": "checked on a crop | under the symbol of Geneva"
+  },
+  "geneva-glades": {
+   "noLine": true,
+   "label": [
+    89.44,
+    36.75
+   ],
+   "confidence": "high"
+  },
+  "jackpot": {
+   "polylines": [
+    23,
+    26
+   ],
+   "confidence": "high",
+   "mapName": "JACKPOT",
+   "note": "checked on a crop | under the symbol of Jackpot"
+  },
+  "jackpot-glades": {
+   "noLine": true,
+   "label": [
+    75.19,
+    32.12
+   ],
+   "confidence": "high"
+  },
+  "lower-antons": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ANTON'S",
+   "note": "under the symbol of Lower Anton's"
+  },
+  "magma": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "MAGMA",
+   "note": "under the symbol of Magma"
+  },
+  "maverick": {
+   "polylines": [
+    29,
+    30
+   ],
+   "confidence": "high",
+   "mapName": "MAVERICK",
+   "note": "under the symbol of Maverick | checked on a crop"
+  },
+  "notre-dame": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "NOTRE DAME",
+   "note": "under the symbol of Notre Dame"
+  },
+  "pine-flats": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "PINE FLATS",
+   "note": "under the symbol of Pine Flats"
+  },
+  "ridgeway": {
+   "polylines": [
+    2,
+    81
+   ],
+   "confidence": "high",
+   "mapName": "RIDGEWAY",
+   "note": "under the symbol of Ridgeway | checked on a crop"
+  },
+  "ruff": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "RUFF",
+   "note": "under the symbol of Ruff"
+  },
+  "tramway": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "TRAMWAY",
+   "note": "under the symbol of Tramway"
+  },
+  "twist": {
+   "polylines": [
+    27,
+    28
+   ],
+   "confidence": "high",
+   "mapName": "TWIST",
+   "note": "under the symbol of Twist | checked on a crop"
+  },
+  "twixt": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "TWIXT",
+   "note": "under the symbol of Twixt"
+  },
+  "twixt-glades": {
+   "noLine": true,
+   "label": [
+    70.41,
+    58.49
+   ],
+   "confidence": "high"
+  },
+  "upper-antons": {
+   "polylines": [
+    87
+   ],
+   "confidence": "high",
+   "mapName": "UPPER ANTON'S",
+   "note": "checked on a crop"
+  },
+  "vortex": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "VORTEX",
+   "note": "under the symbol of Vortex"
+  },
+  "windfall": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "WINDFALL",
+   "note": "under the symbol of Windfall"
+  }
+ }
+}

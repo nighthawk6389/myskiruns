@@ -6,7 +6,7 @@ abbreviations), the rating of each run against the symbol printed by it, the are
 the runs a map leaves out or prints twice. Resorts so far took it into account in `resort.py` (`NAMES` spelled by
 it, `RENAME`, `RATING`, `AREA_OF`; Smugglers' Notch, Whistler Blackcomb, Park City, Palisades Tahoe, Big Sky,
 Heavenly; Keystone's `REPORT_NAMES`), and Big Sky, Heavenly, Keystone, Deer Valley, Mt. Bachelor, Steamboat, Mammoth,
-Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe and 49 Degrees North keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
+Snowmass, Buttermilk, Aspen Highlands, Snowbasin, Whitefish, Northstar, Schweitzer, Alta, Beaver Creek, Big Bear, Jackson Hole, Snowbird, Arapahoe Basin, Telluride, Crested Butte, Mount Snow, Stratton, Crystal Mountain, Brighton, Solitude, Snowshoe, Loon, Sun Valley, Mt. Hood Meadows, Taos, Lutsen, Loveland, Castle Mountain, Marmot Basin, Ski Santa Fe, 49 Degrees North and Kimberley keep it as `tools/trailmap/resorts/<id>/report.json` (`_source`, then rows of `[name, area, rating]`). It isn't the truth
 about the map: where the two differ, the map's printed symbol is kept unless the map is ambiguous (two symbols),
 and each difference is listed in the resort's header.
 
@@ -339,7 +339,7 @@ trail under its area, with its number on the map, its difficulty and whether it 
 
 `https://kickinghorseresort.com/conditions/grooming-report` fills its tables by script from `refresh/refresh.php`
 (plain curl), which holds every run by bowl with its number on the map and its rating's symbol, groomed or not. Fernie,
-of the same company, has the same page with its bowls marked up another way; Kimberley and Nakiska may too.
+of the same company, has the same page with its bowls marked up another way; Kimberley's `refresh.php` has no runs (below).
 
 ```bash
 curl -sSL -A Mozilla/5.0 https://kickinghorseresort.com/refresh/refresh.php -o work/kicking-horse/report/refresh.html
@@ -352,6 +352,23 @@ python3 -I tools/trailmap/reports/rcr_grooming.py fernie work/fernie/report/refr
 
 Kicking Horse: 128 rows under four areas; Super Bowl's runs are not in it. Fernie: 84 rows under its bowls, the runs it
 grooms and some it doesn't. Rows carry a fourth value, the run's number.
+
+## Kimberley
+
+Its page lists only the runs groomed that day; the PDF it links (plain curl) has every run by mountain face, with its number
+on the map and its rating's symbol. The names are text, the symbols part of a picture: `rcr_grooming_pdf.py` reads both.
+
+```bash
+curl -sSL -A Mozilla/5.0 'https://skikimberley.com/pdf-view/?template=groomreport' -o work/kimberley/rep/groomreport.pdf
+python3 -I tools/trailmap/reports/rcr_grooming_pdf.py work/kimberley/rep/groomreport.pdf --name Kimberley \
+  --url 'https://skikimberley.com/pdf-view/?template=groomreport' --date 2026-12-30 \
+  --area 'Northstar Mountain=0,140,230,720' --area 'Tamarack Ridge=230,140,400,430' \
+  --area 'Vimy Ridge=230,520,400,720' --area 'Black Forest=400,140,595,540' \
+  --out tools/trailmap/resorts/kimberley/report.json
+```
+
+2026-12-30: 77 rows, 70 numbers. The glades (32a to 59a) and Downshot (30a) are not in it. Nakiska, of the same company, may
+have the same PDF.
 
 ## Big White
 

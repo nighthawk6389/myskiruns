@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's seventy-nine resorts got their overlays, written so the next resort (or the next season of one of
+How the app's eighty resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -385,7 +385,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the seventy-nine resorts settled, so the next ones come out alike:
+What the eighty resorts settled, so the next ones come out alike:
 
 - **Names.** As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -798,6 +798,7 @@ give the same.
 | [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
+| [Kimberley](#kimberley) | one vector PDF, its lines filled outlines; runs named only by the number in their symbol; a low-resolution painting; the grooming report a PDF | Fernie's route on one panel, the digits read by shape, the painting from an older PDF | `prepare.py`, `letters.json`, `reports/rcr_grooming_pdf.py` | numbered maps in vectors; Resorts of the Canadian Rockies hills |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
 | [Lake Louise](#lake-louise) | two JPEGs of about 1,900 px, the front and the back; every run a number in its symbol, and the resort's own numbered run list | the map read on numbered crops (`names.py`), the lines routed; two panels | `regen.sh` | small images with numbered runs and a list to check them against |
 | [Castle Mountain](#castle-mountain) | two 7200 px JPEGs of two aerial photographs each, lines 5 to 14 px wide, two photographs partly dimmed | SilverStar's reading and routing at the images' own size | `prepare.py`, `check_lines.py`, `snow_report.py` | a colour's dimmed tone needs its own ink; one line with two names cut by the master plan's heights |
@@ -3492,6 +3493,37 @@ map's six bowls and the report's Lower Mountain · `tools/trailmap/resorts/ferni
 - **Rebuild:** `tools/trailmap/resorts/fernie/regen.sh`.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 153, 28 and 23 cells); every line on its ink
   (`ink_check.py`); hover 558 of 558; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Kimberley
+
+83 trails (9 of them glades) · British Columbia · one map · areas: the key's four mountain faces ·
+`tools/trailmap/resorts/kimberley/`.
+
+- **Source:** the PDF skikimberley.com's resort-map page links, made in June 2023 (skimap.org has the same file, 30092). It is still
+  current: the resort's "Summer mowed and brushed" map of December 2025 is the same artwork with the same runs and key.
+- **Image:** the page embeds its painting at 100 dpi; the 2018 PDF (skimap.org 16307) embeds the same picture at 150, and it is
+  swapped in before the page is rendered. The key's box cut the painting's corner in two: the painting goes on there instead
+  (`KEY_BOX`), and the key is `_KEY` in `resort.py`.
+- **Route:** as Fernie: every line a filled outline about 1 pt wide, whole under its symbols (`pdf_outline_lines.py --caps --rings`),
+  only the runs' drawing steps (`SEQ`). Two short lines, Canada Way's top and North Star Trail's, are drawn on their own in later steps:
+  found by listing every fill in a run's colour outside `SEQ`. The arrowheads on Pine Flats are left out by step.
+- **Names:** no run is named on the map: a white number in its symbol, and the key. The digits are outlines, read by shape
+  (`letters.json`); 69 reads as 66 (a 9 is a 6 upside down: `FIX`). The three double diamonds are two shapes with the number on the left one.
+- **Two ratings:** Main (7) and Anton's (45) have two in the key: Upper and Lower (`KEY_IN`). Anton's blue half and Dean Right are one drawn
+  line, cut where Anton's black half begins (`CUTS`; OpenStreetMap has the three meet there).
+- **Decisions:** eleven runs have a stretch with no number of its own, broken off at Ridgeway or another run: OpenStreetMap's network has each go
+  on (`osm_check.py topo`). A bit of Stemwinder lies under the kids' trails' yellow arrow.
+- **No line:** Main, under the North Star Express, has a number in each colour and no line: two markers; so have the glades.
+- **Printed on the map, in no list:** Easy Way Down, a wide green band by the base (its middle traced), and Home Run Ski Way, a name along
+  the slope to the village (marker). Left out: the white Kid's Trails, the Owl learning area, and the way from the foot of Rush to
+  the Tamarack chair, which has no number, and no name on OpenStreetMap.
+- **Truth:** the resort's grooming report, a PDF (`reports/rcr_grooming_pdf.py`): every rating agrees (Anton's and Main are there once, in both
+  colours). It calls 34 Midget, as OpenStreetMap does, where the map's key has Copping's Corner, and 65 Waldie's Way. It halves
+  Dreadnaught, Rosa, Mambo, Stemwinder, Twilight and Caper, printed in one rating: one run each here.
+- **OpenStreetMap** has 64 of the ratings, and agrees with all but Buckhorn's: its last stretch is black there, one blue line here.
+- **Heights:** the three chairs' tops, from the ground (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); every line on its ink but Stemwinder's bit under the arrow
+  (`ink_check.py`); hover 225 of 225; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

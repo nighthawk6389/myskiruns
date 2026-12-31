@@ -1005,6 +1005,19 @@ const RESORT_ADS = {
       'cross country', 'cat skiing', 'snowmobile', 'hotel', 'lodge', 'condo', 'real estate', 'jobs', 'road conditions',
       'weather', 'webcam'],
   },
+  kimberley: {
+    short: 'Kimberley',
+    path: 'Kimberley',
+    area: 'Northstar and Black Forest',
+    // bare "kimberley" is the town, a region of Australia and a city in South Africa: only with skiing
+    names: ['ski kimberley', 'kimberley ski', 'kimberley alpine resort'],
+    keywords: [
+      ['kimberley bc trail map', 'phrase'],
+      ['kimberley ski hill map', 'phrase'],
+    ],
+    negatives: ['australia', 'western australia', 'south africa', 'big hole', 'cruise', 'golf', 'mountain bike', 'hiking', 'nordic',
+      'cross country', 'summer', 'hotel', 'condo', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   'banff-sunshine': {
     short: 'Banff Sunshine',
     path: 'Banff-Sunshine',

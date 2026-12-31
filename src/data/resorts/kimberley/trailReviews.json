@@ -1,0 +1,43 @@
+{
+ "reviews": {
+  "upper-main": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Number 7 stands on its slope with no line: marker at the number",
+   "at": "2026-12-31T02:00:38.000Z",
+   "by": "claude",
+   "labelAt": [
+    29.25,
+    52.1
+   ]
+  },
+  "lower-main": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Number 7 stands on its slope with no line: marker at the number",
+   "at": "2026-12-31T02:00:38.000Z",
+   "by": "claude",
+   "labelAt": [
+    21.48,
+    73.17
+   ]
+  },
+  "home-run-ski-way": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A name along the slope, with no line: marker at the name",
+   "at": "2026-12-31T02:00:38.000Z",
+   "by": "claude",
+   "labelAt": [
+    14.53,
+    91.23
+   ]
+  }
+ }
+}
