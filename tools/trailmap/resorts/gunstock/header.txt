@@ -1,0 +1,7 @@
+// Gunstock (Gilford, New Hampshire), from its alpine trail map painted by James Niehues: the 2024 print, whose lines are
+// routed here, with this season's web map (gunstock.com), the same painting, for the runs the print doesn't draw or name
+// (Ejector, Lift Line, Toboggan Chute, Powder Horn Glades, Park Chute, Blundersmoke Chute, Trigger Chute) and for the slope
+// painted since. Together they have the 57 runs of the resort's trail report. Names and ratings are the print's: a green
+// circle, a blue square, a black diamond, two diamonds expert; an orange line is a terrain park. The web map and the trail
+// report call Flintlock "The Flats" and give Birch, Gunpowder, Lower Recoil and Parallax Glades two diamonds. Areas are the
+// lift each run is skied from. x/y/baseY/width are unused layout fields.

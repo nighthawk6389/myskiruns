@@ -1,0 +1,461 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "birch-glades": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BIRCH GLADES",
+   "note": "its group"
+  },
+  "flintlock": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "FLINTLOCK",
+   "note": "its group"
+  },
+  "gunpowder": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "GUNPOWDER",
+   "note": "its group"
+  },
+  "gunpowder-glades": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "GUNPOWDER GLADES",
+   "note": "its group"
+  },
+  "hot-shot": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "HOT SHOT",
+   "note": "its group"
+  },
+  "lower-gunsmoke": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GUNSMOKE",
+   "note": "its group"
+  },
+  "lower-recoil": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "LOWER RECOIL",
+   "note": "its group"
+  },
+  "lower-recoil-glades": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "LOWER RECOIL GLADES",
+   "note": "its group"
+  },
+  "lower-trigger": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TRIGGER",
+   "note": "its group"
+  },
+  "middle-gunsmoke": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE GUNSMOKE",
+   "note": "its group"
+  },
+  "middle-recoil": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE RECOIL",
+   "note": "its group"
+  },
+  "middle-trigger": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE TRIGGER",
+   "note": "its group"
+  },
+  "powder-horn-glades": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "POWDER HORN GLADES",
+   "note": "its group"
+  },
+  "trigger-chute": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "TRIGGER CHUTE",
+   "note": "its group"
+  },
+  "trigger-link": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "TRIGGER LINK",
+   "note": "its group"
+  },
+  "upper-gunsmoke": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GUNSMOKE",
+   "note": "its group"
+  },
+  "upper-ramrod": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RAMROD",
+   "note": "its group"
+  },
+  "upper-recoil": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RECOIL",
+   "note": "its group"
+  },
+  "upper-recoil-glades": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RECOIL GLADES",
+   "note": "its group"
+  },
+  "upper-trigger": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "UPPER TRIGGER",
+   "note": "its group"
+  },
+  "cannonball": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "CANNONBALL",
+   "note": "its group"
+  },
+  "derringer": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "DERRINGER",
+   "note": "its group"
+  },
+  "ejector": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "EJECTOR",
+   "note": "its group"
+  },
+  "flintlock-extension": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "FLINTLOCK EXTENSION",
+   "note": "its group"
+  },
+  "lift-line": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LIFT LINE",
+   "note": "its group"
+  },
+  "redhat": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "REDHAT",
+   "note": "its group"
+  },
+  "slingshot": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SLINGSHOT",
+   "note": "its group"
+  },
+  "stonebar": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "STONEBAR",
+   "note": "its group"
+  },
+  "tiger": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "TIGER",
+   "note": "its group"
+  },
+  "tiger-steeps": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "TIGER STEEPS",
+   "note": "its group"
+  },
+  "toboggan-chute": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "TOBOGGAN CHUTE",
+   "note": "its group"
+  },
+  "upper-cannonball": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CANNONBALL",
+   "note": "its group"
+  },
+  "blundersmoke": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "BLUNDERSMOKE",
+   "note": "its group"
+  },
+  "blundersmoke-chute": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BLUNDERSMOKE CHUTE",
+   "note": "its group"
+  },
+  "musket": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "MUSKET",
+   "note": "its group"
+  },
+  "out-of-sight": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "OUT OF SIGHT",
+   "note": "its group"
+  },
+  "parallax-glades": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "PARALLAX GLADES",
+   "note": "its group"
+  },
+  "park-chute": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "PARK CHUTE",
+   "note": "its group"
+  },
+  "pistol": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "PISTOL",
+   "note": "its group"
+  },
+  "shotgun": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "SHOTGUN",
+   "note": "its group"
+  },
+  "sidearm": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "SIDEARM",
+   "note": "its group"
+  },
+  "tinderbox": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "TINDERBOX",
+   "note": "its group"
+  },
+  "upper-sidearm": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SIDEARM",
+   "note": "its group"
+  },
+  "adventure-slope": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "ADVENTURE SLOPE",
+   "note": "its group"
+  },
+  "exit-20": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "EXIT 20",
+   "note": "its group"
+  },
+  "phelps": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "PHELPS",
+   "note": "its group"
+  },
+  "ramrod-race": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "RAMROD RACE",
+   "note": "its group"
+  },
+  "ricochet": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "RICOCHET",
+   "note": "its group"
+  },
+  "smith": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "SMITH",
+   "note": "its group"
+  },
+  "upper-smith": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SMITH",
+   "note": "its group"
+  },
+  "daisy": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "DAISY",
+   "note": "its group"
+  },
+  "misfire": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "MISFIRE",
+   "note": "its group"
+  },
+  "peepsight": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "PEEPSIGHT",
+   "note": "its group"
+  },
+  "pennys-playground": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "PENNY'S PLAYGROUND",
+   "note": "its group"
+  },
+  "pop-gun": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "POP GUN",
+   "note": "its group"
+  },
+  "red-ryder": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "RED RYDER",
+   "note": "its group"
+  },
+  "try-me": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "TRY ME",
+   "note": "its group"
+  }
+ }
+}

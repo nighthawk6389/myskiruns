@@ -1,0 +1,76 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Gunstock (Gilford, New Hampshire), from its alpine trail map painted by James Niehues: the 2024 print, whose lines are
+// routed here, with this season's web map (gunstock.com), the same painting, for the runs the print doesn't draw or name
+// (Ejector, Lift Line, Toboggan Chute, Powder Horn Glades, Park Chute, Blundersmoke Chute, Trigger Chute) and for the slope
+// painted since. Together they have the 57 runs of the resort's trail report. Names and ratings are the print's: a green
+// circle, a blue square, a black diamond, two diamonds expert; an orange line is a terrain park. The web map and the trail
+// report call Flintlock "The Flats" and give Birch, Gunpowder, Lower Recoil and Parallax Glades two diamonds. Areas are the
+// lift each run is skied from. x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'panorama', name: 'Panorama', elevation: 2244, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'tiger', name: 'Tiger', elevation: 1674, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'pistol', name: 'Pistol', elevation: 1522, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'ramrod', name: 'Ramrod', elevation: 1367, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'penny-pitou', name: 'Penny Pitou & the carpets', elevation: 1103, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'birch-glades', name: 'Birch Glades', difficulty: 'black', peak: 'panorama', isGlade: true },
+  { id: 'flintlock', name: 'Flintlock', difficulty: 'blue', peak: 'panorama' },
+  { id: 'gunpowder', name: 'Gunpowder', difficulty: 'blue', peak: 'panorama' },
+  { id: 'gunpowder-glades', name: 'Gunpowder Glades', difficulty: 'black', peak: 'panorama', isGlade: true },
+  { id: 'hot-shot', name: 'Hot Shot', difficulty: 'black', peak: 'panorama' },
+  { id: 'lower-gunsmoke', name: 'Lower Gunsmoke', difficulty: 'blue', peak: 'panorama' },
+  { id: 'lower-recoil', name: 'Lower Recoil', difficulty: 'blue', peak: 'panorama' },
+  { id: 'lower-recoil-glades', name: 'Lower Recoil Glades', difficulty: 'black', peak: 'panorama', isGlade: true },
+  { id: 'lower-trigger', name: 'Lower Trigger', difficulty: 'blue', peak: 'panorama' },
+  { id: 'middle-gunsmoke', name: 'Middle Gunsmoke', difficulty: 'blue', peak: 'panorama' },
+  { id: 'middle-recoil', name: 'Middle Recoil', difficulty: 'blue', peak: 'panorama' },
+  { id: 'middle-trigger', name: 'Middle Trigger', difficulty: 'black', peak: 'panorama' },
+  { id: 'powder-horn-glades', name: 'Powder Horn Glades', difficulty: 'double-black', peak: 'panorama', isGlade: true },
+  { id: 'trigger-chute', name: 'Trigger Chute', difficulty: 'blue', peak: 'panorama' },
+  { id: 'trigger-link', name: 'Trigger Link', difficulty: 'black', peak: 'panorama' },
+  { id: 'upper-gunsmoke', name: 'Upper Gunsmoke', difficulty: 'blue', peak: 'panorama' },
+  { id: 'upper-ramrod', name: 'Upper Ramrod', difficulty: 'blue', peak: 'panorama' },
+  { id: 'upper-recoil', name: 'Upper Recoil', difficulty: 'black', peak: 'panorama' },
+  { id: 'upper-recoil-glades', name: 'Upper Recoil Glades', difficulty: 'double-black', peak: 'panorama', isGlade: true },
+  { id: 'upper-trigger', name: 'Upper Trigger', difficulty: 'blue', peak: 'panorama' },
+  { id: 'cannonball', name: 'Cannonball', difficulty: 'black', peak: 'tiger' },
+  { id: 'derringer', name: 'Derringer', difficulty: 'blue', peak: 'tiger' },
+  { id: 'ejector', name: 'Ejector', difficulty: 'black', peak: 'tiger' },
+  { id: 'flintlock-extension', name: 'Flintlock Extension', difficulty: 'black', peak: 'tiger' },
+  { id: 'lift-line', name: 'Lift Line', difficulty: 'black', peak: 'tiger' },
+  { id: 'redhat', name: 'Redhat', difficulty: 'black', peak: 'tiger' },
+  { id: 'slingshot', name: 'Slingshot', difficulty: 'black', peak: 'tiger' },
+  { id: 'stonebar', name: 'Stonebar', difficulty: 'blue', peak: 'tiger' },
+  { id: 'tiger', name: 'Tiger', difficulty: 'black', peak: 'tiger' },
+  { id: 'tiger-steeps', name: 'Tiger Steeps', difficulty: 'black', peak: 'tiger' },
+  { id: 'toboggan-chute', name: 'Toboggan Chute', difficulty: 'black', peak: 'tiger' },
+  { id: 'upper-cannonball', name: 'Upper Cannonball', difficulty: 'black', peak: 'tiger' },
+  { id: 'blundersmoke', name: 'Blundersmoke', difficulty: 'blue', peak: 'pistol', isTerrainPark: true },
+  { id: 'blundersmoke-chute', name: 'Blundersmoke Chute', difficulty: 'blue', peak: 'pistol', isTerrainPark: true },
+  { id: 'musket', name: 'Musket', difficulty: 'blue', peak: 'pistol' },
+  { id: 'out-of-sight', name: 'Out of Sight', difficulty: 'blue', peak: 'pistol' },
+  { id: 'parallax-glades', name: 'Parallax Glades', difficulty: 'black', peak: 'pistol', isGlade: true },
+  { id: 'park-chute', name: 'Park Chute', difficulty: 'blue', peak: 'pistol', isTerrainPark: true },
+  { id: 'pistol', name: 'Pistol', difficulty: 'blue', peak: 'pistol' },
+  { id: 'shotgun', name: 'Shotgun', difficulty: 'blue', peak: 'pistol' },
+  { id: 'sidearm', name: 'Sidearm', difficulty: 'green', peak: 'pistol', isTerrainPark: true },
+  { id: 'tinderbox', name: 'Tinderbox', difficulty: 'blue', peak: 'pistol' },
+  { id: 'upper-sidearm', name: 'Upper Sidearm', difficulty: 'green', peak: 'pistol' },
+  { id: 'adventure-slope', name: 'Adventure Slope', difficulty: 'blue', peak: 'ramrod', isTerrainPark: true },
+  { id: 'exit-20', name: 'Exit 20', difficulty: 'blue', peak: 'ramrod' },
+  { id: 'phelps', name: 'Phelps', difficulty: 'blue', peak: 'ramrod' },
+  { id: 'ramrod-race', name: 'Ramrod Race', difficulty: 'blue', peak: 'ramrod' },
+  { id: 'ricochet', name: 'Ricochet', difficulty: 'blue', peak: 'ramrod' },
+  { id: 'smith', name: 'Smith', difficulty: 'blue', peak: 'ramrod' },
+  { id: 'upper-smith', name: 'Upper Smith', difficulty: 'blue', peak: 'ramrod' },
+  { id: 'daisy', name: 'Daisy', difficulty: 'green', peak: 'penny-pitou' },
+  { id: 'misfire', name: 'Misfire', difficulty: 'green', peak: 'penny-pitou' },
+  { id: 'peepsight', name: 'Peepsight', difficulty: 'green', peak: 'penny-pitou' },
+  { id: 'pennys-playground', name: "Penny's Playground", difficulty: 'green', peak: 'penny-pitou' },
+  { id: 'pop-gun', name: 'Pop Gun', difficulty: 'green', peak: 'penny-pitou' },
+  { id: 'red-ryder', name: 'Red Ryder', difficulty: 'blue', peak: 'penny-pitou' },
+  { id: 'try-me', name: 'Try Me', difficulty: 'green', peak: 'penny-pitou' },
+];

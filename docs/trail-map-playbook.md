@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and nineteen resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twenty resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and nineteen resorts settled, so the next ones come out alike:
+What the one hundred and twenty resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -803,6 +803,7 @@ give the same.
 | [Holiday Valley](#holiday-valley) | one flat picture: a third of the runs drawn as lines, the others a name and a symbol on the slope | Snoqualmie's, on a copy twice the size of the resort's own | `names.py` (`down(...)`), `reading_crops.py`, `check_lines.py` (against the report and OpenStreetMap) | a single map that draws only part of its runs |
 | [Pico](#pico) | a PDF of one flat picture, its lines drawn in the painting; glades a red tree and a name on the woods | Holiday Valley's: read points routed along the ink; whose a line is, by the interactive map | `names.py`, `reading_crops.py`, `check_lines.py` | a clean flat print, or an interactive map whose own lines are too rough to use |
 | [Ragged Mountain](#ragged-mountain) | a PDF of one flat picture; the newest copy the same drawing at half the size | Pico's: read points routed along the ink; an older painting and OpenStreetMap's network for whose a line is | `names.py`, `prepare.py`, `check_lines.py` | a newest edition that is small: compare it with the older, sharper one first |
+| [Gunstock](#gunstock) | one flat print of 2024 with lines and names; this season's web map, the same painting bare, with a line per run | Pico's: read points routed along the print's ink; the web map for the runs the print leaves out, the new slope and whose a line is | `web_map.py`, `web.json`, `names.py` (`web(...)`), `prepare.py` (`NEW_SLOPE`), `check_lines.py` (`FAR`) | a print and a web map of one painting, neither complete |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Mt. Hood Skibowl](#mt-hood-skibowl) | one flat picture of 6691 px, flat inks, lines 20 px wide broken at every name and symbol, some of them dashed | Cannon's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`THIN`, `dashes`, `letters`), `names.py`, `prepare.py`, `check_lines.py` | a flat map much larger than usual, or with dashed runs |
@@ -3190,6 +3191,32 @@ Voodoo's two peaks · `tools/trailmap/resorts/mount-bohemia/`.
 - **Heights:** the ground at the top of each area's lift (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_lines.py`; hover 168 of 168; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Gunstock
+
+57 trails (6 glades, 5 terrain parks) · New Hampshire · one map · areas: its lifts with runs (Panorama, Tiger, Pistol, Ramrod, Penny Pitou & the carpets) ·
+`tools/trailmap/resorts/gunstock/`.
+
+- **Source:** two maps of one painting by James Niehues. The print (skimap.org 32450, 2024, 1500 × 1159) has names, symbols and lines in one flat picture;
+  the resort's site no longer has it. gunstock.com/winter/trail-map (plain curl) is the 2026-27 web map: the bare painting at 906 × 848 and an SVG path
+  per run with its name and class. skimap.org's 2019 PDF (17100) is another artist's drawing, not used.
+- **Registration:** the web map's painting lies on the print by a scale and a shift, 0.38 px rms (`resort.WEB_TO_PRINT`). The difference of the two shows
+  only the print's own marks and one new slope, Toboggan Chute's: `prepare.py` lays that slope on the print, half as sharp, its colours matched.
+- **The web map's data:** the page carries the day's snow report and changes daily, so `web_map.py` keeps only its runs, in `web.json`, and says what
+  has changed when it reads the page again. `regen.sh` checks the SHA-256 of the two pictures.
+- **Route (Pico's):** points read along each drawn line on gridded crops (`reading_crops.py`, `names.py`), snapped to the ink and routed along it. The web
+  map's lines lie up to 10 px beside the print's, and more at some ends: they say whose a line is, not where it runs.
+- **Only on the web map:** Ejector, Lift Line, Powder Horn Glades and Toboggan Chute, whose lines are its own (Toboggan Chute's read down the new slope).
+  Blundersmoke Chute, Park Chute and Trigger Chute are lines the print draws without a name.
+- **Names and ratings:** the print's. The web map and the trail report call Flintlock "The Flats" and give Birch, Gunpowder, Lower Recoil and Parallax
+  Glades two diamonds, the print one. Spelt as the report has them: Redhat, Try Me, Cannonball.
+- **Terrain parks:** the orange lines. Blundersmoke and Adventure Slope have a blue square as well, Sidearm a green circle: those are their ratings.
+- **No name:** the blue line from the Tiger lift's top to Flintlock and the black one from the Ramrod lift's top to Tiger. They stay without an overlay,
+  and so do the three uphill routes (red dashes).
+- **Truth:** the trail report lists the same 57. OpenStreetMap has 49 of them, laid over the map between the lifts' ends (`osm_overlay.py`).
+- **Heights:** the ground at the top of each area's lift (`lift_tops.py`).
+- **Checked:** every overlay on zoomed views of the whole map; `check_lines.py`; hover 171 of 171; the app check; a rebuild from an empty work folder,
+  byte for byte.
 
 ## Greek Peak
 

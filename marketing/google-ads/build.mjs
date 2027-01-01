@@ -170,6 +170,21 @@ const RESORT_ADS = {
     negatives: ['lake', 'harbor', 'beach', 'state park', 'boat', 'cruise', 'zipline', 'aerial park', 'craft fair', 'hiking', 'hike', 'biking', 'bike', 'summer',
       'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
   },
+  gunstock: {
+    short: 'Gunstock',
+    path: 'Gunstock',
+    area: 'Panorama to Penny Pitou',
+    names: ['gunstock', 'gunstock mountain', 'gunstock mountain resort', 'gunstock nh'],
+    keywords: [
+      ['gunstock ski runs', 'phrase'],
+      ['gunstock glades', 'phrase'],
+      ['gilford nh skiing', 'phrase'],
+    ],
+    // the part of a rifle, the war club and the elbow; the coaster, the campground, the concerts and the summer
+    negatives: ['rifle', 'gun', 'guns', 'walnut', 'wood', 'blank', 'blanks', 'refinishing', 'war club', 'deformity', 'elbow', 'coaster', 'zipline',
+      'adventure park', 'camping', 'campground', 'concert', 'soulfest', 'summer', 'hiking', 'hike', 'bike', 'biking', 'tubing', 'wedding', 'lodging',
+      'hotel', 'jobs', 'commission', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass'],
+  },
   ragged: {
     short: 'Ragged Mtn',
     path: 'Ragged-Mountain',
@@ -1878,7 +1893,7 @@ const MAX_SITELINKS = 20;
 // Google shows at most 6.
 const EAST_SITELINKS = {
   Vermont: ['killington', 'stowe', 'okemo', 'sugarbush', 'jay-peak', 'stratton'],
-  'New Hampshire': ['bretton-woods', 'cannon', 'attitash'],
+  'New Hampshire': ['bretton-woods', 'cannon', 'attitash', 'gunstock'],
   Maine: ['sunday-river', 'sugarloaf'],
   'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
