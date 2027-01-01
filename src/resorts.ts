@@ -450,6 +450,8 @@ export const RESORTS: ResortEntry[] = [
     ['Greek Peak Mountain Resort', 'Cortland', 'Virgil', 'Ithaca', 'Hope Lake', 'Visions Express', 'Finger Lakes', 'Central New York', 'NY']),
   oneMap('windham', 'Windham Mountain', 'New York', () => import('./data/resorts/windham/trails'), () => import('./data/resorts/windham/trailPaths.json'),
     ['Windham Mountain Club', 'Ski Windham', 'Catskills', 'Greene County', 'East Peak', 'Westside Six', 'Hudson Valley', 'NY']),
+  oneMap('belleayre', 'Belleayre', 'New York', () => import('./data/resorts/belleayre/trails'), () => import('./data/resorts/belleayre/trailPaths.json'),
+    ['Belleayre Mountain', 'Belleayre Ski Center', 'Highmount', 'Pine Hill', 'Catskills', 'Catskill Thunder Gondola', 'Ulster County', 'Hudson Valley', 'ORDA', 'NY']),
 ];
 
 export const DEFAULT_RESORT = RESORTS[0];

@@ -1,0 +1,7 @@
+// Belleayre (Highmount, New York, in the Catskills), from its December 2026 trail map, whose picture is
+// shown from the edition before's larger copy with this season's changes laid on. Names and ratings are
+// the map's: a green circle, a blue square, a black diamond ("expert"), two black diamonds ("most
+// difficult"). Where it prints one name twice, black above and blue below, they are two runs, Upper and
+// Lower, as its own progression chart and the resort's snow report call them. Areas are the lifts the
+// runs are reached from; the map names none.
+// x/y/baseY/width are unused layout fields.

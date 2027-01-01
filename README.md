@@ -5,8 +5,8 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-One hundred and thirty-one resorts so far, 14,158 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mad River Glen, Mount Snow,
-Stratton, Whiteface, Gore Mountain, Hunter Mountain, Windham Mountain, Holiday Valley, Greek Peak, Wildcat Mountain, Attitash, Cranmore, Loon Mountain, Bretton Woods, Cannon Mountain, Mount Sunapee, Ragged Mountain, Gunstock, Sunday River,
+One hundred and thirty-two resorts so far, 14,220 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mad River Glen, Mount Snow,
+Stratton, Whiteface, Gore Mountain, Hunter Mountain, Windham Mountain, Belleayre, Holiday Valley, Greek Peak, Wildcat Mountain, Attitash, Cranmore, Loon Mountain, Bretton Woods, Cannon Mountain, Mount Sunapee, Ragged Mountain, Gunstock, Sunday River,
 Sugarloaf, Saddleback, Snowshoe, Mount Bohemia, Boyne Mountain, The Highlands, Nub's Nob, Snowriver, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Sunlight, Powderhorn, Eldora, Monarch Mountain, Ski Cooper, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Red River, Ski Apache, Sunrise Park, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Bridger Bowl, Red Lodge Mountain, Discovery Ski Area, Jackson Hole, Grand Targhee, Schweitzer,
@@ -97,6 +97,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Gore Mountain | New York | 108 | 1 | this season's PDF flattened; the 2022-23 export's strokes, outlined names and symbols registered on it, the runs drawn as slopes with no line traced down their middle on the export's bare painting | `tools/trailmap/resorts/gore/regen.sh` |
 | Hunter Mountain | New York | 70 (66 + 4) | 1 | PDF strokes and text over a vector painting | `tools/trailmap/resorts/hunter/regen.sh` |
 | Windham Mountain | New York | 58 | 1 | a vector PDF whose strokes stop at each run's name, the names outlined: a point on each part, read on numbered tiles, joined through the letters; the few runs it draws no line for down their painted slope | `tools/trailmap/resorts/windham/regen.sh` |
+| Belleayre | New York | 62 | 1 | one flat picture in this season's PDF, shown from the edition before's copy, twice as large, with this season's changes laid on; its lines found by their ink, a shade apart from the names', and joined through them | `tools/trailmap/resorts/belleayre/regen.sh` |
 | Holiday Valley | New York | 75 | 1 | one flat picture: the drawn lines read on crops and routed, points read down the middle of every slope it only names (Snoqualmie's way); shown from skimap.org's larger copy | `tools/trailmap/resorts/holiday-valley/regen.sh` |
 | Greek Peak | New York | 56 | 1 | one flat picture with no lines for the runs: points read down each slope on crops (The Highlands' way), a curve kept through every turn of the winding glades; whose a slope is, by OpenStreetMap's runs laid over the map | `tools/trailmap/resorts/greek-peak/regen.sh` |
 | Wildcat Mountain | New Hampshire | 48 (47 + 1) | 1 | an older export's strokes and text on this season's image | `tools/trailmap/resorts/wildcat/regen.sh` |
@@ -502,7 +503,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 40,913 of 40,918 points (2027-01-01, all 131 resorts). The five misses are points where
+3. The hover check passes 41,097 of 41,102 points (2027-01-01, all 132 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

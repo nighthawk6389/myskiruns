@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and thirty-one resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and thirty-two resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and thirty-one resorts settled, so the next ones come out alike:
+What the one hundred and thirty-two resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -809,6 +809,7 @@ give the same.
 | [Holiday Valley](#holiday-valley) | one flat picture: a third of the runs drawn as lines, the others a name and a symbol on the slope | Snoqualmie's, on a copy twice the size of the resort's own | `names.py` (`down(...)`), `reading_crops.py`, `check_lines.py` (against the report and OpenStreetMap) | a single map that draws only part of its runs |
 | [Pico](#pico) | a PDF of one flat picture, its lines drawn in the painting; glades a red tree and a name on the woods | Holiday Valley's: read points routed along the ink; whose a line is, by the interactive map | `names.py`, `reading_crops.py`, `check_lines.py` | a clean flat print, or an interactive map whose own lines are too rough to use |
 | [Mad River Glen](#mad-river-glen) | one flat picture of 14,758 px, flat inks, lines 14 px wide broken at every name, some dashed, some fading out; a rating is a colour | Skibowl's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`PALEST`, `dashes`), `names.py`, `prepare.py`, `trail_report.py` | a WordPress site's map: take `-scaled` off its address for the full-size picture |
+| [Belleayre](#belleayre) | one flat picture, its sharper copy in the edition before; lines broken at every name, the names touching them in nearly the same ink | Mad River Glen's: lines by ink, then `join_names.py`; the picture composed as Nub's Nob's | `painting.py`, `lines.py`, `names.py`, `prepare.py` | names printed a shade apart from their lines: tell the two inks apart at full size first |
 | [Ragged Mountain](#ragged-mountain) | a PDF of one flat picture; the newest copy the same drawing at half the size | Pico's: read points routed along the ink; an older painting and OpenStreetMap's network for whose a line is | `names.py`, `prepare.py`, `check_lines.py` | a newest edition that is small: compare it with the older, sharper one first |
 | [Gunstock](#gunstock) | one flat print of 2024 with lines and names; this season's web map, the same painting bare, with a line per run | Pico's: read points routed along the print's ink; the web map for the runs the print leaves out, the new slope and whose a line is | `web_map.py`, `web.json`, `names.py` (`web(...)`), `prepare.py` (`NEW_SLOPE`), `check_lines.py` (`FAR`) | a print and a web map of one painting, neither complete |
 | [Ski Apache](#ski-apache) | a PDF of one flat picture, its lines drawn in it; the newest copy the same drawing smaller, an inset over part of it | Pico's: read points routed along the ink; an older artist's map and OpenStreetMap for whose a nameless line is | `names.py`, `prepare.py` (`PICTURE`), `check_lines.py` | the sharpest whole copy may be an older PDF's own picture |
@@ -3398,6 +3399,32 @@ areas: the three parts of the mountain on its conditions page (Nub's North, Nub'
   and Whistler Park. The resort advertises 54 trails: the map's without its parks.
 - **Heights:** the ground at each lift's top (`lift_tops.py`).
 - **Checked:** every overlay on zoomed views of the whole map; hover 168 of 168; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Belleayre
+
+62 trails (6 glades) · New York, in the Catskills · one map · areas: the lifts the runs are reached from · `tools/trailmap/resorts/belleayre/`.
+
+- **Source:** skimap.org's copies of the December 2026 PDF (map 49963) and of the one before, 2024-26 (39221), SHA-256 checked. The resort's own site answers automated
+  readers with a challenge page, which is left at that. Both PDFs are a sheet with the map as one flat picture: 2,283 px wide this season, 4,757 px before.
+- **The image (`painting.py`):** the two pictures are one drawing, px on px. The older, twice as large, is shown, with this season's changes laid on inside named boxes, only the
+  pixels that changed, in the older one's colours (Nub's Nob's way): Deer Run and Lower Deer Run end and begin elsewhere, Lower Onteora is blue, Lower Algonquin has moved off the
+  Overlook Quad, Cayuga stops at Dot Nebel, a carpet is gone, the legend is new.
+- **Lines (`lines.py`):** by their ink, but the names touch their lines in the same colour, so a finder runs on into the letters. Names and lines are printed a shade apart (blue
+  16,148,212 and 30,144,207): told apart at full size, mark by mark, before the lines are found on a copy half the size. Of the 87 black lines it finds, 20 are runs', the rest dark trees.
+- **Reading (`names.py`):** a point on each part, joined through the letters (`join_names.py`). Where the crossing of two names bent the join (Dakota under Easy In) a point
+  between the parts straightens it.
+- **Printed twice:** eleven names are black above and blue below: Upper and Lower, as the sheet's own progression chart ("Upper Seneca & Upper Yahoo") and the resort's snow report
+  call them. Deer Run and Dakota are printed twice in one colour: one run each.
+- **Whose a symbol is:** the two diamonds over the ridge have an arrow each to Upper Tongora and Chippewa Glades.
+- **Skier Bridge:** the blue line under those words at Overlook Lodge is a run of that name in OpenStreetMap, and with it the map has 62, its sheet's own "Trails 62".
+- **No line:** the glades and four upper runs whose names fill them (Upper Winnisook, Belleayre Run, Wanatuska, and most of Upper Mohawk), Lower Mohawk, Chinook and The Canyon run
+  along their names. Papoose Flats is a marker.
+- **Ratings:** the symbols. OpenStreetMap rates three otherwise: Lower Onteora black (as the map had it until this season), Lower Winnisook black, Chinook blue.
+- **Truth:** the sheet's count; OpenStreetMap has all but Thunderhawk, Papoose Flats and Area 15, and its network settled where Howes Highway begins and the Expressway ends
+  (`osm_check.py topo`).
+- **Left out:** the lettered cross-country trails (Porcupine Path, Racoon Ridge, Bobcat Blvd. and others) in blue dashes.
+- **Heights:** the map's own for the three summits; the ground at the top of the Lightning Quad (`lift_tops.py`).
+- **Checked:** every overlay on zoomed views of the whole map; hover 184 of 184; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Greek Peak
 

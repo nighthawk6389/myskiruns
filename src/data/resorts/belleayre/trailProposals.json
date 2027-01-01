@@ -1,0 +1,494 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "cayuga": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "CAYUGA",
+   "note": "its group"
+  },
+  "deer-run": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "DEER RUN",
+   "note": "its group"
+  },
+  "dreamcatcher-glades": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "DREAMCATCHER GLADES",
+   "note": "its group"
+  },
+  "expressway": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "EXPRESSWAY",
+   "note": "its group"
+  },
+  "lift-line-glades": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "LIFT LINE GLADES",
+   "note": "its group"
+  },
+  "lower-dot-nebel": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DOT NEBEL",
+   "note": "its group"
+  },
+  "lower-peekamoose": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PEEKAMOOSE",
+   "note": "its group"
+  },
+  "lower-seneca": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SENECA",
+   "note": "its group"
+  },
+  "pepacton": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "PEPACTON",
+   "note": "its group"
+  },
+  "route-9": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "ROUTE 9",
+   "note": "its group"
+  },
+  "thunderhawk-learning-area": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "THUNDERHAWK LEARNING AREA",
+   "note": "its group"
+  },
+  "tuscarora": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "TUSCARORA",
+   "note": "its group"
+  },
+  "upper-dot-nebel": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DOT NEBEL",
+   "note": "its group"
+  },
+  "upper-peekamoose": {
+   "polylines": [
+    2,
+    3
+   ],
+   "confidence": "high",
+   "mapName": "UPPER PEEKAMOOSE",
+   "note": "its group"
+  },
+  "upper-seneca": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SENECA",
+   "note": "its group"
+  },
+  "big-t-glade": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "BIG T GLADE",
+   "note": "its group"
+  },
+  "esopus": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "ESOPUS",
+   "note": "its group"
+  },
+  "goat-path": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "GOAT PATH",
+   "note": "its group"
+  },
+  "lower-algonquin": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ALGONQUIN",
+   "note": "its group"
+  },
+  "lower-onteora": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ONTEORA",
+   "note": "its group"
+  },
+  "lower-yahoo": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "LOWER YAHOO",
+   "note": "its group"
+  },
+  "ridge-trail": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE TRAIL",
+   "note": "its group"
+  },
+  "the-crossing": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "THE CROSSING",
+   "note": "its group"
+  },
+  "upper-algonquin": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "UPPER ALGONQUIN",
+   "note": "its group"
+  },
+  "upper-onteora": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "UPPER ONTEORA",
+   "note": "its group"
+  },
+  "upper-yahoo": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "UPPER YAHOO",
+   "note": "its group"
+  },
+  "utsayantha": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "UTSAYANTHA",
+   "note": "its group"
+  },
+  "ashokan": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "ASHOKAN",
+   "note": "its group"
+  },
+  "belleayre-glades": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "BELLEAYRE GLADES",
+   "note": "its group"
+  },
+  "cathedral-brook": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "CATHEDRAL BROOK",
+   "note": "its group"
+  },
+  "chippewa-glades": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "CHIPPEWA GLADES",
+   "note": "its group"
+  },
+  "horseshoe-pass": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "HORSESHOE PASS",
+   "note": "its group"
+  },
+  "howes-highway": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "HOWES HIGHWAY",
+   "note": "its group"
+  },
+  "lower-belleayre-run": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BELLEAYRE RUN",
+   "note": "its group"
+  },
+  "lower-mohawk": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MOHAWK",
+   "note": "its group"
+  },
+  "lower-tongora": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TONGORA",
+   "note": "its group"
+  },
+  "lower-wanatuska": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WANATUSKA",
+   "note": "its group"
+  },
+  "lower-winnisook": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WINNISOOK",
+   "note": "its group"
+  },
+  "onondaga": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "ONONDAGA",
+   "note": "its group"
+  },
+  "roaring-brook": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "ROARING BROOK",
+   "note": "its group"
+  },
+  "upper-belleayre-run": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BELLEAYRE RUN",
+   "note": "its group"
+  },
+  "upper-mohawk": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "UPPER MOHAWK",
+   "note": "its group"
+  },
+  "upper-tongora": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "UPPER TONGORA",
+   "note": "its group"
+  },
+  "upper-wanatuska": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WANATUSKA",
+   "note": "its group"
+  },
+  "upper-winnisook": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WINNISOOK",
+   "note": "its group"
+  },
+  "winnisook-glades": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "WINNISOOK GLADES",
+   "note": "its group"
+  },
+  "area-15": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "AREA 15",
+   "note": "its group"
+  },
+  "chinook": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "CHINOOK",
+   "note": "its group"
+  },
+  "dakota": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "DAKOTA",
+   "note": "its group"
+  },
+  "discovery-way": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "DISCOVERY WAY",
+   "note": "its group"
+  },
+  "eagle-falls": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE FALLS",
+   "note": "its group"
+  },
+  "easy-in": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "EASY IN",
+   "note": "its group"
+  },
+  "huron": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "HURON",
+   "note": "its group"
+  },
+  "iroquois": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "IROQUOIS",
+   "note": "its group"
+  },
+  "lower-deer-run": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DEER RUN",
+   "note": "its group"
+  },
+  "mohican": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "MOHICAN",
+   "note": "its group"
+  },
+  "oneida": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "ONEIDA",
+   "note": "its group"
+  },
+  "skier-bridge": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "SKIER BRIDGE",
+   "note": "its group"
+  },
+  "teepee-flats-learning-area": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "TEEPEE FLATS LEARNING AREA",
+   "note": "its group"
+  },
+  "the-canyon": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "THE CANYON",
+   "note": "its group"
+  },
+  "transfer-line": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "TRANSFER LINE",
+   "note": "its group"
+  }
+ }
+}

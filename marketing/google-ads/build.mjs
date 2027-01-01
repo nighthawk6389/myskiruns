@@ -1812,6 +1812,21 @@ const RESORT_ADS = {
       'summer', 'hiking', 'fire tower', 'lodging', 'hotel', 'condo', 'airbnb', 'real estate', 'homes for sale', 'jobs', 'webcam', 'weather', 'snow report',
       'lift tickets', 'season pass'],
   },
+  belleayre: {
+    short: 'Belleayre',
+    path: 'Belleayre',
+    area: 'Gondola to Lightning Quad',
+    names: ['belleayre', 'belleayre mountain', 'belleayre ski center'],
+    keywords: [
+      ['belleayre ski runs', 'phrase'],
+      ['belleayre ski slopes', 'phrase'],
+      ['highmount ny skiing', 'phrase'],
+    ],
+    // the lake beach, the summer music festival and the bikes, the cross-country trails; lodging, the planned resort, the day's conditions
+    negatives: ['beach', 'festival', 'concert', 'summer', 'hiking', 'bike', 'biking', 'fall', 'foliage', 'gondola ride', 'cross country', 'nordic', 'campground',
+      'lodging', 'hotel', 'airbnb', 'cabins', 'real estate', 'homes for sale', 'resort development', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets',
+      'season pass', 'wedding'],
+  },
   'greek-peak': {
     short: 'Greek Peak',
     path: 'Greek-Peak',
@@ -2062,7 +2077,7 @@ const EAST_SITELINKS = {
   Vermont: ['killington', 'stowe', 'okemo', 'sugarbush', 'jay-peak', 'stratton'],
   'New Hampshire': ['bretton-woods', 'cannon', 'attitash', 'gunstock'],
   Maine: ['sunday-river', 'sugarloaf'],
-  'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak', 'windham'],
+  'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak', 'windham', 'belleayre'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
   Michigan: ['mount-bohemia', 'boyne-mountain', 'the-highlands', 'nubs-nob', 'snowriver', 'lutsen'],
   Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],
