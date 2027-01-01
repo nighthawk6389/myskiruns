@@ -1,0 +1,77 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Windham Mountain Club (Windham, New York), from its 2024-25 trail map PDF, the newest in public: its
+// strokes are the lines. Names are the map's (Lower Warpath Path is so printed). Ratings
+// are the printed symbols: a green circle, a blue square, a black diamond, two diamonds expert; a
+// blue square with a diamond in it, "more difficult (advanced)", is blue, as its line. Mini Park, Jib
+// Park and Whistler Park have an orange pill and no rating, and are shown blue. Runs drawn without a
+// line (Wintuck, Wigeon, Wrangler, Whistler Chute, Upper Whirlwind) follow their painted slope. Areas
+// are the lift each run is reached from. x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'east-peak', name: 'East Peak Express', elevation: 3072, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'westside', name: 'Westside Six', elevation: 3019, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'wonderama', name: 'Wonderama Express', elevation: 2408, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'whiteway', name: 'Whiteway Express', elevation: 2076, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'learning', name: 'K Lift & Carpets', elevation: 1744, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'wanderer', name: 'Wanderer', difficulty: 'green', peak: 'east-peak' },
+  { id: 'wheres-charlie', name: "Where's Charlie", difficulty: 'green', peak: 'east-peak' },
+  { id: 'why-not', name: 'Why Not', difficulty: 'black', peak: 'east-peak' },
+  { id: 'wicked', name: 'Wicked', difficulty: 'black', peak: 'east-peak' },
+  { id: 'wigeon', name: 'Wigeon', difficulty: 'black', peak: 'east-peak' },
+  { id: 'wingn-it', name: "Wing'n It", difficulty: 'black', peak: 'east-peak' },
+  { id: 'wintuck', name: 'Wintuck', difficulty: 'black', peak: 'east-peak' },
+  { id: 'world-cup', name: 'World Cup', difficulty: 'blue', peak: 'east-peak' },
+  { id: 'lower-warpath-path', name: 'Lower Warpath Path', difficulty: 'blue', peak: 'westside', isTerrainPark: true },
+  { id: 'lower-wheelchair', name: 'Lower Wheelchair', difficulty: 'blue', peak: 'westside' },
+  { id: 'lower-whirlwind-park', name: 'Lower Whirlwind Park', difficulty: 'blue', peak: 'westside', isTerrainPark: true },
+  { id: 'lower-whistler', name: 'Lower Whistler', difficulty: 'blue', peak: 'westside' },
+  { id: 'lower-wiseacres', name: 'Lower Wiseacres', difficulty: 'blue', peak: 'westside' },
+  { id: 'lower-wolverine', name: 'Lower Wolverine', difficulty: 'blue', peak: 'westside' },
+  { id: 'lower-wraparound', name: 'Lower Wraparound', difficulty: 'green', peak: 'westside' },
+  { id: 'mini-park', name: 'Mini Park', difficulty: 'blue', peak: 'westside', isTerrainPark: true },
+  { id: 'mini-wall-bypass', name: 'Mini Wall Bypass', difficulty: 'blue', peak: 'westside' },
+  { id: 'old-wolverine', name: 'Old Wolverine', difficulty: 'black', peak: 'westside' },
+  { id: 'the-wall', name: 'The Wall', difficulty: 'double-black', peak: 'westside' },
+  { id: 'upper-warpath', name: 'Upper Warpath', difficulty: 'blue', peak: 'westside' },
+  { id: 'upper-wheelchair', name: 'Upper Wheelchair', difficulty: 'double-black', peak: 'westside' },
+  { id: 'upper-whirlwind', name: 'Upper Whirlwind', difficulty: 'blue', peak: 'westside' },
+  { id: 'upper-whistler', name: 'Upper Whistler', difficulty: 'blue', peak: 'westside' },
+  { id: 'upper-wipeout', name: 'Upper Wipeout', difficulty: 'double-black', peak: 'westside' },
+  { id: 'upper-wiseacres', name: 'Upper Wiseacres', difficulty: 'blue', peak: 'westside' },
+  { id: 'upper-wolverine', name: 'Upper Wolverine', difficulty: 'double-black', peak: 'westside' },
+  { id: 'upper-wraparound', name: 'Upper Wraparound', difficulty: 'blue', peak: 'westside' },
+  { id: 'wall-st', name: 'Wall St.', difficulty: 'blue', peak: 'westside' },
+  { id: 'waltz', name: 'Waltz', difficulty: 'blue', peak: 'westside' },
+  { id: 'wapeka', name: 'Wapeka', difficulty: 'green', peak: 'westside' },
+  { id: 'warm-up-road', name: 'Warm Up Road', difficulty: 'black', peak: 'westside' },
+  { id: 'warpath-chute', name: 'Warpath Chute', difficulty: 'blue', peak: 'westside' },
+  { id: 'way-out', name: 'Way Out', difficulty: 'double-black', peak: 'westside' },
+  { id: 'way-to-go', name: 'Way To Go', difficulty: 'green', peak: 'westside' },
+  { id: 'wedel', name: 'Wedel', difficulty: 'double-black', peak: 'westside' },
+  { id: 'whataride-glades', name: 'Whataride Glades', difficulty: 'black', peak: 'westside', isGlade: true },
+  { id: 'whiskey-jack', name: 'Whiskey Jack', difficulty: 'blue', peak: 'westside' },
+  { id: 'whistler-chute', name: 'Whistler Chute', difficulty: 'black', peak: 'westside' },
+  { id: 'whistler-park', name: 'Whistler Park', difficulty: 'blue', peak: 'westside', isTerrainPark: true },
+  { id: 'wide-connection', name: 'Wide Connection', difficulty: 'double-black', peak: 'westside' },
+  { id: 'wildcat', name: 'Wildcat', difficulty: 'blue', peak: 'westside' },
+  { id: 'windfall', name: 'Windfall', difficulty: 'blue', peak: 'westside' },
+  { id: 'wizard', name: 'Wizard', difficulty: 'blue', peak: 'westside' },
+  { id: 'wolfs-prey', name: "Wolf's Prey", difficulty: 'blue', peak: 'westside' },
+  { id: 'wrangler', name: 'Wrangler', difficulty: 'blue', peak: 'westside' },
+  { id: 'lower-wipeout', name: 'Lower Wipeout', difficulty: 'blue', peak: 'wonderama' },
+  { id: 'upper-wall-st', name: 'Upper Wall St.', difficulty: 'blue', peak: 'wonderama' },
+  { id: 'warm-up', name: 'Warm Up', difficulty: 'blue', peak: 'wonderama' },
+  { id: 'what', name: 'What', difficulty: 'blue', peak: 'wonderama' },
+  { id: 'wonderama', name: 'Wonderama', difficulty: 'green', peak: 'wonderama' },
+  { id: 'jib-park', name: 'Jib Park', difficulty: 'blue', peak: 'whiteway', isTerrainPark: true },
+  { id: 'whats-next', name: "What's Next", difficulty: 'green', peak: 'whiteway' },
+  { id: 'whiteway', name: 'Whiteway', difficulty: 'green', peak: 'whiteway' },
+  { id: 'wilbur-park', name: 'Wilbur Park', difficulty: 'black', peak: 'whiteway', isTerrainPark: true },
+  { id: 'whisper-run', name: 'Whisper Run', difficulty: 'green', peak: 'learning' },
+  { id: 'will-power', name: 'Will Power', difficulty: 'green', peak: 'learning' },
+  { id: 'wooly-bear', name: 'Wooly Bear', difficulty: 'green', peak: 'learning' },
+  { id: 'wosies-way', name: "Wosie's Way", difficulty: 'green', peak: 'learning' },
+];

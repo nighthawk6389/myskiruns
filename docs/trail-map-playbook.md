@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twenty-six resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twenty-seven resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twenty-six resorts settled, so the next ones come out alike:
+What the one hundred and twenty-seven resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -740,6 +740,7 @@ give the same.
 | [Keystone](#keystone) | PDF strokes, outlined glyphs, CDN image | `pdf_glyphs.py`, matching | `regen.sh` (its own scripts) | |
 | [Vail](#vail) | three raster paintings | `raster_lines.py`, review tiles | `regen.sh` (points) | a raster-only map |
 | [Hunter Mountain](#hunter-mountain) | PDF strokes and text | `pdf_resort.py` | `regen.sh` | a PDF of strokes and text |
+| [Windham Mountain](#windham-mountain) | a vector PDF: strokes broken at every name, names outlined | `line_tiles.py`, then Eldora's reading and joining | `lines.py`, `names.py`, `prepare.py` | strokes that stop at the names with no live text to match them by: number the strokes, read the tiles |
 | [Wildcat Mountain](#wildcat-mountain) | older export's strokes and text | `pdf_resort.py`, one line for several runs | `regen.sh` | an older export on this season's image |
 | [Attitash](#attitash) | this season's map a flat image (4990 px on the CDN); a 2023-24 web export with every line a stroke, names outlined | the strokes laid on the image, the few new lines traced; Apex's `join_names.py` | `lines.py`, `names.py`, `prepare.py` | an older export with strokes but no text |
 | [Cranmore](#cranmore) | one flat PNG of 1368 px, lines 3 px wide in flat inks, broken at every name; an older PDF with strokes that no longer fit | Monarch's: `ink_lines.py` on a doubled copy, then `join_names.py` | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | the painting can register exactly while its lines have moved: check the ink |
@@ -3348,6 +3349,29 @@ areas: the three parts of the mountain on its conditions page (Nub's North, Nub'
 - **Heights:** the ground at the top of each area's lift (`lift_tops.py`).
 - **Checked:** every overlay on zoomed views of the whole map; `check_lines.py`; hover 171 of 171; the app check; a rebuild from an empty work folder,
   byte for byte.
+
+## Windham Mountain
+
+58 trails (1 glade) · New York · one map · areas: the lift each run is reached from · `tools/trailmap/resorts/windham/`.
+
+- **Source:** skimap.org's copy (map 30715) of the 2024-25 PDF, one page of strokes over VistaMap's painting (8,032 px wide), SHA-256 checked. It is the newest
+  in public in January 2027: the resort's own site answers automated readers with a block page, which is left at that. No change of runs or lifts was found
+  announced since.
+- **Lines (`lines.py`):** live strokes, 1.2 to 1.55 pt wide, green, blue and black, each stopping at its run's name; the thinner black dashes over the blue lines
+  of the "advanced" runs are left out. The names are outlined letters, all black whatever the run's colour, so one set of letters serves every join.
+- **Reading (`names.py`):** Apex's and Eldora's: a point on each part, joined through the letters (`join_names.py`); all 81 strokes have a run.
+- **No line:** Wintuck, Wigeon, Wrangler, Whistler Chute and Upper Whirlwind are points down their painted slope, from and to the runs OpenStreetMap joins them
+  to. Upper Wolverine has a line below its name only. Jib Park and Whistler Park are the middle of their orange areas. Markers: Whataride Glades, Wooly Bear, and
+  Mini Park, whose area lies on Lower Wraparound's own line.
+- **Whose a line is:** the short dashes between Way To Go and the East Peak lift are Wanderer's end, as OpenStreetMap's run has it; Whiskey Jack goes on across
+  Lower Wraparound; the black line from the Westside Six across to the Baker Double is Wedel's.
+- **Names:** as printed. Lower Warpath Path is so printed in 2022 and in 2024 (Lower Warpath in 2023). Wilderness Bowl is the name of woods, with no symbol: no run.
+- **Ratings:** the symbols. A blue square with a diamond in it, "more difficult (advanced)", is blue, as its line is (Steamboat's rule): World Cup, Wildcat, Wolf's
+  Prey, Upper Warpath, Windfall. The three parks with an orange pill and no symbol are shown blue.
+- **Truth:** OpenStreetMap has 53 of the map's 58, its own spelling apart, and lies where the lines do (`osm_check.py`); not What, Wooly Bear, Mini Park, Jib Park
+  and Whistler Park. The resort advertises 54 trails: the map's without its parks.
+- **Heights:** the ground at each lift's top (`lift_tops.py`).
+- **Checked:** every overlay on zoomed views of the whole map; hover 168 of 168; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Greek Peak
 

@@ -1,0 +1,453 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "wanderer": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "WANDERER",
+   "note": "its group"
+  },
+  "wheres-charlie": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "WHERE'S CHARLIE",
+   "note": "its group"
+  },
+  "why-not": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "WHY NOT",
+   "note": "its group"
+  },
+  "wicked": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "WICKED",
+   "note": "its group"
+  },
+  "wigeon": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "WIGEON",
+   "note": "its group"
+  },
+  "wingn-it": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "WING'N IT",
+   "note": "its group"
+  },
+  "wintuck": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "WINTUCK",
+   "note": "its group"
+  },
+  "world-cup": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "WORLD CUP",
+   "note": "its group"
+  },
+  "lower-warpath-path": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WARPATH PATH",
+   "note": "its group"
+  },
+  "lower-wheelchair": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WHEELCHAIR",
+   "note": "its group"
+  },
+  "lower-whirlwind-park": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WHIRLWIND PARK",
+   "note": "its group"
+  },
+  "lower-whistler": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WHISTLER",
+   "note": "its group"
+  },
+  "lower-wiseacres": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WISEACRES",
+   "note": "its group"
+  },
+  "lower-wolverine": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WOLVERINE",
+   "note": "its group"
+  },
+  "lower-wraparound": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WRAPAROUND",
+   "note": "its group"
+  },
+  "mini-wall-bypass": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "MINI WALL BYPASS",
+   "note": "its group"
+  },
+  "old-wolverine": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "OLD WOLVERINE",
+   "note": "its group"
+  },
+  "the-wall": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "THE WALL",
+   "note": "its group"
+  },
+  "upper-warpath": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WARPATH",
+   "note": "its group"
+  },
+  "upper-wheelchair": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WHEELCHAIR",
+   "note": "its group"
+  },
+  "upper-whirlwind": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WHIRLWIND",
+   "note": "its group"
+  },
+  "upper-whistler": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WHISTLER",
+   "note": "its group"
+  },
+  "upper-wipeout": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WIPEOUT",
+   "note": "its group"
+  },
+  "upper-wiseacres": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WISEACRES",
+   "note": "its group"
+  },
+  "upper-wolverine": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WOLVERINE",
+   "note": "its group"
+  },
+  "upper-wraparound": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WRAPAROUND",
+   "note": "its group"
+  },
+  "wall-st": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "WALL ST.",
+   "note": "its group"
+  },
+  "waltz": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "WALTZ",
+   "note": "its group"
+  },
+  "wapeka": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "WAPEKA",
+   "note": "its group"
+  },
+  "warm-up-road": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "WARM UP ROAD",
+   "note": "its group"
+  },
+  "warpath-chute": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "WARPATH CHUTE",
+   "note": "its group"
+  },
+  "way-out": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "WAY OUT",
+   "note": "its group"
+  },
+  "way-to-go": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "WAY TO GO",
+   "note": "its group"
+  },
+  "wedel": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "WEDEL",
+   "note": "its group"
+  },
+  "whataride-glades": {
+   "noLine": true,
+   "label": [
+    87.53,
+    29.65
+   ],
+   "confidence": "high"
+  },
+  "whiskey-jack": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "WHISKEY JACK",
+   "note": "its group"
+  },
+  "whistler-chute": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "WHISTLER CHUTE",
+   "note": "its group"
+  },
+  "whistler-park": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "WHISTLER PARK",
+   "note": "its group"
+  },
+  "wide-connection": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "WIDE CONNECTION",
+   "note": "its group"
+  },
+  "wildcat": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "WILDCAT",
+   "note": "its group"
+  },
+  "windfall": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "WINDFALL",
+   "note": "its group"
+  },
+  "wizard": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "WIZARD",
+   "note": "its group"
+  },
+  "wolfs-prey": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "WOLF'S PREY",
+   "note": "its group"
+  },
+  "wrangler": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "WRANGLER",
+   "note": "its group"
+  },
+  "lower-wipeout": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WIPEOUT",
+   "note": "its group"
+  },
+  "upper-wall-st": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WALL ST.",
+   "note": "its group"
+  },
+  "warm-up": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "WARM UP",
+   "note": "its group"
+  },
+  "what": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "WHAT",
+   "note": "its group"
+  },
+  "wonderama": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "WONDERAMA",
+   "note": "its group"
+  },
+  "jib-park": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "JIB PARK",
+   "note": "its group"
+  },
+  "whats-next": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "WHAT'S NEXT",
+   "note": "its group"
+  },
+  "whiteway": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "WHITEWAY",
+   "note": "its group"
+  },
+  "wilbur-park": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "WILBUR PARK",
+   "note": "its group"
+  },
+  "whisper-run": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "WHISPER RUN",
+   "note": "its group"
+  },
+  "will-power": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "WILL POWER",
+   "note": "its group"
+  },
+  "wosies-way": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "WOSIE'S WAY",
+   "note": "its group"
+  }
+ }
+}

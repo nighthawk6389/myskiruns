@@ -436,6 +436,8 @@ export const RESORTS: ResortEntry[] = [
     ['Holiday Valley Resort', 'Ellicottville', 'SnowPine', 'Tannenbaum', 'Spruce Lake', 'Yodeler', 'Cattaraugus County', 'Western New York', 'Buffalo', 'NY']),
   oneMap('greek-peak', 'Greek Peak', 'New York', () => import('./data/resorts/greek-peak/trails'), () => import('./data/resorts/greek-peak/trailPaths.json'),
     ['Greek Peak Mountain Resort', 'Cortland', 'Virgil', 'Ithaca', 'Hope Lake', 'Visions Express', 'Finger Lakes', 'Central New York', 'NY']),
+  oneMap('windham', 'Windham Mountain', 'New York', () => import('./data/resorts/windham/trails'), () => import('./data/resorts/windham/trailPaths.json'),
+    ['Windham Mountain Club', 'Ski Windham', 'Catskills', 'Greene County', 'East Peak', 'Westside Six', 'Hudson Valley', 'NY']),
 ];
 
 export const DEFAULT_RESORT = RESORTS[0];

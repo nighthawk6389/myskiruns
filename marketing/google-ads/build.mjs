@@ -1738,6 +1738,22 @@ const RESORT_ADS = {
     negatives: ['hiking', 'mountain bike', 'summer', 'fall', 'foliage', 'hotel', 'lodging', 'cabins', 'rental', 'jobs',
       'webcam', 'wedding', 'garnet', 'al gore', 'movie'],
   },
+  windham: {
+    short: 'Windham',
+    path: 'Windham',
+    area: 'East Peak to Westside',
+    // bare "windham" is towns in four New England states, a county and a hotel chain misspelt: only with the mountain, skiing or a map
+    names: ['windham mountain', 'windham mountain club', 'ski windham'],
+    keywords: [
+      ['windham ski trails', 'phrase'],
+      ['windham ski runs', 'phrase'],
+      ['windham ny skiing', 'phrase'],
+    ],
+    // the club's membership, its tubing park, spa and golf, the bike park; the towns, the county and the hotels
+    negatives: ['membership', 'wyndham', 'maine', 'new hampshire', 'connecticut', 'vermont', 'county', 'high school', 'tubing', 'spa', 'golf', 'bike', 'biking',
+      'summer', 'hiking', 'fire tower', 'lodging', 'hotel', 'condo', 'airbnb', 'real estate', 'homes for sale', 'jobs', 'webcam', 'weather', 'snow report',
+      'lift tickets', 'season pass'],
+  },
   'greek-peak': {
     short: 'Greek Peak',
     path: 'Greek-Peak',
@@ -1988,7 +2004,7 @@ const EAST_SITELINKS = {
   Vermont: ['killington', 'stowe', 'okemo', 'sugarbush', 'jay-peak', 'stratton'],
   'New Hampshire': ['bretton-woods', 'cannon', 'attitash', 'gunstock'],
   Maine: ['sunday-river', 'sugarloaf'],
-  'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak'],
+  'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak', 'windham'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
   Michigan: ['mount-bohemia', 'boyne-mountain', 'the-highlands', 'nubs-nob', 'snowriver', 'lutsen'],
   Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],

@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "mini-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker",
+   "at": "2027-01-01T15:14:33.000Z",
+   "by": "claude",
+   "labelAt": [
+    50.12,
+    42.69
+   ]
+  },
+  "wooly-bear": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker",
+   "at": "2027-01-01T15:14:33.000Z",
+   "by": "claude",
+   "labelAt": [
+    51.76,
+    82.87
+   ]
+  }
+ }
+}

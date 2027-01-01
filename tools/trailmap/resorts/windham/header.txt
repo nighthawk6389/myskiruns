@@ -1,0 +1,7 @@
+// Windham Mountain Club (Windham, New York), from its 2024-25 trail map PDF, the newest in public: its
+// strokes are the lines. Names are the map's (Lower Warpath Path is so printed). Ratings
+// are the printed symbols: a green circle, a blue square, a black diamond, two diamonds expert; a
+// blue square with a diamond in it, "more difficult (advanced)", is blue, as its line. Mini Park, Jib
+// Park and Whistler Park have an orange pill and no rating, and are shown blue. Runs drawn without a
+// line (Wintuck, Wigeon, Wrangler, Whistler Chute, Upper Whirlwind) follow their painted slope. Areas
+// are the lift each run is reached from. x/y/baseY/width are unused layout fields.
