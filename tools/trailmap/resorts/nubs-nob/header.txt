@@ -1,0 +1,8 @@
+// Nub's Nob (Michigan), from its two trail maps of December 2026 (nubsnob.com): the front
+// side, and the south side with Pintail Peak. The runs are painted slopes with no line
+// drawn: each one's line is the middle of its slope, read on zoomed crops (names.py).
+// Names are as the maps print them ("S.C. Glade", "Foo-Foo Land"). Ratings are the printed
+// symbols: a circle easiest, a square more difficult, a diamond most difficult, two
+// diamonds experts only. Areas are the parts of the mountain on the resort's conditions
+// page. Four glades, a name in a stand of open trees, are markers. x/y/baseY/width are
+// unused layout fields.

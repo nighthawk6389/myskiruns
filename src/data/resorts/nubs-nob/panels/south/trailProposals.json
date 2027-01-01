@@ -1,0 +1,309 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "arena-glades": {
+   "noLine": true,
+   "label": [
+    5.09,
+    22.34
+   ],
+   "confidence": "high"
+  },
+  "chute": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "its group"
+  },
+  "jb-arena": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "JB ARENA",
+   "note": "its group"
+  },
+  "powerline-glade": {
+   "noLine": true,
+   "label": [
+    25.31,
+    50.4
+   ],
+   "confidence": "high"
+  },
+  "smokey": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SMOKEY",
+   "note": "its group"
+  },
+  "smooth-sailing": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SMOOTH SAILING",
+   "note": "its group"
+  },
+  "sno-pro": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SNO PRO",
+   "note": "its group"
+  },
+  "twilight-zone": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "TWILIGHT ZONE",
+   "note": "its group"
+  },
+  "valley": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "VALLEY",
+   "note": "its group"
+  },
+  "bark-biter": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "BARK BITER",
+   "note": "its group"
+  },
+  "bayview": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BAYVIEW",
+   "note": "its group"
+  },
+  "bayview-glade": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BAYVIEW GLADE",
+   "note": "its group"
+  },
+  "brownie": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "BROWNIE",
+   "note": "its group"
+  },
+  "dogleg": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "DOGLEG",
+   "note": "its group"
+  },
+  "ez4u": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "EZ4U",
+   "note": "its group"
+  },
+  "foo-land": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "FOO LAND",
+   "note": "its group"
+  },
+  "foo-foo-land": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "FOO-FOO LAND",
+   "note": "its group"
+  },
+  "gators-alley": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "GATOR'S ALLEY",
+   "note": "its group"
+  },
+  "panda-land": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "PANDA LAND",
+   "note": "its group"
+  },
+  "pleasant-view": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "PLEASANT VIEW",
+   "note": "its group"
+  },
+  "ramblewood": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "RAMBLEWOOD",
+   "note": "its group"
+  },
+  "s-c-glade": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "S.C. GLADE",
+   "note": "its group"
+  },
+  "southern-comfort": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHERN COMFORT",
+   "note": "its group"
+  },
+  "southwest-passage": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHWEST PASSAGE",
+   "note": "its group"
+  },
+  "the-big-4-0": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "THE BIG 4-0",
+   "note": "its group"
+  },
+  "tower-glades": {
+   "noLine": true,
+   "label": [
+    58.91,
+    24.28
+   ],
+   "confidence": "high"
+  },
+  "blue-line": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "BLUE LINE",
+   "note": "its group"
+  },
+  "borderline": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "BORDERLINE",
+   "note": "its group"
+  },
+  "chips": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "CHIPS",
+   "note": "its group"
+  },
+  "duck-soup": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "DUCK SOUP",
+   "note": "its group"
+  },
+  "goose-bumps": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "GOOSE BUMPS",
+   "note": "its group"
+  },
+  "home-run": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "its group"
+  },
+  "hot-flash": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "HOT FLASH",
+   "note": "its group"
+  },
+  "one-moore": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "ONE MOORE",
+   "note": "its group"
+  },
+  "outback-jack": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK JACK",
+   "note": "its group"
+  },
+  "outback-jack-glade": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK JACK GLADE",
+   "note": "its group"
+  },
+  "pintail-glade": {
+   "noLine": true,
+   "label": [
+    65.49,
+    48.45
+   ],
+   "confidence": "high"
+  },
+  "whitefish": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "WHITEFISH",
+   "note": "its group"
+  }
+ }
+}

@@ -1144,6 +1144,21 @@ const RESORT_ADS = {
       'boyne city', 'lodging', 'hotel', 'condo', 'cabin', 'wedding', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets',
       'season pass'],
   },
+  'nubs-nob': {
+    short: "Nub's Nob",
+    path: 'Nubs-Nob',
+    area: 'Pintail Peak & the South Side',
+    names: ['nubs nob', 'nubs nob ski', 'nubs nob ski area'],
+    keywords: [
+      ['nubs nob ski runs', 'phrase'],
+      ['nubs nob ski slopes', 'phrase'],
+      ['nubs nob michigan', 'phrase'],
+    ],
+    // the disc golf, the sledding hill, the shop and the summer; the hill next door
+    negatives: ['disc golf', 'golf', 'sledding', 'tubing', 'snowshoe', 'ski shop', 'ski swap', 'pub nob', 'boyne', 'highlands', 'summer', 'hiking', 'bike',
+      'biking', 'lodging', 'hotel', 'condo', 'wedding', 'real estate', 'jobs', 'employment', 'webcam', 'weather', 'snow report', 'lift tickets',
+      'season pass'],
+  },
   'the-highlands': {
     short: 'Highlands',
     path: 'The-Highlands',
@@ -1942,7 +1957,7 @@ const EAST_SITELINKS = {
   Maine: ['sunday-river', 'sugarloaf'],
   'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
-  Michigan: ['mount-bohemia', 'boyne-mountain', 'the-highlands', 'snowriver', 'lutsen'],
+  Michigan: ['mount-bohemia', 'boyne-mountain', 'the-highlands', 'nubs-nob', 'snowriver', 'lutsen'],
   Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],
 };
 const EAST_BEST_KNOWN = ['killington', 'stowe', 'sunday-river', 'sugarloaf', 'okemo', 'sugarbush', 'mont-tremblant'];

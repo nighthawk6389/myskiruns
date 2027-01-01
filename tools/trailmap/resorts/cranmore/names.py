@@ -17,7 +17,7 @@ Settled on the tiles, by the 2023-24 PDF's strokes and by OpenStreetMap's runs (
   slope they name, along the letters. K1, which the trail report leaves out, is the gap in the trees under its two letters, from
   Kandahar to Rattlesnake.
 - Gibson Chutes Glades are the four numbered openings below Gibson, with one name: a line down the middle of each.
-- Seven glades (a diamond and a name in the trees), Beginner Basin and Gentoo Lane have no line: markers.
+- Six glades (a diamond and a name in the trees), Beginner Basin and Gentoo Lane have no line: markers.
 - Not runs: the purple dashes (uphill routes, Mountain Road among them), "Race Finish", the moguls' blue marks.
 """
 

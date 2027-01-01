@@ -2,7 +2,7 @@ import type { Trail, PeakData } from '../../../types';
 
 // Cranmore Mountain Resort (North Conway, New Hampshire), from its 2026-27 trail map, the one on its trail map page: one flat picture.
 // Its painted lines are found by their ink (lines.py) and read run by run on zoomed crops (names.py); a run that is a name on an open
-// slope has the stretch along its name, the four numbered Gibson Chutes a line each, and seven glades and two learning areas, which
+// slope has the stretch along its name, the four numbered Gibson Chutes a line each, and six glades and two learning areas, which
 // have no line, a marker.
 // Names are spelled as the map prints them, "Easy St." written out as in the resort's trail report (report.json), which has "Quickway",
 // "Red Line Glade" and "Gibson Chutes" for three of them and leaves K1 out. Ratings are the printed symbols: a green circle, a blue

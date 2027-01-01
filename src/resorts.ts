@@ -300,6 +300,10 @@ export const RESORTS: ResortEntry[] = [
     ['Boyne Mountain Resort', 'Boyne', 'Boyne Falls', 'Disciples Ridge', 'Disciples 8', 'SkyBridge Michigan', 'Lower Peninsula', 'Midwest', 'MI']),
   oneMap('the-highlands', 'The Highlands', 'Michigan', () => import('./data/resorts/the-highlands/trails'), () => import('./data/resorts/the-highlands/trailPaths.json'),
     ['Boyne Highlands', 'The Highlands at Harbor Springs', 'Harbor Springs', 'Petoskey', 'North Peak', 'Camelot 6', 'Lower Peninsula', 'Midwest', 'MI']),
+  panels('nubs-nob', "Nub's Nob", 'Michigan', () => import('./data/resorts/nubs-nob/trails'), [
+    { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/nubs-nob/panels/front/trailPaths.json') },
+    { id: 'south', name: 'South Side', paths: () => import('./data/resorts/nubs-nob/panels/south/trailPaths.json') },
+  ], ['Nubs Nob', 'Nubs Nob Ski Area', 'Pintail Peak', "Nub's Nob South", 'Harbor Springs', 'Petoskey', 'Lower Peninsula', 'Midwest', 'MI']),
   panels('snowriver', 'Snowriver', 'Michigan', () => import('./data/resorts/snowriver/trails'), [
     { id: 'jackson-creek', name: 'Jackson Creek Summit', paths: () => import('./data/resorts/snowriver/panels/jackson-creek/trailPaths.json') },
     { id: 'black-river', name: 'Black River Basin', paths: () => import('./data/resorts/snowriver/panels/black-river/trailPaths.json') },

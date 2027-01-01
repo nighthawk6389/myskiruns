@@ -1,0 +1,189 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "arena-glades": {
+   "noLine": true,
+   "label": [
+    15.01,
+    71.43
+   ],
+   "confidence": "high"
+  },
+  "big-time": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "BIG TIME",
+   "note": "its group"
+  },
+  "birch-run": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BIRCH RUN",
+   "note": "its group"
+  },
+  "cat-track": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "CAT TRACK",
+   "note": "its group"
+  },
+  "chute": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "its group"
+  },
+  "dories-bowl": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "DORIES BOWL",
+   "note": "its group"
+  },
+  "easy-mile": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "EASY MILE",
+   "note": "its group"
+  },
+  "fun-bowl": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "FUN BOWL",
+   "note": "its group"
+  },
+  "jb-arena": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "JB ARENA",
+   "note": "its group"
+  },
+  "powerline-glade": {
+   "noLine": true,
+   "label": [
+    71.97,
+    53.92
+   ],
+   "confidence": "high"
+  },
+  "revelry": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "REVELRY",
+   "note": "its group"
+  },
+  "scarface": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SCARFACE",
+   "note": "its group"
+  },
+  "smokey": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SMOKEY",
+   "note": "its group"
+  },
+  "smooth-sailing": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SMOOTH SAILING",
+   "note": "its group"
+  },
+  "sno-pro": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SNO PRO",
+   "note": "its group"
+  },
+  "terrain-garden": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "TERRAIN GARDEN",
+   "note": "its group"
+  },
+  "terrain-park": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "TERRAIN PARK",
+   "note": "its group"
+  },
+  "the-ridge": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "THE RIDGE",
+   "note": "its group"
+  },
+  "twilight-zone": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "TWILIGHT ZONE",
+   "note": "its group"
+  },
+  "valley": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "VALLEY",
+   "note": "its group"
+  },
+  "gators-alley": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "GATOR'S ALLEY",
+   "note": "its group"
+  },
+  "pleasant-view": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "PLEASANT VIEW",
+   "note": "its group"
+  },
+  "ramblewood": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "RAMBLEWOOD",
+   "note": "its group"
+  }
+ }
+}
