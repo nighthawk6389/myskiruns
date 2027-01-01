@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and fourteen resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and fifteen resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and fourteen resorts settled, so the next ones come out alike:
+What the one hundred and fifteen resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -825,6 +825,7 @@ give the same.
 | [Mount Bohemia](#mount-bohemia) | four JPEGs (6200 px wide) of white slopes between trees, no line drawn, each run's name printed over the snow | points read down the middle of every slope on grid crops, joined straight and smoothed; no tracer, as the names hide what it would follow | `names.py` (`READING`), `prepare.py`, `check_lines.py` (`OFF`, `KINK`) | a map of painted slopes without lines whose names cover them |
 | [Boyne Mountain](#boyne-mountain) | a PDF of one flat picture, each name white on a pill of its line's colour; the interactive map's SVG draws the same map | Solitude's, in one short `prepare.py`: the SVG's thin strokes run on under the names, each moved onto the picture's own ink; the glades and terrain parks read on crops | `names.py`, `prepare.py` (`on_ink`), `check_lines.py` | a resorts-interactive.com map whose lines run on under their names |
 | [Granite Peak](#granite-peak) | one vector PDF: strokes broken for their names, outlined letters; terrain parks orange, fun slopes teal | Purgatory's: read by number, joined through the names | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a run that changes its colour; every line checked against the resort's interactive map |
+| [Snowriver](#snowriver) | one vector PDF with two mountains side by side on one page; strokes broken for their names, outlined letters | Granite Peak's, the page cut into a panel per mountain | `names.py` (`PANEL_OF`), `prepare.py`, `mountain_live.py` | one wide page that is better as two panels |
 | [Lutsen Mountains](#lutsen-mountains) | two vector PDFs, a painting each: 1.5 and 2 pt strokes broken for their names, letters as outlines, glades in brown | strokes and glyphs, auto-match, a dozen pieces a map read on crops | `prepare.py`, `mountain_report.py` | the same mountain drawn from both sides, its runs named on one map only |
 | [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
@@ -3162,6 +3163,33 @@ Voodoo's two peaks · `tools/trailmap/resorts/mount-bohemia/`.
   All 56 lines are the same runs, 95% of each within 10 px of the other on a 4940 px image. The best check of the names there is: look for it early.
 - **Heights:** the ground at each lift's top (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 179 of 179; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Snowriver
+
+72 trails (19 glades, two parks), 20 of them with no line · Michigan · two panels: Jackson Creek Summit (45), Black River Basin (27) · areas: the
+mountain report's five parts of the two mountains · `tools/trailmap/resorts/snowriver/`.
+
+- **Source:** the PDF of September 2025 on the resort's trail map page (plain curl): Granite Peak's sister, by the same painter (VistaMap), a 2870 x 886 pt
+  page over a painting of 11,958 px. Both mountains are on it with a mile of road between them, so the page is cut into two panels, as the resort's
+  own maps of 2023 were; each is rendered on its own from the one PDF (`CLIPS` in `resort.py`). SHA-256 checked.
+- **Lines:** 1 to 1.15 pt strokes (the lifts and the shuttle's road are 2 pt), dashed on the catwalks. Nearly all stop at their names: read by number with
+  `line_tiles.py`, carried through the names by the letters (`join_names.py`). Sugar Hills' name is on two lines and F.I.S.'s has full stops:
+  the letters' middles make a zigzag there, and points read straight on replace them.
+- **Lines without a name:** Voyageur Funpark (teal, Flow Park on the 2024 map) and Bear Creek Egress (dashed green): named by the report and the
+  interactive map. The short teal line under the top of Cloudfront's chair has no name anywhere: left out.
+- **Markers:** the 19 glades, at their symbols (two of them, Boomer's Hideout and Glader's Gulch, have black names and the same tree sign), and
+  Voyageur's Headwall, whose name stands above its slope. Gitche Gumee Gulch and Artesian Alley are mogul slopes with their names down the middle: a
+  stretch along the name.
+- **Names and ratings** are the print's: Yooperliite, Ox Bow, Port Side, Sailors' Delight and Gitche Gumee Gulch are spelled otherwise in the report
+  (`ELSEWHERE`), and eight runs rated otherwise there and on the interactive map (Blimey Bluff, Red Night, Bowline Bluff, Densow's Dream, U.P. A Creek:
+  two diamonds here, Advanced there; Lower Spillway, Paddle Shaft: one here, Expert there; Powder Pank: green here, Intermediate there).
+- **Parks:** Privateer (an orange line with a pill) and Voyageur Funpark have no difficulty: blue, as other maps'.
+- **Truth:** the mountain report has the same 72. The interactive map (mountain.live) too, and draws 50 of the 52 lines: all are the same runs, 95% of each
+  within 14 px of the other on images of 4400 px (`mountain_live.py check`, panel by panel). OpenStreetMap still has
+  many of the names from before 2022 (Indianhead and Blackjack): no help here.
+- **Heights:** the ground at each lift's top (`lift_tops.py`).
+- **Checked:** every overlay on tiles of both panels (`overlay_tiles.py`), the two corrected joins again; hover 176 of 176; the app check; a rebuild from an empty
+  work folder, byte for byte.
 
 ## Lutsen Mountains
 

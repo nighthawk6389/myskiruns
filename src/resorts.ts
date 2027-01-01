@@ -286,6 +286,10 @@ export const RESORTS: ResortEntry[] = [
   ], ['Mt. Bohemia', 'Boho', 'Haunted Valley', 'Middle Earth', 'Bear Den', 'Pirates Cove', 'Voodoo Mountain', 'Lac La Belle', 'Keweenaw', 'Upper Peninsula', 'Midwest', 'MI']),
   oneMap('boyne-mountain', 'Boyne Mountain', 'Michigan', () => import('./data/resorts/boyne-mountain/trails'), () => import('./data/resorts/boyne-mountain/trailPaths.json'),
     ['Boyne Mountain Resort', 'Boyne', 'Boyne Falls', 'Disciples Ridge', 'Disciples 8', 'SkyBridge Michigan', 'Lower Peninsula', 'Midwest', 'MI']),
+  panels('snowriver', 'Snowriver', 'Michigan', () => import('./data/resorts/snowriver/trails'), [
+    { id: 'jackson-creek', name: 'Jackson Creek Summit', paths: () => import('./data/resorts/snowriver/panels/jackson-creek/trailPaths.json') },
+    { id: 'black-river', name: 'Black River Basin', paths: () => import('./data/resorts/snowriver/panels/black-river/trailPaths.json') },
+  ], ['Snowriver Mountain Resort', 'Snow River', 'Indianhead Mountain', 'Blackjack Mountain', 'Big Snow Resort', 'Wakefield', 'Bessemer', 'Ironwood', 'Upper Peninsula', 'Midwest', 'MI']),
   oneMap('granite-peak', 'Granite Peak', 'Wisconsin', () => import('./data/resorts/granite-peak/trails'), () => import('./data/resorts/granite-peak/trailPaths.json'), ['Granite Peak Ski Area', 'Rib Mountain', 'Wausau', 'WI']),
   panels('lutsen', 'Lutsen Mountains', 'Minnesota', () => import('./data/resorts/lutsen/trails'), [
     { id: 'eagle', name: 'Ullr & Eagle', paths: () => import('./data/resorts/lutsen/panels/eagle/trailPaths.json') },

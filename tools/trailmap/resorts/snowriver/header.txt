@@ -1,0 +1,8 @@
+// Snowriver (Wakefield and Bessemer, Michigan): Jackson Creek Summit and Black River Basin, from its trail map PDF of September
+// 2025, the one on its trail map page: one page with both mountains, a panel each here. The lines are the PDF's own vectors,
+// read run by run on zoomed crops (names.py). Names are spelled as the map prints them (Yooperliite, Ox Bow, Port Side).
+// Ratings are the printed symbols: a green circle, a blue square, a black diamond, two diamonds expert. The two terrain parks
+// (Privateer, Voyageur Funpark) have no difficulty, in the mountain report (report.json) either: blue, as other maps' parks.
+// Voyageur Funpark and Bear Creek Egress have a line and no name on the map: theirs are the report's and the interactive map's.
+// Areas are the report's parts of the two mountains.
+// x/y/baseY/width are unused layout fields.

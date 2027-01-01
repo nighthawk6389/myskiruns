@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "voyageurs-headwall": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name, with no line drawn: marker at its symbol",
+   "at": "2027-01-01T12:31:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    34.52,
+    26.03
+   ]
+  }
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bowline-bluff": {
+   "noLine": true,
+   "label": [
+    28.23,
+    34.29
+   ],
+   "confidence": "high"
+  },
+  "capsize": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "CAPSIZE",
+   "note": "its group"
+  },
+  "cascade": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "its group"
+  },
+  "catamaran-cliffs": {
+   "noLine": true,
+   "label": [
+    22.14,
+    34.92
+   ],
+   "confidence": "high"
+  },
+  "channel": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "CHANNEL",
+   "note": "its group"
+  },
+  "chute": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "its group"
+  },
+  "confluence": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "CONFLUENCE",
+   "note": "its group"
+  },
+  "current": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "CURRENT",
+   "note": "its group"
+  },
+  "densows-dream": {
+   "noLine": true,
+   "label": [
+    17.11,
+    32.3
+   ],
+   "confidence": "high"
+  },
+  "bear": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "BEAR",
+   "note": "its group"
+  },
+  "bear-creek-access": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "BEAR CREEK ACCESS",
+   "note": "its group"
+  },
+  "bear-creek-egress": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "BEAR CREEK EGRESS",
+   "note": "its group"
+  },
+  "buffalo": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "BUFFALO",
+   "note": "its group"
+  },
+  "deer-track": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "DEER TRACK",
+   "note": "its group"
+  },
+  "elkhorn": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "ELKHORN",
+   "note": "its group"
+  },
+  "goldis-glade": {
+   "noLine": true,
+   "label": [
+    85.64,
+    41.71
+   ],
+   "confidence": "high"
+  },
+  "grizzly": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "GRIZZLY",
+   "note": "its group"
+  },
+  "kodiak-crossing": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "KODIAK CROSSING",
+   "note": "its group"
+  },
+  "papas": {
+   "noLine": true,
+   "label": [
+    79.11,
+    39.8
+   ],
+   "confidence": "high"
+  },
+  "running-bear": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "RUNNING BEAR",
+   "note": "its group"
+  },
+  "alpenglow": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "ALPENGLOW",
+   "note": "its group"
+  },
+  "artesian-alley": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "ARTESIAN ALLEY",
+   "note": "its group"
+  },
+  "borealis": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BOREALIS",
+   "note": "its group"
+  },
+  "coriolis-effect": {
+   "noLine": true,
+   "label": [
+    45.41,
+    60.71
+   ],
+   "confidence": "high"
+  },
+  "f-i-s": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "F.I.S.",
+   "note": "its group"
+  },
+  "flash-flood": {
+   "noLine": true,
+   "label": [
+    57.77,
+    50.32
+   ],
+   "confidence": "high"
+  },
+  "gitche-gumee-gulch": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "GITCHE GUMEE GULCH",
+   "note": "its group"
+  },
+  "gully-washer": {
+   "noLine": true,
+   "label": [
+    40.36,
+    75.75
+   ],
+   "confidence": "high"
+  },
+  "hailstrike": {
+   "noLine": true,
+   "label": [
+    46.95,
+    79.92
+   ],
+   "confidence": "high"
+  },
+  "jacks-cutoff": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "JACK'S CUTOFF",
+   "note": "its group"
+  },
+  "maple": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MAPLE",
+   "note": "its group"
+  },
+  "nimbus": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "NIMBUS",
+   "note": "its group"
+  },
+  "river-ridge": {
+   "noLine": true,
+   "label": [
+    29.68,
+    44.01
+   ],
+   "confidence": "high"
+  },
+  "stormfront": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "STORMFRONT",
+   "note": "its group"
+  },
+  "stratus-wall": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "STRATUS WALL",
+   "note": "its group"
+  },
+  "sugar-hills": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "SUGAR HILLS",
+   "note": "its group"
+  },
+  "sundance": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "its group"
+  },
+  "supercell": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SUPERCELL",
+   "note": "its group"
+  },
+  "superior": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SUPERIOR",
+   "note": "its group"
+  },
+  "torrent": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "TORRENT",
+   "note": "its group"
+  },
+  "u-p-a-creek": {
+   "noLine": true,
+   "label": [
+    28.8,
+    64.17
+   ],
+   "confidence": "high"
+  },
+  "u-s-2": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "U.S.2",
+   "note": "its group"
+  },
+  "voyageur-funpark": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "VOYAGEUR FUNPARK",
+   "note": "its group"
+  },
+  "voyageurs-highway": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "VOYAGEUR'S HIGHWAY",
+   "note": "its group"
+  }
+ }
+}

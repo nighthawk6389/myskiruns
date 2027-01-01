@@ -7,7 +7,8 @@ its rating and, for most, the line it draws. A check of the names that owes noth
 fetch: the station's name is the one in the map's address, https://mountain.live/interactive-map/<station>/us.
 check: lays the interactive map on the app's image (a fit on the ends of the lines both have: the two are the same artwork in another
 frame) and prints, for each trail, how far 95% of its line there is from the overlay and of the overlay from it, in px of the image,
-the worst first; then the ratings that differ and the names only one of the two has. A resort of several panels is not handled.
+the worst first; then the ratings that differ and the names only one of the two has. A resort of several panels is fitted panel by panel
+(Snowriver: one interactive map, two panels).
 """
 import argparse
 import json
@@ -57,27 +58,16 @@ def fit(A, B):
     return M, keep, e
 
 
-def check(a, src):
-    from PIL import Image
-    Image.MAX_IMAGE_PIXELS = None
-    size = np.array(Image.open(f'{REPO}/public/maps/{a.resort}.jpg').size) / 100
-    folder = f'{REPO}/src/data/resorts/{a.resort}'
-    same = {key(q): key(p) for p, q in (s.split('=') for s in a.same)}
-    d = json.load(open(src, encoding='utf-8'))
-    live, rate = {}, {}
-    for t in d['items']:
-        if t.get('type') == 'TRAIL':
-            k = same.get(key(t['name']), key(t['name']))
-            rate[k] = t.get('trailLevel')
-            if t.get('paths') and k not in live:
-                live[k] = [np.array([(p['x'] * d['size'][0], p['y'] * d['size'][1]) for p in q['points']]) for q in t['paths']]
-    names = dict(re.findall(r"""\{ id: '([^']+)', name: ['"](.*?)['"], difficulty""", open(folder + '/trails.ts', encoding='utf-8').read()))
-    grade = dict(re.findall(r"""\{ id: '([^']+)', name: .*?difficulty: '([^']+)'""", open(folder + '/trails.ts', encoding='utf-8').read()))
-    names = {i: key(n.replace('\\', '')) for i, n in names.items()}
-    mine = {n: grade[i] for i, n in names.items()}
-    ours = {names[i]: [np.array(q, float) * size for q in t['segments']]
-            for i, t in json.load(open(folder + '/trailPaths.json'))['trails'].items() if t.get('segments')}
+def panels(resort):
+    """Each of the resort's map panels: (its name or '', its image, its trailPaths.json)."""
+    folder, image = f'{REPO}/src/data/resorts/{resort}', f'{REPO}/public/maps/{resort}'
+    if not os.path.isdir(folder + '/panels'):
+        return [('', image + '.jpg', folder + '/trailPaths.json')]
+    return [(p, f'{image}-{p}.jpg', f'{folder}/panels/{p}/trailPaths.json') for p in sorted(os.listdir(folder + '/panels'))]
 
+
+def compare(live, ours, top):
+    """Lays the interactive map's lines on the overlays of one panel and prints how far apart the two are."""
     both = [k for k in live if len(live[k]) == 1 and len(ours.get(k, ())) == 1]
     # first on the lines' middles, then on their ends, each line's turned round where that is nearer (the two may be drawn either way)
     middle = lambda q: dense(q).mean(0)  # noqa: E731
@@ -97,10 +87,38 @@ def check(a, src):
         D = np.hypot(*(p[:, None] - q[None]).transpose(2, 0, 1))
         rows.append((np.percentile(D.min(1), 95), np.percentile(D.min(0), 95), k))
     print(f'{len(rows)} lines compared (px off, there -> here, here -> there):')
-    for u, v, k in sorted(rows, key=lambda r: -max(r[:2]))[:a.top]:
+    for u, v, k in sorted(rows, key=lambda r: -max(r[:2]))[:top]:
         print(f'  {u:6.1f} {v:6.1f}  {k}')
+
+
+def check(a, src):
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS = None
+    folder = f'{REPO}/src/data/resorts/{a.resort}'
+    same = {key(q): key(p) for p, q in (s.split('=') for s in a.same)}
+    d = json.load(open(src, encoding='utf-8'))
+    live, rate = {}, {}
+    for t in d['items']:
+        if t.get('type') == 'TRAIL':
+            k = same.get(key(t['name']), key(t['name']))
+            rate[k] = t.get('trailLevel')
+            if t.get('paths') and k not in live:
+                live[k] = [np.array([(p['x'] * d['size'][0], p['y'] * d['size'][1]) for p in q['points']]) for q in t['paths']]
+    names = dict(re.findall(r"""\{ id: '([^']+)', name: ['"](.*?)['"], difficulty""", open(folder + '/trails.ts', encoding='utf-8').read()))
+    grade = dict(re.findall(r"""\{ id: '([^']+)', name: .*?difficulty: '([^']+)'""", open(folder + '/trails.ts', encoding='utf-8').read()))
+    names = {i: key(n.replace('\\', '')) for i, n in names.items()}
+    mine = {n: grade[i] for i, n in names.items()}
+    drawn = set()
+    for panel, image, paths in panels(a.resort):
+        size = np.array(Image.open(image).size) / 100
+        ours = {names[i]: [np.array(q, float) * size for q in t['segments']]
+                for i, t in json.load(open(paths))['trails'].items() if t.get('segments')}
+        if panel:
+            print(panel + ':')
+        compare({k: v for k, v in live.items() if k in ours}, ours, a.top)
+        drawn |= set(ours)
     print('ratings that differ:', [(k, mine[k], rate[k]) for k in sorted(set(mine) & set(rate)) if RATING.get(rate[k]) != mine[k]])
-    print('a line there, none here:', sorted(set(live) - set(ours)), '\na line here, none there:', sorted(set(ours) - set(live)))
+    print('a line there, none here:', sorted(set(live) - drawn), '\na line here, none there:', sorted(drawn - set(live)))
     print('only there:', sorted(set(rate) - set(mine)), '\nonly here:', sorted(set(mine) - set(rate)))
 
 

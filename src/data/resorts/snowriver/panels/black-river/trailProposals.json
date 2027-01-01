@@ -1,0 +1,221 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "blimey-bluff": {
+   "noLine": true,
+   "label": [
+    52.9,
+    41.4
+   ],
+   "confidence": "high"
+  },
+  "lost-tarn": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LOST TARN",
+   "note": "its group"
+  },
+  "maiden-voyage": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MAIDEN VOYAGE",
+   "note": "its group"
+  },
+  "nautical-mile": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "NAUTICAL MILE",
+   "note": "its group"
+  },
+  "ox-bow": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "OX BOW",
+   "note": "its group"
+  },
+  "port-side": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "PORT SIDE",
+   "note": "its group"
+  },
+  "privateer": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "PRIVATEER",
+   "note": "its group"
+  },
+  "red-night": {
+   "noLine": true,
+   "label": [
+    45.16,
+    43.0
+   ],
+   "confidence": "high"
+  },
+  "river-drive": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "RIVER DRIVE",
+   "note": "its group"
+  },
+  "river-guide": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "RIVER GUIDE",
+   "note": "its group"
+  },
+  "sailors-delight": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SAILORS' DELIGHT",
+   "note": "its group"
+  },
+  "starboard": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "STARBOARD",
+   "note": "its group"
+  },
+  "treasure-trove": {
+   "noLine": true,
+   "label": [
+    36.94,
+    42.8
+   ],
+   "confidence": "high"
+  },
+  "boomers-hideout": {
+   "noLine": true,
+   "label": [
+    88.57,
+    76.6
+   ],
+   "confidence": "high"
+  },
+  "brookeside": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BROOKESIDE",
+   "note": "its group"
+  },
+  "cool-runnings": {
+   "noLine": true,
+   "label": [
+    77.32,
+    58.8
+   ],
+   "confidence": "high"
+  },
+  "draw-stroke": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "DRAW STROKE",
+   "note": "its group"
+  },
+  "gladers-gulch": {
+   "noLine": true,
+   "label": [
+    70.69,
+    76.4
+   ],
+   "confidence": "high"
+  },
+  "log-jam": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LOG JAM",
+   "note": "its group"
+  },
+  "lower-spillway": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SPILLWAY",
+   "note": "its group"
+  },
+  "microburst": {
+   "noLine": true,
+   "label": [
+    81.43,
+    81.0
+   ],
+   "confidence": "high"
+  },
+  "paddle-shaft": {
+   "noLine": true,
+   "label": [
+    75.87,
+    75.85
+   ],
+   "confidence": "high"
+  },
+  "powder-pank": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "POWDER PANK",
+   "note": "its group"
+  },
+  "tintalle-turnout": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "TINTALLE TURNOUT",
+   "note": "its group"
+  },
+  "upper-spillway": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SPILLWAY",
+   "note": "its group"
+  },
+  "whitesides-crossing": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "WHITESIDES CROSSING",
+   "note": "its group"
+  },
+  "yooperliite": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "YOOPERLIITE",
+   "note": "its group"
+  }
+ }
+}

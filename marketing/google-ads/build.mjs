@@ -1069,6 +1069,23 @@ const RESORT_ADS = {
       'boyne city', 'lodging', 'hotel', 'condo', 'cabin', 'wedding', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets',
       'season pass'],
   },
+  snowriver: {
+    short: 'Snowriver',
+    path: 'Snowriver',
+    area: 'Jackson Creek, Black River',
+    names: ['snowriver', 'snowriver mountain resort', 'snowriver michigan'],
+    keywords: [
+      ['snowriver ski runs', 'phrase'],
+      ['jackson creek summit', 'phrase'],
+      ['black river basin ski', 'phrase'],
+      // the two mountains' names until 2022
+      ['indianhead mountain trail map', 'phrase'],
+      ['big snow resort trail map', 'phrase'],
+    ],
+    // the rivers and waterfalls, the other Jackson Creeks, lodging, the summer
+    negatives: ['falls', 'waterfall', 'river map', 'kayak', 'fishing', 'harbor', 'colorado', 'golf', 'snowmobile', 'hiking', 'mountain bike', 'summer',
+      'lodging', 'hotel', 'condo', 'cabin', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass'],
+  },
   'granite-peak': {
     short: 'Granite Peak',
     path: 'Granite-Peak',
@@ -1804,7 +1821,7 @@ const EAST_SITELINKS = {
   Maine: ['sunday-river', 'sugarloaf'],
   'New York': ['whiteface', 'gore', 'holiday-valley'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
-  Michigan: ['mount-bohemia', 'boyne-mountain', 'lutsen'],
+  Michigan: ['mount-bohemia', 'boyne-mountain', 'snowriver', 'lutsen'],
   Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],
 };
 const EAST_BEST_KNOWN = ['killington', 'stowe', 'sunday-river', 'sugarloaf', 'okemo', 'sugarbush', 'mont-tremblant'];
