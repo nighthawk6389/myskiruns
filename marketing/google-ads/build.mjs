@@ -576,6 +576,19 @@ const RESORT_ADS = {
     negatives: ['big bear', 'springs', 'point reyes', 'visitor center', 'electric', 'school', 'hospital', 'hiking', 'hike', 'biking', 'bike', 'snowmobile', 'nordic',
       'cross country', 'golf', 'summer', 'music festival', 'lift tickets', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
   },
+  'dodge-ridge': {
+    short: 'Dodge Ridge',
+    path: 'Dodge-Ridge',
+    area: 'Boulder Creek & Gold Rush',
+    names: ['dodge ridge', 'dodge ridge ski resort', 'dodge ridge mountain resort', 'dodge ridge ski area'],
+    keywords: [
+      ['dodge ridge california ski map', 'phrase'],
+      ['dodge ridge boulder creek runs', 'phrase'],
+    ],
+    // a Dodge Ram is a truck, and Dodge Ridge a street name too
+    negatives: ['truck', 'ram', 'dealer', 'cars', 'apartments', 'homes for sale', 'mountain bike', 'tubing', 'hiking', 'summer',
+      'fishing', 'camping', 'cabin', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   homewood: {
     short: 'Homewood',
     path: 'Homewood',

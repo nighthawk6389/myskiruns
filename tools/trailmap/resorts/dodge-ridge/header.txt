@@ -1,0 +1,5 @@
+// Dodge Ridge (Pinecrest, California), from its 2026-27 trail map (dodgeridge.com). The map paints its runs as white
+// slopes and draws no line for them, so each line is the middle of the run's slope, read run by run on zoomed crops of
+// the painting (names.py). Names are spelled as the map prints them; the resort's trail list spells four differently
+// (Boneyard, Head Wall, West Side, Lil Nugget). Ratings are the printed symbols: a green circle, a blue square, a black
+// diamond, two diamonds expert. Areas are the chairs that serve the runs. x/y/baseY/width are unused layout fields.

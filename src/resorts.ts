@@ -196,6 +196,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'mountain', name: 'Mountain', paths: () => import('./data/resorts/bear-valley/panels/mountain/trailPaths.json') },
     { id: 'village', name: 'Village Side', paths: () => import('./data/resorts/bear-valley/panels/village/trailPaths.json') },
   ], ['Bear Valley Mountain Resort', 'Mount Reba', 'Mt. Reba', 'Koala', 'Mokelumne', 'Grizzly Bowl', 'Arnold', 'Lake Alpine', 'CA']),
+  oneMap('dodge-ridge', 'Dodge Ridge', 'California', () => import('./data/resorts/dodge-ridge/trails'), () => import('./data/resorts/dodge-ridge/trailPaths.json'),
+    ['Dodge Ridge Mountain Resort', 'Dodge Ridge Ski Resort', 'Boulder Creek', 'Stanislaus National Forest', 'Pinecrest', 'Sonora', 'Strawberry', 'CA']),
   oneMap('sugar-bowl', 'Sugar Bowl', 'California', () => import('./data/resorts/sugar-bowl/trails'), () => import('./data/resorts/sugar-bowl/trailPaths.json'), ['Sugar Bowl Resort', 'Mt. Judah', 'Mt. Lincoln', 'Mt. Disney', "Crow's Nest", 'Donner Summit', 'Norden', 'Lake Tahoe', 'Truckee']),
   oneMap('homewood', 'Homewood', 'California', () => import('./data/resorts/homewood/trails'), () => import('./data/resorts/homewood/trailPaths.json'),
     ['Homewood Mountain Resort', 'Ski Homewood', 'Lake Tahoe', 'West Shore', 'Quail Face', 'Ellis Peak', 'Madden Village', 'Tahoma', 'Tahoe City']),

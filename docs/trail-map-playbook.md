@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and seven resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and eight resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and seven resorts settled, so the next ones come out alike:
+What the one hundred and eight resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -796,6 +796,7 @@ give the same.
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
 | [Bear Valley](#bear-valley) | a PDF of one flat picture holding two paintings, the lines painted in, the inks not the same on both | Red Mountain's: read on crops and routed; the runs drawn on both have a line on each | `prepare.py` (`INK` per panel, `CUT`), `trail_report.py`, `check_lines.py` | two paintings on one flat page, or a color with more than one ink |
 | [Mount Sunapee](#mount-sunapee) | one flat picture: white slopes between trees, no line drawn, names printed over the snow in a white halo | Mount Bohemia's: points read down every slope, here on an older edition of the same painting laid on it, whose names have no halo | `names.py`, `reading_crops.py`, `check_lines.py` | a painted map without lines whose overprint hides the slopes |
+| [Dodge Ridge](#dodge-ridge) | one flat picture of 2560 px: white slopes between trees, no line drawn; an older edition of the same painting three times as large | Mount Bohemia's: points read down every slope; the larger copy shown with this season's changes laid on it | `painting.py` (`CHANGED`), `names.py`, `reading_crops.py`, `check_lines.py` | a small picture of this season with a larger one of an earlier season; an interactive map with rough lines |
 | [The Summit at Snoqualmie](#the-summit-at-snoqualmie) | four flat JPEGs of six paintings: some runs drawn as lines, the others only a name and a symbol on the slope | Bear Valley's for the drawn lines, Mount Bohemia's for the slopes, read on the bare paintings older PDFs of the resort's hold | `names.py` (`down(...)`), `reading_crops.py` (`BARE`), `check_lines.py` | a map that draws only part of its runs, or whose older PDFs have the painting without the printing |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
@@ -4124,6 +4125,28 @@ Side · areas: the map's own bowls and sides, on the front the lifts · `tools/t
   The key counts 66 trails, as the app does. OpenStreetMap agrees with every rating.
 - **Heights:** the summit's as the map prints it, the others the ground at the tops of their chairs (`lift_tops.py`).
 - **Checked:** every overlay on close-ups of both editions, `check_lines.py`; hover 198/198; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Dodge Ridge
+
+69 trails (two of them glades) · California · one map · areas: the seven chairs · `tools/trailmap/resorts/dodge-ridge/`.
+
+- **Source:** this season's map is the picture under the interactive trail map on `https://dodgeridge.com/trail-maps/` (an embed of `app.calipassresorts.com`; plain curl), 2560x1244 px. It is James
+  Niehues's painting, flat, with the names, symbols and lifts printed over it and no line for a run. The page has no PDF, and skimap.org's three latest copies are JPEGs too.
+- **Sharper copy:** skimap.org's map 25430 (2023) is the same drawing at 7500 px. `painting.py` takes it and lays this season's changes on it, found by comparing the two: 15 spots, such as the
+  heights, the parks' pills, Diamond Back's diamond (a blue square in 2023). The changed spots are as soft as the small picture. The key at the right is cut off. Both files are SHA-256 checked.
+- **Lines:** Mount Bohemia's method: points down the middle of each slope, read on gridded crops, joined straight and smoothed (`slope_trace.py`, `straight=True`).
+- **The interactive map's lines** are rough, four points for most and up to 95 px from the slope's middle: no use as overlays, but they say which slope a run is. `reading_crops.py` lays them over the crops
+  (`resort`), or the reading itself (`names`).
+- **Whose a stretch is:** `names.py` lists each decision, from those lines and OpenStreetMap's runs (`osm_overlay.py`, `osm_check.py topo`): where Stampmill and Rocky's Road part and meet,
+  which runs begin at the clearing below Double Shot and Skyline, which end at Coyote Trail.
+- **Names:** as the map has them. The resort's trail list spells four otherwise (`ELSEWHERE`: Boneyard, Head Wall, West Side, Lil Nugget).
+- **Glades:** Sonora Glades and Fast Eddies, names in white on painted trees; the key has no sign for them. A line down the trees of each.
+- **Parks:** the key's orange pills, freestyle terrain, lettered by size, stand by Rocky's Road, Stagecoach, Center Bowl, Lower Gold Nugget, Clementine and the learning area. The runs keep
+  their symbols' ratings.
+- **Ratings:** the symbols; two diamonds, "Expert", are the app's double black. A black diamond new this season on Quicksilver's lower part has no name by it and is left alone.
+- **Truth:** the resort's trail list beside the interactive map (`report.json`, 67 runs) has every run but Fast Eddies and Morningside, and rates one otherwise: Powder Keg, two diamonds there, one on the map. The map's stays.
+- **Heights:** the map's own 8,200 and 7,400 ft for Boulder Creek, Prospector and Motherlode, the others the ground at the tops of their chairs (`lift_tops.py`).
+- **Checked:** every overlay on close-ups, `check_lines.py`; hover 207/207; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## The Summit at Snoqualmie
 
