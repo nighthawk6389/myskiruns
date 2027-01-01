@@ -240,6 +240,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'noname', name: 'No Name Basin', paths: () => import('./data/resorts/monarch/panels/noname/trailPaths.json') },
     { id: 'mirkwood', name: 'Mirkwood Basin', paths: () => import('./data/resorts/monarch/panels/mirkwood/trailPaths.json') },
   ], ['Monarch', 'Monarch Ski Area', 'Ski Monarch', 'Monarch Pass', 'No Name Basin', 'Mirkwood Basin', 'Tomichi', 'Salida', 'Sawatch Range', 'CO']),
+  panels('ski-cooper', 'Ski Cooper', 'Colorado', () => import('./data/resorts/ski-cooper/trails'), [
+    { id: 'front', name: 'Front Side & Piney Basin', paths: () => import('./data/resorts/ski-cooper/panels/front/trailPaths.json') },
+    { id: 'tennessee', name: 'Tennessee Creek Basin', paths: () => import('./data/resorts/ski-cooper/panels/tennessee/trailPaths.json') },
+  ], ['Cooper', 'Cooper Hill', 'Tennessee Pass', 'Tennessee Creek Basin', 'Piney Basin', 'Chicago Ridge', '10th Mountain Division', 'Camp Hale', 'Leadville', 'CO']),
   oneMap('wolf-creek', 'Wolf Creek', 'Colorado', () => import('./data/resorts/wolf-creek/trails'), () => import('./data/resorts/wolf-creek/trailPaths.json'), ['Wolf Creek Ski Area', 'Wolf Creek Pass', 'Alberta Peak', 'Knife Ridge', 'Pagosa Springs', 'South Fork', 'San Juan Mountains', 'CO']),
   panels('taos', 'Taos Ski Valley', 'New Mexico', () => import('./data/resorts/taos/trails'), [
     { id: 'main', name: 'Whole mountain', paths: () => import('./data/resorts/taos/panels/main/trailPaths.json') },

@@ -824,6 +824,21 @@ const RESORT_ADS = {
       'hiking', 'hike', 'tram', 'cat skiing', 'tubing', 'lodge', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report',
       'road conditions', 'season pass'],
   },
+  'ski-cooper': {
+    short: 'Ski Cooper',
+    path: 'Ski-Cooper',
+    area: 'Piney to Tennessee Creek',
+    // bare "cooper" is a car, a tire, an actor and a surname: only with skiing or the town
+    names: ['ski cooper', 'ski cooper colorado', 'cooper ski area'],
+    keywords: [
+      ['leadville ski map', 'phrase'],
+      ['cooper mountain ski map', 'phrase'],
+      ['ski cooper runs', 'phrase'],
+    ],
+    // Copper Mountain, 25 miles off, is its own ad group; the race, the railroad, the snowcats on Chicago Ridge, lodging
+    negatives: ['copper', 'mini cooper', 'tires', 'leadville 100', 'race', 'railroad', 'train', 'cat skiing', 'nordic', 'snowshoe', 'tubing', 'summer',
+      'hiking', 'bike', 'biking', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass'],
+  },
   'wolf-creek': {
     short: 'Wolf Creek',
     path: 'Wolf-Creek',

@@ -1,0 +1,9 @@
+// Ski Cooper (Leadville, Colorado), from the two trail maps on skicooper.com: the front of
+// the mountain (the Front Side and Piney Basin), signed K. M. Mastin, and Tennessee Creek
+// Basin behind it. Every line was read on zoomed crops (names.py) and routed along the
+// drawn one. Names are as the map prints them; the resort's daily report has a few another
+// way (Get-A-Way, Slades, Swan's Song, Last Chance, Buckeye) and halves Maverick. Ratings
+// are the printed symbols, two diamonds expert; the report agrees on every run. A run with
+// only its name written down the slope is that stretch (Leprechaun Lane, Baby Doe Lane,
+// Peek a Boo, Powder 'stache, Paradise Lost). Areas are the report's; each has runs from the
+// summit, 11,757 ft as printed. x/y/baseY/width are unused layout fields.

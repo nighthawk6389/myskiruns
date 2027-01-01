@@ -1,0 +1,181 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "motherlode": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "MOTHERLODE",
+   "note": "its group"
+  },
+  "motherlode-flats": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "MOTHERLODE FLATS",
+   "note": "its group"
+  },
+  "bravo": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BRAVO",
+   "note": "its group"
+  },
+  "dancing-bears": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "DANCING BEARS",
+   "note": "its group"
+  },
+  "great-scott": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GREAT SCOTT!",
+   "note": "its group"
+  },
+  "lazy-elk-spur": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "LAZY ELK SPUR",
+   "note": "its group"
+  },
+  "lazy-elk-traverse": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LAZY ELK TRAVERSE",
+   "note": "its group"
+  },
+  "lions-way": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LION'S WAY",
+   "note": "its group"
+  },
+  "low-road": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "LOW ROAD",
+   "note": "its group"
+  },
+  "maverick": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MAVERICK",
+   "note": "its group"
+  },
+  "moose-run": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE RUN",
+   "note": "its group"
+  },
+  "needles-eye": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "NEEDLE'S EYE",
+   "note": "its group"
+  },
+  "paradise": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE",
+   "note": "its group"
+  },
+  "paradise-lost": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE LOST",
+   "note": "its group"
+  },
+  "powder-stache": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "POWDER 'STACHE",
+   "note": "its group"
+  },
+  "skid-road": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SKID ROAD",
+   "note": "its group"
+  },
+  "slider": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SLIDER",
+   "note": "its group"
+  },
+  "solstice": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "SOLSTICE",
+   "note": "its group"
+  },
+  "straight-chuter": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "STRAIGHT CHUTER",
+   "note": "its group"
+  },
+  "swan-song": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SWAN SONG",
+   "note": "its group"
+  },
+  "the-bumpus-rumpus": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "THE BUMPUS RUMPUS",
+   "note": "its group"
+  },
+  "viper": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "VIPER",
+   "note": "its group"
+  }
+ }
+}

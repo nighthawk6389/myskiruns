@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and eleven resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twelve resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and eleven resorts settled, so the next ones come out alike:
+What the one hundred and twelve resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -814,6 +814,7 @@ give the same.
 | [Alyeska](#alyeska) | PDF lines as filled outlines, each drawn whole under its names, live text | `pdf_outline_lines.py`, then Bridger Bowl's reading: a point on each line | `lines.py` (`CUTS`), `names.py`, `prepare.py` | one outline carrying up to four names |
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
 | [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
+| [Ski Cooper](#ski-cooper) | two JPEGs of 1920 px, one painting each; lines 2-3 px wide, three traverses dashed | Taos's: read on crops, routed on a threefold copy | `names.py`, `prepare.py`, `check_lines.py` (against the report and OpenStreetMap) | two small images with thin lines, one panel each |
 | [Ski Santa Fe](#ski-santa-fe) | this season's PDF one flattened image; the 2019-20 vector PDF of the artwork: whole strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | a flattened map with an older vector export whose names are outlines |
 | [Angel Fire](#angel-fire) | this season's map an image; a vector PDF of the artwork two years older: whole strokes, names as text on bars in the run's colour | registration (recipe D); the lines changed since routed along the image's own | `prepare.py` (`Way`) | an image whose older PDF differs in some lines |
 | [Red River](#red-river) | three vector PDFs of one drawing: whole strokes in the ratings' colours under outlined names, no symbols; the resort's report with an interactive map | a point per printed name takes the stroke under it (`names.py`, `prepare.py`); `status_report.py --check` lays the interactive map's named paths over the lines | `regen.sh` | whole strokes under names that are outlines: nothing to join or match |
@@ -2679,6 +2680,27 @@ Colorado Couloir · areas: the map's two sides, the beginner area, the Couloir l
   Powder Puff, which it has in both colours too.
 - **Heights:** Alberta Peak's and The Summit's are printed; Alberta Lift's, Raven's and Nova's tops from the ground (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); hover 284/284; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Ski Cooper
+
+63 trails (Motherlode and Motherlode Flats on both panels), 5 with no line · Colorado · two panels: Front Side & Piney Basin, Tennessee Creek
+Basin · areas: the trail report's three · `tools/trailmap/resorts/ski-cooper/`.
+
+- **Source:** the two JPEGs skicooper.com/mountain-stats-map/ shows (plain curl; 1920 px wide, January 2025; skimap.org's 32635 and 32636). The
+  season's daily grooming maps on the Snow & Trail Report page are drawn over them, so they are this season's. A 3000 px copy of 2023
+  (skimap.org 29148) is hardly sharper and has older names: not used.
+- **Lines (Taos's way):** read on gridded crops in px of the image, routed on a threefold copy (`prepare.py`). Dashed by name, not by rating: Lazy
+  Elk Traverse, Lazy Elk Spur and Low Road. A point read a few px beside a line makes a spur or a detour: seen on the tiles, and the point moved or dropped.
+- **No line:** Leprechaun Lane, Baby Doe Lane, Peek a Boo, Powder 'stache and Paradise Lost are the stretch along the printed name.
+- **Shared stretches:** the daily grooming map colours the groomed runs, so it shows whose a shared line is (Sitzmark, Tenderfoot, Drifter);
+  OpenStreetMap's junctions settled the rest. `names.py` lists each.
+- **Names:** the map's. The report writes Get-A-Way, Slades, Swan's Song, Last Chance and Buckeye, and halves Maverick.
+- **Truth:** the report (`report.json`, 64 rows, read off its image): every run is on the map, rated alike. OpenStreetMap has 53 of the 63, rated
+  alike; not Powder 'stache, Low Road and the eight runs below Lazy Elk Spur.
+- **Left out:** two freestyle terrain marks with no name, and "Ski School Only".
+- **Heights:** the summit's as printed; each of the three areas has runs from it.
+- **Checked:** every overlay on tiles of both maps (`overlay_tiles.py`), `check_lines.py` (off its ink only in the gaps of the dashed lines, and where the
+  lift's name or a freestyle mark covers a line); hover 195/195; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Taos Ski Valley
 

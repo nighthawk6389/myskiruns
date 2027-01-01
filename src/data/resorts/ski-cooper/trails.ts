@@ -1,0 +1,82 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Ski Cooper (Leadville, Colorado), from the two trail maps on skicooper.com: the front of
+// the mountain (the Front Side and Piney Basin), signed K. M. Mastin, and Tennessee Creek
+// Basin behind it. Every line was read on zoomed crops (names.py) and routed along the
+// drawn one. Names are as the map prints them; the resort's daily report has a few another
+// way (Get-A-Way, Slades, Swan's Song, Last Chance, Buckeye) and halves Maverick. Ratings
+// are the printed symbols, two diamonds expert; the report agrees on every run. A run with
+// only its name written down the slope is that stretch (Leprechaun Lane, Baby Doe Lane,
+// Peek a Boo, Powder 'stache, Paradise Lost). Areas are the report's; each has runs from the
+// summit, 11,757 ft as printed. x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'front', name: 'Front Side', elevation: 11757, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'piney-basin', name: 'Piney Basin', elevation: 11757, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'tennessee-creek', name: 'Tennessee Creek Basin', elevation: 11757, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: '10th-mountain', name: '10th Mountain', difficulty: 'blue', peak: 'front' },
+  { id: 'baby-doe-lane', name: 'Baby Doe Lane', difficulty: 'green', peak: 'front' },
+  { id: 'black-powder', name: 'Black Powder', difficulty: 'blue', peak: 'front' },
+  { id: 'ez-street', name: 'EZ Street', difficulty: 'green', peak: 'front' },
+  { id: 'homestake', name: 'Homestake', difficulty: 'blue', peak: 'front' },
+  { id: 'leprechaun-lane', name: 'Leprechaun Lane', difficulty: 'green', peak: 'front' },
+  { id: 'lower-buckeye', name: 'Lower Buckeye', difficulty: 'green', peak: 'front' },
+  { id: 'lower-last-chance', name: 'Lower Last Chance', difficulty: 'green', peak: 'front' },
+  { id: 'molly-mayfield', name: 'Molly Mayfield', difficulty: 'green', peak: 'front' },
+  { id: 'pando', name: 'Pando', difficulty: 'black', peak: 'front' },
+  { id: 'peek-a-boo', name: 'Peek a Boo', difficulty: 'blue', peak: 'front' },
+  { id: 'powerline', name: 'Powerline', difficulty: 'black', peak: 'front' },
+  { id: 'sitzmark', name: 'Sitzmark', difficulty: 'green', peak: 'front' },
+  { id: 'slades-run', name: "Slade's Run", difficulty: 'blue', peak: 'front' },
+  { id: 'trails-end', name: "Trail's End", difficulty: 'blue', peak: 'front' },
+  { id: 'upper-buckeye', name: 'Upper Buckeye', difficulty: 'blue', peak: 'front' },
+  { id: 'upper-last-chance', name: 'Upper Last Chance', difficulty: 'blue', peak: 'front' },
+  { id: 'vendome-burn', name: 'Vendome Burn', difficulty: 'blue', peak: 'front' },
+  { id: 'wayback', name: 'Wayback', difficulty: 'green', peak: 'front' },
+  { id: 'ambush', name: 'Ambush', difficulty: 'blue', peak: 'piney-basin' },
+  { id: 'blarneys-stone', name: "Blarney's Stone", difficulty: 'black', peak: 'piney-basin' },
+  { id: 'burnout', name: 'Burnout', difficulty: 'blue', peak: 'piney-basin' },
+  { id: 'clover', name: 'Clover', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'corkscrew', name: 'Corkscrew', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'drifter', name: 'Drifter', difficulty: 'green', peak: 'piney-basin' },
+  { id: 'eagle', name: 'Eagle', difficulty: 'green', peak: 'piney-basin' },
+  { id: 'easy-way-down', name: 'Easy Way Down', difficulty: 'blue', peak: 'piney-basin' },
+  { id: 'getaway', name: 'Getaway', difficulty: 'blue', peak: 'piney-basin' },
+  { id: 'greendoor', name: 'Greendoor', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'kamikazee', name: 'Kamikazee', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'lower-shamrock', name: 'Lower Shamrock', difficulty: 'blue', peak: 'piney-basin' },
+  { id: 'motherlode', name: 'Motherlode', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'motherlode-flats', name: 'Motherlode Flats', difficulty: 'green', peak: 'piney-basin' },
+  { id: 'nightmare', name: 'Nightmare', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'piney', name: 'Piney', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'powderkeg', name: 'Powderkeg', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'slot', name: 'Slot', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'tenderfoot', name: 'Tenderfoot', difficulty: 'green', peak: 'piney-basin' },
+  { id: 'the-alley', name: 'The Alley', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'timberbash', name: 'Timberbash', difficulty: 'black', peak: 'piney-basin' },
+  { id: 'treasure-trove', name: 'Treasure Trove', difficulty: 'blue', peak: 'piney-basin' },
+  { id: 'triple-chair-highway', name: 'Triple Chair Highway', difficulty: 'blue', peak: 'piney-basin' },
+  { id: 'upper-shamrock', name: 'Upper Shamrock', difficulty: 'blue', peak: 'piney-basin' },
+  { id: 'bravo', name: 'Bravo', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'dancing-bears', name: 'Dancing Bears', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'great-scott', name: 'Great Scott!', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'lazy-elk-spur', name: 'Lazy Elk Spur', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'lazy-elk-traverse', name: 'Lazy Elk Traverse', difficulty: 'black', peak: 'tennessee-creek' },
+  { id: 'lions-way', name: "Lion's Way", difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'low-road', name: 'Low Road', difficulty: 'black', peak: 'tennessee-creek' },
+  { id: 'maverick', name: 'Maverick', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'moose-run', name: 'Moose Run', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'needles-eye', name: "Needle's Eye", difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'paradise', name: 'Paradise', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'paradise-lost', name: 'Paradise Lost', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'powder-stache', name: "Powder 'stache", difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'skid-road', name: 'Skid Road', difficulty: 'black', peak: 'tennessee-creek' },
+  { id: 'slider', name: 'Slider', difficulty: 'black', peak: 'tennessee-creek' },
+  { id: 'solstice', name: 'Solstice', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'straight-chuter', name: 'Straight Chuter', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'swan-song', name: 'Swan Song', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'the-bumpus-rumpus', name: 'The Bumpus Rumpus', difficulty: 'double-black', peak: 'tennessee-creek' },
+  { id: 'viper', name: 'Viper', difficulty: 'double-black', peak: 'tennessee-creek' },
+];

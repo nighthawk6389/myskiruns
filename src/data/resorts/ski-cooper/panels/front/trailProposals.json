@@ -1,0 +1,349 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "10th-mountain": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "10TH MOUNTAIN",
+   "note": "its group"
+  },
+  "baby-doe-lane": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "BABY DOE LANE",
+   "note": "its group"
+  },
+  "black-powder": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "BLACK POWDER",
+   "note": "its group"
+  },
+  "ez-street": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "EZ STREET",
+   "note": "its group"
+  },
+  "homestake": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "HOMESTAKE",
+   "note": "its group"
+  },
+  "leprechaun-lane": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LEPRECHAUN LANE",
+   "note": "its group"
+  },
+  "lower-buckeye": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BUCKEYE",
+   "note": "its group"
+  },
+  "lower-last-chance": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LAST CHANCE",
+   "note": "its group"
+  },
+  "molly-mayfield": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "MOLLY MAYFIELD",
+   "note": "its group"
+  },
+  "pando": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "PANDO",
+   "note": "its group"
+  },
+  "peek-a-boo": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "PEEK A BOO",
+   "note": "its group"
+  },
+  "powerline": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "POWERLINE",
+   "note": "its group"
+  },
+  "sitzmark": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SITZMARK",
+   "note": "its group"
+  },
+  "slades-run": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "SLADE'S RUN",
+   "note": "its group"
+  },
+  "trails-end": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "TRAIL'S END",
+   "note": "its group"
+  },
+  "upper-buckeye": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BUCKEYE",
+   "note": "its group"
+  },
+  "upper-last-chance": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "UPPER LAST CHANCE",
+   "note": "its group"
+  },
+  "vendome-burn": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "VENDOME BURN",
+   "note": "its group"
+  },
+  "wayback": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "WAYBACK",
+   "note": "its group"
+  },
+  "ambush": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "AMBUSH",
+   "note": "its group"
+  },
+  "blarneys-stone": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BLARNEY'S STONE",
+   "note": "its group"
+  },
+  "burnout": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "BURNOUT",
+   "note": "its group"
+  },
+  "clover": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "CLOVER",
+   "note": "its group"
+  },
+  "corkscrew": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "CORKSCREW",
+   "note": "its group"
+  },
+  "drifter": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "DRIFTER",
+   "note": "its group"
+  },
+  "eagle": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE",
+   "note": "its group"
+  },
+  "easy-way-down": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "EASY WAY DOWN",
+   "note": "its group"
+  },
+  "getaway": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "GETAWAY",
+   "note": "its group"
+  },
+  "greendoor": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "GREENDOOR",
+   "note": "its group"
+  },
+  "kamikazee": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "KAMIKAZEE",
+   "note": "its group"
+  },
+  "lower-shamrock": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SHAMROCK",
+   "note": "its group"
+  },
+  "motherlode": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MOTHERLODE",
+   "note": "its group"
+  },
+  "motherlode-flats": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MOTHERLODE FLATS",
+   "note": "its group"
+  },
+  "nightmare": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "NIGHTMARE",
+   "note": "its group"
+  },
+  "piney": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "PINEY",
+   "note": "its group"
+  },
+  "powderkeg": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "POWDERKEG",
+   "note": "its group"
+  },
+  "slot": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SLOT",
+   "note": "its group"
+  },
+  "tenderfoot": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "TENDERFOOT",
+   "note": "its group"
+  },
+  "the-alley": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "THE ALLEY",
+   "note": "its group"
+  },
+  "timberbash": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "TIMBERBASH",
+   "note": "its group"
+  },
+  "treasure-trove": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "TREASURE TROVE",
+   "note": "its group"
+  },
+  "triple-chair-highway": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE CHAIR HIGHWAY",
+   "note": "its group"
+  },
+  "upper-shamrock": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SHAMROCK",
+   "note": "its group"
+  }
+ }
+}
