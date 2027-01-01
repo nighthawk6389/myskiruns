@@ -1,0 +1,421 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "barons-run": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "BARON'S RUN",
+   "note": "its group"
+  },
+  "bucks-cutoff": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BUCK'S CUTOFF",
+   "note": "its group"
+  },
+  "carters-corner": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "CARTER'S CORNER",
+   "note": "its group"
+  },
+  "corral": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "CORRAL",
+   "note": "its group"
+  },
+  "cowboy": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "COWBOY",
+   "note": "its group"
+  },
+  "cross-over": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "CROSS OVER",
+   "note": "its group"
+  },
+  "ducks-quack": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "DUCK'S QUACK",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "easyrider": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "EASYRIDER",
+   "note": "its group"
+  },
+  "levi-run": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LEVI RUN",
+   "note": "its group"
+  },
+  "lower-sand-pit-road": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SAND PIT ROAD",
+   "note": "its group"
+  },
+  "molly-hogan": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "MOLLY HOGAN",
+   "note": "its group"
+  },
+  "north-trail": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "NORTH TRAIL",
+   "note": "its group"
+  },
+  "not-so-private-road": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "NOT SO PRIVATE ROAD",
+   "note": "its group"
+  },
+  "palisades": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "PALISADES",
+   "note": "its group"
+  },
+  "phils-run": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "PHIL'S RUN",
+   "note": "its group"
+  },
+  "powder-puff": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "POWDER PUFF",
+   "note": "its group"
+  },
+  "sand-pit-road": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SAND PIT ROAD",
+   "note": "its group"
+  },
+  "side-saddle": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "SIDE SADDLE",
+   "note": "its group"
+  },
+  "snow-catch": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "SNOW CATCH",
+   "note": "its group"
+  },
+  "south-bowl": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH BOWL",
+   "note": "its group"
+  },
+  "south-bowl-road": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH BOWL ROAD",
+   "note": "its group"
+  },
+  "st-pauli": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "ST. PAULI",
+   "note": "its group"
+  },
+  "the-face": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "THE FACE",
+   "note": "its group"
+  },
+  "turn-roger": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "TURN ROGER",
+   "note": "its group"
+  },
+  "wooly-noses": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "WOOLY NOSES",
+   "note": "its group"
+  },
+  "boomerang": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "its group"
+  },
+  "castle-peak": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "CASTLE PEAK",
+   "note": "its group"
+  },
+  "cat-tracks": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "CAT TRACKS",
+   "note": "its group"
+  },
+  "crossunder": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "CROSSUNDER",
+   "note": "its group"
+  },
+  "german-ridge": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "GERMAN RIDGE",
+   "note": "its group"
+  },
+  "half-pipe": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "HALF PIPE",
+   "note": "its group"
+  },
+  "hut-run": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "HUT RUN",
+   "note": "its group"
+  },
+  "lakeview": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "LAKEVIEW",
+   "note": "its group"
+  },
+  "lift-off": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LIFT OFF",
+   "note": "its group"
+  },
+  "lylas-run": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LYLA'S RUN",
+   "note": "its group"
+  },
+  "lytton": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LYTTON",
+   "note": "its group"
+  },
+  "mertyls-cutoff": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "MERTYL'S CUTOFF",
+   "note": "its group"
+  },
+  "powder-bumps": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "POWDER & BUMPS",
+   "note": "its group"
+  },
+  "primrose-lane": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "PRIMROSE LANE",
+   "note": "its group"
+  },
+  "race-course": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "RACE COURSE",
+   "note": "its group"
+  },
+  "sanctuary": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SANCTUARY",
+   "note": "its group"
+  },
+  "side-winder": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SIDE WINDER",
+   "note": "its group"
+  },
+  "skyline": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "SKYLINE",
+   "note": "its group"
+  },
+  "split-rock": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SPLIT ROCK",
+   "note": "its group"
+  },
+  "spring-board": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SPRING BOARD",
+   "note": "its group"
+  },
+  "starliner": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "STARLINER",
+   "note": "its group"
+  },
+  "starrs-route": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "STARR'S ROUTE",
+   "note": "its group"
+  },
+  "sun-slide": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "SUN SLIDE",
+   "note": "its group"
+  },
+  "the-gully": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "THE GULLY",
+   "note": "its group"
+  },
+  "trail-blazer": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "TRAIL BLAZER",
+   "note": "its group"
+  },
+  "vanishing-point": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "VANISHING POINT",
+   "note": "its group"
+  }
+ }
+}

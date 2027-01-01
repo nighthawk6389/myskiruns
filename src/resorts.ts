@@ -214,6 +214,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'slide-bowl', name: 'Slide Bowl', paths: () => import('./data/resorts/mt-rose/panels/slide-bowl/trailPaths.json') },
     { id: 'beginner', name: 'Beginner terrain', paths: () => import('./data/resorts/mt-rose/panels/beginner/trailPaths.json') },
   ], ['Mount Rose', 'Mt Rose', 'Slide Mountain', 'The Chutes', 'Winters Creek', 'Slide Bowl', 'Reno', 'Incline Village', 'Lake Tahoe', 'NV']),
+  oneMap('donner-ski-ranch', 'Donner Ski Ranch', 'California', () => import('./data/resorts/donner-ski-ranch/trails'), () => import('./data/resorts/donner-ski-ranch/trailPaths.json'),
+    ['DSR', 'Donner Summit', 'Donner Pass', 'Norden', 'Soda Springs', 'Truckee', 'Lake Tahoe', 'Tahoe', 'CA']),
   oneMap('homewood', 'Homewood', 'California', () => import('./data/resorts/homewood/trails'), () => import('./data/resorts/homewood/trailPaths.json'),
     ['Homewood Mountain Resort', 'Ski Homewood', 'Lake Tahoe', 'West Shore', 'Quail Face', 'Ellis Peak', 'Madden Village', 'Tahoma', 'Tahoe City']),
   oneMap('northstar', 'Northstar', 'California', () => import('./data/resorts/northstar/trails'), () => import('./data/resorts/northstar/trailPaths.json'), ['Northstar California', 'Lake Tahoe', 'Truckee']),

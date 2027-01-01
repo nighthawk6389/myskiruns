@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and thirty resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and thirty-one resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and thirty resorts settled, so the next ones come out alike:
+What the one hundred and thirty-one resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -827,6 +827,7 @@ give the same.
 | [Revelstoke](#revelstoke) | PDF strokes and text, each line drawn on whole under its name; an inset of the North Bowl, its painting sharper in last season's PDF; the resort's grooming report | Sun Peaks' settings, no `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the unlabelled ends | `regen.sh` | an inset printed coarser than an older edition has it, runs named in parts |
 | [Big White](#big-white) | PDF lines as filled outlines, each drawn whole under its name, names as outlined glyphs; the resort's grooming report | `pdf_outline_lines.py` (`--seq`, `--caps`, `--rings`), glyph names, Sun Peaks' matching (`ALONG*`); OpenStreetMap's network (`osm_check.py topo`) for the forks | `regen.sh` | outlined lines that run on under their names, curl back or close on themselves |
 | [Alyeska](#alyeska) | PDF lines as filled outlines, each drawn whole under its names, live text | `pdf_outline_lines.py`, then Bridger Bowl's reading: a point on each line | `lines.py` (`CUTS`), `names.py`, `prepare.py` | one outline carrying up to four names |
+| [Donner Ski Ranch](#donner-ski-ranch) | PDF lines as filled outlines, whole under the numbers on them; every run a number in a key of live text | Alyeska's, by number, checked against the page's own numbers and key | `lines.py`, `names.py`, `prepare.py` (`key`, `numbers`) | a map with live numbers can check its own reading |
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
 | [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
 | [Ski Cooper](#ski-cooper) | two JPEGs of 1920 px, one painting each; lines 2-3 px wide, three traverses dashed | Taos's: read on crops, routed on a threefold copy | `names.py`, `prepare.py`, `check_lines.py` (against the report and OpenStreetMap) | two small images with thin lines, one panel each |
@@ -4733,6 +4734,26 @@ resort's run list (Front Side, West Bowl, Back Bowls, Larch, Richardson's Ridge)
 - **Checked:** every overlay, on 4x tiles of the two maps (`overlay_tiles.py`); `check_lines.py`: no routed stretch off
   its ink but where a lift, a sign or a symbol covers it, each looked at on a crop; hover 443 of 443; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Donner Ski Ranch
+
+52 trails · California, on Donner Summit · one map · areas: the key's two lists, the front side and the back side · `tools/trailmap/resorts/donner-ski-ranch/`.
+
+- **Source:** the PDF behind "View the trail map" on the lift status page (`https://www.donnerskiranch.com/liftstatus`, a Squarespace site: robots.txt allows its pages,
+  plain curl), named for 2023-24 and made in 2016: one page, James Niehues's painting of 3,006 px with outlined strokes over it and a key of live text. The trail map
+  page's own download is the same map as a picture of 872 px; skimap.org has nothing newer.
+- **Lines (`lines.py`):** Alyeska's kind, each run a filled outline, whole under its numbers: `pdf_outline_lines.py` with `--caps`, or the ends at two lifts and a lodge fall
+  short, and `--dark-min 12`, or Molly Hogan (25 pt) is taken for a letter.
+- **Reading (`names.py`):** by number, a point on each line. Five lines carry two numbers each and are cut where OpenStreetMap has the second begin (`osm_check.py topo`).
+- **The page checks the reading (`prepare.py`):** every name and colour against the key's text, and each of the 58 numbers on the map against its run's line (within 3.5 pt, no
+  other run's nearer) and its rating's colour. Worth doing wherever the numbers are live text: it catches a wrong line before any tile is looked at.
+- **Ratings:** the symbols' on the map. The key's text has Snow Catch blue (a green circle on the map), Hut Run and Trail Blazer black (blue squares); OpenStreetMap has them as
+  the map does. Castle Peak is black above Primrose Lane and blue below, one number, black in the key: one run, black.
+- **Names:** the key's, but "Santuary": Sanctuary.
+- **Left out:** the short green line between Powder Puff and Baron's Run, which has no number; the tubing hill.
+- **Truth:** the key. OpenStreetMap has 49 of the 52 (not Palisades, Sand Pit Road or Boomerang), every rating the same.
+- **Heights:** the ground at the top of Chairs 1 and 2 (`lift_tops.py`); the map prints none.
+- **Checked:** every overlay on zoomed views of the whole map; hover 156/156; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Homewood
 

@@ -1,0 +1,7 @@
+// Donner Ski Ranch (Norden, California, on Donner Summit), from its trail map's PDF: the outlined
+// strokes are the lines, and every run is a number in the map's key. Names are the key's ("Santuary"
+// put right) and ratings the printed symbols on the map: a green circle, a blue square, a black
+// diamond; the key's text colours Snow Catch, Hut Run and Trail Blazer otherwise. Castle Peak turns
+// blue below Primrose Lane: one run, rated by its upper symbol, as in the key. Areas are the key's two
+// lists, the front side and the back side.
+// x/y/baseY/width are unused layout fields.

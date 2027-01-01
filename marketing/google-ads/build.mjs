@@ -692,6 +692,20 @@ const RESORT_ADS = {
       'biking', 'kayak', 'marina', 'beach', 'campground', 'cabins', 'vacation rentals', 'hotel', 'real estate', 'homes for sale', 'jobs', 'webcam', 'weather',
       'snow report', 'lift tickets', 'season pass'],
   },
+  'donner-ski-ranch': {
+    short: 'Donner Ranch',
+    path: 'Donner-Ranch',
+    area: 'Front Side & Back Side',
+    names: ['donner ski ranch', 'donner ski ranch california', 'donner ski ranch tahoe'],
+    keywords: [
+      ['donner ski ranch ski runs', 'phrase'],
+      ['donner summit ski map', 'phrase'],
+      ['norden california ski map', 'phrase'],
+    ],
+    // the party and its history, the lake, the pass and its cameras; the tubing hill, the disc golf and the grill
+    negatives: ['donner party', 'history', 'donner lake', 'state park', 'hiking', 'hike', 'climbing', 'bike', 'biking', 'summer', 'disc golf', 'tubing', 'tunnel', 'tunnels',
+      'road conditions', 'webcam', 'camera', 'weather', 'snow report', 'lift tickets', 'season pass', 'menu', 'lodging', 'hotel', 'condo', 'condos', 'real estate', 'jobs'],
+  },
   'sugar-bowl': {
     short: 'Sugar Bowl',
     path: 'Sugar-Bowl',
