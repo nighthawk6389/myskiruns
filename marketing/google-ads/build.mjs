@@ -1285,6 +1285,21 @@ const RESORT_ADS = {
       'hiking', 'hike', 'biking', 'bike', 'tubing', 'nordic', 'cross country', 'summer', 'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'weather', 'snow report',
       'season pass'],
   },
+  'mt-spokane': {
+    short: 'Mt. Spokane',
+    path: 'Mt-Spokane',
+    area: 'Frontside & Northwood',
+    // bare "spokane" is the city: only with the mountain or skiing
+    names: ['mt spokane', 'mount spokane', 'mt spokane ski park'],
+    keywords: [
+      ['mt spokane ski runs', 'phrase'],
+      ['spokane ski map', 'phrase'],
+      ['northwood mt spokane', 'phrase'],
+    ],
+    // the state park's hikes, huckleberries, Nordic and snowmobile trails (other maps), the tubing hill and the high school; the city
+    negatives: ['state park', 'hiking', 'hike', 'huckleberry', 'nordic', 'cross country', 'snowshoe', 'snowmobile', 'sno park', 'tubing', 'high school', 'bike',
+      'biking', 'summer', 'camping', 'cabin', 'webcam', 'weather', 'snow report', 'road conditions', 'lift tickets', 'season pass', 'jobs', 'hotel', 'airport'],
+  },
   '49-degrees-north': {
     short: '49 North',
     path: '49-North',

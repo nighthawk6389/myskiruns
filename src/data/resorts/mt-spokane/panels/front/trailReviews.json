@@ -1,0 +1,82 @@
+{
+ "reviews": {
+  "south-meadows": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker at the symbol",
+   "at": "2027-01-01T15:21:57.000Z",
+   "by": "claude",
+   "labelAt": [
+    28.23,
+    20.17
+   ]
+  },
+  "elbow": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker at the symbol",
+   "at": "2027-01-01T15:21:57.000Z",
+   "by": "claude",
+   "labelAt": [
+    19.25,
+    34.2
+   ]
+  },
+  "gates-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker at the symbol",
+   "at": "2027-01-01T15:21:57.000Z",
+   "by": "claude",
+   "labelAt": [
+    49.51,
+    37.09
+   ]
+  },
+  "lost-woods": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker at the symbol",
+   "at": "2027-01-01T15:21:57.000Z",
+   "by": "claude",
+   "labelAt": [
+    13.97,
+    40.76
+   ]
+  },
+  "new-bowl": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker at the symbol",
+   "at": "2027-01-01T15:21:57.000Z",
+   "by": "claude",
+   "labelAt": [
+    41.56,
+    71.3
+   ]
+  },
+  "short-shot": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker at the symbol",
+   "at": "2027-01-01T15:21:57.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.44,
+    77.36
+   ]
+  }
+ }
+}

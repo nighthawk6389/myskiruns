@@ -1,0 +1,189 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "gold-cross": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "GOLD CROSS",
+   "note": "its group"
+  },
+  "high-five": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "HIGH FIVE",
+   "note": "its group"
+  },
+  "skookum": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SKOOKUM",
+   "note": "its group"
+  },
+  "to-hidden-treasure": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "TO HIDDEN TREASURE",
+   "note": "its group"
+  },
+  "trail-to-ridge-run": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "TRAIL TO RIDGE RUN",
+   "note": "its group"
+  },
+  "bail-out": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "BAIL OUT",
+   "note": "its group"
+  },
+  "pond-run": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "POND RUN",
+   "note": "its group"
+  },
+  "qualchans-leap": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "QUALCHAN'S LEAP",
+   "note": "its group"
+  },
+  "ridge-run": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE RUN",
+   "note": "its group"
+  },
+  "sasquatch-crossing": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SASQUATCH CROSSING",
+   "note": "its group"
+  },
+  "skid-row": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SKID ROW",
+   "note": "its group"
+  },
+  "to-parkway-express": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "TO PARKWAY EXPRESS",
+   "note": "its group"
+  },
+  "big-timber": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BIG TIMBER",
+   "note": "its group"
+  },
+  "broken-thumb": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "BROKEN THUMB",
+   "note": "its group"
+  },
+  "carens-colors": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "CAREN'S COLORS",
+   "note": "its group"
+  },
+  "cub-crossing": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "CUB CROSSING",
+   "note": "its group"
+  },
+  "garys-glory": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "GARY'S GLORY",
+   "note": "its group"
+  },
+  "jims-gem": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "JIM'S GEM",
+   "note": "its group"
+  },
+  "pinball": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "PINBALL",
+   "note": "its group"
+  },
+  "secret-squirrel": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "SECRET SQUIRREL",
+   "note": "its group"
+  },
+  "slingshot": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SLINGSHOT",
+   "note": "its group"
+  },
+  "yellowbrick-road": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "YELLOWBRICK ROAD",
+   "note": "its group"
+  },
+  "yeti-crossing": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "YETI CROSSING",
+   "note": "its group"
+  }
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "als-alley": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "AL'S ALLEY",
+   "note": "its group"
+  },
+  "b29": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "B29",
+   "note": "its group"
+  },
+  "gold-cross": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "GOLD CROSS",
+   "note": "its group"
+  },
+  "high-five": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "HIGH FIVE",
+   "note": "its group"
+  },
+  "hourglass": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "HOURGLASS",
+   "note": "its group"
+  },
+  "jump-hill": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "JUMP HILL",
+   "note": "its group"
+  },
+  "meadows": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "MEADOWS",
+   "note": "its group"
+  },
+  "no-alibi": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "NO ALIBI",
+   "note": "its group"
+  },
+  "powder-shoot": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "POWDER SHOOT",
+   "note": "its group"
+  },
+  "roller-coaster": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "ROLLER COASTER",
+   "note": "its group"
+  },
+  "siesta": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SIESTA",
+   "note": "its group"
+  },
+  "smugglers-notch": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SMUGGLER'S NOTCH",
+   "note": "its group"
+  },
+  "teakettle": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "TEAKETTLE",
+   "note": "its group"
+  },
+  "to-vista-cruiser": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "TO VISTA CRUISER",
+   "note": "its group"
+  },
+  "upper-siesta": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SIESTA",
+   "note": "its group"
+  },
+  "allisons-way": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "ALLISON'S WAY",
+   "note": "its group"
+  },
+  "big-200": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BIG 200",
+   "note": "its group"
+  },
+  "cat-track": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "CAT TRACK",
+   "note": "its group"
+  },
+  "crash-burn": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "CRASH & BURN",
+   "note": "its group"
+  },
+  "lost-200": {
+   "polylines": [
+    17,
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LOST 200",
+   "note": "its group"
+  },
+  "lower-nastar": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LOWER NASTAR",
+   "note": "its group"
+  },
+  "northwest-passage": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "NORTHWEST PASSAGE",
+   "note": "its group"
+  },
+  "old-northwest": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "OLD NORTHWEST",
+   "note": "its group"
+  },
+  "rock-slide": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "ROCK SLIDE",
+   "note": "its group"
+  },
+  "rulon-run": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "RULON RUN",
+   "note": "its group"
+  },
+  "skookum": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "SKOOKUM",
+   "note": "its group"
+  },
+  "swedes-folly": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SWEDE'S FOLLY",
+   "note": "its group"
+  },
+  "to-hidden-treasure": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "TO HIDDEN TREASURE",
+   "note": "its group"
+  },
+  "trail-to-ridge-run": {
+   "polylines": [
+    31,
+    32
+   ],
+   "confidence": "high",
+   "mapName": "TRAIL TO RIDGE RUN",
+   "note": "its group"
+  },
+  "two-face": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "TWO FACE",
+   "note": "its group"
+  },
+  "upper-nastar": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "UPPER NASTAR",
+   "note": "its group"
+  },
+  "upper-northwest-passage": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "UPPER NORTHWEST PASSAGE",
+   "note": "its group"
+  },
+  "ego-flats": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "EGO FLATS",
+   "note": "its group"
+  },
+  "johnsons-run": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "JOHNSON'S RUN",
+   "note": "its group"
+  },
+  "bail-out": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BAIL OUT",
+   "note": "its group"
+  },
+  "exterminator": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "EXTERMINATOR",
+   "note": "its group"
+  },
+  "half-hitch-terrain-park": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "HALF HITCH TERRAIN PARK",
+   "note": "its group"
+  },
+  "kevins-cut": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "KEVIN'S CUT",
+   "note": "its group"
+  },
+  "lamonga": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "LAMONGA",
+   "note": "its group"
+  },
+  "lamonga-pass": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "LAMONGA PASS",
+   "note": "its group"
+  },
+  "lus-laine": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "LU'S LAINE",
+   "note": "its group"
+  },
+  "pond-run": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "POND RUN",
+   "note": "its group"
+  },
+  "qualchans-leap": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "QUALCHAN'S LEAP",
+   "note": "its group"
+  },
+  "ridge-run": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE RUN",
+   "note": "its group"
+  },
+  "sasquatch-crossing": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "SASQUATCH CROSSING",
+   "note": "its group"
+  },
+  "skid-row": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "SKID ROW",
+   "note": "its group"
+  },
+  "to-parkway-express": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "TO PARKWAY EXPRESS",
+   "note": "its group"
+  }
+ }
+}

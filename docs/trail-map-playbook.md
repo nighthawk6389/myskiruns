@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twenty-seven resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twenty-eight resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twenty-seven resorts settled, so the next ones come out alike:
+What the one hundred and twenty-eight resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -773,6 +773,7 @@ give the same.
 | [Greek Peak](#greek-peak) | one flat PNG, no lines; the cut to the mountain and the full page are one drawing | The Highlands': points read on crops, every run as read; a curve through the points of the winding glades | `names.py`, `prepare.py`, `check_lines.py` | the smoothing that suits a slope cuts the turns of a narrow path |
 | [Sugar Bowl](#sugar-bowl) | this season's print only a small flattened image; the resort's own interactive map, two SVGs over a painting, a group per run numbered as its conditions page numbers it | `compose_layers.cjs` for the image (the painting from last season's PDF), `prepare.py` reads each group's line, name and symbol, `GROUPED`; `LABEL_LINE` for names with no line | `regen.sh` | an interactive map that is the resort's own SVG (not Alterra's), run ids shared with the snow report |
 | [49 Degrees North](#49-degrees-north) | the resort's own interactive map: a painting, an SVG with a group per run, an image of the names; a small downloadable JPEG with one run more | Sugar Bowl's composing and `GROUPED`, the names and symbols read on the image | `names.py`, `prepare.py`, `trail_status.py`, `checks/symbols.py` | an interactive map whose names are an image |
+| [Mt. Spokane](#mt-spokane) | a vector PDF per side: strokes broken at every name, names outlined | Windham's, a panel per side | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | a brochure of this season's drawn as shapes, and older files of the same drawing with live strokes: lay one on the other, use the strokes |
 | [Northstar](#northstar) | PDF lines as filled outlines holding several runs, names as white glyphs haloed in the line's colour | `pdf_outline_lines.py` centre lines, the halo's colour as the rating, cuts at each junction | `regen.sh` | one outline for several runs |
 | [Beaver Creek](#beaver-creek) | a vector PDF (strokes, outlined names and symbols) with an inset on the same page | glyph names, symbols on the lines (`SYMBOL_ON_LINE`), the inset's lines as more pieces of the same trails | `regen.sh` | a Vail Resorts map with a PDF; an inset in its own frame |
 | [Big Bear](#big-bear) | three images, no PDF: one print drawing the lines, two painting the runs with none; three interactive maps | the print's own lines named by their symbols; the interactive maps' lines and stretches along the names elsewhere; `names.py` | `regen.sh` | an image-only map whose panels differ in kind |
@@ -2247,6 +2248,28 @@ areas too) · `tools/trailmap/resorts/schweitzer/`.
   shell variable can't start with a digit.
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); every line on its ink (`ink_check.py --reach 1`: bare only
   under names and lifts, and the glades' white dots); hover 283 of 283; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Mt. Spokane
+
+64 trails (3 terrain parks): 53 on the front side's map, 23 on the back's, 12 of them on both · Washington · a panel per side · areas: the lifts of the resort's own
+trail report · `tools/trailmap/resorts/mt-spokane/`.
+
+- **Source:** the two PDFs linked on the resort's page (`https://www.mtspokane.com/trail-maps`; robots.txt allows everything, plain curl), named for August and
+  September 2024, strokes over VistaMap's paintings (18,735 and 9,933 px wide). The page's 2026-27 brochure has both maps as filled shapes, smaller: laid on the two
+  files it is the same drawing line for line, so they are this season's. SHA-256 checked.
+- **Lines (`lines.py`):** live strokes, 1.35 to 1.5 pt wide, green, blue and black, each stopping at its run's name; the names are outlined letters, black whatever
+  the run's colour. All 138 strokes have a run. Trail to Ridge Run's second half on the front is a filled ribbon with an arrow, not a stroke: points.
+- **Reading (`names.py`):** Windham's, per panel: a point on each part, joined through the letters (`join_names.py`); Old Northwest's and Sasquatch Crossing's bent
+  names have points of their own.
+- **No line:** South Meadows, Elbow, Lost Woods, Gates Park, New Bowl and Short Shot are a symbol and a name: markers.
+- **Names:** as printed, Lu's Laine and Skid Row with them (the report has Lu's Lane and Skid Road), but for the slip TO PARWKAY EXPRESS. Lost 200 is two lines with
+  a name each, the report's upper and lower halves: one run. Lamonga and Lamonga Pass are two names on the map, the second only in the report: both.
+- **Parks:** the key's orange "freestyle terrain" bands. Lamonga and Lamonga Pass have a blue square; the Half Hitch Terrain Park has a pill only: green, as its line.
+- **Truth:** the trail report on the same page (`trail_report.py`, `report.json`: runs by lift, no ratings) has all but four of the map's 64, its own spellings
+  apart: To Parkway Express, To Hidden Treasure, Trail to Ridge Run and Lamonga. OpenStreetMap has the first three of those, and every rating it has is the
+  map's, but for one of Northwest Passage's two ways, which it has as intermediate (`osm_check.py`).
+- **Heights:** the summit as printed for the two lifts that end there; the ground at the others' tops (`lift_tops.py`).
+- **Checked:** every overlay on zoomed views of both maps; hover 216/216 (147 + 69); the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Alyeska
 

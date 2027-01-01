@@ -1,0 +1,8 @@
+// Mt. Spokane (Mead, Washington), from the front and back trail map PDFs on its trail map page, a
+// panel each: their strokes are the lines. The 2026-27 brochure is the same two drawings. Names are
+// the maps' (Lu's Laine, Skid Row; the resort's trail report has Lu's Lane, Skid Road), but for To
+// Parkway Express, misprinted there. Ratings are the printed symbols: a green circle, a blue square,
+// a black diamond. The Half Hitch Terrain Park has none and is green, as its line; Lamonga and
+// Lamonga Pass are freestyle terrain too. South Meadows, Elbow, Lost Woods, Gates Park, New Bowl and
+// Short Shot have no line: markers. Areas are the trail report's: the lift each run is reached from.
+// x/y/baseY/width are unused layout fields.

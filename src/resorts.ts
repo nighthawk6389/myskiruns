@@ -332,6 +332,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'edelweiss', name: 'Edelweiss Bowl', paths: () => import('./data/resorts/snoqualmie/panels/edelweiss/trailPaths.json') },
   ], ['Summit at Snoqualmie', 'Snoqualmie Pass', 'Snoqualmie Summit', 'Alpental', 'Hyak', 'Ski Acres', 'Silver Fir', 'Back Bowls', 'North Bend', 'WA']),
   oneMap('49-degrees-north', '49 Degrees North', 'Washington', () => import('./data/resorts/49-degrees-north/trails'), () => import('./data/resorts/49-degrees-north/trailPaths.json'), ['49° North', '49 North', '49N', 'Forty-Nine Degrees North', 'Chewelah Peak', 'Chewelah', 'Angel Peak', 'Spokane', 'WA']),
+  panels('mt-spokane', 'Mt. Spokane', 'Washington', () => import('./data/resorts/mt-spokane/trails'), [
+    { id: 'front', name: 'Frontside', paths: () => import('./data/resorts/mt-spokane/panels/front/trailPaths.json') },
+    { id: 'back', name: 'Backside', paths: () => import('./data/resorts/mt-spokane/panels/back/trailPaths.json') },
+  ], ['Mount Spokane', 'Mt. Spokane Ski & Snowboard Park', 'Mount Spokane State Park', 'Northwood', 'Vista Cruiser', 'Spokane', 'Mead', 'Inland Northwest', 'WA']),
   oneMap('loon', 'Loon Mountain', 'New Hampshire', () => import('./data/resorts/loon/trails'), () => import('./data/resorts/loon/trailPaths.json'),
     ['Loon', 'Loon Mountain Resort', 'South Peak', 'North Peak', 'Lincoln', 'White Mountains']),
   panels('bretton-woods', 'Bretton Woods', 'New Hampshire', () => import('./data/resorts/bretton-woods/trails'), [
