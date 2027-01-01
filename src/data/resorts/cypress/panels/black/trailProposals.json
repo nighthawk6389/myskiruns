@@ -1,0 +1,231 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "blow-by": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BLOW-BY",
+   "note": "its group"
+  },
+  "cascade": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "its group"
+  },
+  "detention-glades": {
+   "noLine": true,
+   "label": [
+    65.31,
+    26.19
+   ],
+   "confidence": "high"
+  },
+  "fork": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "FORK",
+   "note": "its group"
+  },
+  "hose-side": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "HOSE SIDE",
+   "note": "its group"
+  },
+  "lower-fork": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FORK",
+   "note": "its group"
+  },
+  "lower-trumpeter": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TRUMPETER",
+   "note": "its group"
+  },
+  "pgs": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "PGS",
+   "note": "its group"
+  },
+  "panorama": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "PANORAMA",
+   "note": "its group"
+  },
+  "ski-out": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "SKI OUT",
+   "note": "its group"
+  },
+  "the-b-hip": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "THE B-HIP",
+   "note": "its group"
+  },
+  "trumpeter": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "TRUMPETER",
+   "note": "its group"
+  },
+  "unrun": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "UNRUN",
+   "note": "its group"
+  },
+  "windjammer": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "WINDJAMMER",
+   "note": "its group"
+  },
+  "3-bears": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "3 BEARS",
+   "note": "its group"
+  },
+  "access-to-raven-ridge": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "ACCESS TO RAVEN RIDGE",
+   "note": "its group"
+  },
+  "bennys": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "BENNY'S",
+   "note": "its group"
+  },
+  "bilodeaus-gold": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BILODEAU'S GOLD",
+   "note": "its group"
+  },
+  "black-fly": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "BLACK FLY",
+   "note": "its group"
+  },
+  "black-on-black": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BLACK ON BLACK",
+   "note": "its group"
+  },
+  "crazy-raven": {
+   "polylines": [
+    7,
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CRAZY RAVEN",
+   "note": "its group"
+  },
+  "first-sun": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "FIRST SUN",
+   "note": "its group"
+  },
+  "lower-coyote-7": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LOWER COYOTE 7",
+   "note": "its group"
+  },
+  "meteor": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "METEOR",
+   "note": "its group"
+  },
+  "ride-out": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "RIDE OUT",
+   "note": "its group"
+  },
+  "shore-glades": {
+   "noLine": true,
+   "label": [
+    39.33,
+    23.13
+   ],
+   "confidence": "high"
+  },
+  "shore-line": {
+   "polylines": [
+    0,
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SHORE LINE",
+   "note": "its group"
+  },
+  "upper-coyote-7": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "UPPER COYOTE 7",
+   "note": "its group"
+  }
+ }
+}

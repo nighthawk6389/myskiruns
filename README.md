@@ -5,14 +5,14 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-One hundred and twenty-five resorts so far, 13,793 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mount Snow,
+One hundred and twenty-six resorts so far, 13,860 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Holiday Valley, Greek Peak, Wildcat Mountain, Attitash, Cranmore, Loon Mountain, Bretton Woods, Cannon Mountain, Mount Sunapee, Ragged Mountain, Gunstock, Sunday River,
 Sugarloaf, Saddleback, Snowshoe, Mount Bohemia, Boyne Mountain, The Highlands, Nub's Nob, Snowriver, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Sunlight, Powderhorn, Eldora, Monarch Mountain, Ski Cooper, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Red River, Ski Apache, Sunrise Park, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Bridger Bowl, Red Lodge Mountain, Discovery Ski Area, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Bogus Basin, Pebble Creek, Silver Mountain, Palisades Tahoe, Homewood, Sugar Bowl, Northstar, Heavenly, Mt. Rose, Kirkwood, Bear Valley, Dodge Ridge, Mammoth Mountain, Big Bear, Mountain High, Mt. Bachelor, Mt.
 Hood Meadows, Mt. Hood Skibowl, Crystal Mountain, Stevens Pass, The Summit at Snoqualmie, 49 Degrees North, Alyeska, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar, Red Mountain, Whitewater,
-Panorama, Kicking Horse, Fernie, Kimberley, Apex Mountain, Banff Sunshine, Lake Louise, Castle Mountain, Marmot Basin, Nakiska, Mont-Tremblant, Mont-Sainte-Anne, Bromont and Mont Orford.
+Panorama, Kicking Horse, Fernie, Kimberley, Apex Mountain, Cypress Mountain, Banff Sunshine, Lake Louise, Castle Mountain, Marmot Basin, Nakiska, Mont-Tremblant, Mont-Sainte-Anne, Bromont and Mont Orford.
 
 Most of the work in this repository is the **trail-map pipeline**: getting every trail's overlay onto its own
 drawn line, with the right name, on maps that were never made to be machine-read. How it is done, resort by
@@ -195,6 +195,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Fernie | British Columbia | 153 | 3 | an image, its lines from last season's PDF of the same artwork (every line a filled outline), runs named only by the numbers in their symbols and a key; the Cedar Bowl and Polar Peak insets panels of their own | `tools/trailmap/resorts/fernie/regen.sh` |
 | Kimberley | British Columbia | 83 | 1 | one vector PDF: every line a filled outline, runs named only by the numbers in their symbols and a key; its painting swapped for an older PDF's sharper copy | `tools/trailmap/resorts/kimberley/regen.sh` |
 | Apex Mountain | British Columbia | 80 | 1 | the 2023 PDF, printed flat; the 2022 vector PDF of the same drawing laid on it: every name read on crops, its lines joined through the printed names | `tools/trailmap/resorts/apex/regen.sh` |
+| Cypress Mountain | British Columbia | 67 (28 + 39) | 2 | a mountain each: Black Mountain's 2026-27 PDF, its strokes the lines; Mount Strachan's flat picture, from a larger copy of last season's with this season's two changes laid on, its lines found by their ink; both joined through the names read on numbered tiles | `tools/trailmap/resorts/cypress/regen.sh` |
 | Bogus Basin | Idaho | 92 | 1 | the PDF's own strokes, drawn whole under the names, and its cat tracks' bands of arrows; every name read on crops | `tools/trailmap/resorts/bogus-basin/regen.sh` |
 | Pebble Creek | Idaho | 55 | 1 | one JPEG from the resort's site, cut out of its frame: its lines read on crops and routed along their ink (Ski Apache's way) | `tools/trailmap/resorts/pebble-creek/regen.sh` |
 | Silver Mountain | Idaho | 73 | 1 | the resort's own picture, 1920 px wide: lines 2 px wide found by how their colour differs from the painting's, joined through the names read on numbered tiles | `tools/trailmap/resorts/silver-mountain/regen.sh` |
@@ -496,7 +497,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 39,810 of 39,815 points (2027-01-01, all 125 resorts). The five misses are points where
+3. The hover check passes 39,987 of 39,992 points (2027-01-01, all 126 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

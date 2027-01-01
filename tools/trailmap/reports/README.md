@@ -135,7 +135,9 @@ Brighton's site (Boyne's too) serves the same reportpal: `https://www.brightonre
 (plain curl), every trail by lift area with its difficultyIcon and the terrain parks under their own area, listed
 out of season too. `feed_trails.py` reads it (beginner Green, intermediate Blue, advanced Black, expert DoubleBlack,
 the parks TerrainPark): Brighton's `report.json`, 81 rows on 2026-10-11. Other Boyne resorts' codes are their own
-(Big Sky bs, Brighton br).
+(Big Sky bs, Brighton br, Loon lm, Cypress cy).
+
+Cypress's (`https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true`, plain curl) on 2027-01-01: 64 rows by chair, the Nordic trails left out.
 
 ## Aspen Snowmass
 

@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "cat-track-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its symbol and name, with no line of its own: marker at the symbol",
+   "at": "2027-01-01T15:04:25.000Z",
+   "by": "claude",
+   "labelAt": [
+    52.47,
+    26.34
+   ]
+  }
+ }
+}

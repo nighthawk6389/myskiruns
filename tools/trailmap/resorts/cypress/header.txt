@@ -1,0 +1,9 @@
+// Cypress Mountain (West Vancouver, British Columbia), from its 2026-27 trail maps, a panel for
+// each of its two mountains. Black Mountain is a PDF whose strokes are the lines; Mount Strachan is
+// a flat picture, its lines found by their inks. Names are the maps', with the hyphens of the
+// resort's trail list (Blow-By, The B-Hip), which has L.T.D, Elevator and Darkside as Glades, Ride
+// Out as Rideout and Cat Track in two halves. Ratings are the printed symbols: a green circle, a
+// blue square, a black diamond, two diamonds expert; Ski Out has none and is green, as its line. The
+// four terrain parks have an orange pill and no rating, and are shown blue. The glades are
+// markers, and so is Cat Track Park, which is the upper half of Cat Track. Areas are the trail
+// list's: the chair each run is reached from. x/y/baseY/width are unused layout fields.

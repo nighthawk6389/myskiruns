@@ -1441,6 +1441,22 @@ const RESORT_ADS = {
       'mountain bike', 'hiking', 'summer', 'tubing', 'skating', 'nordic', 'cross country', 'webcam', 'hotel', 'condo',
       'real estate', 'homes for sale', 'jobs', 'road conditions', 'weather'],
   },
+  cypress: {
+    short: 'Cypress',
+    path: 'Cypress',
+    area: 'Black Mtn & Strachan',
+    // bare "cypress" is a tree, a testing tool, a city in Texas and one in California, and a gardens in Florida: only with the mountain, skiing or Vancouver
+    names: ['cypress mountain', 'cypress ski resort', 'cypress mountain bc'],
+    keywords: [
+      ['cypress mountain ski runs', 'phrase'],
+      ['cypress mountain vancouver map', 'phrase'],
+      ['west vancouver ski map', 'phrase'],
+    ],
+    // the cross country and snowshoe trails (another map), the tubing, the light show, the summer's hikes and the bus; the tree and its namesakes
+    negatives: ['nordic', 'cross country', 'snowshoe', 'tubing', 'snow tube', 'lights to the lodge', 'mountain coaster', 'hiking', 'bike', 'biking', 'summer',
+      'shuttle', 'bus', 'parking', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass', 'jobs', 'hotel', 'texas', 'california', 'florida',
+      'gardens', 'tree', 'trees', 'testing', 'hills'],
+  },
   whitewater: {
     short: 'Whitewater',
     path: 'Whitewater',

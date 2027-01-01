@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twenty-five resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twenty-six resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twenty-five resorts settled, so the next ones come out alike:
+What the one hundred and twenty-six resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -842,6 +842,7 @@ give the same.
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
 | [Kimberley](#kimberley) | one vector PDF, its lines filled outlines; runs named only by the number in their symbol; a low-resolution painting; the grooming report a PDF | Fernie's route on one panel, the digits read by shape, the painting from an older PDF | `prepare.py`, `letters.json`, `reports/rcr_grooming_pdf.py` | numbered maps in vectors; Resorts of the Canadian Rockies hills |
 | [Apex Mountain](#apex-mountain) | the newest PDF printed flat; the year before's of the same drawing: whole 1 pt strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py` | two PDFs of one drawing, only the older with live lines |
+| [Cypress Mountain](#cypress-mountain) | one mountain a PDF of whole strokes, the other a flat JPEG, larger in last season's copy | strokes (`lines.py`); `ink_lines.py` on last season's copy with this season's changes laid on; `join_names.py`; a panel each | `painting.py`, `lines.py`, `names.py`, `prepare.py` | a resort whose newest map is published in several sizes and kinds; green lines on pale green bands |
 | [Bogus Basin](#bogus-basin) | one large vector PDF: strokes whole under outlined names, cat tracks as bands of arrows | A's strokes, Purgatory's reading | `lines.py`, `names.py`, `prepare.py` | cat tracks drawn as tiles; names over unbroken lines |
 | [Wolf Creek](#wolf-creek) | one vector PDF: strokes whole under live text; over half its names on no line | Bogus Basin's | `lines.py`, `names.py`, `prepare.py` | lines that lost their names, read on the resort's older maps; names above a ridge with no symbol |
 | [Banff Sunshine](#banff-sunshine) | a PDF per mountain, strokes and text, each run numbered; the resort's live report | `pdf_resort.py` per panel, symbols grouped by number, `WHOLE_LINES`; OpenStreetMap's network (`osm_check.py topo`) for the branches | `regen.sh` | runs numbered in their symbols, maps of neighbouring mountains that show the same runs |
@@ -4290,6 +4291,32 @@ map's six bowls and the report's Lower Mountain · `tools/trailmap/resorts/ferni
 - **Heights:** the three chairs' tops, from the ground (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); every line on its ink but Stemwinder's bit under the arrow
   (`ink_check.py`); hover 225 of 225; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Cypress Mountain
+
+67 trails (11 glades, 4 terrain parks): 28 on Black Mountain, 39 on Mount Strachan · British Columbia · a panel per mountain · areas: the six chairs of the
+resort's own trail list · `tools/trailmap/resorts/cypress/`.
+
+- **Source:** the 2026-27 map on the resort's page (`https://www.cypressmountain.com/trail-maps-and-stats`; robots.txt allows everything, plain curl) is a JPEG of both
+  mountains, 3000 px wide. skimap.org has more: Black Mountain as this season's PDF (map 45472), and last season's JPEG 5000 px wide (map 30089). Each mountain is shown from the
+  best copy of it. SHA-256 checked.
+- **Black Mountain:** every run is one 3.66 pt stroke in its rating's colour, drawn whole under its name and symbols (`lines.py`).
+- **Mount Strachan:** the two JPEGs are one drawing. `editions_diff.py` finds two changes there, Midway Park (new) and the shape of Collins Park: `painting.py` lays
+  both from this season's copy on last season's. The lines are found by their three inks (Cannon's `ink_lines.py`), with `TRUE` raised to 30 in `lines.py`: a JPEG's greens on a
+  pale green band lie just past the tool's own limit, and two long runs went missing without it.
+- **Joining:** each name read on numbered tiles (`names.py`, `join_names.py`). A straight join between two drawn ends strays from a curved name: Humpty Dumpty's, Horizon
+  Bypass's and Slash's (lost where trees touch it) have points of their own.
+- **One line, two names:** Fork and Lower Fork are cut where Cascade leaves them; Upper Bowen and Bowen Face at the traverse, where OpenStreetMap has one become the other.
+- **Parks:** an orange pill and an orange area with no line: the line down its middle. Cat Track Park's area is the upper half of Cat Track, whose line that is: a marker.
+- **Drawn, not named:** the short green line from Panorama's foot to the Lions Express, on no edition since 2017 nor in OpenStreetMap: no overlay.
+- **Names and ratings:** as printed (Ride Out, Rip Cord, Webb Site, L.T.D), with the hyphens of the resort's list where the line runs between the words (Blow-By, The
+  B-Hip). Ski Out has no symbol: green, as its line.
+- **Truth:** the resort's trail list, a Boyne reportpal (`reports/README.md`; `report.json`): 64 rows. 62 of the map's 67 are in it, every one with the same rating. On the
+  map only: Ski Out, Access to Raven Ridge, Area 51 Glades, Sunshine Face Glades and Midway Park; in the list only: Bowen West. OpenStreetMap has every name but the parks' and
+  Detention Glades; Fork, Lower Fork, PGS and Cascade it has under Olympians' names.
+- **Heights:** the map's own for the Lions Express, the Sky Quad, the Eagle and the Raven Ridge; the ground at the top of the Midway and the Easy Rider (`lift_tops.py`).
+- **Checked:** every overlay on zoomed views of both maps, the corrected ones again; hover 80/80 and 97/97; the app check; a rebuild from an empty work folder, byte for
+  byte.
 
 ## Apex Mountain
 

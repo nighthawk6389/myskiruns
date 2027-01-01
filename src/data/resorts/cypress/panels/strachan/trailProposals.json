@@ -1,0 +1,310 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "area-51-glades": {
+   "noLine": true,
+   "label": [
+    13.64,
+    52.06
+   ],
+   "confidence": "high"
+  },
+  "glades": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GLADES",
+   "note": "its group"
+  },
+  "horsefly-canyon": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "HORSEFLY CANYON",
+   "note": "its group"
+  },
+  "rip-cord": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "RIP CORD",
+   "note": "its group"
+  },
+  "sunshine-face-glades": {
+   "noLine": true,
+   "label": [
+    5.92,
+    57.72
+   ],
+   "confidence": "high"
+  },
+  "t-33": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "T-33",
+   "note": "its group"
+  },
+  "tomcat": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "TOMCAT",
+   "note": "its group"
+  },
+  "top-gun": {
+   "polylines": [
+    5,
+    6
+   ],
+   "confidence": "high",
+   "mapName": "TOP GUN",
+   "note": "its group"
+  },
+  "bowen-face": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BOWEN FACE",
+   "note": "its group"
+  },
+  "bowen-west-glades": {
+   "noLine": true,
+   "label": [
+    46.04,
+    53.91
+   ],
+   "confidence": "high"
+  },
+  "cat-track": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "CAT TRACK",
+   "note": "its group"
+  },
+  "collins": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "COLLINS",
+   "note": "its group"
+  },
+  "collins-park": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "COLLINS PARK",
+   "note": "its group"
+  },
+  "crater-glades": {
+   "noLine": true,
+   "label": [
+    70.66,
+    52.98
+   ],
+   "confidence": "high"
+  },
+  "darkside": {
+   "noLine": true,
+   "label": [
+    74.12,
+    49.6
+   ],
+   "confidence": "high"
+  },
+  "elevator": {
+   "noLine": true,
+   "label": [
+    60.44,
+    38.52
+   ],
+   "confidence": "high"
+  },
+  "gibsons": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "GIBSONS",
+   "note": "its group"
+  },
+  "gibsons-glades": {
+   "noLine": true,
+   "label": [
+    38.43,
+    37.54
+   ],
+   "confidence": "high"
+  },
+  "horizon": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "HORIZON",
+   "note": "its group"
+  },
+  "horizon-bypass": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "HORIZON BYPASS",
+   "note": "its group"
+  },
+  "humpty-dumpty": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "HUMPTY DUMPTY",
+   "note": "its group"
+  },
+  "hutch": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "HUTCH",
+   "note": "its group"
+  },
+  "l-t-d": {
+   "noLine": true,
+   "label": [
+    51.75,
+    35.57
+   ],
+   "confidence": "high"
+  },
+  "lower-bowen": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BOWEN",
+   "note": "its group"
+  },
+  "moons": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "MOONS",
+   "note": "its group"
+  },
+  "primary-power": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "PRIMARY POWER",
+   "note": "its group"
+  },
+  "rainbow": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "RAINBOW",
+   "note": "its group"
+  },
+  "slash": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SLASH",
+   "note": "its group"
+  },
+  "sunrise-park": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE PARK",
+   "note": "its group"
+  },
+  "under-the-volcano-glades": {
+   "noLine": true,
+   "label": [
+    59.76,
+    52.68
+   ],
+   "confidence": "high"
+  },
+  "upper-bowen": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BOWEN",
+   "note": "its group"
+  },
+  "upper-rainbow": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RAINBOW",
+   "note": "its group"
+  },
+  "blaster": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "BLASTER",
+   "note": "its group"
+  },
+  "hut-run": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "HUT RUN",
+   "note": "its group"
+  },
+  "midway-park": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "MIDWAY PARK",
+   "note": "its group"
+  },
+  "shuttle": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SHUTTLE",
+   "note": "its group"
+  },
+  "webb-site": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "WEBB SITE",
+   "note": "its group"
+  },
+  "runway": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "RUNWAY",
+   "note": "its group"
+  }
+ }
+}
