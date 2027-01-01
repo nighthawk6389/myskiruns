@@ -247,6 +247,8 @@ export const RESORTS: ResortEntry[] = [
   ], ['Purgatory Resort', 'Durango Mountain Resort', 'Durango', 'Colorado Couloir', 'Legends', 'San Juan Mountains', 'CO']),
   oneMap('sunlight', 'Sunlight', 'Colorado', () => import('./data/resorts/sunlight/trails'), () => import('./data/resorts/sunlight/trailPaths.json'), ['Sunlight Mountain Resort', 'Sunlight Mountain', 'Ski Sunlight', 'Compass Peak', 'East Ridge', 'Glenwood Springs', 'Roaring Fork Valley', 'CO']),
   oneMap('powderhorn', 'Powderhorn', 'Colorado', () => import('./data/resorts/powderhorn/trails'), () => import('./data/resorts/powderhorn/trailPaths.json'), ['Powderhorn Mountain Resort', 'Ski Powderhorn', 'Grand Mesa', 'Flat Top Flyer', 'West End', 'Mesa', 'Grand Junction', 'CO']),
+  oneMap('eldora', 'Eldora', 'Colorado', () => import('./data/resorts/eldora/trails'), () => import('./data/resorts/eldora/trailPaths.json'),
+    ['Eldora Mountain Resort', 'Lake Eldora', 'Nederland', 'Boulder', 'Little Hawk Mountain', 'Challenge Mountain', 'Indian Peaks', 'Corona Bowl', 'Front Range', 'CO']),
   panels('monarch', 'Monarch Mountain', 'Colorado', () => import('./data/resorts/monarch/trails'), [
     { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/monarch/panels/front/trailPaths.json') },
     { id: 'noname', name: 'No Name Basin', paths: () => import('./data/resorts/monarch/panels/noname/trailPaths.json') },

@@ -870,6 +870,23 @@ const RESORT_ADS = {
       'summer', 'hiking', 'hike', 'biking', 'bike', 'snowmobile', 'nordic', 'cross country', 'lodging', 'hotel', 'condo', 'condos', 'real estate',
       'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
   },
+  eldora: {
+    short: 'Eldora',
+    path: 'Eldora',
+    area: 'Little Hawk to West Ridge',
+    // bare "eldora" is also a town in Iowa, a speedway in Ohio and half of Eldorado: only with the resort's names, skiing or a map
+    names: ['eldora mountain resort', 'eldora ski resort', 'eldora ski area'],
+    keywords: [
+      ['eldora trail map', 'phrase'],
+      ['eldora ski runs', 'phrase'],
+      ['eldora ski map', 'phrase'],
+      ['nederland colorado skiing', 'phrase'],
+    ],
+    // its Nordic center, the parking and the bus, the hiking trails; the town, the speedway, the casinos and the truck
+    negatives: ['iowa', 'speedway', 'racing', 'eldorado', 'el dorado', 'casino', 'cadillac', 'nordic', 'cross country', 'snowshoe', 'summer', 'hiking', 'bike',
+      'biking', 'parking', 'shuttle', 'bus', 'rtd', 'lodging', 'hotel', 'cabin', 'real estate', 'jobs', 'employment', 'webcam', 'weather', 'snow report',
+      'lift tickets', 'season pass'],
+  },
   powderhorn: {
     short: 'Powderhorn',
     path: 'Powderhorn',

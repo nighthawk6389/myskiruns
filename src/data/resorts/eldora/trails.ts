@@ -1,0 +1,76 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Eldora (Nederland, Colorado), from its 2025-26 trail map PDF, the one its trail map page still shows in
+// January 2027. The lines are the PDF's own outlined strokes, read run by run on zoomed crops (names.py).
+// Names are spelled as the map prints them, Corona Trv written out; City Lights, drawn without its name, has
+// it from the resort's trail list and OpenStreetMap. Ratings are the printed symbols: a green circle, a blue square, a black
+// diamond, two diamonds (with EX on them or without) expert. Almost Perfect has none: blue, as its line.
+// The Fun Zone has neither: green, as the trail list has it. Areas are the trail list's sectors.
+// x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'little-hawk', name: 'Little Hawk Mountain', elevation: 9702, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'challenge', name: 'Challenge Mountain', elevation: 10368, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'indian-peaks', name: 'Indian Peaks', elevation: 10398, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'corona', name: 'Corona', elevation: 10800, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'bunnyfair', name: 'Bunnyfair', difficulty: 'green', peak: 'little-hawk' },
+  { id: 'chute', name: 'Chute', difficulty: 'blue', peak: 'little-hawk' },
+  { id: 'easy-way', name: 'Easy Way', difficulty: 'green', peak: 'little-hawk' },
+  { id: 'foxtail', name: 'Foxtail', difficulty: 'green', peak: 'little-hawk' },
+  { id: 'fun-gully', name: 'Fun Gully', difficulty: 'green', peak: 'little-hawk' },
+  { id: 'fun-zone', name: 'Fun Zone', difficulty: 'green', peak: 'little-hawk' },
+  { id: 'gabors', name: "Gabor's", difficulty: 'blue', peak: 'little-hawk' },
+  { id: 'little-hawk', name: 'Little Hawk', difficulty: 'green', peak: 'little-hawk' },
+  { id: 'ryders', name: "Ryder's", difficulty: 'green', peak: 'little-hawk' },
+  { id: 'sundance', name: 'Sundance', difficulty: 'blue', peak: 'little-hawk' },
+  { id: 'trick-ditch', name: 'Trick Ditch', difficulty: 'blue', peak: 'little-hawk' },
+  { id: 'uncle-bobs', name: "Uncle Bob's", difficulty: 'green', peak: 'little-hawk' },
+  { id: 'upper-bunnyfair', name: 'Upper Bunnyfair', difficulty: 'blue', peak: 'little-hawk' },
+  { id: 'almost-perfect', name: 'Almost Perfect', difficulty: 'blue', peak: 'challenge' },
+  { id: 'bonanza', name: 'Bonanza', difficulty: 'blue', peak: 'challenge' },
+  { id: 'cannonball-run', name: 'Cannonball Run', difficulty: 'black', peak: 'challenge' },
+  { id: 'challenge', name: 'Challenge', difficulty: 'black', peak: 'challenge' },
+  { id: 'city-lights', name: 'City Lights', difficulty: 'blue', peak: 'challenge' },
+  { id: 'corona-traverse', name: 'Corona Traverse', difficulty: 'blue', peak: 'challenge' },
+  { id: 'crewcut', name: 'Crewcut', difficulty: 'blue', peak: 'challenge' },
+  { id: 'dream-scream', name: 'Dream & Scream', difficulty: 'blue', peak: 'challenge' },
+  { id: 'four-oclock-trail', name: "Four O'Clock Trail", difficulty: 'blue', peak: 'challenge' },
+  { id: 'hornblower', name: 'Hornblower', difficulty: 'blue', peak: 'challenge' },
+  { id: 'hotdog-alley', name: 'Hotdog Alley', difficulty: 'blue', peak: 'challenge' },
+  { id: 'international', name: 'International', difficulty: 'blue', peak: 'challenge' },
+  { id: 'jolly-jug', name: 'Jolly Jug', difficulty: 'blue', peak: 'challenge' },
+  { id: 'jolly-jug-glades', name: 'Jolly Jug Glades', difficulty: 'double-black', peak: 'challenge', isGlade: true },
+  { id: 'klondike', name: 'Klondike', difficulty: 'blue', peak: 'challenge' },
+  { id: 'la-belle-dame', name: 'La Belle Dame', difficulty: 'blue', peak: 'challenge' },
+  { id: 'marys-way', name: "Mary's Way", difficulty: 'black', peak: 'challenge' },
+  { id: 'powderhorn', name: 'Powderhorn', difficulty: 'blue', peak: 'challenge' },
+  { id: 'psychopath', name: 'Psychopath', difficulty: 'black', peak: 'challenge' },
+  { id: 'summer-road', name: 'Summer Road', difficulty: 'green', peak: 'challenge' },
+  { id: 'sunset', name: 'Sunset', difficulty: 'blue', peak: 'challenge' },
+  { id: 'windmill', name: 'Windmill', difficulty: 'blue', peak: 'challenge' },
+  { id: 'ambush', name: 'Ambush', difficulty: 'double-black', peak: 'indian-peaks' },
+  { id: 'around-the-horn', name: 'Around the Horn', difficulty: 'blue', peak: 'indian-peaks' },
+  { id: 'liftline', name: 'Liftline', difficulty: 'double-black', peak: 'indian-peaks' },
+  { id: 'lower-ambush', name: 'Lower Ambush', difficulty: 'blue', peak: 'indian-peaks' },
+  { id: 'lower-diamond-back', name: 'Lower Diamond Back', difficulty: 'blue', peak: 'indian-peaks' },
+  { id: 'placer-glades', name: 'Placer Glades', difficulty: 'double-black', peak: 'indian-peaks', isGlade: true },
+  { id: 'reel-it-in', name: 'Reel It In', difficulty: 'blue', peak: 'indian-peaks' },
+  { id: 'sidewinder', name: 'Sidewinder', difficulty: 'blue', peak: 'indian-peaks' },
+  { id: 'upper-diamond-back', name: 'Upper Diamond Back', difficulty: 'black', peak: 'indian-peaks' },
+  { id: 'alpenhorn', name: 'Alpenhorn', difficulty: 'black', peak: 'corona' },
+  { id: 'brians-glades', name: "Brian's Glades", difficulty: 'double-black', peak: 'corona', isGlade: true },
+  { id: 'cascade', name: 'Cascade', difficulty: 'black', peak: 'corona' },
+  { id: 'corona', name: 'Corona', difficulty: 'black', peak: 'corona' },
+  { id: 'corona-road', name: 'Corona Road', difficulty: 'blue', peak: 'corona' },
+  { id: 'gully-glades', name: 'Gully Glades', difficulty: 'double-black', peak: 'corona', isGlade: true },
+  { id: 'moose-glades', name: 'Moose Glades', difficulty: 'double-black', peak: 'corona', isGlade: true },
+  { id: 'muleshoe', name: 'Muleshoe', difficulty: 'black', peak: 'corona' },
+  { id: 'pipeline', name: 'Pipeline', difficulty: 'blue', peak: 'corona' },
+  { id: 'red-tail', name: 'Red Tail', difficulty: 'black', peak: 'corona' },
+  { id: 'salto-glades', name: 'Salto Glades', difficulty: 'double-black', peak: 'corona', isGlade: true },
+  { id: 'wayback', name: 'Wayback', difficulty: 'blue', peak: 'corona' },
+  { id: 'west-ridge', name: 'West Ridge', difficulty: 'double-black', peak: 'corona' },
+  { id: 'wolf-tongue', name: 'Wolf Tongue', difficulty: 'black', peak: 'corona' },
+];

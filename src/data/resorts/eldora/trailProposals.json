@@ -1,0 +1,469 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bunnyfair": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BUNNYFAIR",
+   "note": "its group"
+  },
+  "chute": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "its group"
+  },
+  "easy-way": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "EASY WAY",
+   "note": "its group"
+  },
+  "foxtail": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "FOXTAIL",
+   "note": "its group"
+  },
+  "fun-gully": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "FUN GULLY",
+   "note": "its group"
+  },
+  "fun-zone": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "FUN ZONE",
+   "note": "its group"
+  },
+  "gabors": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "GABOR'S",
+   "note": "its group"
+  },
+  "little-hawk": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE HAWK",
+   "note": "its group"
+  },
+  "ryders": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "RYDER'S",
+   "note": "its group"
+  },
+  "sundance": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "its group"
+  },
+  "trick-ditch": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "TRICK DITCH",
+   "note": "its group"
+  },
+  "uncle-bobs": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "UNCLE BOB'S",
+   "note": "its group"
+  },
+  "upper-bunnyfair": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BUNNYFAIR",
+   "note": "its group"
+  },
+  "almost-perfect": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "ALMOST PERFECT",
+   "note": "its group"
+  },
+  "bonanza": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA",
+   "note": "its group"
+  },
+  "cannonball-run": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "CANNONBALL RUN",
+   "note": "its group"
+  },
+  "challenge": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CHALLENGE",
+   "note": "its group"
+  },
+  "city-lights": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "CITY LIGHTS",
+   "note": "its group"
+  },
+  "corona-traverse": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "CORONA TRAVERSE",
+   "note": "its group"
+  },
+  "crewcut": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "CREWCUT",
+   "note": "its group"
+  },
+  "dream-scream": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "DREAM & SCREAM",
+   "note": "its group"
+  },
+  "four-oclock-trail": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "FOUR O'CLOCK TRAIL",
+   "note": "its group"
+  },
+  "hornblower": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "HORNBLOWER",
+   "note": "its group"
+  },
+  "hotdog-alley": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "HOTDOG ALLEY",
+   "note": "its group"
+  },
+  "international": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "INTERNATIONAL",
+   "note": "its group"
+  },
+  "jolly-jug": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "JOLLY JUG",
+   "note": "its group"
+  },
+  "jolly-jug-glades": {
+   "noLine": true,
+   "label": [
+    29.19,
+    33.33
+   ],
+   "confidence": "high"
+  },
+  "klondike": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "KLONDIKE",
+   "note": "its group"
+  },
+  "la-belle-dame": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "LA BELLE DAME",
+   "note": "its group"
+  },
+  "marys-way": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "MARY'S WAY",
+   "note": "its group"
+  },
+  "powderhorn": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "POWDERHORN",
+   "note": "its group"
+  },
+  "psychopath": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "PSYCHOPATH",
+   "note": "its group"
+  },
+  "summer-road": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SUMMER ROAD",
+   "note": "its group"
+  },
+  "sunset": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "its group"
+  },
+  "windmill": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "WINDMILL",
+   "note": "its group"
+  },
+  "ambush": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "AMBUSH",
+   "note": "its group"
+  },
+  "around-the-horn": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "AROUND THE HORN",
+   "note": "its group"
+  },
+  "liftline": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LIFTLINE",
+   "note": "its group"
+  },
+  "lower-ambush": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "LOWER AMBUSH",
+   "note": "its group"
+  },
+  "lower-diamond-back": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DIAMOND BACK",
+   "note": "its group"
+  },
+  "placer-glades": {
+   "noLine": true,
+   "label": [
+    64.76,
+    50.83
+   ],
+   "confidence": "high"
+  },
+  "reel-it-in": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "REEL IT IN",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "upper-diamond-back": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DIAMOND BACK",
+   "note": "its group"
+  },
+  "alpenhorn": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "ALPENHORN",
+   "note": "its group"
+  },
+  "brians-glades": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "BRIAN'S GLADES",
+   "note": "its group"
+  },
+  "cascade": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "its group"
+  },
+  "corona": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "CORONA",
+   "note": "its group"
+  },
+  "corona-road": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "CORONA ROAD",
+   "note": "its group"
+  },
+  "gully-glades": {
+   "noLine": true,
+   "label": [
+    61.68,
+    27.41
+   ],
+   "confidence": "high"
+  },
+  "moose-glades": {
+   "noLine": true,
+   "label": [
+    91.28,
+    37.92
+   ],
+   "confidence": "high"
+  },
+  "muleshoe": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "MULESHOE",
+   "note": "its group"
+  },
+  "pipeline": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "PIPELINE",
+   "note": "its group"
+  },
+  "red-tail": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "RED TAIL",
+   "note": "its group"
+  },
+  "salto-glades": {
+   "noLine": true,
+   "label": [
+    78.86,
+    25.44
+   ],
+   "confidence": "high"
+  },
+  "wayback": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "WAYBACK",
+   "note": "its group"
+  },
+  "west-ridge": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "WEST RIDGE",
+   "note": "its group"
+  },
+  "wolf-tongue": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "WOLF TONGUE",
+   "note": "its group"
+  }
+ }
+}

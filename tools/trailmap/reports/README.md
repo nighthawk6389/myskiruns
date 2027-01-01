@@ -166,6 +166,10 @@ Snowbird's lift and trail report page loads the same kind of list from
 `https://api.snowbird.com/api/v1/dor/drupal/trails` (plain curl): 175 winter runs on 2026-10-10, out of season, by
 sector (Gad Valley, Peruvian Gulch, Mineral Basin).
 
+Eldora's snow report page names an address for automated readers, a Markdown table of the same list:
+`https://api.eldora.com/api/v1/dor/agent-friendly/trails` (plain curl; `/lifts`, `/snow-reports`), read by
+`resorts/eldora/trail_report.py`. Its sisters' sites may have one too: look in the page for `agent-friendly`.
+
 ## Snowbasin
 
 The mountain report page (`https://www.snowbasin.com/the-mountain/mountain-report/`, plain curl) holds the trail

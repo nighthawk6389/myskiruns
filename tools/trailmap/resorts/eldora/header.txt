@@ -1,0 +1,7 @@
+// Eldora (Nederland, Colorado), from its 2025-26 trail map PDF, the one its trail map page still shows in
+// January 2027. The lines are the PDF's own outlined strokes, read run by run on zoomed crops (names.py).
+// Names are spelled as the map prints them, Corona Trv written out; City Lights, drawn without its name, has
+// it from the resort's trail list and OpenStreetMap. Ratings are the printed symbols: a green circle, a blue square, a black
+// diamond, two diamonds (with EX on them or without) expert. Almost Perfect has none: blue, as its line.
+// The Fun Zone has neither: green, as the trail list has it. Areas are the trail list's sectors.
+// x/y/baseY/width are unused layout fields.

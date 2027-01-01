@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twenty-four resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twenty-five resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twenty-four resorts settled, so the next ones come out alike:
+What the one hundred and twenty-five resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -795,6 +795,7 @@ give the same.
 | [Red Lodge Mountain](#red-lodge-mountain) | a PDF of flat pictures, twice as sharp in the edition before, three inks with room around lines, symbols and names | Cannon's: `ink_lines.py`, then `join_names.py` | `lines.py`, `names.py`, `prepare.py` | a flattened map whose lines stand clear of names; an older edition's sharper painting |
 | [Sunlight](#sunlight) | one JPEG of 3000 px, flat inks, lines 8 px wide broken at every name | Cannon's: `ink_lines.py` on a smaller copy, then `join_names.py` | `lines.py` (`THIN`), `names.py`, `prepare.py`, `trail_report.py` | a flattened map with thick lines and many short ones beside names |
 | [Powderhorn](#powderhorn) | a vector PDF: strokes in the ratings' colours, broken at every name, the names outlines; an older one with the painting sharper and the names as text | Ski Santa Fe's reading and joining on the PDF itself | `lines.py`, `names.py`, `painting.py`, `check_names.py` | strokes broken at every name; an older edition's text as a check of the reading |
+| [Eldora](#eldora) | a vector PDF: lines as filled outlines, broken at every name, live text | `pdf_outline_lines.py`, then Powderhorn's reading and joining | `lines.py` (`CUTS`), `names.py`, `prepare.py`, `trail_report.py` | short dashes of a black line fall under the outline tool's shortest: `--dark-min`; read robots.txt before the file host's first download |
 | [Monarch Mountain](#monarch-mountain) | three PDFs, one flat picture each, flat inks, lines 2 to 3 px wide broken at every name; one way down is a row of green arrows | Cannon's: `ink_lines.py` on a doubled copy, then `join_names.py`; three panels | `lines.py` (`ZOOM`, `arrows`), `names.py`, `prepare.py`, `trail_report.py`, `check_lines.py` | a flattened map with thin lines, or a run marked by arrows |
 | [Silver Mountain](#silver-mountain) | one web image of 1920 px, lines 2 px wide, letters that touch | Cannon's with colour differences for inks, names taken whole | `lines.py` (`far`, `name_middles`), `names.py`, `prepare.py`, `trail_report.py` | a small flattened map with no larger copy |
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
@@ -2664,6 +2665,29 @@ Colorado Couloir · areas: the map's two sides, the beginner area, the Couloir l
 - **Heights:** the chairs' tops from the ground (`lift_tops.py`); the map prints one summit, 9,850 ft, without saying whose.
 - **Rebuild:** `tools/trailmap/resorts/powderhorn/regen.sh` (`IMAGES=1` for the image).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_names.py`; hover 159/159; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Eldora
+
+58 trails (6 of them glades) · Colorado · one panel · areas: the four sectors of the resort's own trail list · `tools/trailmap/resorts/eldora/`.
+
+- **Source:** the 2025-26 PDF (James Niehues's painting), which the resort's trail map page still shows in January 2027. The page's file is on cms.eldora.com,
+  whose robots.txt asks robots to stay out: `regen.sh` takes skimap.org's copy (map 45873), SHA-256 checked. The 2024-25 one (33370) is one flat picture.
+- **Lines (`lines.py`):** filled outlines in three inks, as Alyeska's, but each stops at its run's name and goes on below it, so the reading is Powderhorn's: a
+  point on each part (`names.py`), joined through the letters (`join_names.py`), a few curved names with points of their own. `--dark-min 9` keeps the black
+  dashes beside Red Tail and Upper Diamond Back; the diamonds' sides that come with them are dropped by their length.
+- **One line, two names:** Jolly Jug's runs on to Bonanza's square. It is cut where Summer Road leaves it, as OpenStreetMap has them (`lines.CUTS`).
+- **Whose a line is:** the one below Gabor's and Trick Ditch is Trick Ditch's: in OpenStreetMap Gabor's runs into it. Each decision is in `names.py`.
+- **Drawn, not named:** City Lights, two blue lines and a square from the top of the Indian Peaks lift into Windmill: the resort's list and OpenStreetMap have the
+  name. The short blue line with a square above Trick Ditch has had none on any map since 1999: no overlay.
+- **No line:** Fun Gully, Foxtail, Gabor's, Crewcut, Brian's Glades and the Fun Zone are the stretch along their names; the five glades printed level are markers.
+- **Names and ratings:** as printed, but for Corona Trv, written out. Two diamonds, with EX on them or without, are the app's double black. Almost Perfect has no
+  symbol: blue, as its line. The Fun Zone has neither: green, as the resort's list has it.
+- **Truth:** the resort's trail table for automated readers (`trail_report.py`, `report.json`): 63 alpine runs. 57 of the map's 58 are in it (Around the Horn as an
+  upper and a lower half), every one with the same rating; only Almost Perfect isn't. Not on the map: Powderhorn Glades, Caribou Crossing, EZ Liftline, and the
+  Tenderfoot and Sunkid carpets. OpenStreetMap has every one of the map's names but Mary's Way, a black run there without a name.
+- **Heights:** Corona's is the map's Bryan Mountain summit; the others the ground at the top of their highest lift (`lift_tops.py`).
+- **Checked:** every overlay on zoomed views of the whole map, the corrected ones again; hover 164/164; the app check; a rebuild from an empty work folder, byte for
+  byte.
 
 ## Monarch Mountain
 
