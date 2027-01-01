@@ -340,6 +340,8 @@ export const RESORTS: ResortEntry[] = [
   ], ['Sun Valley Resort', 'Bald Mountain', 'Baldy', 'Dollar Mountain', 'Ketchum']),
   oneMap('silver-mountain', 'Silver Mountain', 'Idaho', () => import('./data/resorts/silver-mountain/trails'), () => import('./data/resorts/silver-mountain/trailPaths.json'), ['Silver Mountain Resort', 'Silver Mountain Ski Resort', 'Kellogg Peak', 'Wardner Peak', 'Kellogg', 'Silver Valley', "Coeur d'Alene", 'ID']),
   oneMap('bogus-basin', 'Bogus Basin', 'Idaho', () => import('./data/resorts/bogus-basin/trails'), () => import('./data/resorts/bogus-basin/trailPaths.json'), ['Bogus Basin Mountain Recreation Area', 'Bogus', 'Shafer Butte', 'Deer Point', 'Boise', 'Treasure Valley', 'ID']),
+  oneMap('pebble-creek', 'Pebble Creek', 'Idaho', () => import('./data/resorts/pebble-creek/trails'), () => import('./data/resorts/pebble-creek/trailPaths.json'),
+    ['Pebble Creek Ski Area', 'Inkom', 'Pocatello', 'Skyline Peak', 'Bonneville Peak', 'Mount Bonneville', 'Portneuf Range', 'Green Canyon', 'ID']),
   oneMap('grand-targhee', 'Grand Targhee', 'Wyoming', () => import('./data/resorts/grand-targhee/trails'), () => import('./data/resorts/grand-targhee/trailPaths.json'),
     ['Grand Targhee Resort', 'Targhee', "Fred's Mountain", 'Peaked Mountain', 'Tetons', 'Alta', 'Driggs', 'Idaho']),
   panels('sun-peaks', 'Sun Peaks', 'British Columbia', () => import('./data/resorts/sun-peaks/trails'), [

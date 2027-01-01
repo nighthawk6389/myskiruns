@@ -1,0 +1,4 @@
+// Pebble Creek (Inkom, Idaho), from its trail map (the resort's JPEG of September 3, 2025, painted by Harten), cut to the painting. Lines,
+// names and ratings are the map's own: a green circle, a blue square, a black diamond, two for expert; a name without a symbol
+// has its line's colour. Way Out Woods is a name with no line: a marker. The terrain park has no name on the map: left out. Areas are
+// the lowest lift each run can be skied from. x/y/baseY/width are unused layout fields.

@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twenty-one resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twenty-two resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twenty-one resorts settled, so the next ones come out alike:
+What the one hundred and twenty-two resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -805,6 +805,7 @@ give the same.
 | [Ragged Mountain](#ragged-mountain) | a PDF of one flat picture; the newest copy the same drawing at half the size | Pico's: read points routed along the ink; an older painting and OpenStreetMap's network for whose a line is | `names.py`, `prepare.py`, `check_lines.py` | a newest edition that is small: compare it with the older, sharper one first |
 | [Gunstock](#gunstock) | one flat print of 2024 with lines and names; this season's web map, the same painting bare, with a line per run | Pico's: read points routed along the print's ink; the web map for the runs the print leaves out, the new slope and whose a line is | `web_map.py`, `web.json`, `names.py` (`web(...)`), `prepare.py` (`NEW_SLOPE`), `check_lines.py` (`FAR`) | a print and a web map of one painting, neither complete |
 | [Ski Apache](#ski-apache) | a PDF of one flat picture, its lines drawn in it; the newest copy the same drawing smaller, an inset over part of it | Pico's: read points routed along the ink; an older artist's map and OpenStreetMap for whose a nameless line is | `names.py`, `prepare.py` (`PICTURE`), `check_lines.py` | the sharpest whole copy may be an older PDF's own picture |
+| [Pebble Creek](#pebble-creek) | one JPEG of 2000 × 1500 in a frame, its lines drawn in it | Ski Apache's, cut to the painting; older maps and OpenStreetMap for where a line's name changes | `names.py`, `prepare.py`, `check_lines.py` | a line can change colour and stay one run |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Mt. Hood Skibowl](#mt-hood-skibowl) | one flat picture of 6691 px, flat inks, lines 20 px wide broken at every name and symbol, some of them dashed | Cannon's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`THIN`, `dashes`, `letters`), `names.py`, `prepare.py`, `check_lines.py` | a flat map much larger than usual, or with dashed runs |
@@ -3192,6 +3193,32 @@ Voodoo's two peaks · `tools/trailmap/resorts/mount-bohemia/`.
 - **Heights:** the ground at the top of each area's lift (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_lines.py`; hover 168 of 168; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Pebble Creek
+
+55 trails (2 glades) · Idaho · one map · areas: the lowest lift each run can be skied from · `tools/trailmap/resorts/pebble-creek/`.
+
+- **Source:** the resort's own JPEG, 2000 × 1500, updated September 3, 2025 (pebblecreekskiarea.com, its map page; plain curl; skimap.org 42372 is the same
+  file). The app shows it cut to the painting inside the blue frame (`resort.CLIP`); `names.py`'s points stay px of the whole JPEG.
+- **Not read:** the site's list of open runs. Its page loads it from `/umbraco/`, which the site's robots.txt closes to scripts. So the names were checked
+  against OpenStreetMap and the older maps on skimap.org: 30568 (2024), 14668 (2018), 13954 (2017), 2675 (2008).
+- **Route (Ski Apache's):** points read along each line on gridded crops, snapped to the ink and routed along it. Pebble Lane is one line of 21 turns: where
+  Skyline Lift covers a turn, the stretch is read as hidden.
+- **Lines that change colour:** North Traverse is printed on a blue line that goes on in black to Upper Green, Southbound Traverse on one that goes on in
+  black to South Bowl. The 2008 and 2017 maps print the names on those black stretches: one run each, rated by the line its name is on today.
+- **Two names on one line:** they change where another line comes in, as in OpenStreetMap: Over Run Traverse and Upper Green at the corner, Upper South Bowl
+  and South Bowl where Headed South ends, Jackrabbit Bowl and Evans Glen where it crosses, Hobo and Mary's Way at the hairpin.
+- **One name, two lines:** Sun Bowl, each with a square of its own.
+- **A name along the slope, no line:** Lift Line, beside Skyline Lift: a line along the name. **Marker:** Way Out Woods, a name round its diamond.
+- **Left out:** the Wine Tree, a landmark; the terrain park, an orange pill above Aspen Lift without a name since 2018 (the 2017 map has Side Track, Rail
+  Yard and Aspen Park).
+- **Names and ratings:** the map's, as it spells them (Evans Glen, Toads, Lift Line). A name without a symbol of its own (the traverses, South Bowl Glades,
+  Hobo) has its line's colour.
+- **Truth:** OpenStreetMap has 48 of the 55 names, and three the map doesn't print: Half-Pipe, Side Track and The Woods. It rates North Traverse black.
+- **Labels in px of the whole image:** `pdf_resort.py` takes CLIP off `printed.json`'s labels itself; taken off twice, the marker stood 38 px away.
+- **Heights:** the ground at the top of each lift (`lift_tops.py`); the map says 8,560 ft at the top, this 8,506.
+- **Checked:** every overlay on zoomed views of the whole map; `check_lines.py`; hover 163 of 163; the app check; a rebuild from an empty work folder, byte for
+  byte.
 
 ## Ski Apache
 

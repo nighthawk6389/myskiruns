@@ -1511,6 +1511,21 @@ const RESORT_ADS = {
     negatives: ['waterpark', 'water park', 'silver rapids', 'summer', 'hiking', 'hike', 'biking', 'bike', 'golf', 'gondola', 'tubing', 'winery', 'wine',
       'mine', 'mining', 'lodging', 'hotel', 'condo', 'condos', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass', 'silverstar', 'silverton'],
   },
+  'pebble-creek': {
+    short: 'Pebble Creek',
+    path: 'Pebble-Creek',
+    area: 'Skyline & Sunshine Lifts',
+    names: ['pebble creek ski area', 'pebble creek idaho', 'pebble creek skiing', 'pebble creek ski resort'],
+    keywords: [
+      ['pocatello ski trail map', 'phrase'],
+      ['inkom ski area', 'phrase'],
+      ['pocatello ski runs', 'phrase'],
+    ],
+    // golf courses, homes and schools of the same name all over the country; the summer
+    negatives: ['golf', 'golf course', 'apartments', 'homes', 'homes for sale', 'hoa', 'elementary', 'school', 'church', 'nursing', 'dental', 'tampa',
+      'arizona', 'goodyear', 'hiking', 'bike', 'biking', 'summer', 'wedding', 'concert', 'lodging', 'hotel', 'jobs', 'webcam', 'weather',
+      'snow report', 'road conditions', 'lift tickets', 'season pass'],
+  },
   'bogus-basin': {
     short: 'Bogus Basin',
     path: 'Bogus-Basin',

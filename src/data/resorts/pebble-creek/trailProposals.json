@@ -1,0 +1,446 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "backdoor": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BACKDOOR",
+   "note": "its group"
+  },
+  "cherry-bomb": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "CHERRY BOMB",
+   "note": "its group"
+  },
+  "dynamite": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "DYNAMITE",
+   "note": "its group"
+  },
+  "edgie": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "EDGIE",
+   "note": "its group"
+  },
+  "far-out": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "FAR OUT",
+   "note": "its group"
+  },
+  "jackrabbit-bowl": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "JACKRABBIT BOWL",
+   "note": "its group"
+  },
+  "lift-line": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LIFT LINE",
+   "note": "its group"
+  },
+  "max-out": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "MAX OUT",
+   "note": "its group"
+  },
+  "north-traverse": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "NORTH TRAVERSE",
+   "note": "its group"
+  },
+  "outback": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "OUTBACK",
+   "note": "its group"
+  },
+  "over-run-traverse": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "OVER RUN TRAVERSE",
+   "note": "its group"
+  },
+  "pebble-lane": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "PEBBLE LANE",
+   "note": "its group"
+  },
+  "rattlesnake": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "RATTLESNAKE",
+   "note": "its group"
+  },
+  "south-bowl-glades": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH BOWL GLADES",
+   "note": "its group"
+  },
+  "southbound-traverse": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHBOUND TRAVERSE",
+   "note": "its group"
+  },
+  "squirrel": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SQUIRREL",
+   "note": "its group"
+  },
+  "stacys": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "STACY'S",
+   "note": "its group"
+  },
+  "the-rock": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "THE ROCK",
+   "note": "its group"
+  },
+  "upper-als": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "UPPER AL'S",
+   "note": "its group"
+  },
+  "upper-green": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GREEN",
+   "note": "its group"
+  },
+  "upper-max-out": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "UPPER MAX OUT",
+   "note": "its group"
+  },
+  "upper-south-bowl": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SOUTH BOWL",
+   "note": "its group"
+  },
+  "upper-stacys": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "UPPER STACY'S",
+   "note": "its group"
+  },
+  "way-out-woods": {
+   "noLine": true,
+   "label": [
+    28.97,
+    24.17
+   ],
+   "confidence": "high"
+  },
+  "wedgie": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "WEDGIE",
+   "note": "its group"
+  },
+  "als-cut": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "AL'S CUT",
+   "note": "its group"
+  },
+  "als-drop": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "AL'S DROP",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "evans-glen": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "EVANS GLEN",
+   "note": "its group"
+  },
+  "face-shot": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "FACE SHOT",
+   "note": "its group"
+  },
+  "green-canyon-traverse": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "GREEN CANYON TRAVERSE",
+   "note": "its group"
+  },
+  "headed-south": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "HEADED SOUTH",
+   "note": "its group"
+  },
+  "lower-face": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FACE",
+   "note": "its group"
+  },
+  "lower-green-canyon": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GREEN CANYON",
+   "note": "its group"
+  },
+  "rattle": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "RATTLE",
+   "note": "its group"
+  },
+  "rock-garden": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "ROCK GARDEN",
+   "note": "its group"
+  },
+  "side-shot": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "SIDE SHOT",
+   "note": "its group"
+  },
+  "south-bowl": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH BOWL",
+   "note": "its group"
+  },
+  "south-bowl-traverse": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH BOWL TRAVERSE",
+   "note": "its group"
+  },
+  "sun-bowl": {
+   "polylines": [
+    43,
+    44
+   ],
+   "confidence": "high",
+   "mapName": "SUN BOWL",
+   "note": "its group"
+  },
+  "sun-bowl-cornice": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "SUN BOWL CORNICE",
+   "note": "its group"
+  },
+  "sun-dog": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "SUN DOG",
+   "note": "its group"
+  },
+  "sunshine-ridge": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "SUNSHINE RIDGE",
+   "note": "its group"
+  },
+  "the-cut": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "THE CUT",
+   "note": "its group"
+  },
+  "the-drop": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "THE DROP",
+   "note": "its group"
+  },
+  "the-face": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "THE FACE",
+   "note": "its group"
+  },
+  "the-ridge": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "THE RIDGE",
+   "note": "its group"
+  },
+  "toads": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "TOADS",
+   "note": "its group"
+  },
+  "aspen": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "ASPEN",
+   "note": "its group"
+  },
+  "first-timer": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "FIRST TIMER",
+   "note": "its group"
+  },
+  "golden-leaf": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN LEAF",
+   "note": "its group"
+  },
+  "hidden-trail": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "HIDDEN TRAIL",
+   "note": "its group"
+  },
+  "hobo": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "HOBO",
+   "note": "its group"
+  },
+  "marys-way": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "MARY'S WAY",
+   "note": "its group"
+  },
+  "wicked-wilma": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "WICKED WILMA",
+   "note": "its group"
+  }
+ }
+}
