@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "beginner-basin": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name and symbol, with no line drawn: marker at the name",
+   "at": "2027-01-01T12:53:42.000Z",
+   "by": "claude",
+   "labelAt": [
+    52.17,
+    69.28
+   ]
+  }
+ }
+}

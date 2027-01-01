@@ -5,8 +5,8 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-One hundred and sixteen resorts so far, 13,278 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mount Snow,
-Stratton, Whiteface, Gore Mountain, Hunter Mountain, Holiday Valley, Wildcat Mountain, Attitash, Loon Mountain, Bretton Woods, Cannon Mountain, Mount Sunapee, Sunday River,
+One hundred and seventeen resorts so far, 13,334 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mount Snow,
+Stratton, Whiteface, Gore Mountain, Hunter Mountain, Holiday Valley, Wildcat Mountain, Attitash, Loon Mountain, Bretton Woods, Cannon Mountain, Mount Sunapee, Ragged Mountain, Sunday River,
 Sugarloaf, Saddleback, Snowshoe, Mount Bohemia, Boyne Mountain, Snowriver, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Sunlight, Powderhorn, Monarch Mountain, Ski Cooper, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Red River, Sunrise Park, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Bridger Bowl, Red Lodge Mountain, Discovery Ski Area, Jackson Hole, Grand Targhee, Schweitzer,
@@ -102,6 +102,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Bretton Woods | New Hampshire | 104 (101 + 3) | 2 | a PDF that is one flattened image, and its Rosebrook Glades inset; every name read on crops, every line routed along the painted one | `tools/trailmap/resorts/bretton-woods/regen.sh` |
 | Cannon Mountain | New Hampshire | 102 | 1 | one JPEG, lines and names painted in: each line found by its ink, named on crops, carried through its name | `tools/trailmap/resorts/cannon/regen.sh` |
 | Mount Sunapee | New Hampshire | 66 | 1 | this season's picture, painted slopes with no line drawn: points read down the middle of each slope, on it and on the 2019-20 map laid over it | `tools/trailmap/resorts/mount-sunapee/regen.sh` |
+| Ragged Mountain | New Hampshire | 56 | 1 | a PDF of one flat picture: its lines read on crops and routed along their ink (Pico's way); whose a shared stretch is, by an older map and OpenStreetMap | `tools/trailmap/resorts/ragged/regen.sh` |
 | Sunday River | Maine | 137 (116 + 21) | 1 | PDF strokes, outlined names, insets | `tools/trailmap/resorts/sunday-river/regen.sh` |
 | Sugarloaf | Maine | 175 (127 + 48) | 1 | this season's flattened PDF; last season's strokes, outlined names, numbered key circles, a raster inset | `tools/trailmap/resorts/sugarloaf/regen.sh` |
 | Saddleback | Maine | 74 | 1 | a PDF of runs painted as slopes with no line, its painting swapped for last season's sharper one: the middle of each slope, read on crops | `tools/trailmap/resorts/saddleback/regen.sh` |
@@ -487,7 +488,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 38,283 of 38,288 points (2027-01-01, all 116 resorts). The five misses are points where
+3. The hover check passes 38,443 of 38,448 points (2027-01-01, all 117 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

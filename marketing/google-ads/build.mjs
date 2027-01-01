@@ -170,6 +170,21 @@ const RESORT_ADS = {
     negatives: ['lake', 'harbor', 'beach', 'state park', 'boat', 'cruise', 'zipline', 'aerial park', 'craft fair', 'hiking', 'hike', 'biking', 'bike', 'summer',
       'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
   },
+  ragged: {
+    short: 'Ragged Mtn',
+    path: 'Ragged-Mountain',
+    area: 'Ragged and Spear Mountain',
+    names: ['ragged mountain', 'ragged mountain nh', 'ragged mountain resort'],
+    keywords: [
+      ['ragged mountain ski runs', 'phrase'],
+      ['ragged mountain glades', 'phrase'],
+      ['danbury nh ski', 'phrase'],
+    ],
+    // the cliffs in Connecticut, the reservoir and the running shop in Virginia, the gear shop in Intervale, Poe's tale
+    negatives: ['connecticut', 'southington', 'climbing', 'preserve', 'reservoir', 'virginia', 'charlottesville', 'running', 'equipment', 'intervale', 'poe', 'tale',
+      'golf', 'hiking', 'hike', 'biking', 'bike', 'summer', 'wedding', 'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather',
+      'snow report', 'season pass'],
+  },
   wildcat: {
     short: 'Wildcat',
     path: 'Wildcat',

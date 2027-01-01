@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and sixteen resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and seventeen resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and sixteen resorts settled, so the next ones come out alike:
+What the one hundred and seventeen resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -800,6 +800,7 @@ give the same.
 | [The Summit at Snoqualmie](#the-summit-at-snoqualmie) | four flat JPEGs of six paintings: some runs drawn as lines, the others only a name and a symbol on the slope | Bear Valley's for the drawn lines, Mount Bohemia's for the slopes, read on the bare paintings older PDFs of the resort's hold | `names.py` (`down(...)`), `reading_crops.py` (`BARE`), `check_lines.py` | a map that draws only part of its runs, or whose older PDFs have the painting without the printing |
 | [Holiday Valley](#holiday-valley) | one flat picture: a third of the runs drawn as lines, the others a name and a symbol on the slope | Snoqualmie's, on a copy twice the size of the resort's own | `names.py` (`down(...)`), `reading_crops.py`, `check_lines.py` (against the report and OpenStreetMap) | a single map that draws only part of its runs |
 | [Pico](#pico) | a PDF of one flat picture, its lines drawn in the painting; glades a red tree and a name on the woods | Holiday Valley's: read points routed along the ink; whose a line is, by the interactive map | `names.py`, `reading_crops.py`, `check_lines.py` | a clean flat print, or an interactive map whose own lines are too rough to use |
+| [Ragged Mountain](#ragged-mountain) | a PDF of one flat picture; the newest copy the same drawing at half the size | Pico's: read points routed along the ink; an older painting and OpenStreetMap's network for whose a line is | `names.py`, `prepare.py`, `check_lines.py` | a newest edition that is small: compare it with the older, sharper one first |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Mt. Hood Skibowl](#mt-hood-skibowl) | one flat picture of 6691 px, flat inks, lines 20 px wide broken at every name and symbol, some of them dashed | Cannon's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`THIN`, `dashes`, `letters`), `names.py`, `prepare.py`, `check_lines.py` | a flat map much larger than usual, or with dashed runs |
@@ -4317,6 +4318,28 @@ Alpental Frontside, Edelweiss Bowl · areas: the four ski areas · `tools/trailm
 - **Heights:** the summit as printed (3,967 ft), the others the ground at the top of each lift (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), the corrected ones again; `check_lines.py` (its KINKs are Bushwacker's hairpin and Sunset 71's corner); hover 180/180; the app
   check; a rebuild from an empty work folder, byte for byte.
+
+## Ragged Mountain
+
+56 trails (16 glades, three parks) · New Hampshire · one map · areas: the two peaks the map names, and the learning slopes ·
+`tools/trailmap/resorts/ragged/`.
+
+- **Source:** skimap.org's 20090, the resort's leaflet of 2020-21 (a PDF of two pages): its first page is one flat picture of 2630 x 1709 px. The
+  resort's own site answers 403, so skimap.org is where to look for a newer edition. Its newest (29746, a JPEG of 2023, 1260 x 819) is the same drawing
+  at 1/2.08 of the size: registered on the old one and subtracted, it shows no change, so the sharper, older copy is the one used. Do that before
+  settling for a small new picture. SHA-256 checked.
+- **Count:** the leaflet and the ski sites say 57 trails and 17 glades; the map names 56, and 16 are glades. Which one is missing isn't known.
+- **Left alone:** editions with lines for an expansion not built (16330, 13973, 8524).
+- **Lines (Pico's way):** read on gridded crops, each routed along its ink, straight on under the name, the symbol and the key's trees. Three glades and the
+  Beginner Basin have a name and a symbol only: markers.
+- **Whose a line is:** a map of about 2011 (7749, another painting of the same runs) and OpenStreetMap's network (`osm_check.py topo`) settle what the
+  map alone doesn't; `names.py` lists each. Karen's Dream is the short line from Rags to Riches to Pel's Pass, though its diamonds stand beside Sweepstakes's.
+- **Glades in OpenStreetMap** carry their names in `piste:name`, not `name`.
+- **Truth:** OpenStreetMap has 53 of the 56 and rates two otherwise: Miss Behavin' expert and Not Too Shabby black, the other way round from the map's.
+- **Spelling:** as printed: Upper Crewcut but Lower Crew Cut, Raggae Glades.
+- **Heights:** the ground at the top of each peak's lift and of the Barnyard Triple (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_lines.py` (nothing off its ink); hover 160/160; the app check; a rebuild from
+  an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

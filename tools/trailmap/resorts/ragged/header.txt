@@ -1,0 +1,6 @@
+// Ragged Mountain (Danbury, New Hampshire), from its trail map, one flat picture with the lines, symbols and names painted
+// in: the copy of 2020-21, which the newest public one (2023) repeats, smaller. Each overlay is routed along the drawn line,
+// and straight on under the run's name and symbol, read on zoomed crops (names.py); three glades and the Beginner Basin
+// have no line: a marker at the name. Names are spelled as the map prints them, and ratings are its symbols, two diamonds
+// expert; an orange oval is a terrain park, blue here as the app's other parks. The resort counts 57 trails: the map names
+// 56. Areas are the map's two peaks, with the learning slopes apart. x/y/baseY/width are unused layout fields.

@@ -1,0 +1,447 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "big-rock": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BIG ROCK",
+   "note": "its group"
+  },
+  "birches": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BIRCHES",
+   "note": "its group"
+  },
+  "blueberry-patch": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "BLUEBERRY PATCH",
+   "note": "its group"
+  },
+  "cabin-fever": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CABIN FEVER",
+   "note": "its group"
+  },
+  "cemetery-gates": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "CEMETERY GATES",
+   "note": "its group"
+  },
+  "exhibition-glades": {
+   "noLine": true,
+   "label": [
+    34.45,
+    35.05
+   ],
+   "confidence": "high"
+  },
+  "headwall": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALL",
+   "note": "its group"
+  },
+  "karens-dream": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "KAREN'S DREAM",
+   "note": "its group"
+  },
+  "lower-chute": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CHUTE",
+   "note": "its group"
+  },
+  "lower-crew-cut": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CREW CUT",
+   "note": "its group"
+  },
+  "lower-easy-winder": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "LOWER EASY WINDER",
+   "note": "its group"
+  },
+  "lower-exhibition": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "LOWER EXHIBITION",
+   "note": "its group"
+  },
+  "lower-ridge": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LOWER RIDGE",
+   "note": "its group"
+  },
+  "main-street": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "MAIN STREET",
+   "note": "its group"
+  },
+  "mikeys-run": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "MIKEY'S RUN",
+   "note": "its group"
+  },
+  "moose-alley": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE ALLEY",
+   "note": "its group"
+  },
+  "new-found-ridge": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "NEW FOUND RIDGE",
+   "note": "its group"
+  },
+  "pels-pass": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "PEL'S PASS",
+   "note": "its group"
+  },
+  "pines": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "PINES",
+   "note": "its group"
+  },
+  "raggae-glades": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "RAGGAE GLADES",
+   "note": "its group"
+  },
+  "raggedy-andy": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "RAGGEDY ANDY",
+   "note": "its group"
+  },
+  "raggedy-ann": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "RAGGEDY ANN",
+   "note": "its group"
+  },
+  "rags-to-riches": {
+   "polylines": [
+    33,
+    34
+   ],
+   "confidence": "high",
+   "mapName": "RAGS TO RICHES",
+   "note": "its group"
+  },
+  "sunnyside": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "SUNNYSIDE",
+   "note": "its group"
+  },
+  "sweepstakes": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SWEEPSTAKES",
+   "note": "its group"
+  },
+  "town-meeting": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "TOWN MEETING",
+   "note": "its group"
+  },
+  "twister": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "TWISTER",
+   "note": "its group"
+  },
+  "upper-chute": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CHUTE",
+   "note": "its group"
+  },
+  "upper-crewcut": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CREWCUT",
+   "note": "its group"
+  },
+  "upper-easy-winder": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "UPPER EASY WINDER",
+   "note": "its group"
+  },
+  "upper-exhibition": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "UPPER EXHIBITION",
+   "note": "its group"
+  },
+  "upper-ridge": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "UPPER RIDGE",
+   "note": "its group"
+  },
+  "village-green": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "VILLAGE GREEN",
+   "note": "its group"
+  },
+  "wild-ride": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "WILD RIDE",
+   "note": "its group"
+  },
+  "wild-side": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "WILD SIDE",
+   "note": "its group"
+  },
+  "cardigan": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "CARDIGAN",
+   "note": "its group"
+  },
+  "devils-den": {
+   "noLine": true,
+   "label": [
+    82.7,
+    21.88
+   ],
+   "confidence": "high"
+  },
+  "double-take": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "DOUBLE TAKE",
+   "note": "its group"
+  },
+  "flying-yankee": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "FLYING YANKEE",
+   "note": "its group"
+  },
+  "gobblers-knob": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "GOBBLER'S KNOB",
+   "note": "its group"
+  },
+  "jug-handle": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "JUG HANDLE",
+   "note": "its group"
+  },
+  "miss-behavin": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "MISS BEHAVIN'",
+   "note": "its group"
+  },
+  "not-too-shabby": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "NOT TOO SHABBY",
+   "note": "its group"
+  },
+  "ragged-edge": {
+   "noLine": true,
+   "label": [
+    60.99,
+    32.3
+   ],
+   "confidence": "high"
+  },
+  "ridge-runner": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE RUNNER",
+   "note": "its group"
+  },
+  "showboat": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "SHOWBOAT",
+   "note": "its group"
+  },
+  "showoff": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "SHOWOFF",
+   "note": "its group"
+  },
+  "the-abyss": {
+   "polylines": [
+    41,
+    42
+   ],
+   "confidence": "high",
+   "mapName": "THE ABYSS",
+   "note": "its group"
+  },
+  "tree-hugger": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "TREE HUGGER",
+   "note": "its group"
+  },
+  "triple-take": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE TAKE",
+   "note": "its group"
+  },
+  "turnpike": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "TURNPIKE",
+   "note": "its group"
+  },
+  "barnyard": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "BARNYARD",
+   "note": "its group"
+  },
+  "home-run": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "its group"
+  },
+  "meadows": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "MEADOWS",
+   "note": "its group"
+  },
+  "wanna-be-wild": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "WANNA BE WILD",
+   "note": "its group"
+  }
+ }
+}
