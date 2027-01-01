@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and seventeen resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and eighteen resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and seventeen resorts settled, so the next ones come out alike:
+What the one hundred and eighteen resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -766,6 +766,7 @@ give the same.
 | [Schweitzer](#schweitzer) | two images, runs painted with no line; two interactive maps | the groups' names and symbols on the prints, the stretch along each name, `names.py` | `regen.sh` | an image-only map of runs with no lines |
 | [Kirkwood](#kirkwood) | a PDF with live names and symbols and no lines at all; the 2022-23 one has the same painting four times as sharp, bare | every run's slope from points read on crops (`slopes.py`): cuts between trees by `slope_trace.py`, open slopes the points themselves; `osm_overlay.py` for which cut is whose | `regen.sh` | runs painted with no line anywhere, and OpenStreetMap's runs to say where they go |
 | [Saddleback](#saddleback) | a PDF with live names and symbols, its painting bare, no lines but three dotted traverses; last season's picture has the painting twice as sharp under its overprint | Kirkwood's: points read on crops, `slope_trace.py`; the sharper picture used where nothing was printed on it | `painting.py`, `names.py`, `printed_list.py` | a sharper copy of the painting that is only to be had printed over |
+| [The Highlands](#the-highlands) | a PDF with live names and vector symbols, its painting bare, no lines; its 2023 PDF has the painting half as large again | Saddleback's: points read on crops, every run as read; OpenStreetMap's runs laid over the map for which slope is whose | `names.py`, `prepare.py`, `check_lines.py` | a slope too wide or too narrow for the tracer: read the points and keep them |
 | [Sugar Bowl](#sugar-bowl) | this season's print only a small flattened image; the resort's own interactive map, two SVGs over a painting, a group per run numbered as its conditions page numbers it | `compose_layers.cjs` for the image (the painting from last season's PDF), `prepare.py` reads each group's line, name and symbol, `GROUPED`; `LABEL_LINE` for names with no line | `regen.sh` | an interactive map that is the resort's own SVG (not Alterra's), run ids shared with the snow report |
 | [49 Degrees North](#49-degrees-north) | the resort's own interactive map: a painting, an SVG with a group per run, an image of the names; a small downloadable JPEG with one run more | Sugar Bowl's composing and `GROUPED`, the names and symbols read on the image | `names.py`, `prepare.py`, `trail_status.py`, `checks/symbols.py` | an interactive map whose names are an image |
 | [Northstar](#northstar) | PDF lines as filled outlines holding several runs, names as white glyphs haloed in the line's colour | `pdf_outline_lines.py` centre lines, the halo's colour as the rating, cuts at each junction | `regen.sh` | one outline for several runs |
@@ -3163,6 +3164,31 @@ Voodoo's two peaks · `tools/trailmap/resorts/mount-bohemia/`.
 - **Truth:** OpenStreetMap has 61 of the 65, all rated alike but the cross course, black there; not Dave's Glade, Patty Lane and two parks. Its Traveler's Station Park is on no map now.
 - **Checked:** every overlay on tiles of the map (`overlay_tiles.py`), `check_lines.py` (nothing off its ink, no green or blue shape left over but the logo); hover 195/195; the app check; a rebuild
   from an empty work folder, byte for byte.
+
+## The Highlands
+
+56 trails (6 glades, 3 terrain parks) · Michigan · one map · areas: its lifts with runs (Camelot, Heather, Challenger & Amy's, North Peak) ·
+`tools/trailmap/resorts/the-highlands/`.
+
+- **Source:** highlandsharborsprings.com/resort-maps (plain curl) links the winter trail map PDF, of December 2024 and still the one there in the 2026-27
+  season; skimap.org's 30770 is the same file. One page: Rad Smith's painting as an image of its own with nothing on it, the names as live text, the
+  symbols and lifts as vectors, and no line for a run. The resort has no interactive map, though Boyne Mountain's has one.
+- **Sharper painting:** the 2023 PDF on skimap.org (28560) has the same painting half as large again (3036 px against 2025), in Adobe RGB and placed 44 pt
+  lower. Compared, nothing in it had changed; `matte_pdf_layer.py --replace` puts it in the new PDF. Both SHA-256s checked.
+- **Route (Saddleback's):** points read down each run on gridded crops of the bare painting (`reading_crops.py`, `names.py`). The slopes are wide and
+  shaded, and `slope_trace.py` wobbled in the narrow cuts of North Peak and hooked where one opened out: all are `P`, the points themselves, smoothed.
+- **Which slope is whose:** OpenStreetMap's runs laid over the map between its lifts' ends (`osm_overlay.py`, `LIFT_ENDS`); `names.py` lists what they
+  settled: where Sound of Skiing becomes South Fork, Valley View's way round the foot, the two ways round the trees on Stephen's Pass.
+- **Glades:** the five the map calls so and Maple Hollow, whose symbol and name lie on a strip of trees as theirs do: a line down each.
+- **Terrain parks:** the three peach bands with an orange pill (S, M, L): a line down the middle of each, from the PDF's own outlines.
+- **No name:** four slopes the map names nothing on: under the Interconnect lift, under the North Peak lift, left of the Interconnect's lower trees and at
+  the map's right edge. They stay without an overlay.
+- **Names:** as printed (Loren's Lollapalooza Glade, Payson's Bypass), the capitals undone: The Gultch, MacGully, NASTAR, K-2.
+- **Truth:** OpenStreetMap has 54 of the 56, all but Sugar & Spice and Molly's Way, five of them spelled otherwise, and rates one run otherwise: Loren's
+  Lollapalooza Glade expert. Its extract also holds Nub's Nob, the next hill.
+- **Heights:** the ground at the top of each area's lift (`lift_tops.py`).
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_lines.py`; hover 168 of 168; the app check; a rebuild from an empty work
+  folder, byte for byte.
 
 ## Granite Peak
 

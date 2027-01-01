@@ -1099,6 +1099,22 @@ const RESORT_ADS = {
       'boyne city', 'lodging', 'hotel', 'condo', 'cabin', 'wedding', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets',
       'season pass'],
   },
+  'the-highlands': {
+    short: 'Highlands',
+    path: 'The-Highlands',
+    area: 'Camelot to North Peak',
+    // bare "the highlands" is Scotland, a score of suburbs and Aspen's mountain: only with its old name or its town
+    names: ['boyne highlands', 'the highlands harbor springs', 'highlands harbor springs'],
+    keywords: [
+      ['boyne highlands ski runs', 'phrase'],
+      ['harbor springs skiing', 'phrase'],
+      ['the highlands michigan ski', 'phrase'],
+    ],
+    // the golf courses, the hotel and its restaurants, the summer, the next hill, the other Highlands
+    negatives: ['golf', 'donald ross', 'tee times', 'aonach mor', 'spa', 'restaurant', 'young americans', 'zipline', 'summer', 'hiking', 'bike', 'biking',
+      'nubs nob', 'aspen', 'scotland', 'scottish', 'lodging', 'hotel', 'condo', 'wedding', 'real estate', 'homes for sale', 'jobs', 'webcam', 'weather',
+      'snow report', 'lift tickets', 'season pass'],
+  },
   snowriver: {
     short: 'Snowriver',
     path: 'Snowriver',
@@ -1851,7 +1867,7 @@ const EAST_SITELINKS = {
   Maine: ['sunday-river', 'sugarloaf'],
   'New York': ['whiteface', 'gore', 'holiday-valley'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
-  Michigan: ['mount-bohemia', 'boyne-mountain', 'snowriver', 'lutsen'],
+  Michigan: ['mount-bohemia', 'boyne-mountain', 'the-highlands', 'snowriver', 'lutsen'],
   Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],
 };
 const EAST_BEST_KNOWN = ['killington', 'stowe', 'sunday-river', 'sugarloaf', 'okemo', 'sugarbush', 'mont-tremblant'];

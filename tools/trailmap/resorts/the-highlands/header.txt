@@ -1,0 +1,6 @@
+// The Highlands (Harbor Springs, Michigan; formerly Boyne Highlands), from its winter trail map PDF (December 2024,
+// the one its site links in 2026-27). The map paints its runs as white slopes and draws no line for them, so each line
+// is the middle of the run's slope, read run by run on zoomed crops of the painting (names.py). Names are spelled as
+// the map prints them, in capitals there (The Gultch, K-2). Ratings are the printed symbols: a green circle, a blue
+// square, a black diamond, two diamonds expert, an orange pill a terrain park. Areas are the lifts that serve them.
+// x/y/baseY/width are unused layout fields.

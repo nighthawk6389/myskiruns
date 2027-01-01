@@ -1,0 +1,454 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "boardwalk": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "BOARDWALK",
+   "note": "its group"
+  },
+  "camelot-bowl": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "CAMELOT BOWL",
+   "note": "its group"
+  },
+  "funland-terrain-park": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "FUNLAND TERRAIN PARK",
+   "note": "its group"
+  },
+  "leprechaun": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LEPRECHAUN",
+   "note": "its group"
+  },
+  "lorens-lollapalooza-glade": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LOREN'S LOLLAPALOOZA GLADE",
+   "note": "its group"
+  },
+  "maple-hollow": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "MAPLE HOLLOW",
+   "note": "its group"
+  },
+  "maple-valley": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "MAPLE VALLEY",
+   "note": "its group"
+  },
+  "nastar": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "NASTAR",
+   "note": "its group"
+  },
+  "north-camelot": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "NORTH CAMELOT",
+   "note": "its group"
+  },
+  "north-tournament": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "NORTH TOURNAMENT",
+   "note": "its group"
+  },
+  "rattlesnake-run": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "RATTLESNAKE RUN",
+   "note": "its group"
+  },
+  "rebel-yell": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "REBEL YELL",
+   "note": "its group"
+  },
+  "ridge-run": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "RIDGE RUN",
+   "note": "its group"
+  },
+  "rob-roy": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "ROB ROY",
+   "note": "its group"
+  },
+  "sound-of-skiing": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SOUND OF SKIING",
+   "note": "its group"
+  },
+  "south-camelot": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH CAMELOT",
+   "note": "its group"
+  },
+  "south-fork": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH FORK",
+   "note": "its group"
+  },
+  "south-tournament": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH TOURNAMENT",
+   "note": "its group"
+  },
+  "steins-chute-glade": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "STEIN'S CHUTE GLADE",
+   "note": "its group"
+  },
+  "the-slot": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "THE SLOT",
+   "note": "its group"
+  },
+  "tournament-pass": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "TOURNAMENT PASS",
+   "note": "its group"
+  },
+  "upper-camelot": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CAMELOT",
+   "note": "its group"
+  },
+  "valley-view": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "VALLEY VIEW",
+   "note": "its group"
+  },
+  "everetts-escape-glade": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "EVERETT'S ESCAPE GLADE",
+   "note": "its group"
+  },
+  "fun-cross-terrain-park": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "FUN CROSS TERRAIN PARK",
+   "note": "its group"
+  },
+  "heather": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "HEATHER",
+   "note": "its group"
+  },
+  "k-2": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "K-2",
+   "note": "its group"
+  },
+  "macgully": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "MACGULLY",
+   "note": "its group"
+  },
+  "olympic": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "OLYMPIC",
+   "note": "its group"
+  },
+  "sendelhofers-legacy": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SENDELHOFER'S LEGACY",
+   "note": "its group"
+  },
+  "ablaze": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "ABLAZE",
+   "note": "its group"
+  },
+  "ambush": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "AMBUSH",
+   "note": "its group"
+  },
+  "amys-escape": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "AMY'S ESCAPE",
+   "note": "its group"
+  },
+  "amys-run": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "AMY'S RUN",
+   "note": "its group"
+  },
+  "amys-terrain-park": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "AMY'S TERRAIN PARK",
+   "note": "its group"
+  },
+  "couloir": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "COULOIR",
+   "note": "its group"
+  },
+  "joust": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "JOUST",
+   "note": "its group"
+  },
+  "little-john": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE JOHN",
+   "note": "its group"
+  },
+  "north-challenger": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "NORTH CHALLENGER",
+   "note": "its group"
+  },
+  "paysons-bypass": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "PAYSON'S BYPASS",
+   "note": "its group"
+  },
+  "south-challenger": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH CHALLENGER",
+   "note": "its group"
+  },
+  "stephens-pass": {
+   "polylines": [
+    42,
+    43
+   ],
+   "confidence": "high",
+   "mapName": "STEPHEN'S PASS",
+   "note": "its group"
+  },
+  "tylers-tangle-glade": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TYLER'S TANGLE GLADE",
+   "note": "its group"
+  },
+  "andrews-alley": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "ANDREW'S ALLEY",
+   "note": "its group"
+  },
+  "black-diamond-glade": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "BLACK DIAMOND GLADE",
+   "note": "its group"
+  },
+  "buckys": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "BUCKY'S",
+   "note": "its group"
+  },
+  "floradora": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "FLORADORA",
+   "note": "its group"
+  },
+  "lazy-way": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "LAZY WAY",
+   "note": "its group"
+  },
+  "leslies-quest": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "LESLIE'S QUEST",
+   "note": "its group"
+  },
+  "lois-lane": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "LOIS LANE",
+   "note": "its group"
+  },
+  "mollys-way": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "MOLLY'S WAY",
+   "note": "its group"
+  },
+  "moor-trail": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "MOOR TRAIL",
+   "note": "its group"
+  },
+  "north-peak-pass": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "NORTH PEAK PASS",
+   "note": "its group"
+  },
+  "ross-ravine": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "ROSS RAVINE",
+   "note": "its group"
+  },
+  "sugar-spice": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "SUGAR & SPICE",
+   "note": "its group"
+  },
+  "the-gultch": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "THE GULTCH",
+   "note": "its group"
+  }
+ }
+}
