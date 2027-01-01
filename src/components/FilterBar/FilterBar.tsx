@@ -41,7 +41,7 @@ export function FilterBar({
         ))}
       </div>
       <div className={styles.separator} />
-      <div className={styles.filterGroup} role="group" aria-label="Skied this trip">
+      <div className={`${styles.filterGroup} ${styles.modes}`} role="group" aria-label="Skied this trip">
         <button
           className={`${styles.modeBtn} ${filterMode === 'all' ? styles.active : ''}`}
           onClick={() => onSetFilterMode('all')}

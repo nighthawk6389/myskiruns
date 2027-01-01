@@ -70,6 +70,14 @@ export function HomePage({ onChoose }: HomePageProps) {
     return () => document.removeEventListener('pointerdown', outside);
   }, [listOpen]);
 
+  // on a phone the keyboard takes the lower half of the screen: the search goes to the top, its list under it
+  const openList = () => {
+    setListOpen(true);
+    if (!matchMedia('(max-width: 760px), (max-height: 500px)').matches) return;
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    searchRef.current?.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });
+  };
+
   const closeSignIn = () => {
     setSignIn(null);
     // signed in on a new device, and their trips are here now: on to their mountain
@@ -113,8 +121,8 @@ export function HomePage({ onChoose }: HomePageProps) {
                 onChoose={onChoose}
                 onClose={() => setListOpen(false)}
                 open={listOpen}
-                onOpen={() => setListOpen(true)}
-                placeholder="Resort, state or trail"
+                onOpen={openList}
+                placeholder="Search a resort, state or trail"
                 inputClass={styles.input}
                 listClass={styles.list}
                 onLight

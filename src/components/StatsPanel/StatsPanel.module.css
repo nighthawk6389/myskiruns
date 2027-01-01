@@ -13,12 +13,12 @@
 .summaryBtn {
   flex-shrink: 0;
   margin-top: -4px;
-  padding: 5px 12px;
+  padding: 5px 14px;
   border-radius: 999px;
   border: 1px solid var(--gold);
   background: none;
   color: var(--gold);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -27,11 +27,9 @@
 }
 
 .statsTitle {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   color: var(--text-secondary);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
   margin-bottom: 12px;
 }
 
@@ -49,7 +47,7 @@
 }
 
 .totalLabel {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--text-secondary);
 }
 
@@ -91,19 +89,19 @@
 }
 
 .breakdownLabel {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--text-secondary);
   flex: 1;
 }
 
 .breakdownCount {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-primary);
 }
 
 .lifetime {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--text-secondary);
   margin-bottom: 12px;
 }
@@ -118,9 +116,18 @@
     padding: 10px 12px;
   }
 
+  .titleRow {
+    align-items: center;
+  }
+
   .statsTitle {
-    margin-bottom: 4px;
-    font-size: 12px;
+    margin-bottom: 0;
+  }
+
+  .summaryBtn {
+    min-height: 44px;
+    margin: -4px 0 -10px;
+    padding: 5px 16px;
   }
 
   .totalRow {
@@ -145,7 +152,7 @@
   }
 
   .breakdownItem {
-    padding: 4px 6px;
+    padding: 5px 6px;
     gap: 5px;
     justify-content: center;
   }
@@ -153,9 +160,5 @@
   /* dot + count only; the dot's color says which */
   .breakdownLabel {
     display: none;
-  }
-
-  .breakdownCount {
-    font-size: 12px;
   }
 }

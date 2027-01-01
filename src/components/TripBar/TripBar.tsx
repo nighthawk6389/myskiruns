@@ -2,10 +2,12 @@ import { useRef, useState } from 'react';
 import type { Trip } from '../../hooks/useTrips';
 import { defaultTripName } from '../../hooks/useTrips';
 import { useAccount } from '../../account/account';
+import { today } from '../../trips/store';
 import { AccountDialog } from '../Account/AccountDialog';
 import styles from './TripBar.module.css';
 
 interface TripBarProps {
+  resortName: string;
   trips: Trip[];
   activeTrip: Trip | null;
   onSelect: (id: string) => void;
@@ -17,14 +19,12 @@ interface TripBarProps {
   onSummary: () => void;
 }
 
-const today = () => new Date().toISOString().slice(0, 10);
-
 function tripLabel(t: Trip) {
   const trails = new Set(t.runs.map((r) => r.trailId)).size;
   return `${t.name} · ${trails} trail${trails === 1 ? '' : 's'}`;
 }
 
-export function TripBar({ trips, activeTrip, onSelect, onCreate, onUpdate, onDelete, onExport, onImport, onSummary }: TripBarProps) {
+export function TripBar({ resortName, trips, activeTrip, onSelect, onCreate, onUpdate, onDelete, onExport, onImport, onSummary }: TripBarProps) {
   const [mode, setMode] = useState<'idle' | 'new' | 'edit' | 'menu'>('idle');
   const [name, setName] = useState('');
   const [date, setDate] = useState(today());
@@ -36,7 +36,7 @@ export function TripBar({ trips, activeTrip, onSelect, onCreate, onUpdate, onDel
   const openNew = () => {
     const d = today();
     setDate(d);
-    setName(defaultTripName(d));
+    setName(defaultTripName(d, resortName));
     setMode('new');
   };
   const openEdit = () => {
@@ -121,9 +121,10 @@ export function TripBar({ trips, activeTrip, onSelect, onCreate, onUpdate, onDel
             ))}
         </select>
       ) : (
-        <span className={styles.hint}>No trip yet — tap a trail to start one</span>
+        <span className={styles.hint}>No trip yet</span>
       )}
-      <button className={styles.primary} onClick={openNew}>New trip</button>
+      {/* the first run marked starts a trip by itself: this is the quiet way until there is one */}
+      <button className={trips.length ? styles.primary : styles.button} onClick={openNew}>New trip</button>
       <div className={styles.menuWrap}>
         <button className={styles.button} onClick={() => setMode(mode === 'menu' ? 'idle' : 'menu')} aria-expanded={mode === 'menu'} aria-haspopup="menu" aria-label="Trip options" title="Trip options">
           ⋯

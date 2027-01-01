@@ -127,7 +127,7 @@ the already-assigned path (that is circular).
 ## In this sandbox
 - Playwright: load it from `$(npm root -g)/playwright` (`PLAYWRIGHT_PATH` for
   `hover_check.cjs`). Browser checks: `tools/trailmap/hover_all.sh` (every
-  resort), `tools/home_check.cjs`, `tools/app_check.cjs`, `tools/app_flows.cjs`, `tools/recap_check.cjs`, `tools/search_check.cjs`, `tools/report_check.cjs` and
+  resort), `tools/home_check.cjs`, `tools/phone_check.cjs`, `tools/app_check.cjs`, `tools/app_flows.cjs`, `tools/recap_check.cjs`, `tools/search_check.cjs`, `tools/report_check.cjs` and
   `tools/offline_check.cjs`, against a build served by `tools/serve_dist.cjs`; `tools/google_choice_check.cjs`
   (the cookie question) and `tools/counting_check.cjs` (what is sent to Vercel's visit counts) need a build made with `VERCEL=1`, the only kind with the Google tag and the counts.
   Chromium through the agent proxy needs

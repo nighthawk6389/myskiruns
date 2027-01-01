@@ -34,7 +34,7 @@
   background: rgba(15, 23, 42, 0.88);
   border: 1px solid var(--border);
   color: var(--text-primary);
-  font-size: 13px;
+  font-size: 14px;
   white-space: nowrap;
   pointer-events: none;
   z-index: 5;
@@ -116,7 +116,7 @@ svg.overlay {
   border-radius: 7px;
   background: none;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -185,13 +185,13 @@ svg.overlay {
 }
 
 .tooltipName {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   color: var(--text-primary);
 }
 
 .tooltipDetail {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--text-secondary);
   margin-top: 2px;
 }
@@ -208,7 +208,7 @@ svg.overlay {
   border-radius: 10px;
   background: rgba(15, 23, 42, 0.96);
   border: 1px solid var(--border);
-  font-size: 14px;
+  font-size: 15px;
   color: var(--text-primary);
   white-space: nowrap;
   z-index: 15;
@@ -219,8 +219,10 @@ svg.overlay {
   background: none;
   color: var(--gold);
   font-weight: 700;
-  font-size: 14px;
-  padding: 6px 4px;
+  font-size: 15px;
+  min-height: 44px;
+  margin: -8px -8px -8px 0;
+  padding: 0 10px;
 }
 
 .sheet {
@@ -229,10 +231,10 @@ svg.overlay {
   bottom: 12px;
   transform: translateX(-50%);
   width: min(460px, calc(100% - 24px));
-  background: rgba(15, 23, 42, 0.97);
+  background: var(--bg-primary);
   border: 1px solid var(--border);
   border-radius: 14px;
-  padding: 8px 8px 10px;
+  padding: 8px 16px 12px;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
   z-index: 20;
   max-height: calc(100% - 24px);
@@ -241,75 +243,164 @@ svg.overlay {
 
 .sheetHeader {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 4px 8px 6px;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  color: var(--text-secondary);
-}
-
-.sheetClose {
-  border: 0;
-  background: none;
-  color: var(--text-secondary);
-  font-size: 16px;
-  width: 36px;
-  height: 36px;
-}
-
-.sheetRow {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-  padding: 8px;
-  border-radius: 10px;
-}
-
-.sheetRow + .sheetRow {
-  border-top: 1px solid rgba(71, 85, 105, 0.5);
+  align-items: flex-start;
+  gap: 8px;
 }
 
 .sheetInfo {
   flex: 1;
   min-width: 0;
+  padding-top: 8px;
 }
 
 .sheetName {
-  font-size: 16px;
-  font-weight: 600;
+  display: flex;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
   color: var(--text-primary);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
+}
+
+.sheetName:focus {
+  outline: none;
+}
+
+.sheetIcon {
+  flex: 0 0 30px;
+  font-size: 0.7em;
+  line-height: calc(1.25em / 0.7);
+  letter-spacing: -0.1em;
 }
 
 .sheetMeta {
-  font-size: 12px;
+  margin: 2px 0 0 30px;
+  font-size: 14px;
   color: var(--text-secondary);
-  margin-top: 2px;
+}
+
+.sheetClose {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin-right: -10px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--text-secondary);
+  font-size: 18px;
+}
+
+.sheetActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
 }
 
 .conditions {
   display: flex;
   align-items: center;
-  gap: 6px;
-  margin-top: 6px;
+  gap: 8px;
+}
+
+/* the other runs under the tap: a short row each */
+.nearby {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(71, 85, 105, 0.6);
+}
+
+.nearbyTitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.nearby ul {
+  list-style: none;
+}
+
+.nearbyRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+}
+
+.nearbyName {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--text-primary);
+  font-size: 16px;
+  text-align: left;
+}
+
+.nearbyName .sheetIcon {
+  font-size: 13px;
+  line-height: 1;
+}
+
+.nearbyName:hover span:nth-child(2) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.nearbySkied {
+  margin-left: 8px;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.nearbyMark,
+.nearbyUndo {
+  flex-shrink: 0;
+  min-width: 92px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: none;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.nearbyMark {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+
+.nearbyUndo {
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.reports {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 8px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(71, 85, 105, 0.6);
 }
 
 .thumb {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  min-height: 34px;
-  padding: 4px 12px;
+  min-height: 44px;
+  padding: 4px 14px;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--bg-secondary);
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .thumb span {
@@ -329,7 +420,7 @@ svg.overlay {
 }
 
 .conditionsNote {
-  font-size: 11px;
+  font-size: 14px;
   color: var(--text-muted);
 }
 
@@ -337,8 +428,8 @@ svg.overlay {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 10px;
-  margin-top: 6px;
-  font-size: 12px;
+  margin-top: 8px;
+  font-size: 14px;
   color: var(--text-secondary);
 }
 
@@ -347,29 +438,27 @@ svg.overlay {
 }
 
 .tagPicker {
-  flex-basis: 100%;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
+  margin-top: 10px;
 }
 
 .tagPrompt {
   width: 100%;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  color: var(--text-muted);
+  font-size: 14px;
+  color: var(--text-secondary);
 }
 
 .tagChip {
-  min-height: 32px;
-  padding: 3px 10px;
+  min-height: 40px;
+  padding: 3px 12px;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--bg-secondary);
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14px;
   white-space: nowrap;
 }
 
@@ -392,13 +481,12 @@ svg.overlay {
 }
 
 .reportLink {
-  flex-basis: 100%;
-  align-self: flex-start;
-  padding: 2px 0;
+  min-height: 36px;
+  padding: 4px 0;
   border: 0;
   background: none;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 14px;
   text-align: left;
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -408,13 +496,9 @@ svg.overlay {
   color: var(--text-secondary);
 }
 
-.reportMissing {
-  display: block;
-  padding: 6px 8px 0;
-}
-
 .report {
-  flex-basis: 100%;
+  width: 100%;
+  margin: 6px 0;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -453,10 +537,10 @@ svg.overlay {
 
 .reportCancel,
 .reportSend {
-  min-height: 36px;
-  padding: 0 14px;
+  min-height: 44px;
+  padding: 0 16px;
   border-radius: 8px;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
 }
 
@@ -483,18 +567,18 @@ svg.overlay {
 .reportError {
   margin-right: auto;
   color: #fecaca;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .sheetFootnote {
-  padding: 6px 8px 0;
-  font-size: 11px;
+  padding-top: 4px;
+  font-size: 13px;
   color: var(--text-muted);
 }
 
 .sheetMark,
 .sheetUndo {
-  min-width: 104px;
+  min-width: 120px;
   min-height: 48px;
   border-radius: 10px;
   font-size: 16px;
@@ -536,39 +620,39 @@ svg.overlay {
     left: 8px;
     transform: none;
     top: 8px;
-    font-size: 12px;
     white-space: normal;
-    max-width: calc(100% - 64px);
+    max-width: calc(100% - 72px);
   }
 
   .hint.hintLow {
-    top: 54px;
+    top: 68px;
   }
 
   .panelTabs {
     top: 8px;
     left: 8px;
     /* clear of the zoom buttons; scrolls sideways on the narrowest phones */
-    max-width: calc(100% - 58px);
+    max-width: calc(100% - 68px);
     overflow-x: auto;
     touch-action: pan-x;
   }
 
   .panelTab {
+    min-height: 44px;
     padding: 6px 9px;
-    font-size: 12px;
   }
 
   .zoomControls {
     top: 8px;
     bottom: auto;
     right: 8px;
+    gap: 8px;
   }
 
   .zoomBtn {
-    width: 34px;
-    height: 34px;
-    font-size: 16px;
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
     background: rgba(30, 41, 59, 0.85);
   }
 }

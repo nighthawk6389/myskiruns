@@ -194,6 +194,8 @@ export function ImageMap({
   const [smooth, setSmooth] = useState(false);
   const [mousePos, setMousePos] = useState<{ x: number; y: number } | null>(null);
   const [showLines, setShowLines] = useState(false);
+  // the trails under a tap: the one in front first (the nearest, until another
+  // is chosen), then the others, nearest first
   const [sheet, setSheet] = useState<SheetTrail[] | null>(null);
   // where the sheet was opened, percent of the map image (null: from the list or a search)
   const tapAt = useRef<{ x: number; y: number } | null>(null);
@@ -203,7 +205,8 @@ export function ImageMap({
   const panels = resort.maps;
   const [panelId, setPanelId] = useState(() => initialPanel(resort, firstPanel));
   const panel = panels.find((p) => p.id === panelId) ?? panels[0];
-  // a trail picked on another panel, to zoom to once that panel has loaded
+  // a trail asked for before its map was there (another panel's, or the page
+  // just opened on it), to zoom to once the map and its size are known
   const pendingFocus = useRef<string | null>(null);
 
   const TRAIL_PATHS = panel.paths;
@@ -455,11 +458,10 @@ export function ImageMap({
     }
     const path = TRAIL_PATHS[id];
     if (!path) return;
-    if (!imageLoaded) {
-      pendingFocus.current = id; // its size isn't known yet: zoom once it loads
+    if (!imageLoaded || !fitW) {
+      pendingFocus.current = id; // the effect below zooms to it
       return;
     }
-    if (!fitW) return;
     setSmooth(true);
     setView(clamp(viewOfTrail(path, fitW, fitH, box.w, box.h)));
   };
@@ -475,6 +477,16 @@ export function ImageMap({
     // eslint-disable-next-line react-hooks/set-state-in-effect -- a one-off first view, after layout
     if (v) setView(clampView(v, fitW, fitH, box.w, box.h));
   }, [readOnly, imageLoaded, fitW, fitH, box.w, box.h, view, panel, filteredTrailIds]);
+
+  // zoom to the trail that was waiting for its map. A map kept on the device
+  // can load before the page around it has been measured: wait for both.
+  useEffect(() => {
+    const id = pendingFocus.current;
+    if (!id || !imageLoaded || !fitW) return;
+    pendingFocus.current = null;
+    const path = panel.paths[id];
+    if (path) setView(clampView(viewOfTrail(path, fitW, fitH, box.w, box.h), fitW, fitH, box.w, box.h));
+  }, [imageLoaded, fitW, fitH, box.w, box.h, panel]);
 
   // Escape closes the sheet
   useEffect(() => {
@@ -545,15 +557,6 @@ export function ImageMap({
             setImageLoaded(true);
             setFirstMapLoaded(true);
             startOffline();
-            // a trail picked from the list before this map had loaded (or on
-            // another panel): zoom to it now that the map's size is known
-            const id = pendingFocus.current;
-            pendingFocus.current = null;
-            const path = id ? panel.paths[id] : undefined;
-            if (path && box.w && box.h) {
-              const fw = Math.min(box.w, box.h * a);
-              setView(clampView(viewOfTrail(path, fw, fw / a, box.w, box.h), fw, fw / a, box.w, box.h));
-            }
           }}
           onError={() => setImageError(navigator.onLine ? 'missing' : 'offline')}
           style={{ visibility: imageLoaded ? 'visible' : 'hidden' }}
@@ -567,7 +570,7 @@ export function ImageMap({
               .map((trail) => {
                 const path = TRAIL_PATHS[trail.id];
                 if (!path) return null;
-                const highlighted = hoveredTrail === trail.id || !!sheet?.some((s) => s.trail.id === trail.id);
+                const highlighted = trail.id === (hoveredTrail ?? sheet?.[0].trail.id);
                 if (path.label) {
                   return (
                     <TrailHotspot
@@ -747,6 +750,11 @@ export function ImageMap({
           skiedEver={skiedEver}
           onMark={mark}
           onHover={onHoverTrail}
+          onChoose={(trail) => {
+            const near = [...sheet].sort((a, b) => a.distance - b.distance);
+            setSheet([...near.filter((s) => s.trail.id === trail.id), ...near.filter((s) => s.trail.id !== trail.id)]);
+            onHoverTrail(trail.id);
+          }}
           conditions={conditions}
           readOnly={readOnly}
           onReport={(trailId, kind, note) =>

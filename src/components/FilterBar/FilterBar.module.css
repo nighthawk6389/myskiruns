@@ -22,7 +22,7 @@
   border: 1px solid var(--border);
   background: var(--bg-secondary);
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   transition: all 0.2s;
 }
@@ -68,7 +68,7 @@
   border: 1px solid var(--border);
   background: var(--bg-secondary);
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   transition: all 0.2s;
 }
@@ -84,7 +84,7 @@
 }
 
 .icon {
-  font-size: 10px;
+  font-size: 13px;
 }
 
 .filterBtn:focus-visible,
@@ -95,18 +95,11 @@
 
 @media (max-width: 760px) {
   .filterBar {
+    gap: 8px;
+    justify-content: space-between;
     padding: 8px 12px;
     flex-wrap: nowrap;
     overflow-x: auto;
-  }
-
-  .filterBar {
-    gap: 6px;
-    justify-content: space-between;
-  }
-
-  .filterGroup {
-    gap: 4px;
   }
 
   /* icons only: the four difficulty chips and three modes fit one row */
@@ -116,12 +109,72 @@
 
   .filterBtn,
   .modeBtn {
+    justify-content: center;
+    min-height: 44px;
     white-space: nowrap;
-    padding: 6px 10px;
-    min-height: 34px;
+  }
+
+  .filterGroup:first-child {
+    flex: 0 1 200px;
+    min-width: 0;
+  }
+
+  .filterBtn {
+    flex: 1 1 0;
+    min-width: 36px;
+    padding: 0;
+    border-radius: 22px;
+  }
+
+  .filterBtn .icon {
+    letter-spacing: -0.1em;
+  }
+
+  /* one switch with three parts */
+  .modes {
+    flex-shrink: 0;
+    gap: 0;
+  }
+
+  .modeBtn {
+    padding: 0 9px;
+    border-radius: 0;
+  }
+
+  .modeBtn:first-child {
+    min-width: 40px;
+    border-radius: 22px 0 0 22px;
+  }
+
+  .modeBtn:last-child {
+    padding-right: 12px;
+    border-radius: 0 22px 22px 0;
+  }
+
+  /* neighbours share an edge; the one that's on shows its own all round */
+  .modeBtn + .modeBtn {
+    margin-left: -1px;
+  }
+
+  .modeBtn.active {
+    position: relative;
   }
 
   .separator {
     display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .filterGroup {
+    gap: 3px;
+  }
+
+  .modeBtn {
+    padding: 0 6px;
+  }
+
+  .modeBtn:last-child {
+    padding-right: 10px;
   }
 }

@@ -1,5 +1,6 @@
 // The trip log on this device, in localStorage: every resort's trips, read by
 // useTrips and kept in step with the account by src/account/account.ts.
+import { dayOf } from './day';
 import { readTrips, type Trip } from './log';
 
 export interface TripsState {
@@ -14,7 +15,7 @@ const STORAGE_KEY = 'myskiruns.trips';
 // the pre-trips app stored a flat list of skied trail ids here
 const LEGACY_KEY = 'killington-skied-trails';
 
-export const today = () => new Date().toISOString().slice(0, 10);
+export const today = () => dayOf(new Date());
 export const newTripId = () => `trip-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`;
 
 export function isTripsState(v: unknown): v is TripsState {
