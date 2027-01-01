@@ -454,7 +454,7 @@ search over every resort and trail, eight well-known mountains and a real map wi
 else goes straight to a map: an address with `?resort=` (ads, search results, shared links) or a shared day, and a device
 with a last resort or trips on it (`src/home.ts` has the rules, `tests/home.test.ts` checks them). The ⛷ on a map's
 header goes back to it (`/?home`), and so does the browser's Back. No resort's map or data loads with it: its pictures
-are small pieces cut from the maps by `tools/make_home_assets.cjs`. Its typeface is National Park (SIL Open Font License), served from the site.
+are small pieces cut from the maps by `tools/make_home_assets.cjs`. Its typeface is Hanken Grotesk (SIL Open Font License), served from the site.
 
 ## Analytics
 
