@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
-import '@fontsource/national-park/latin-500.css';
-import '@fontsource/national-park/latin-800.css';
+import '@fontsource-variable/hanken-grotesk';
 import { useAccount } from '../../account/account';
 import { ANALYTICS_ON } from '../../analytics';
 import { latestTripResort } from '../../home';
