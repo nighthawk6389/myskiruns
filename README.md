@@ -317,7 +317,7 @@ work/                    git-ignored: downloads and intermediate files of the pi
 | `node tools/report_check.cjs <url> [--resort <id>]` | "Something wrong?": a report sent from a tapped trail (with where the tap was), a missing trail, a failed send, a `?trail=` link, on a desktop and a phone |
 | `node tools/phone_check.cjs <url>` | what a skier meets on two sizes of phone: the home page's search above the keyboard, a run opened from there shown on its map, a new trip's name and day, the nearest run first under a tap, and no text under 12px or button under 44px high on the map page |
 | `node tools/recap_check.cjs <url> --resort <id>` | "Share your day": both cards drawn (saved to look at), the link copied and opened in a fresh browser, read-only, on a desktop and a phone |
-| `node tools/offline_check.cjs [dist]` | offline: first visit, reload without the server, a deploy, the load-error screen |
+| `node tools/offline_check.cjs [dist]` | offline: first visit, reload without the server, a map that couldn't load (no signal, or a weak one) loading by itself later, a deploy, the load-error screen |
 | `node tools/accounts_check.cjs` | accounts: two devices sign in, sync, edit offline, delete (with `scripts/mockSupabase.cjs`) |
 | `python3 tools/check_doc_paths.py` | every repo path the docs mention exists (after moving or renaming a script) |
 | `python3 tools/resort_counts.py` | writes the resort and trail counts into this file, `CLAUDE.md` and the playbook (after adding a resort) |

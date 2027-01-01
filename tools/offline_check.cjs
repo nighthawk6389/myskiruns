@@ -1,7 +1,8 @@
 // The app offline, in a real browser, against a production build served as Vercel serves it (tools/serve_dist.cjs):
-// what a first visit downloads, a reload with the server gone, a resort never opened while offline, a resort in
-// several panels cached once it's opened, a new deploy (the caches swap and the maps already on the phone stay),
-// and the load-error screen with its Try again. Works on a copy of the build (the deploy step edits its sw.js).
+// what a first visit downloads, a reload with the server gone, a resort never opened while offline or on a signal too
+// weak for its map (which loads by itself once it can), a resort in several panels cached once it's opened, a new
+// deploy (the caches swap and the maps already on the phone stay), and the load-error screen with its Try again.
+// Works on a copy of the build (the deploy step edits its sw.js).
 //
 //   npm run build && PLAYWRIGHT_PATH=$(npm root -g)/playwright node tools/offline_check.cjs [dist] [--port 4300]
 //
@@ -79,10 +80,32 @@ const ok = (what, cond, extra = '') => results.push(`${cond ? 'PASS' : 'FAIL'} $
   const header = await page.locator('button[aria-label^="Resort:"]').getAttribute('aria-label');
   ok('offline, never-opened resort: says so instead of breaking', header.includes('Stowe') && (note === 'No connection'
     || (await page.getByText("Couldn't load Stowe").count()) > 0), `${header}; ${note}`);
-  await start();
+  const mapIn = async (ms) => {
+    const t = Date.now();
+    while (Date.now() - t < ms) {
+      if (await mapLoaded()) return `after ${Date.now() - t} ms`;
+      await page.waitForTimeout(100);
+    }
+    return null;
+  };
+  // the page hears "online" a moment before anything gets through, so its first new try fails: what happened by
+  // chance when the service worker was slower than the page to come back online
   await ctx.setOffline(false);
-  await page.waitForTimeout(3000);
-  ok('back online: that map loads in place', await mapLoaded());
+  await page.waitForTimeout(500);
+  await start();
+  const again = await mapIn(10000);
+  ok('back online: that map loads in place', again, again ?? 'not in 10 s');
+
+  // the phone says it's online but nothing gets through (a weak signal): the map isn't "missing", and it loads by
+  // itself once something does, with no "online" event to tell the page
+  await stop();
+  await pick('Okemo');
+  await page.waitForTimeout(4000);
+  const weak = await page.locator('[class*=placeholderTitle]').first().textContent({ timeout: 2000 }).catch(() => null);
+  ok('weak signal, never-opened resort: says so', weak === 'Weak connection', `${weak}`);
+  await start();
+  const through = await mapIn(20000);
+  ok('signal good again: that map loads in place', through, through ?? 'not in 20 s');
 
   // D. a resort in several panels: opening it caches every panel's map
   log = [];
