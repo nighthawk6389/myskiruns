@@ -1604,6 +1604,20 @@ const RESORT_ADS = {
     negatives: ['waterpark', 'water park', 'silver rapids', 'summer', 'hiking', 'hike', 'biking', 'bike', 'golf', 'gondola', 'tubing', 'winery', 'wine',
       'mine', 'mining', 'lodging', 'hotel', 'condo', 'condos', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass', 'silverstar', 'silverton'],
   },
+  'lookout-pass': {
+    short: 'Lookout Pass',
+    path: 'Lookout-Pass',
+    area: 'Eagle Peak & Runt Mountain',
+    names: ['lookout pass', 'lookout pass ski area', 'lookout pass idaho', 'lookout pass montana'],
+    keywords: [
+      ['lookout pass ski runs', 'phrase'],
+      ['lookout pass eagle peak', 'phrase'],
+      ['mullan idaho ski map', 'phrase'],
+    ],
+    // the highway pass and its cameras, the Hiawatha bike trail the same company runs, fire lookouts
+    negatives: ['hiawatha', 'bike', 'biking', 'summer', 'hiking', 'hike', 'snowmobile', 'snowmobiling', 'i-90', 'road conditions', 'road report', 'webcam', 'camera', 'cameras',
+      'weather', 'snow report', 'lodging', 'hotel', 'motel', 'rv', 'jobs', 'lift tickets', 'season pass', 'lookout mountain', 'fire lookout'],
+  },
   'pebble-creek': {
     short: 'Pebble Creek',
     path: 'Pebble-Creek',

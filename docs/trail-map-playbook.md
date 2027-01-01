@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twenty-nine resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and thirty resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twenty-nine resorts settled, so the next ones come out alike:
+What the one hundred and thirty resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -800,6 +800,7 @@ give the same.
 | [Eldora](#eldora) | a vector PDF: lines as filled outlines, broken at every name, live text | `pdf_outline_lines.py`, then Powderhorn's reading and joining | `lines.py` (`CUTS`), `names.py`, `prepare.py`, `trail_report.py` | short dashes of a black line fall under the outline tool's shortest: `--dark-min`; read robots.txt before the file host's first download |
 | [Monarch Mountain](#monarch-mountain) | three PDFs, one flat picture each, flat inks, lines 2 to 3 px wide broken at every name; one way down is a row of green arrows | Cannon's: `ink_lines.py` on a doubled copy, then `join_names.py`; three panels | `lines.py` (`ZOOM`, `arrows`), `names.py`, `prepare.py`, `trail_report.py`, `check_lines.py` | a flattened map with thin lines, or a run marked by arrows |
 | [Silver Mountain](#silver-mountain) | one web image of 1920 px, lines 2 px wide, letters that touch | Cannon's with colour differences for inks, names taken whole | `lines.py` (`far`, `name_middles`), `names.py`, `prepare.py`, `trail_report.py` | a small flattened map with no larger copy |
+| [Lookout Pass](#lookout-pass) | one vector PDF: a painting with its inset, key and title laid on as layers; strokes broken at every name, names outlined | Mt. Spokane's, the front side drawn without the inset | `prepare.py` (`image`), `lines.py`, `names.py`, `trail_report.py` | the painting is whole under an inset when the PDF lays it on as a layer |
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
 | [Bear Valley](#bear-valley) | a PDF of one flat picture holding two paintings, the lines painted in, the inks not the same on both | Red Mountain's: read on crops and routed; the runs drawn on both have a line on each | `prepare.py` (`INK` per panel, `CUT`), `trail_report.py`, `check_lines.py` | two paintings on one flat page, or a color with more than one ink |
 | [Mount Sunapee](#mount-sunapee) | one flat picture: white slopes between trees, no line drawn, names printed over the snow in a white halo | Mount Bohemia's: points read down every slope, here on an older edition of the same painting laid on it, whose names have no halo | `names.py`, `reading_crops.py`, `check_lines.py` | a painted map without lines whose overprint hides the slopes |
@@ -4680,6 +4681,31 @@ Alpental Frontside, Edelweiss Bowl · areas: the four ski areas · `tools/trailm
 - **Checked:** every overlay on crops (`overlay_audit.py`, 72, 63 and 43 cells); every symbol on its own overlay but
   Corral Cut-off's on Standish, printed beside its line (`symbol_audit.py`); hover on the three panels; the app check;
   a rebuild from an empty work folder, byte for byte.
+
+## Lookout Pass
+
+59 trails (8 glades) · Idaho, on the Montana line · two panels: the front side (Eagle Peak and Runt Mountain), 58, and the Northstar side, 11, ten on both · areas: the five
+lifts of the resort's snow report · `tools/trailmap/resorts/lookout-pass/`.
+
+- **Source:** the folding brochure's PDF linked on the trail map page (`https://skilookout.com/trail-map/`; robots.txt allows it, plain curl), by VistaMap, all vectors, its
+  second page the map. The page also shows the map as a picture of July 2025 (`back-of-map.jpg`, 6,000 px, blurred by its compression; skimap.org 37853 is a smaller copy):
+  laid on the PDF it is the same drawing, line for line and name for name, with the title, the compass and the inset moved. So the PDF is used.
+- **The inset covers nothing:** the page's content is the whole painting of the front side, then the inset and the logo, then the key, then the title, each a placed layer
+  (`/PlacedGraphic ... BDC`). `prepare.py` draws the front side from the painting and the key alone: the mountain is there under the inset. Look for such marks in an
+  InDesign file before cutting an inset's hole out of a map.
+- **Lines (`lines.py`):** strokes 0.7 pt wide in three inks, broken at every symbol and name; names and symbols are outlines.
+- **Reading (`names.py`):** numbered tiles of both paintings, every line accounted for (106 and 19); a point on each part, joined through the letters (`join_names.py`).
+  Two joints followed the wrong letters and have points of their own: Eagle's Flight where it passes under "Bigfoot Skiway", Huckleberry Ridge beside "Caution Trail Crossing".
+- **Two colours on one run:** the snow report rates Bigfoot Skiway, Desperado, Eagle's Flight, Olympia and Rainbow Ridge green and blue, and the map draws just five blue lines that
+  go on in green, with a green circle and no name of their own (Bigfoot Skiway has its name again). One run each, by the upper symbol: blue. Coyote, black above and blue below with
+  its name twice, is one row there too: black. So a report's double rating says whose an unnamed foot is.
+- **No line:** the eight glades (markers); That Way, a name and a green circle on a short cut; Big Dipper and Purgatory on the front side, which only names them (the stretch from
+  the symbol along the name). The three terrain parks are orange bands with an orange pill, no rating: blue, points down the middle.
+- **Left out:** the Nor Pac Trail, a road along the valley; "Race Finish"; the lift drawn in dashes for the future.
+- **Truth:** the snow report (`trail_report.py`, `report.json`) has 59 rows, the same 59 names, each rating one the map prints. OpenStreetMap agrees where it has the run; it has
+  "Cimarron" for the lower half of Eagle's Flight and no name for Parachute, Get Back, This Way, That Way or R2C2.
+- **Heights:** the map's own for four chairs (6,150 and 5,650 ft), the ground at its top for Success.
+- **Checked:** every overlay on zoomed views of both paintings; hover 191/191; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Lake Louise
 

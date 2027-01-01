@@ -1,0 +1,8 @@
+// Lookout Pass (Mullan, Idaho, on the Montana line), from its trail map brochure's PDF: the front side
+// (Eagle Peak and Runt Mountain) and the inset of the Northstar side, a panel each; the strokes are the
+// lines. Names are the map's and ratings its printed symbols: a green circle, a blue square, one or two
+// black diamonds. Bigfoot Skiway, Desperado, Eagle's Flight, Olympia and Rainbow Ridge turn green at
+// their foot, Coyote blue: each is one run, rated by its upper symbol. The three terrain parks have no
+// rating on the map: blue. The glades have no line: markers. Areas are the lifts the resort's snow
+// report lists the runs under.
+// x/y/baseY/width are unused layout fields.

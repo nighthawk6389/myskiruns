@@ -137,6 +137,8 @@ out of season too. `feed_trails.py` reads it (beginner Green, intermediate Blue,
 the parks TerrainPark): Brighton's `report.json`, 81 rows on 2026-10-11. Other Boyne resorts' codes are their own
 (Big Sky bs, Brighton br, Loon lm, Cypress cy).
 
+Lookout Pass's (the tables of `https://skilookout.com/snow-report/`, plain curl; `resorts/lookout-pass/trail_report.py`) on 2027-01-01: 59 trails by lift, each with its one or two ratings.
+
 Mad River Glen's (the tables of `https://www.madriverglen.com/conditions/`, plain curl; `resorts/mad-river-glen/trail_report.py`) on 2027-01-01: 60 trails by part of the mountain, with ratings.
 
 Mt. Spokane's (the tables of `https://www.mtspokane.com/trail-maps`, plain curl; `resorts/mt-spokane/trail_report.py`) on 2027-01-01: 67 rows by lift (62 runs), no ratings.

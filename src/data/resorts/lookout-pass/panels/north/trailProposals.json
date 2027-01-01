@@ -1,0 +1,94 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "rainbow-ridge": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "RAINBOW RIDGE",
+   "note": "its group"
+  },
+  "black-bear": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAR",
+   "note": "its group"
+  },
+  "grub-stake": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "GRUB STAKE",
+   "note": "its group"
+  },
+  "huckleberry-jam-terrain-park": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY JAM TERRAIN PARK",
+   "note": "its group"
+  },
+  "huckleberry-ridge": {
+   "polylines": [
+    7,
+    8
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY RIDGE",
+   "note": "its group"
+  },
+  "progression-park": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "PROGRESSION PARK",
+   "note": "its group"
+  },
+  "big-dipper": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "BIG DIPPER",
+   "note": "its group"
+  },
+  "hercules": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "HERCULES",
+   "note": "its group"
+  },
+  "marmot": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "MARMOT",
+   "note": "its group"
+  },
+  "purgatory": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "PURGATORY",
+   "note": "its group"
+  },
+  "red-dog": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "RED DOG",
+   "note": "its group"
+  }
+ }
+}

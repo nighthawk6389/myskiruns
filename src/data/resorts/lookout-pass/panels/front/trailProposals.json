@@ -1,0 +1,471 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "badger": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "BADGER",
+   "note": "its group"
+  },
+  "bigfoot-glades": {
+   "noLine": true,
+   "label": [
+    11.97,
+    12.58
+   ],
+   "confidence": "high"
+  },
+  "bigfoot-skiway": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "BIGFOOT SKIWAY",
+   "note": "its group"
+  },
+  "coyote": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "COYOTE",
+   "note": "its group"
+  },
+  "desperado": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "DESPERADO",
+   "note": "its group"
+  },
+  "eagles-flight": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE'S FLIGHT",
+   "note": "its group"
+  },
+  "eldorado": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ELDORADO",
+   "note": "its group"
+  },
+  "elkhorn": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "ELKHORN",
+   "note": "its group"
+  },
+  "ironheart": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "IRONHEART",
+   "note": "its group"
+  },
+  "olympia": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "OLYMPIA",
+   "note": "its group"
+  },
+  "parachute": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "PARACHUTE",
+   "note": "its group"
+  },
+  "paradise-glades": {
+   "noLine": true,
+   "label": [
+    22.39,
+    11.99
+   ],
+   "confidence": "high"
+  },
+  "rubicon": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "RUBICON",
+   "note": "its group"
+  },
+  "skadi": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SKADI",
+   "note": "its group"
+  },
+  "thunder-glades": {
+   "noLine": true,
+   "label": [
+    22.99,
+    24.49
+   ],
+   "confidence": "high"
+  },
+  "thunderbird": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "THUNDERBIRD",
+   "note": "its group"
+  },
+  "buffalo-gulch-glades": {
+   "noLine": true,
+   "label": [
+    44.03,
+    60.08
+   ],
+   "confidence": "high"
+  },
+  "cloud-9": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "CLOUD 9",
+   "note": "its group"
+  },
+  "dilly-dally-alley": {
+   "polylines": [
+    19,
+    20
+   ],
+   "confidence": "high",
+   "mapName": "DILLY DALLY ALLEY",
+   "note": "its group"
+  },
+  "get-back": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "GET BACK",
+   "note": "its group"
+  },
+  "keystone": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "KEYSTONE",
+   "note": "its group"
+  },
+  "meadows-glades": {
+   "noLine": true,
+   "label": [
+    45.93,
+    45.17
+   ],
+   "confidence": "high"
+  },
+  "r2c2": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "R2C2",
+   "note": "its group"
+  },
+  "rainbow-ridge": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "RAINBOW RIDGE",
+   "note": "its group"
+  },
+  "sundance": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "its group"
+  },
+  "tamarack": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "TAMARACK",
+   "note": "its group"
+  },
+  "that-way": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "THAT WAY",
+   "note": "its group"
+  },
+  "this-way": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "THIS WAY",
+   "note": "its group"
+  },
+  "whitetail": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "WHITETAIL",
+   "note": "its group"
+  },
+  "black-bear": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "BLACK BEAR",
+   "note": "its group"
+  },
+  "bonanza": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA",
+   "note": "its group"
+  },
+  "copper": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "COPPER",
+   "note": "its group"
+  },
+  "copper-spur": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "COPPER SPUR",
+   "note": "its group"
+  },
+  "exit-0": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "EXIT 0",
+   "note": "its group"
+  },
+  "gold": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "GOLD",
+   "note": "its group"
+  },
+  "golden-eagle": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "GOLDEN EAGLE",
+   "note": "its group"
+  },
+  "grub-stake": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "GRUB STAKE",
+   "note": "its group"
+  },
+  "hoot-owl": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "HOOT OWL",
+   "note": "its group"
+  },
+  "huckleberry-jam-terrain-park": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY JAM TERRAIN PARK",
+   "note": "its group"
+  },
+  "huckleberry-ridge": {
+   "polylines": [
+    41,
+    42
+   ],
+   "confidence": "high",
+   "mapName": "HUCKLEBERRY RIDGE",
+   "note": "its group"
+  },
+  "idaho-face": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "IDAHO FACE",
+   "note": "its group"
+  },
+  "interstate": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "INTERSTATE",
+   "note": "its group"
+  },
+  "last-chance-glades": {
+   "noLine": true,
+   "label": [
+    62.43,
+    68.47
+   ],
+   "confidence": "high"
+  },
+  "lucky-friday-glades": {
+   "noLine": true,
+   "label": [
+    57.65,
+    64.07
+   ],
+   "confidence": "high"
+  },
+  "montana-face": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "MONTANA FACE",
+   "note": "its group"
+  },
+  "moose-lips": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "MOOSE LIPS",
+   "note": "its group"
+  },
+  "niagara": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "NIAGARA",
+   "note": "its group"
+  },
+  "progression-park": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "PROGRESSION PARK",
+   "note": "its group"
+  },
+  "quicksilver": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "QUICKSILVER",
+   "note": "its group"
+  },
+  "rolling-thunder": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "ROLLING THUNDER",
+   "note": "its group"
+  },
+  "silver": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "SILVER",
+   "note": "its group"
+  },
+  "silver-gold-glades": {
+   "noLine": true,
+   "label": [
+    72.8,
+    57.5
+   ],
+   "confidence": "high"
+  },
+  "silver-spur": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "SILVER SPUR",
+   "note": "its group"
+  },
+  "big-dipper": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "BIG DIPPER",
+   "note": "its group"
+  },
+  "marmot": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "MARMOT",
+   "note": "its group"
+  },
+  "purgatory": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "PURGATORY",
+   "note": "its group"
+  },
+  "red-dog": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "RED DOG",
+   "note": "its group"
+  },
+  "success": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "SUCCESS",
+   "note": "its group"
+  }
+ }
+}

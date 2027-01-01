@@ -353,6 +353,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'dollar-mountain', name: 'Dollar Mountain', paths: () => import('./data/resorts/sun-valley/panels/dollar-mountain/trailPaths.json') },
   ], ['Sun Valley Resort', 'Bald Mountain', 'Baldy', 'Dollar Mountain', 'Ketchum']),
   oneMap('silver-mountain', 'Silver Mountain', 'Idaho', () => import('./data/resorts/silver-mountain/trails'), () => import('./data/resorts/silver-mountain/trailPaths.json'), ['Silver Mountain Resort', 'Silver Mountain Ski Resort', 'Kellogg Peak', 'Wardner Peak', 'Kellogg', 'Silver Valley', "Coeur d'Alene", 'ID']),
+  panels('lookout-pass', 'Lookout Pass', 'Idaho', () => import('./data/resorts/lookout-pass/trails'), [
+    { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/lookout-pass/panels/front/trailPaths.json') },
+    { id: 'north', name: 'Northstar Side', paths: () => import('./data/resorts/lookout-pass/panels/north/trailPaths.json') },
+  ], ['Lookout Pass Ski Area', 'Lookout Pass Ski & Recreation Area', 'Lookout', 'Eagle Peak', 'Runt Mountain', 'Mullan', 'Wallace', 'Silver Valley', 'Montana', 'ID', 'MT']),
   oneMap('bogus-basin', 'Bogus Basin', 'Idaho', () => import('./data/resorts/bogus-basin/trails'), () => import('./data/resorts/bogus-basin/trailPaths.json'), ['Bogus Basin Mountain Recreation Area', 'Bogus', 'Shafer Butte', 'Deer Point', 'Boise', 'Treasure Valley', 'ID']),
   oneMap('pebble-creek', 'Pebble Creek', 'Idaho', () => import('./data/resorts/pebble-creek/trails'), () => import('./data/resorts/pebble-creek/trailPaths.json'),
     ['Pebble Creek Ski Area', 'Inkom', 'Pocatello', 'Skyline Peak', 'Bonneville Peak', 'Mount Bonneville', 'Portneuf Range', 'Green Canyon', 'ID']),
