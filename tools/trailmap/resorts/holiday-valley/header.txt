@@ -1,0 +1,8 @@
+// Holiday Valley (Ellicottville, New York), from its 2026-27 trail map (holidayvalley.com), one flat picture painted by
+// Gary Milliken (VistaMap), shown from skimap.org's copy of twice the size. It draws a line for about a third of its
+// runs: those are routed along the drawn line. The others are a name and a symbol on a white slope between the trees:
+// each of their lines is the middle of that slope, read on zoomed crops (names.py). Names are spelled as the map prints
+// them; the resort's snow report spells some differently (Easy Way, Bob Sled, Woodstock Lower). Northwind is printed
+// twice, a green run from the top and a blue one below it. Ratings are the printed symbols: a green circle, a blue
+// square, a black diamond, two diamonds expert; an orange pill is a terrain park. Areas are the lift each run is skied
+// from. x/y/baseY/width are unused layout fields.

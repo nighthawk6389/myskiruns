@@ -400,6 +400,8 @@ export const RESORTS: ResortEntry[] = [
     ['Ski Mont Orford', 'Orford', 'Mount Orford', 'Mont Giroux', 'Giroux Nord', 'Giroux Est', 'Mont Alfred-Desrochers', 'Magog', 'Sherbrooke', 'Eastern Townships', "Cantons-de-l'Est", 'Québec', 'Canada', 'QC']),
   oneMap('gore', 'Gore Mountain', 'New York', () => import('./data/resorts/gore/trails'), () => import('./data/resorts/gore/trailPaths.json'),
     ['Gore', 'North Creek Ski Bowl', 'Little Gore Mountain', 'Burnt Ridge Mountain', 'Bear Mountain', 'Topridge', 'North Creek', 'Adirondacks', 'ORDA', 'NY']),
+  oneMap('holiday-valley', 'Holiday Valley', 'New York', () => import('./data/resorts/holiday-valley/trails'), () => import('./data/resorts/holiday-valley/trailPaths.json'),
+    ['Holiday Valley Resort', 'Ellicottville', 'SnowPine', 'Tannenbaum', 'Spruce Lake', 'Yodeler', 'Cattaraugus County', 'Western New York', 'Buffalo', 'NY']),
 ];
 
 export const DEFAULT_RESORT = RESORTS[0];

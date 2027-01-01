@@ -1647,6 +1647,22 @@ Trail Maps,Gore Mountain,gore mtn trail map,Phrase,Enabled
 Trail Maps,Gore Mountain,gore mtn ski map,Phrase,Enabled
 Trail Maps,Gore Mountain,gore ski map,Phrase,Enabled
 Trail Maps,Gore Mountain,gore ski trails,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley trail map,Exact,Enabled
+Trail Maps,Holiday Valley,holiday valley ski map,Exact,Enabled
+Trail Maps,Holiday Valley,holiday valley trail map,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley ski map,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley ski trails,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley trail list,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley run map,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley resort trail map,Exact,Enabled
+Trail Maps,Holiday Valley,holiday valley resort trail map,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley resort ski map,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley ny trail map,Exact,Enabled
+Trail Maps,Holiday Valley,holiday valley ny trail map,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley ny ski map,Phrase,Enabled
+Trail Maps,Holiday Valley,ellicottville ski map,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley ski runs,Phrase,Enabled
+Trail Maps,Holiday Valley,holiday valley ski slopes,Phrase,Enabled
 Ski Run Tracker,Ski Run Tracker,ski run tracker,Exact,Enabled
 Ski Run Tracker,Ski Run Tracker,ski trail tracker,Exact,Enabled
 Ski Run Tracker,Ski Run Tracker,track ski runs,Exact,Enabled

@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twelve resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and thirteen resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twelve resorts settled, so the next ones come out alike:
+What the one hundred and thirteen resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -798,6 +798,7 @@ give the same.
 | [Mount Sunapee](#mount-sunapee) | one flat picture: white slopes between trees, no line drawn, names printed over the snow in a white halo | Mount Bohemia's: points read down every slope, here on an older edition of the same painting laid on it, whose names have no halo | `names.py`, `reading_crops.py`, `check_lines.py` | a painted map without lines whose overprint hides the slopes |
 | [Dodge Ridge](#dodge-ridge) | one flat picture of 2560 px: white slopes between trees, no line drawn; an older edition of the same painting three times as large | Mount Bohemia's: points read down every slope; the larger copy shown with this season's changes laid on it | `painting.py` (`CHANGED`), `names.py`, `reading_crops.py`, `check_lines.py` | a small picture of this season with a larger one of an earlier season; an interactive map with rough lines |
 | [The Summit at Snoqualmie](#the-summit-at-snoqualmie) | four flat JPEGs of six paintings: some runs drawn as lines, the others only a name and a symbol on the slope | Bear Valley's for the drawn lines, Mount Bohemia's for the slopes, read on the bare paintings older PDFs of the resort's hold | `names.py` (`down(...)`), `reading_crops.py` (`BARE`), `check_lines.py` | a map that draws only part of its runs, or whose older PDFs have the painting without the printing |
+| [Holiday Valley](#holiday-valley) | one flat picture: a third of the runs drawn as lines, the others a name and a symbol on the slope | Snoqualmie's, on a copy twice the size of the resort's own | `names.py` (`down(...)`), `reading_crops.py`, `check_lines.py` (against the report and OpenStreetMap) | a single map that draws only part of its runs |
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Mt. Hood Skibowl](#mt-hood-skibowl) | one flat picture of 6691 px, flat inks, lines 20 px wide broken at every name and symbol, some of them dashed | Cannon's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`THIN`, `dashes`, `letters`), `names.py`, `prepare.py`, `check_lines.py` | a flat map much larger than usual, or with dashed runs |
@@ -4222,6 +4223,28 @@ Alpental Frontside, Edelweiss Bowl · areas: the four ski areas · `tools/trailm
   the Lower Crossover (black there). Only there: Lower Outback (Outback is printed twice, one run in the app), Lower Thunderbird, Short Cut. Only on the maps: Norm's, Reggie's, Upper Crossover to West.
 - **Heights:** as the maps print them; the ground at the top of each area's highest lift agrees within about 45 ft (`lift_tops.py`).
 - **Checked:** every overlay on all six panels, on the maps and on the bare paintings, the corrected ones again; `check_lines.py`; hover 360/360; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Holiday Valley
+
+75 trails (four glades, three parks, two walking trails) · New York · one map · areas: the eleven lifts · `tools/trailmap/resorts/holiday-valley/`.
+
+- **Source:** the PDF on `https://www.holidayvalley.com/resort-maps/` (plain curl; made in May 2025, on the site for 2026-27) is one JPEG of 2000x1000 px. skimap.org's map 24578 is the same picture at
+  4000 px: the app shows that one. `names.py` is in px of the small one (`SCALE`). Both files are SHA-256 checked.
+- **Two kinds of run, as at Snoqualmie:** about a third has a drawn line (solid or dashed green, blue, and The Wall's black one), routed along its ink between points read on gridded crops; the others are a
+  name and a symbol on the slope, points down its middle (`down(...)`).
+- **Green trees are the green line's ink:** at the top of Tannenbaum the route ran off over the dark spruces. That stretch has every dash read and joined straight.
+- **Whose a stretch is:** `names.py` lists each decision, from OpenStreetMap's runs laid over the map by the lifts (22 ends within 3 px): EZ Way from Cindy's top through Sunrise's square,
+  Maple Leaf along Snowledge's line, Independence and Swiss Twist crossing below their names.
+- **Northwind** is printed twice: a green run from the two lifts' tops and a blue one from where Shamrock takes the dashes on. Two runs of one name, as the report has it (Northwind Top).
+- **Walking trails:** Cross Country and Happy Wanderer, along the skyline, have a green circle and are among the report's easy trails: runs in the app too.
+- **Names:** as printed; the report spells five otherwise (`SPELT`: Easy Way, Bob Sled, Woodstock Lower...).
+- **Parks:** the orange pills with a name: Fiddler's Elbow, Moonshadow, Rail Fun Park. Two pills without one are left out, and so is The Fort, a name in the woods.
+- **Ratings:** the symbols; two diamonds are the app's double black (The Wall).
+- **Truth:** the snow report (`report.json`, 78 rows). Two ratings differ, and the map's symbols stay: Catwalk and Fiddler's Elbow, easy there, blue here. Only there: Wall Top, Wall Bottom, Falcon Lower, the cross country
+  golf course. Seven of the map's runs are not in it (East, Moonbeam, Reindeer, Stewardess Cut, Upper Woodstock...).
+- **Heights:** the ground at the top of each lift (`lift_tops.py`); the map prints none.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), the corrected ones again; `check_lines.py` (its one KINK is Tannenbaum's own turn under the lift's name); hover 225/225; the app
+  check; a rebuild from an empty work folder, byte for byte.
 
 ## Banff Sunshine
 

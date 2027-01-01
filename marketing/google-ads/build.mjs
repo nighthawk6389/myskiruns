@@ -1552,6 +1552,20 @@ const RESORT_ADS = {
     negatives: ['hiking', 'mountain bike', 'summer', 'fall', 'foliage', 'hotel', 'lodging', 'cabins', 'rental', 'jobs',
       'webcam', 'wedding', 'garnet', 'al gore', 'movie'],
   },
+  'holiday-valley': {
+    short: 'Holiday Valley',
+    path: 'Holiday-Valley',
+    area: 'SnowPine to Spruce Lake',
+    names: ['holiday valley', 'holiday valley resort', 'holiday valley ny'],
+    keywords: [
+      ['ellicottville ski map', 'phrase'],
+      ['holiday valley ski runs', 'phrase'],
+      ['holiday valley ski slopes', 'phrase'],
+    ],
+    // HoliMont, the private club next door; the inn and the lodge, the golf, the coaster and the climbing park, the tubing
+    negatives: ['holimont', 'inn', 'tamarack', 'lodging', 'hotel', 'condo', 'chalet', 'cabin', 'golf', 'coaster', 'sky high', 'zipline', 'tubing',
+      'summer', 'hiking', 'bike', 'biking', 'wedding', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass'],
+  },
 };
 
 /** Keywords for a resort's names: the first gets the full set. */
@@ -1773,7 +1787,7 @@ const EAST_SITELINKS = {
   Vermont: ['killington', 'stowe', 'okemo', 'sugarbush', 'jay-peak', 'stratton'],
   'New Hampshire': ['bretton-woods', 'cannon', 'attitash'],
   Maine: ['sunday-river', 'sugarloaf'],
-  'New York': ['whiteface', 'gore'],
+  'New York': ['whiteface', 'gore', 'holiday-valley'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
   Michigan: ['mount-bohemia', 'boyne-mountain', 'lutsen'],
   Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],

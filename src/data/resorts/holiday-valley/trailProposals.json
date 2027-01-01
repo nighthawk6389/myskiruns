@@ -1,0 +1,608 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "boardwalk": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "BOARDWALK",
+   "note": "its group"
+  },
+  "school-haus-east": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SCHOOL HAUS EAST",
+   "note": "its group"
+  },
+  "school-haus-west": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SCHOOL HAUS WEST",
+   "note": "its group"
+  },
+  "slippery-streets": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SLIPPERY STREETS",
+   "note": "its group"
+  },
+  "ez-way": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "EZ WAY",
+   "note": "its group"
+  },
+  "snoozer": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SNOOZER",
+   "note": "its group"
+  },
+  "snowledge": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "SNOWLEDGE",
+   "note": "its group"
+  },
+  "sunrise": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE",
+   "note": "its group"
+  },
+  "bear-cub": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "BEAR CUB",
+   "note": "its group"
+  },
+  "bear-paw": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "BEAR PAW",
+   "note": "its group"
+  },
+  "bobsled": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BOBSLED",
+   "note": "its group"
+  },
+  "catwalk": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "CATWALK",
+   "note": "its group"
+  },
+  "last-chance": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LAST CHANCE",
+   "note": "its group"
+  },
+  "lower-bear-cub": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BEAR CUB",
+   "note": "its group"
+  },
+  "the-wall": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "THE WALL",
+   "note": "its group"
+  },
+  "cindys-run": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "CINDY'S RUN",
+   "note": "its group"
+  },
+  "explorer": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "EXPLORER",
+   "note": "its group"
+  },
+  "foxfire": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "FOXFIRE",
+   "note": "its group"
+  },
+  "maple-leaf": {
+   "polylines": [
+    11,
+    12
+   ],
+   "confidence": "high",
+   "mapName": "MAPLE LEAF",
+   "note": "its group"
+  },
+  "pipeline": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "PIPELINE",
+   "note": "its group"
+  },
+  "days-end": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "DAYS END",
+   "note": "its group"
+  },
+  "eagle": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE",
+   "note": "its group"
+  },
+  "falcon": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "FALCON",
+   "note": "its group"
+  },
+  "frostline": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "FROSTLINE",
+   "note": "its group"
+  },
+  "gobbler-glade": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "GOBBLER GLADE",
+   "note": "its group"
+  },
+  "hoot-owl": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "HOOT OWL",
+   "note": "its group"
+  },
+  "lower-woodstock": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WOODSTOCK",
+   "note": "its group"
+  },
+  "raven": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "RAVEN",
+   "note": "its group"
+  },
+  "snowbird": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "SNOWBIRD",
+   "note": "its group"
+  },
+  "upper-woodstock": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WOODSTOCK",
+   "note": "its group"
+  },
+  "woodpecker": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "WOODPECKER",
+   "note": "its group"
+  },
+  "chute": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "its group"
+  },
+  "east": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "EAST",
+   "note": "its group"
+  },
+  "edelweiss": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "EDELWEISS",
+   "note": "its group"
+  },
+  "firecracker": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "FIRECRACKER",
+   "note": "its group"
+  },
+  "holiday-run": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "HOLIDAY RUN",
+   "note": "its group"
+  },
+  "shadows": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "SHADOWS",
+   "note": "its group"
+  },
+  "stewardess-cut": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "STEWARDESS CUT",
+   "note": "its group"
+  },
+  "west": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "WEST",
+   "note": "its group"
+  },
+  "boomerang": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "BOOMERANG",
+   "note": "its group"
+  },
+  "cross-cut": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "CROSS CUT",
+   "note": "its group"
+  },
+  "devils-glen": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "DEVILS GLEN",
+   "note": "its group"
+  },
+  "fiddlers-elbow": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "FIDDLER'S ELBOW",
+   "note": "its group"
+  },
+  "moonbeam": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "MOONBEAM",
+   "note": "its group"
+  },
+  "moonshadow": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "MOONSHADOW",
+   "note": "its group"
+  },
+  "morning-star": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "MORNING STAR",
+   "note": "its group"
+  },
+  "mardi-gras": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "MARDI GRAS",
+   "note": "its group"
+  },
+  "northwind": {
+   "polylines": [
+    39,
+    40
+   ],
+   "confidence": "high",
+   "mapName": "NORTHWIND",
+   "note": "its group"
+  },
+  "northwind-blue": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "NORTHWIND (BLUE)",
+   "note": "its group"
+  },
+  "rail-fun-park": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "RAIL FUN PARK",
+   "note": "its group"
+  },
+  "reindeer": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "REINDEER",
+   "note": "its group"
+  },
+  "shamrock": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "SHAMROCK",
+   "note": "its group"
+  },
+  "champagne": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "CHAMPAGNE",
+   "note": "its group"
+  },
+  "ego-alley": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "EGO ALLEY",
+   "note": "its group"
+  },
+  "ego-glade": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "EGO GLADE",
+   "note": "its group"
+  },
+  "independence": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "INDEPENDENCE",
+   "note": "its group"
+  },
+  "sugar-plum": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SUGAR PLUM",
+   "note": "its group"
+  },
+  "swiss-twist": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "SWISS TWIST",
+   "note": "its group"
+  },
+  "yodeler": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "YODELER",
+   "note": "its group"
+  },
+  "cathedral": {
+   "polylines": [
+    72
+   ],
+   "confidence": "high",
+   "mapName": "CATHEDRAL",
+   "note": "its group"
+  },
+  "cross-country-walking-trail": {
+   "polylines": [
+    75,
+    76
+   ],
+   "confidence": "high",
+   "mapName": "CROSS COUNTRY WALKING TRAIL",
+   "note": "its group"
+  },
+  "happy-wanderer-walking-trail": {
+   "polylines": [
+    77
+   ],
+   "confidence": "high",
+   "mapName": "HAPPY WANDERER WALKING TRAIL",
+   "note": "its group"
+  },
+  "raccoon-run": {
+   "polylines": [
+    74
+   ],
+   "confidence": "high",
+   "mapName": "RACCOON RUN",
+   "note": "its group"
+  },
+  "spruce-line": {
+   "polylines": [
+    73
+   ],
+   "confidence": "high",
+   "mapName": "SPRUCE LINE",
+   "note": "its group"
+  },
+  "ballet": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "BALLET",
+   "note": "its group"
+  },
+  "ccc": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "CCC",
+   "note": "its group"
+  },
+  "candy-cane": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "CANDY CANE",
+   "note": "its group"
+  },
+  "crystal": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "CRYSTAL",
+   "note": "its group"
+  },
+  "firelane": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "FIRELANE",
+   "note": "its group"
+  },
+  "happy-glade": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "HAPPY GLADE",
+   "note": "its group"
+  },
+  "laurel": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "LAUREL",
+   "note": "its group"
+  },
+  "mistletoe": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "MISTLETOE",
+   "note": "its group"
+  },
+  "peppermint-lane": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "PEPPERMINT LANE",
+   "note": "its group"
+  },
+  "punch-bowl": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "PUNCH BOWL",
+   "note": "its group"
+  },
+  "tannenbaum": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "TANNENBAUM",
+   "note": "its group"
+  }
+ }
+}
