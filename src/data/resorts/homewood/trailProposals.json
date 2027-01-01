@@ -1,0 +1,502 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "big-dipper": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BIG DIPPER",
+   "note": "its group"
+  },
+  "blow-off": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BLOW OFF",
+   "note": "its group"
+  },
+  "cassandras-crossing": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "CASSANDRA'S CROSSING",
+   "note": "its group"
+  },
+  "dutch-treat": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "DUTCH TREAT",
+   "note": "its group"
+  },
+  "ego-alley": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "EGO ALLEY",
+   "note": "its group"
+  },
+  "hidden-vein": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "HIDDEN VEIN",
+   "note": "its group"
+  },
+  "high-grade": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "HIGH GRADE",
+   "note": "its group"
+  },
+  "hoops": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "HOOP'S",
+   "note": "its group"
+  },
+  "ivory-face": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "IVORY FACE",
+   "note": "its group"
+  },
+  "little-dipper": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DIPPER",
+   "note": "its group"
+  },
+  "lower-ego-alley": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LOWER EGO ALLEY",
+   "note": "its group"
+  },
+  "noonchester-traverse": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "NOONCHESTER TRAVERSE",
+   "note": "its group"
+  },
+  "second-creek": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SECOND CREEK",
+   "note": "its group"
+  },
+  "show-off": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "SHOW OFF",
+   "note": "its group"
+  },
+  "smooth-cruise": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "SMOOTH CRUISE",
+   "note": "its group"
+  },
+  "the-glades": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "THE GLADES",
+   "note": "its group"
+  },
+  "third-creek": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "THIRD CREEK",
+   "note": "its group"
+  },
+  "white-lightening": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "WHITE LIGHTENING",
+   "note": "its group"
+  },
+  "bonanza": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA",
+   "note": "its group"
+  },
+  "gilberts-gulch": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "GILBERT'S GULCH",
+   "note": "its group"
+  },
+  "juniper": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "JUNIPER",
+   "note": "its group"
+  },
+  "kolbys": {
+   "polylines": [
+    25,
+    26
+   ],
+   "confidence": "high",
+   "mapName": "KOLBY'S",
+   "note": "its group"
+  },
+  "lake-louise": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LAKE LOUISE",
+   "note": "its group"
+  },
+  "lasky-lane": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "LASKY LANE",
+   "note": "its group"
+  },
+  "lower-lake-louise": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LAKE LOUISE",
+   "note": "its group"
+  },
+  "miners-delight": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "MINER'S DELIGHT",
+   "note": "its group"
+  },
+  "nugget": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "NUGGET",
+   "note": "its group"
+  },
+  "pot-o-gold": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "POT O' GOLD",
+   "note": "its group"
+  },
+  "rainbow-ridge": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "RAINBOW RIDGE",
+   "note": "its group"
+  },
+  "wash-pan": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "WASH PAN",
+   "note": "its group"
+  },
+  "woody-fellers": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "WOODY FELLERS",
+   "note": "its group"
+  },
+  "55-chutes": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "'55' CHUTES",
+   "note": "its group"
+  },
+  "main-cirque": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MAIN CIRQUE",
+   "note": "its group"
+  },
+  "the-shoulder": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "THE SHOULDER",
+   "note": "its group"
+  },
+  "wallys-folly": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "WALLY'S FOLLY",
+   "note": "its group"
+  },
+  "cedar-ridge": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR RIDGE",
+   "note": "its group"
+  },
+  "chute": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "its group"
+  },
+  "cradle": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "CRADLE",
+   "note": "its group"
+  },
+  "glory-hole": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "GLORY HOLE",
+   "note": "its group"
+  },
+  "homeward-bound": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "HOMEWARD BOUND",
+   "note": "its group"
+  },
+  "jimmys-run": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "JIMMY'S RUN",
+   "note": "its group"
+  },
+  "last-resort": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "LAST RESORT",
+   "note": "its group"
+  },
+  "lombard-street": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "LOMBARD STREET",
+   "note": "its group"
+  },
+  "northern-return": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "NORTHERN RETURN",
+   "note": "its group"
+  },
+  "ore-car": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "ORE CAR",
+   "note": "its group"
+  },
+  "race-course": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "RACE COURSE",
+   "note": "its group"
+  },
+  "shaft": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "SHAFT",
+   "note": "its group"
+  },
+  "tailings": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "TAILINGS",
+   "note": "its group"
+  },
+  "the-face": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "THE FACE",
+   "note": "its group"
+  },
+  "upper-homeward-bound": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "UPPER HOMEWARD BOUND",
+   "note": "its group"
+  },
+  "double-trouble": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "DOUBLE TROUBLE",
+   "note": "its group"
+  },
+  "drainpipe": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "DRAINPIPE",
+   "note": "its group"
+  },
+  "el-capitan": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "EL CAPITAN",
+   "note": "its group"
+  },
+  "exhibition": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "its group"
+  },
+  "jug-handle": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "JUG HANDLE",
+   "note": "its group"
+  },
+  "martins-lane": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "MARTIN'S LANE",
+   "note": "its group"
+  },
+  "mighty-fine": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "MIGHTY FINE",
+   "note": "its group"
+  },
+  "overload": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "OVERLOAD",
+   "note": "its group"
+  },
+  "prospector": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR",
+   "note": "its group"
+  },
+  "short-cut": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "SHORT CUT",
+   "note": "its group"
+  },
+  "spillway": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "SPILLWAY",
+   "note": "its group"
+  },
+  "sunnyside": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "SUNNYSIDE",
+   "note": "its group"
+  }
+ }
+}

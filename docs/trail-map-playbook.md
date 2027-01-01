@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and five resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and six resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -203,7 +203,7 @@ don't match names to pieces. Number the lines on tiles (`line_tiles.py`), read e
 `names.py`, and let `join_names.py` draw them on through the letters. The same reading does where the lines run whole under the names (Bogus Basin, Wolf Creek):
 each run is then one line, or a few to be joined.
 
-### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Ski Santa Fe, Angel Fire, Apex, Attitash; Deer Valley's web export on its print)
+### D. An older export registered on this season's map (Wildcat, Heavenly until 2026-27, Mount Snow, Stratton, Sun Valley, Gore, Loveland, Marmot Basin, Homewood, Ski Santa Fe, Angel Fire, Apex, Attitash; Deer Valley's web export on its print)
 
 When this season's PDF is flattened, outlined or missing but an older export of the same artwork has live layers:
 1. `register_pages.py --pdf old.pdf --page 0 --image this_season.png [--box ...]`: the affine (SIFT, RANSAC); keep
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and five resorts settled, so the next ones come out alike:
+What the one hundred and six resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -802,6 +802,7 @@ give the same.
 | [Mt. Hood Skibowl](#mt-hood-skibowl) | one flat picture of 6691 px, flat inks, lines 20 px wide broken at every name and symbol, some of them dashed | Cannon's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`THIN`, `dashes`, `letters`), `names.py`, `prepare.py`, `check_lines.py` | a flat map much larger than usual, or with dashed runs |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
 | [Marmot Basin](#marmot-basin) | this season's map a flattened JPEG; the 2017-18 vector PDF of the artwork (skimap.org): whole 3 pt strokes, every run a number on its line | registration, each stroke named by the number on it, the redrawn lines routed on the image | `prepare.py`, `checks/redrawn.py`, `status_report.py` | an older PDF with whole, numbered lines: no auto-match, the names read once per number |
+| [Homewood](#homewood) | this season's map a flat JPEG; the 2017 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken at every name and symbol, outlined names | registration, the redrawn lines by their ink, then `join_names.py` | `lines.py` (`REG`, `GONE`, `NEW`), `names.py`, `prepare.py`, `check_lines.py` | a flat map with an older vector PDF, most of whose lines have not moved |
 | [Nakiska](#nakiska) | a PNG; last season's vector PDF of the same artwork, its lines filled outlines with round ends; runs named only by the number in their symbol | Kimberley's route, with the numbers read on crops and the changed boxes laid on | `prepare.py` (`ends`, `smooth`, `SPLICES`) | an image whose older PDF is the same drawing; numbered maps |
 | [Sun Valley](#sun-valley) | two images only (Bald Mountain, Dollar Mountain); the 2023-24 vector exports of both (skimap.org); the interactive maps' trail list (mountain.live) | recipe D per panel, glyph sheets, the way down's dots as the cat tracks' lines; the changes since 2023 read on crops | `regen.sh` | an image-only map with an older export, a route drawn in dots |
 | [Grand Targhee](#grand-targhee) | PDF strokes and outlined names, each in a gap of its own line; the resort's live report | `pdf_resort.py`, Mt. Hood Meadows' `letters.json` | `regen.sh` | the plainest VistaMap PDF: strokes, glyph names, nothing to register |
@@ -4189,6 +4190,29 @@ resort's run list (Front Side, West Bowl, Back Bowls, Larch, Richardson's Ridge)
 - **Checked:** every overlay, on 4x tiles of the two maps (`overlay_tiles.py`); `check_lines.py`: no routed stretch off
   its ink but where a lift, a sign or a symbol covers it, each looked at on a crop; hover 443 of 443; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Homewood
+
+63 trails, one of them a marker · California · one map · areas: its four lifts with runs (the Ellis Chair, the Old Homewood Express, the Homewood Gondola, the Quail Chair), and
+Quail Face · `tools/trailmap/resorts/homewood/`.
+
+- **Source:** the 2026-27 map as skimap.org has it (map 51081), a flat JPEG of 4200x3615 px, shown as it is, and the 2017 one of the same drawing (16193), a PDF all in vectors. Both
+  SHA-256s checked. The resort's own site answers a script with a block page: left alone. Editions between are there too (24614 of 2022, its lines flattened into the
+  painting; 43085, this one's forerunner).
+- **Lines (`lines.py`):** the PDF's 1.5 pt strokes in green, blue and black, put on the picture by `register_pages.py`'s affine (7777 inliers, median residual 0.10 px). 84 of the 91 lie on this
+  season's own; the other seven (Chute, The Face, Upper Homeward Bound, the lower part of Rainbow Ridge, the top of Kolby's) were redrawn. Those and a new link come from the picture, by their
+  ink (`ink_lines.py`): a point on each in `GONE` and `NEW`.
+- **Joined (`names.py`, `join_names.py`):** numbered tiles; the letters the joiner follows are the PDF's outlined ones. Where a name of two rows stands across or beside the gap (Hidden Vein, The Face, Race Course,
+  Glory Hole) they bent the line to one side: points straight on.
+- **No line:** Quail Face's four runs and Lasky Lane are a name and a symbol: the stretch down the name. '55' Chutes has no symbol of its own: Quail Face's two diamonds. Hobbit Land, its name level in the
+  trees, is a marker.
+- **Lower Lake Louise** is drawn, black with a diamond, but this edition lost its name when Lake Louise's moved. The edition before prints it, and OpenStreetMap has it: named so.
+- **Not runs:** two blue links with no name (OpenStreetMap calls the longer one Lower Mountain Road), the beginners' area by the South Carpet, the snowcat terrain beyond the boundary.
+- **Names** as printed: White Lightening. The Glades is a cut run with a line, not a glade (`NOT_GLADES`).
+- **Truth:** OpenStreetMap has 62 of the 63 names (not Wash Pan), every one rated as the map prints it.
+- **Heights:** the two upper lifts' tops as printed; the others from the ground (`lift_tops.py`), the gondola's from the top of the Madden Chair, which it replaces.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), redrawn after the corrections; `check_lines.py`, which leaves only gaps at names, the two links, lettering and trees;
+  hover 187/187; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Marmot Basin
 

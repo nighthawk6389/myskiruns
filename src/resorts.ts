@@ -197,6 +197,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'village', name: 'Village Side', paths: () => import('./data/resorts/bear-valley/panels/village/trailPaths.json') },
   ], ['Bear Valley Mountain Resort', 'Mount Reba', 'Mt. Reba', 'Koala', 'Mokelumne', 'Grizzly Bowl', 'Arnold', 'Lake Alpine', 'CA']),
   oneMap('sugar-bowl', 'Sugar Bowl', 'California', () => import('./data/resorts/sugar-bowl/trails'), () => import('./data/resorts/sugar-bowl/trailPaths.json'), ['Sugar Bowl Resort', 'Mt. Judah', 'Mt. Lincoln', 'Mt. Disney', "Crow's Nest", 'Donner Summit', 'Norden', 'Lake Tahoe', 'Truckee']),
+  oneMap('homewood', 'Homewood', 'California', () => import('./data/resorts/homewood/trails'), () => import('./data/resorts/homewood/trailPaths.json'),
+    ['Homewood Mountain Resort', 'Ski Homewood', 'Lake Tahoe', 'West Shore', 'Quail Face', 'Ellis Peak', 'Madden Village', 'Tahoma', 'Tahoe City']),
   oneMap('northstar', 'Northstar', 'California', () => import('./data/resorts/northstar/trails'), () => import('./data/resorts/northstar/trailPaths.json'), ['Northstar California', 'Lake Tahoe', 'Truckee']),
   oneMap('beaver-creek', 'Beaver Creek', 'Colorado', () => import('./data/resorts/beaver-creek/trails'), () => import('./data/resorts/beaver-creek/trailPaths.json'), ['Beaver Creek Resort', 'Bachelor Gulch', 'Arrowhead', 'Avon', 'Vail Valley']),
   panels('big-bear', 'Big Bear', 'California', () => import('./data/resorts/big-bear/trails'), [

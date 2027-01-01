@@ -1,0 +1,17 @@
+{
+ "reviews": {
+  "hobbit-land": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "Its name and a black diamond in the trees, with no line drawn: marker at the diamond",
+   "at": "2027-01-01T00:00:53.000Z",
+   "by": "claude",
+   "labelAt": [
+    30.52,
+    36.29
+   ]
+  }
+ }
+}

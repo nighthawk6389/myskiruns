@@ -576,6 +576,20 @@ const RESORT_ADS = {
     negatives: ['big bear', 'springs', 'point reyes', 'visitor center', 'electric', 'school', 'hospital', 'hiking', 'hike', 'biking', 'bike', 'snowmobile', 'nordic',
       'cross country', 'golf', 'summer', 'music festival', 'lift tickets', 'lodging', 'hotel', 'cabins', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
   },
+  homewood: {
+    short: 'Homewood',
+    path: 'Homewood',
+    area: 'Ellis Chair to Quail Face',
+    // bare "homewood" is a city in Alabama, one in Illinois and a hotel chain: only with skiing or Tahoe
+    names: ['homewood mountain resort', 'homewood ski resort', 'homewood lake tahoe', 'ski homewood'],
+    keywords: [
+      ['homewood ski map', 'phrase'],
+      ['homewood ski trail map', 'phrase'],
+    ],
+    negatives: ['suites', 'hilton', 'alabama', 'birmingham', 'illinois', 'chicago', 'pittsburgh', 'museum', 'brewery', 'greenway', 'hiking', 'hike', 'bike',
+      'biking', 'kayak', 'marina', 'beach', 'campground', 'cabins', 'vacation rentals', 'hotel', 'real estate', 'homes for sale', 'jobs', 'webcam', 'weather',
+      'snow report', 'lift tickets', 'season pass'],
+  },
   'sugar-bowl': {
     short: 'Sugar Bowl',
     path: 'Sugar-Bowl',

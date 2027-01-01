@@ -1,0 +1,6 @@
+// Homewood (Homewood, California, on Lake Tahoe's west shore), from its 2026-27 trail map. The lines are the map's
+// drawn ones: the 2017 map's PDF laid on it, and the few drawn anew since found by their ink (lines.py), read run by
+// run on zoomed crops (names.py). Names are spelled as the map prints them. Ratings are the printed symbols: a green
+// circle, a blue square, a black diamond, two black diamonds (experts only). Quail Face's four runs and Lasky Lane have
+// no line drawn: the stretch down each name. Hobbit Land is a marker. Lower Lake Louise is drawn without its name this
+// season: the map before has it. Areas are the lifts, and Quail Face. x/y/baseY/width are unused layout fields.
