@@ -3,8 +3,9 @@
   --bg-secondary: #1e293b;
   --bg-tertiary: #334155;
   --text-primary: #f1f5f9;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  /* 4.5:1 or better on every panel: muted on the two dark ones, secondary on all three */
+  --text-secondary: #b6c2d3;
+  --text-muted: #94a3b8;
   --border: #475569;
   --green: #22c55e;
   --blue: #3b82f6;
@@ -35,6 +36,13 @@ body {
 
 button {
   cursor: pointer;
+}
+
+/* browsers give these their own typeface otherwise */
+button,
+input,
+select,
+textarea {
   font-family: inherit;
 }
 

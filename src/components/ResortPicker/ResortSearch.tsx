@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useState, type KeyboardEvent, type ReactNode } from 'react';
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import { byRegion, searchResorts, type ResortOption } from '../../resortSearch';
 import { loadTrailIndex, searchTrails, type TrailHit, type TrailIndex } from '../../trailSearch';
 import { DIFFICULTY_COLORS, DIFFICULTY_ICONS, DIFFICULTY_LABELS, DIFFICULTY_UI_COLORS } from '../../types';
@@ -89,6 +89,27 @@ export function ResortSearch({
     if (open && active >= 0) document.getElementById(optionId(active))?.scrollIntoView({ block: 'nearest' });
   });
 
+  // the list ends where the screen does, or a phone's keyboard: that covers the page without resizing it
+  const listRef = useRef<HTMLUListElement>(null);
+  useLayoutEffect(() => {
+    const list = listRef.current;
+    const seen = window.visualViewport;
+    if (!open || !list || !seen) return;
+    const fit = () => {
+      const room = seen.offsetTop + seen.height - list.getBoundingClientRect().top - 8;
+      list.style.setProperty('--room', `${Math.max(132, Math.round(room))}px`);
+    };
+    fit();
+    seen.addEventListener('resize', fit);
+    seen.addEventListener('scroll', fit);
+    document.addEventListener('scroll', fit, true); // the page moving under it
+    return () => {
+      seen.removeEventListener('resize', fit);
+      seen.removeEventListener('scroll', fit);
+      document.removeEventListener('scroll', fit, true);
+    };
+  }, [open]);
+
   const onKeyDown = (e: KeyboardEvent) => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       e.preventDefault();
@@ -138,7 +159,7 @@ export function ResortSearch({
       />
       {/* tabIndex -1: the search box drives the list (arrow keys), so Tab skips this scroll box */}
       {open && (
-        <ul className={`${styles.list} ${onLight ? styles.light : ''} ${listClass ?? ''}`} id={listId} role="listbox" aria-label="Resorts" tabIndex={-1}>
+        <ul ref={listRef} className={`${styles.list} ${onLight ? styles.light : ''} ${listClass ?? ''}`} id={listId} role="listbox" aria-label="Resorts" tabIndex={-1}>
           {groups.map((g) => (
             <li key={g.region || 'matches'} role="presentation">
               {g.region && (

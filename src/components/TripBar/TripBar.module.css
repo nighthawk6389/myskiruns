@@ -7,23 +7,23 @@
 
 .select,
 .input {
-  padding: 5px 10px;
+  padding: 6px 10px;
   border-radius: 6px;
   border: 1px solid var(--border);
   background: var(--bg-tertiary);
   color: var(--text-primary);
-  font-size: 13px;
+  font-size: 14px;
   max-width: 280px;
 }
 
 .button,
 .primary {
-  padding: 5px 12px;
+  padding: 6px 12px;
   border-radius: 6px;
   border: 1px solid var(--border);
-  background: var(--bg-tertiary);
-  color: var(--text-secondary);
-  font-size: 13px;
+  background: none;
+  color: var(--text-primary);
+  font-size: 14px;
 }
 
 .primary {
@@ -34,7 +34,7 @@
 }
 
 .hint {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--text-secondary);
 }
 
@@ -64,7 +64,7 @@
   border-radius: 6px;
   background: none;
   color: var(--text-primary);
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .menu button:hover:not(:disabled) {
@@ -82,7 +82,7 @@
 }
 
 .accountEmail {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--text-secondary);
   max-width: 220px;
   overflow: hidden;
@@ -104,6 +104,7 @@
     flex: 1;
     min-width: 0;
     max-width: none;
+    text-overflow: ellipsis;
   }
 
   .hint {
@@ -115,14 +116,20 @@
   .input,
   .button,
   .primary {
-    min-height: 36px;
+    min-height: 44px;
     font-size: 16px;
   }
 
   .button,
   .primary {
-    font-size: 14px;
+    min-width: 44px;
+    font-size: 15px;
     white-space: nowrap;
+  }
+
+  .menu button {
+    min-height: 44px;
+    font-size: 16px;
   }
 
   /* name on its own row, then date and buttons */
@@ -133,6 +140,7 @@
   .input {
     flex: 1 1 100%;
     min-width: 0;
+    max-width: none;
   }
 
   .input[type='date'] {

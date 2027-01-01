@@ -38,10 +38,8 @@
 }
 
 .kicker {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--text-secondary);
 }
 
@@ -71,7 +69,7 @@
   padding: 10px 4px;
   border-radius: 10px;
   background: var(--bg-primary);
-  font-size: 12px;
+  font-size: 14px;
   color: var(--text-secondary);
   text-align: center;
 }

@@ -364,6 +364,7 @@ function ResortApp({
         </div>
         <div className={styles.headerRight}>
           <TripBar
+            resortName={resort.name}
             trips={trips}
             activeTrip={activeTrip}
             onSelect={selectTrip}

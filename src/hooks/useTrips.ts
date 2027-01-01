@@ -7,7 +7,7 @@ export type { Run, Trip } from '../trips/log';
 export const LEGACY_RESORT = 'killington';
 export const tripResort = (t: Trip) => t.resortId ?? LEGACY_RESORT;
 
-export function defaultTripName(date: string, resortName = 'Killington'): string {
+export function defaultTripName(date: string, resortName: string): string {
   const d = new Date(`${date}T12:00:00`);
   return `${resortName} · ${d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })}`;
 }
