@@ -1,0 +1,538 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "arlberg": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "ARLBERG",
+   "note": "its group"
+  },
+  "bandit": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "BANDIT",
+   "note": "its group"
+  },
+  "black-forest-glades": {
+   "noLine": true,
+   "label": [
+    21.13,
+    33.18
+   ],
+   "confidence": "high"
+  },
+  "evergreen": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "EVERGREEN",
+   "note": "its group"
+  },
+  "hurricane": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "HURRICANE",
+   "note": "its group"
+  },
+  "jughandle-glade": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "JUGHANDLE GLADE",
+   "note": "its group"
+  },
+  "k-connector": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "K-CONNECTOR",
+   "note": "its group"
+  },
+  "k1": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "K1",
+   "note": "its group"
+  },
+  "kandahar": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "KANDAHAR",
+   "note": "its group"
+  },
+  "lower-arlberg": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ARLBERG",
+   "note": "its group"
+  },
+  "lower-hurricane": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LOWER HURRICANE",
+   "note": "its group"
+  },
+  "lower-kandahar": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LOWER KANDAHAR",
+   "note": "its group"
+  },
+  "lower-skimeister": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SKIMEISTER",
+   "note": "its group"
+  },
+  "north-conway": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "NORTH CONWAY",
+   "note": "its group"
+  },
+  "pipe-line-glades": {
+   "noLine": true,
+   "label": [
+    28.95,
+    34.1
+   ],
+   "confidence": "high"
+  },
+  "rattlesnake": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "RATTLESNAKE",
+   "note": "its group"
+  },
+  "skimeister": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SKIMEISTER",
+   "note": "its group"
+  },
+  "tree-meister-glades": {
+   "noLine": true,
+   "label": [
+    13.16,
+    38.04
+   ],
+   "confidence": "high"
+  },
+  "competition-slope": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "COMPETITION SLOPE",
+   "note": "its group"
+  },
+  "middle": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE",
+   "note": "its group"
+  },
+  "mortons-60": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "MORTON'S 60",
+   "note": "its group"
+  },
+  "north-slope": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "NORTH SLOPE",
+   "note": "its group"
+  },
+  "quad-chute": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "QUAD CHUTE",
+   "note": "its group"
+  },
+  "quick-way": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "QUICK WAY",
+   "note": "its group"
+  },
+  "red-pine-glades": {
+   "noLine": true,
+   "label": [
+    59.36,
+    26.23
+   ],
+   "confidence": "high"
+  },
+  "southway": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SOUTHWAY",
+   "note": "its group"
+  },
+  "split-decision": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "SPLIT DECISION",
+   "note": "its group"
+  },
+  "the-alley": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "THE ALLEY",
+   "note": "its group"
+  },
+  "the-ledges": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "THE LEDGES",
+   "note": "its group"
+  },
+  "zip-trail": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "ZIP TRAIL",
+   "note": "its group"
+  },
+  "artist-falls": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "ARTIST FALLS",
+   "note": "its group"
+  },
+  "east-branch": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "EAST BRANCH",
+   "note": "its group"
+  },
+  "east-slope": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "EAST SLOPE",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "gibson": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "GIBSON",
+   "note": "its group"
+  },
+  "gibson-chutes-glades": {
+   "polylines": [
+    37,
+    38,
+    39,
+    40
+   ],
+   "confidence": "high",
+   "mapName": "GIBSON CHUTES GLADES",
+   "note": "its group"
+  },
+  "gibson-pitch": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "GIBSON PITCH",
+   "note": "its group"
+  },
+  "jimmys-run": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "JIMMY'S RUN",
+   "note": "its group"
+  },
+  "koessler": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "KOESSLER",
+   "note": "its group"
+  },
+  "lower-east-slope": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "LOWER EAST SLOPE",
+   "note": "its group"
+  },
+  "lower-gibson": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GIBSON",
+   "note": "its group"
+  },
+  "lower-koessler": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "LOWER KOESSLER",
+   "note": "its group"
+  },
+  "lower-schneider": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SCHNEIDER",
+   "note": "its group"
+  },
+  "lower-tommys-trail": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TOMMY'S TRAIL",
+   "note": "its group"
+  },
+  "redline-glade": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "REDLINE GLADE",
+   "note": "its group"
+  },
+  "schneider": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SCHNEIDER",
+   "note": "its group"
+  },
+  "the-38-terrain-park": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "THE 38 TERRAIN PARK",
+   "note": "its group"
+  },
+  "triple-shot": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE SHOT",
+   "note": "its group"
+  },
+  "upper-tommys-trail": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "UPPER TOMMY'S TRAIL",
+   "note": "its group"
+  },
+  "beech-glades": {
+   "noLine": true,
+   "label": [
+    63.08,
+    66.67
+   ],
+   "confidence": "high"
+  },
+  "lower-beginners-luck": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BEGINNER'S LUCK",
+   "note": "its group"
+  },
+  "lucky-pitch": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "LUCKY PITCH",
+   "note": "its group"
+  },
+  "outta-luck": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "OUTTA LUCK",
+   "note": "its group"
+  },
+  "reeds-progression-park": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "REED'S PROGRESSION PARK",
+   "note": "its group"
+  },
+  "roundabout-glade": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "ROUNDABOUT GLADE",
+   "note": "its group"
+  },
+  "snow-train": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "SNOW TRAIN",
+   "note": "its group"
+  },
+  "south-slope": {
+   "polylines": [
+    48,
+    49
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH SLOPE",
+   "note": "its group"
+  },
+  "stemboggen-glades": {
+   "noLine": true,
+   "label": [
+    51.1,
+    58.87
+   ],
+   "confidence": "high"
+  },
+  "tschols-terrain-garden": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "TSCHOL'S TERRAIN GARDEN",
+   "note": "its group"
+  },
+  "upper-beginners-luck": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BEGINNER'S LUCK",
+   "note": "its group"
+  },
+  "c-mores-return": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "C-MORE'S RETURN",
+   "note": "its group"
+  },
+  "chinstrap": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "CHINSTRAP",
+   "note": "its group"
+  },
+  "emperor": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "EMPEROR",
+   "note": "its group"
+  },
+  "gentoo": {
+   "polylines": [
+    61,
+    62
+   ],
+   "confidence": "high",
+   "mapName": "GENTOO",
+   "note": "its group"
+  },
+  "macaroni": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "MACARONI",
+   "note": "its group"
+  },
+  "rockhopper": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "ROCKHOPPER",
+   "note": "its group"
+  }
+ }
+}

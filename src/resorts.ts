@@ -119,6 +119,8 @@ export const RESORTS: ResortEntry[] = [
   oneMap('hunter', 'Hunter Mountain', 'New York', () => import('./data/resorts/hunter/trails'), () => import('./data/resorts/hunter/trailPaths.json')),
   oneMap('attitash', 'Attitash', 'New Hampshire', () => import('./data/resorts/attitash/trails'), () => import('./data/resorts/attitash/trailPaths.json'),
     ['Attitash Mountain', 'Bear Peak', 'Bartlett', 'North Conway', 'Mount Washington Valley', 'NH']),
+  oneMap('cranmore', 'Cranmore', 'New Hampshire', () => import('./data/resorts/cranmore/trails'), () => import('./data/resorts/cranmore/trailPaths.json'),
+    ['Cranmore Mountain Resort', 'Mount Cranmore', 'North Conway', 'Skimobile', 'Meister Hut', 'White Mountains', 'NH']),
   oneMap('gunstock', 'Gunstock', 'New Hampshire', () => import('./data/resorts/gunstock/trails'), () => import('./data/resorts/gunstock/trailPaths.json'),
     ['Gunstock Mountain Resort', 'Gilford', 'Laconia', 'Lakes Region', 'Lake Winnipesaukee', 'Belknap', 'Panorama', 'NH']),
   oneMap('mount-sunapee', 'Mount Sunapee', 'New Hampshire', () => import('./data/resorts/mount-sunapee/trails'), () => import('./data/resorts/mount-sunapee/trailPaths.json'),

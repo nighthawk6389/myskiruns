@@ -156,6 +156,21 @@ const RESORT_ADS = {
     negatives: ['alpine slide', 'mountain coaster', 'water park', 'hiking', 'hike', 'biking', 'bike', 'summer', 'wedding', 'mountain village', 'condo', 'timeshare',
       'lift tickets', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'season pass'],
   },
+  cranmore: {
+    short: 'Cranmore',
+    path: 'Cranmore',
+    area: 'Skimobile & Schneider Lifts',
+    names: ['cranmore', 'cranmore mountain', 'cranmore mountain resort', 'mount cranmore'],
+    keywords: [
+      ['cranmore ski runs', 'phrase'],
+      ['cranmore nh skiing', 'phrase'],
+      ['north conway ski trails', 'phrase'],
+    ],
+    // the tubing, the adventure park and its coaster, the slopeside homes; the villages, schools and the steam railway of the same name in Britain
+    negatives: ['tubing', 'mountain coaster', 'adventure park', 'giant swing', 'zipline', 'fitness', 'tennis', 'condo', 'condos', 'real estate', 'lodging',
+      'hotel', 'hiking', 'hike', 'bike', 'biking', 'summer', 'wedding', 'hill climb', 'somerset', 'railway', 'solihull', 'surrey', 'school', 'belfast',
+      'jobs', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass'],
+  },
   'mount-sunapee': {
     short: 'Mount Sunapee',
     path: 'Mt-Sunapee',

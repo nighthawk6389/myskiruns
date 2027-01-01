@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twenty-two resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twenty-three resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twenty-two resorts settled, so the next ones come out alike:
+What the one hundred and twenty-three resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -742,6 +742,7 @@ give the same.
 | [Hunter Mountain](#hunter-mountain) | PDF strokes and text | `pdf_resort.py` | `regen.sh` | a PDF of strokes and text |
 | [Wildcat Mountain](#wildcat-mountain) | older export's strokes and text | `pdf_resort.py`, one line for several runs | `regen.sh` | an older export on this season's image |
 | [Attitash](#attitash) | this season's map a flat image (4990 px on the CDN); a 2023-24 web export with every line a stroke, names outlined | the strokes laid on the image, the few new lines traced; Apex's `join_names.py` | `lines.py`, `names.py`, `prepare.py` | an older export with strokes but no text |
+| [Cranmore](#cranmore) | one flat PNG of 1368 px, lines 3 px wide in flat inks, broken at every name; an older PDF with strokes that no longer fit | Monarch's: `ink_lines.py` on a doubled copy, then `join_names.py` | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | the painting can register exactly while its lines have moved: check the ink |
 | [Sunday River](#sunday-river) | PDF strokes, glyph names, insets | `pdf_resort.py` | `regen.sh` | glyph names, insets at other scales |
 | [Sugarloaf](#sugarloaf) | this season's PDF flattened; last season's strokes, glyph names, key circles, raster inset | `pdf_resort.py` | `regen.sh` | numbered key circles |
 | [Smugglers' Notch](#smugglers-notch) | glyph names on label boxes, leader lines | `pdf_resort.py` | `regen.sh` | label boxes and leaders |
@@ -1180,6 +1181,33 @@ and text** (`resort.py`, `decisions.py`, `header.txt`, `regen.sh`, all run by `p
   4 pt, preferring the symbol's colour; a piece from one name's text to the next name's symbol belongs to the first;
   then continuations. 127 of 129 pieces named so; 2 settled on crops; 66 stretches through the names.
 - **Checked:** crops, symbol audit; hover 202/202.
+
+## Cranmore
+
+68 trails (10 glades) · New Hampshire · one map · areas: the lift each run is skied from, since the resort lists its trails by difficulty alone ·
+`tools/trailmap/resorts/cranmore/`.
+
+- **Source:** the 2026-27 map on cranmore.com/trail-map (plain curl), a PNG of 1368 × 1296 px, shown as it is; skimap.org 49286 is the same file. Older ones
+  there: 25334 (2023-24, a PDF with every line a stroke), 30370 (2024), 24444 (2022).
+- **Tried first: the 2023-24 PDF's strokes on this image (Attitash's way).** The painting registers to 0.17 px, but the lines don't: this season's were drawn
+  again, up to 4 px from the old ones and not all alike, so no one fit put more than two thirds of them on the ink. Check the lines, not only the painting.
+- **Lines (`lines.py`):** Monarch's method: `ink_lines.py` on a copy twice the size, in blue, green and black. The ends are made straight, since the
+  skeleton leans into a stroke's corner there, and followed as far as the ink goes, or to the next line (`straightened`); eleven short pieces and the four
+  orange parks are given by hand and centred on their ink.
+- **Joined (`names.py`, `join_names.py`):** numbered tiles. Where one of the map's yellow suns covers a line's end, the end is the old PDF's.
+- **Whose line:** the one blue stroke on the right side is Lower East Slope's down to Lower Schneider's end and Upper Tommy's Trail's below, as in
+  OpenStreetMap. The green line from the foot of Upper Beginner's Luck is Outta Luck's top. Hurricane, North Conway and Split Decision start side by side at the
+  top of the Lookout Triple.
+- **A name on an open slope, no line:** K-Connector, K1, East Branch, Southway, Quick Way, Lower Tommy's Trail and Rockhopper: the stretch along the name.
+- **Gibson Chutes Glades:** one name and four numbered openings: a line down the middle of each. **Markers:** the seven other glades without a line, Beginner
+  Basin and Gentoo Lane.
+- **Left out:** the purple dashes, uphill routes (Mountain Road is one); Race Finish, a place.
+- **Names and ratings:** the map's, with Easy St. written out. The report has Quickway, Red Line Glade and Gibson Chutes, and leaves K1 out. Names without a
+  symbol are rated by their letters' colour; Gentoo Lane, in black letters, by the report.
+- **Truth:** the snow report (`report.json`, by `trail_report.py`) has 67 trails, all on the map, with the same rating wherever it gives one.
+- **Heights:** the ground at the top of each lift (`lift_tops.py`).
+- **Checked:** every overlay on zoomed views of the whole map; `ink_check.py`: only the four chutes, which the map doesn't draw, lie off their ink, and no line's ink
+  is without a run; hover 188/188; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Attitash
 

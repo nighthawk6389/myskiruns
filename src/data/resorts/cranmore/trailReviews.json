@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "beginner-basin": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A learning area, with no line drawn: marker at its symbol",
+   "at": "2027-01-01T14:19:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    22.88,
+    77.47
+   ]
+  },
+  "gentoo-lane": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A learning area, with no line drawn: marker at its name",
+   "at": "2027-01-01T14:19:21.000Z",
+   "by": "claude",
+   "labelAt": [
+    38.08,
+    79.4
+   ]
+  }
+ }
+}
