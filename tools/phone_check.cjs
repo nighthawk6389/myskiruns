@@ -118,6 +118,24 @@ async function trip(browser, size) {
   await page.getByRole('checkbox', { name: /^Skied .* this trip$/ }).first().tap();
   const made = await page.evaluate(() => JSON.parse(localStorage.getItem('myskiruns.trips')).trips[0]);
   ok(`${size[0]}: and so is one started by marking a run`, made.name === 'Vail · Jan 1, 2027' && made.startDate === '2027-01-01', `${made.name}, ${made.startDate}`);
+
+  // the trip's name in the header is whole, and the list under it opens from anywhere on it
+  const trips = page.getByRole('combobox', { name: 'Current trip' });
+  for (const name of [made.name, 'Presidents Day weekend', 'Spring break with the cousins']) {
+    await page.getByRole('button', { name: 'Trip options' }).tap();
+    await page.getByRole('menuitem', { name: 'Rename trip' }).tap();
+    await page.getByRole('textbox', { name: 'Trip name' }).fill(name);
+    await page.getByRole('button', { name: 'Save' }).tap();
+    const t = await trips.evaluate((e) => {
+      const [shown, r] = [e.nextElementSibling, e.getBoundingClientRect()];
+      const text = shown.firstElementChild;
+      const at = (x, y) => document.elementFromPoint(x, y) === e;
+      return { text: text.textContent, cut: text.scrollHeight > text.clientHeight + 1 || text.scrollWidth > text.clientWidth, tall: Math.round(r.height), open: at(r.left + 6, r.top + 6) && at(r.right - 6, r.bottom - 6), list: e.selectedOptions[0].textContent };
+    });
+    ok(`${size[0]}: the header shows all of "${name}"`, t.text === name && !t.cut && t.tall >= 44 && t.tall <= 46, `${t.tall}px tall`);
+    ok(`${size[0]}: its list opens from anywhere on it, with the trails`, t.open && t.list === `${name} · 1 trail`, t.list);
+  }
+  await page.shot('3-trip-name');
   await page.context().close();
 }
 

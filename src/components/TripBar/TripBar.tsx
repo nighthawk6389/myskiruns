@@ -19,9 +19,9 @@ interface TripBarProps {
   onSummary: () => void;
 }
 
-function tripLabel(t: Trip) {
+function trailCount(t: Trip) {
   const trails = new Set(t.runs.map((r) => r.trailId)).size;
-  return `${t.name} · ${trails} trail${trails === 1 ? '' : 's'}`;
+  return `${trails} trail${trails === 1 ? '' : 's'}`;
 }
 
 export function TripBar({ resortName, trips, activeTrip, onSelect, onCreate, onUpdate, onDelete, onExport, onImport, onSummary }: TripBarProps) {
@@ -107,19 +107,26 @@ export function TripBar({ resortName, trips, activeTrip, onSelect, onCreate, onU
   return (
     <div className={styles.bar}>
       {trips.length ? (
-        <select
-          id="trip-select"
-          className={styles.select}
-          value={activeTrip?.id ?? ''}
-          onChange={(e) => onSelect(e.target.value)}
-          aria-label="Current trip"
-        >
-          {[...trips]
-            .sort((a, b) => b.startDate.localeCompare(a.startDate))
-            .map((t) => (
-              <option key={t.id} value={t.id}>{tripLabel(t)}</option>
-            ))}
-        </select>
+        // a select can't wrap its text, and a phone cut long names off: it lies unseen over the name, which can
+        <span className={styles.picker}>
+          <select
+            id="trip-select"
+            value={activeTrip?.id ?? ''}
+            onChange={(e) => onSelect(e.target.value)}
+            aria-label="Current trip"
+          >
+            {[...trips]
+              .sort((a, b) => b.startDate.localeCompare(a.startDate))
+              .map((t) => (
+                <option key={t.id} value={t.id}>{`${t.name} · ${trailCount(t)}`}</option>
+              ))}
+          </select>
+          <span className={styles.shown} aria-hidden="true">
+            <span className={styles.tripName}>{activeTrip?.name ?? 'Choose a trip'}</span>
+            {activeTrip && <span className={styles.count}>· {trailCount(activeTrip)}</span>}
+            <span className={styles.chevron}>▾</span>
+          </span>
+        </span>
       ) : (
         <span className={styles.hint}>No trip yet</span>
       )}

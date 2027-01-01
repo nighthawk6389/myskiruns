@@ -5,7 +5,7 @@
   flex-wrap: wrap;
 }
 
-.select,
+.shown,
 .input {
   padding: 6px 10px;
   border-radius: 6px;
@@ -14,6 +14,51 @@
   color: var(--text-primary);
   font-size: 14px;
   max-width: 280px;
+}
+
+.picker {
+  position: relative;
+  display: flex;
+  min-width: 0;
+}
+
+.picker select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  /* under 16px an iPhone zooms the page in when it opens */
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.picker select:focus-visible + .shown {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.shown {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tripName {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.count {
+  flex: none;
+}
+
+.chevron {
+  flex: none;
+  color: var(--text-secondary);
+  font-size: 14px;
 }
 
 .button,
@@ -100,11 +145,31 @@
     flex-wrap: nowrap;
   }
 
-  .select {
+  .picker {
     flex: 1;
-    min-width: 0;
+  }
+
+  .shown {
+    width: 100%;
     max-width: none;
-    text-overflow: ellipsis;
+    padding-block: 3px;
+  }
+
+  /* the whole name, on two lines if it needs them: the list still gives each trip's trails */
+  .tripName {
+    flex: 1;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    font-size: 15px;
+    line-height: 1.2;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
+  .count {
+    display: none;
   }
 
   .hint {
@@ -112,7 +177,7 @@
     min-width: 0;
   }
 
-  .select,
+  .shown,
   .input,
   .button,
   .primary {

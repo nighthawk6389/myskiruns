@@ -64,6 +64,23 @@ async function run(browser, device) {
   const clash = tags.some((a, i) => tags.some((b, j) => i < j && a[1] < b[2] && b[1] < a[2] && a[3] < b[4] && b[3] < a[4]));
   is('the run names on the picture are whole and apart', tags.length >= 3 && !clash && tags.every((t) => t[1] >= 0 && t[2] <= width), tags.map((t) => t[0]).join(', '));
 
+  // everything but the picture starts at one edge, on the widest screens too, and no line of a heading is one word alone
+  for (const w of device === 'phone' ? [360, 390] : [1280, 1440, 1920, 2560]) {
+    await page.setViewportSize({ ...DEVICES[device].viewport, width: w });
+    const { edges, last } = await page.evaluate(() => {
+      const left = (e) => Math.round(e.getBoundingClientRect().left);
+      const h2 = document.querySelector('h2');
+      const words = [...h2.firstChild.data.matchAll(/\S+/g)].map((m) => { const r = document.createRange(); r.setStart(h2.firstChild, m.index); r.setEnd(h2.firstChild, m.index + m[0].length); return Math.round(r.getBoundingClientRect().top); });
+      return {
+        edges: [document.querySelector('header').firstElementChild, document.querySelector('h1'), document.querySelector('input[role=combobox]'), h2, document.querySelector('main li a') ?? document.querySelector('li a'), document.querySelector('footer').firstElementChild].map(left),
+        last: words.filter((t) => t === words.at(-1)).length,
+      };
+    });
+    is(`at ${w}px everything starts at one edge`, new Set(edges).size === 1, edges.join(', '));
+    is(`at ${w}px "Start with a mountain you know" ends on more than one word`, last > 1, `${last}`);
+  }
+  await page.setViewportSize(DEVICES[device].viewport);
+
   // the search: open on a click, closed by Escape and a click outside
   const list = page.getByRole('listbox', { name: 'Resorts' });
   await box(page).click();
