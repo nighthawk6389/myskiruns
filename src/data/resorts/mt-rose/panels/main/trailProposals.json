@@ -1,0 +1,567 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bullwhip": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "BULLWHIP",
+   "note": "its group"
+  },
+  "express": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "EXPRESS",
+   "note": "its group"
+  },
+  "gregs-gamble": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "GREG'S GAMBLE",
+   "note": "its group"
+  },
+  "jetta": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "JETTA",
+   "note": "its group"
+  },
+  "kit-carson-traverse": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "KIT CARSON TRAVERSE",
+   "note": "its group"
+  },
+  "mineshaft": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "MINESHAFT",
+   "note": "its group"
+  },
+  "northwest-passage": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "NORTHWEST PASSAGE",
+   "note": "its group"
+  },
+  "ponderosa": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "PONDEROSA",
+   "note": "its group"
+  },
+  "pondo": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "PONDO",
+   "note": "its group"
+  },
+  "ramseys": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "RAMSEY'S",
+   "note": "its group"
+  },
+  "show-off": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "SHOW OFF",
+   "note": "its group"
+  },
+  "silver-dollar": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SILVER DOLLAR",
+   "note": "its group"
+  },
+  "six-gun": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SIX GUN",
+   "note": "its group"
+  },
+  "tahoe-vista": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "TAHOE VISTA",
+   "note": "its group"
+  },
+  "upper-northwest": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "UPPER NORTHWEST",
+   "note": "its group"
+  },
+  "waterfall": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "WATERFALL",
+   "note": "its group"
+  },
+  "wild-card": {
+   "polylines": [
+    0,
+    1
+   ],
+   "confidence": "high",
+   "mapName": "WILD CARD",
+   "note": "its group"
+  },
+  "beehive": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "BEEHIVE",
+   "note": "its group"
+  },
+  "cardiac-ridge": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "CARDIAC RIDGE",
+   "note": "its group"
+  },
+  "chaos": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "CHAOS",
+   "note": "its group"
+  },
+  "charge": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "CHARGE",
+   "note": "its group"
+  },
+  "cutthroat": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "CUTTHROAT",
+   "note": "its group"
+  },
+  "detonator": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "DETONATOR",
+   "note": "its group"
+  },
+  "el-cap": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "EL CAP",
+   "note": "its group"
+  },
+  "fuse": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "FUSE",
+   "note": "its group"
+  },
+  "hornets-nest": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "HORNET'S NEST",
+   "note": "its group"
+  },
+  "jackpot": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "JACKPOT",
+   "note": "its group"
+  },
+  "lowball": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "LOWBALL",
+   "note": "its group"
+  },
+  "miller-time": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "MILLER TIME",
+   "note": "its group"
+  },
+  "nightmare": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "NIGHTMARE",
+   "note": "its group"
+  },
+  "ore-cart": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "ORE CART",
+   "note": "its group"
+  },
+  "saddle": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SADDLE",
+   "note": "its group"
+  },
+  "tailings": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "TAILINGS",
+   "note": "its group"
+  },
+  "yellow-jacket": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "YELLOW JACKET",
+   "note": "its group"
+  },
+  "badlands": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "BADLANDS",
+   "note": "its group"
+  },
+  "big-bonanza": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BIG BONANZA",
+   "note": "its group"
+  },
+  "bruces": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "BRUCE'S",
+   "note": "its group"
+  },
+  "gold-run": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "GOLD RUN",
+   "note": "its group"
+  },
+  "high-traverse": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "HIGH TRAVERSE",
+   "note": "its group"
+  },
+  "little-red-glade": {
+   "noLine": true,
+   "label": [
+    25.34,
+    36.89
+   ],
+   "confidence": "high"
+  },
+  "log-flume": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "LOG FLUME",
+   "note": "its group"
+  },
+  "macho-bowl": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "MACHO BOWL",
+   "note": "its group"
+  },
+  "olympic-trees": {
+   "noLine": true,
+   "label": [
+    33.39,
+    29.04
+   ],
+   "confidence": "high"
+  },
+  "washoe-zephyr": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "WASHOE ZEPHYR",
+   "note": "its group"
+  },
+  "aidas": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "AIDA'S",
+   "note": "its group"
+  },
+  "around-the-world": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "AROUND THE WORLD",
+   "note": "its group"
+  },
+  "bunker": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "BUNKER",
+   "note": "its group"
+  },
+  "kit-carson-bowl": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "KIT CARSON BOWL",
+   "note": "its group"
+  },
+  "lakeside": {
+   "polylines": [
+    18,
+    19
+   ],
+   "confidence": "high",
+   "mapName": "LAKESIDE",
+   "note": "its group"
+  },
+  "lariat": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "LARIAT",
+   "note": "its group"
+  },
+  "lone-tree": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "LONE TREE",
+   "note": "its group"
+  },
+  "pony-express": {
+   "noLine": true,
+   "label": [
+    82.89,
+    36.22
+   ],
+   "confidence": "high"
+  },
+  "powder-ridge": {
+   "noLine": true,
+   "label": [
+    82.36,
+    38.69
+   ],
+   "confidence": "high"
+  },
+  "sunset": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "its group"
+  },
+  "bronco": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "BRONCO",
+   "note": "its group"
+  },
+  "buckboard": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "BUCKBOARD",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "galena": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "GALENA",
+   "note": "its group"
+  },
+  "mustang": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "MUSTANG",
+   "note": "its group"
+  },
+  "north-rim": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "NORTH RIM",
+   "note": "its group"
+  },
+  "old-school": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "OLD SCHOOL",
+   "note": "its group"
+  },
+  "relay": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "RELAY",
+   "note": "its group"
+  },
+  "broomstick": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "BROOMSTICK",
+   "note": "its group"
+  },
+  "dragons-tail": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "DRAGON'S TAIL",
+   "note": "its group"
+  },
+  "magic-potion": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "MAGIC POTION",
+   "note": "its group"
+  },
+  "merlin": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "MERLIN",
+   "note": "its group"
+  },
+  "mystic": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "MYSTIC",
+   "note": "its group"
+  },
+  "spellbound": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "SPELLBOUND",
+   "note": "its group"
+  },
+  "warlock": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "WARLOCK",
+   "note": "its group"
+  },
+  "witches-brew": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "WITCHES BREW",
+   "note": "its group"
+  }
+ }
+}

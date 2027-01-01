@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and nine resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and ten resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and nine resorts settled, so the next ones come out alike:
+What the one hundred and ten resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -836,6 +836,7 @@ give the same.
 | [Mont-Sainte-Anne](#mont-sainte-anne) | two PDFs, one of them with a plan of the summit: strokes, names as text; the resort's report | `prepare.py` names each line by the letters lying on it (`ON`), the few printed off theirs by a point on it (`BESIDE`); `check_lines.py` | `regen.sh` | lines that run on whole under their names, no numbers in the symbols |
 | [Bromont](#bromont) | one PDF of two paintings and a summit inset: strokes, names as text, every run numbered in its symbol and in a key; the resort's report | `prepare.py` reads the white numbers in the symbols, `GROUPED`, `ON_CIRCLE`, `MATCH_ENDS`; pointed names kept to check the numbers (`check_lines.py`) | `regen.sh` | runs numbered in their symbols, their names in gaps of their lines or at the end of a pointer |
 | [Mont Orford](#mont-orford) | a JPEG of 1440 px; the 2021-22 PDF of the same drawing: strokes, names as text, runs numbered in their symbols; the resort's own list by number | the old page edited as a PDF into this season's map and rendered sharp; strokes read on numbered tiles, joined through the names | `painting.py`, `lines.py`, `names.py`, `check_lines.py` (`OFF`, `LIST`) | a small picture of this season whose older PDF is the same drawing in vectors |
+| [Mt. Rose](#mt-rose) | three maps, the newest edition of each a small picture; an older vector PDF of each: strokes broken at every name for the easier runs, only a symbol and a name for the black ones | the PDFs' pages with the newer pictures' pixels where they differ; strokes read on numbered tiles, slopes read down their middles | `painting.py` (`changed`), `lines.py`, `names.py`, `check_lines.py` (`CROSS`) | a map in several drawings with old PDFs, half its runs without a line |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
 
 ## Killington
@@ -4453,6 +4454,30 @@ map's seven sides, the columns of its key · `tools/trailmap/resorts/bromont/`.
   black, blue on the map) and spells six otherwise, such as Jean-d'Avignon: the map's stay. The glades are the list's.
 - **Heights:** the three summits' as the 2021-22 map prints them.
 - **Checked:** every overlay on close-ups, `check_lines.py`; hover 191/191; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Mt. Rose
+
+82 trails (7 glades, 2 terrain parks) · Nevada · three maps: the whole mountain (70 runs), Slide Bowl (39), the beginner terrain (30) · areas: its lifts with runs (Northwest Express, Lakeview Express,
+Galena, Wizard) and the two bowls' names (The Chutes, Slide Bowl) · `tools/trailmap/resorts/mt-rose/`.
+
+- **Source:** skimap.org's archive (area 358; plain curl, SHA-256s checked): skirose.com is behind a bot check and was left alone. The newest edition of each map is a picture 1264 to 2000 px wide (main
+  34810, 2025-26; Slide Bowl 28588, 2023-24; beginner 40153, 2025-26). An earlier PDF of each has the same drawing in vectors: 29808 (2024-25), 21258 (2020-21), 22744 (2022-23).
+- **The app's images** are the PDFs' pages rendered sharp, and where the newer picture differs, that picture's own pixels (`painting.py`): 5.3, 7.7 and 2.9% of the three. The two are registered to 0.08 to
+  0.22 pt (`ON_PAGE`). A name that moved a little is taken whole, or both copies show.
+- **Lines:** 57, 19 and 40 strokes, broken at every name (`lines.py`); one of them, the start of Lakeside, is drawn as its outline (`OUTLINED`). Numbered on tiles (`line_tiles.py`), read run by run
+  (`names.py`), joined through the letters (`join_names.py`). All are named but the beginner map's green line from Dragon's Tail off the page's right edge (`UNNAMED`).
+- **Slopes:** most black runs and every chute have a symbol and a name and no line: points read down the middle of the white strip the symbol stands in, on grid crops of the bare
+  painting, smoothed by `slope_trace.py` (39 runs on the main map, 24 on Slide Bowl's, 10 on the beginner one).
+- **Where a slope starts and ends,** when the painting leaves it open, is OpenStreetMap's. Wild Card is printed twice, over the back of the top: dashes with an arrow, and a symbol farther on in a strip
+  between the trees. The 2019 map (15659) has that symbol higher in the same strip, which settled it.
+- **Badlands** on the Slide Bowl map is drawn a little lower in the newer picture than in the PDF: read there.
+- **No symbol:** Climax Bowl, and Macho Bowl on the Slide Bowl map: black (Macho Bowl's on the main map; Climax Bowl as the slopes beside it and OpenStreetMap). The glades black, but Pony Express green,
+  OpenStreetMap's rating, as the runs on both sides of it are.
+- **Slide Bowl** is the name of the whole bowl with a blue square at each end: the stretch along them. The Chutes is an area, not a run.
+- **Heights:** the maps print none: the ground at the top of each lift (`lift_tops.py`), The Chutes' where El Cap starts.
+- **Truth:** no trail list could be read. OpenStreetMap's 74 names here agree but for Hollywood and Playground, which the maps don't print, and its ratings agree on every run with a symbol. Sky Tavern's
+  runs, a hill of its own across the road, lie in the same box (`SKY_TAVERN` in `check_lines.py`).
+- **Checked:** every overlay on close-ups of the three maps, `check_lines.py` (its KINKs are Bonanza Traverse's switchbacks); hover 399/399; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Gore
 

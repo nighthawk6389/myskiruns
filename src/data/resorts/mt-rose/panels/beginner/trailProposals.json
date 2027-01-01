@@ -1,0 +1,245 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "gregs-gamble": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "GREG'S GAMBLE",
+   "note": "its group"
+  },
+  "mineshaft": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "MINESHAFT",
+   "note": "its group"
+  },
+  "northwest-passage": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "NORTHWEST PASSAGE",
+   "note": "its group"
+  },
+  "ponderosa": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "PONDEROSA",
+   "note": "its group"
+  },
+  "pondo": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "PONDO",
+   "note": "its group"
+  },
+  "ramseys": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "RAMSEY'S",
+   "note": "its group"
+  },
+  "six-gun": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "SIX GUN",
+   "note": "its group"
+  },
+  "waterfall": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "WATERFALL",
+   "note": "its group"
+  },
+  "aidas": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "AIDA'S",
+   "note": "its group"
+  },
+  "around-the-world": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "AROUND THE WORLD",
+   "note": "its group"
+  },
+  "kit-carson-bowl": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "KIT CARSON BOWL",
+   "note": "its group"
+  },
+  "lariat": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "LARIAT",
+   "note": "its group"
+  },
+  "lone-tree": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "LONE TREE",
+   "note": "its group"
+  },
+  "sunset": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "its group"
+  },
+  "bronco": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BRONCO",
+   "note": "its group"
+  },
+  "buckboard": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "BUCKBOARD",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "galena": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "GALENA",
+   "note": "its group"
+  },
+  "mustang": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "MUSTANG",
+   "note": "its group"
+  },
+  "north-rim": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "NORTH RIM",
+   "note": "its group"
+  },
+  "old-school": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "OLD SCHOOL",
+   "note": "its group"
+  },
+  "relay": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "RELAY",
+   "note": "its group"
+  },
+  "broomstick": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BROOMSTICK",
+   "note": "its group"
+  },
+  "dragons-tail": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "DRAGON'S TAIL",
+   "note": "its group"
+  },
+  "magic-potion": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MAGIC POTION",
+   "note": "its group"
+  },
+  "merlin": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "MERLIN",
+   "note": "its group"
+  },
+  "mystic": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "MYSTIC",
+   "note": "its group"
+  },
+  "spellbound": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SPELLBOUND",
+   "note": "its group"
+  },
+  "warlock": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "WARLOCK",
+   "note": "its group"
+  },
+  "witches-brew": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "WITCHES BREW",
+   "note": "its group"
+  }
+ }
+}

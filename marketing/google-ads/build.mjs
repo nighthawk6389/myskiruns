@@ -589,6 +589,20 @@ const RESORT_ADS = {
     negatives: ['truck', 'ram', 'dealer', 'cars', 'apartments', 'homes for sale', 'mountain bike', 'tubing', 'hiking', 'summer',
       'fishing', 'camping', 'cabin', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'mt-rose': {
+    short: 'Mt. Rose',
+    path: 'Mt-Rose',
+    area: 'The Chutes to Slide Bowl',
+    // bare "mt rose" is also the wilderness, the summit trail and a neighborhood and school in Reno
+    names: ['mt rose ski tahoe', 'mt rose ski resort', 'mount rose ski resort', 'mt rose ski area'],
+    keywords: [
+      ['mt rose ski map', 'phrase'],
+      ['mt rose chutes map', 'phrase'],
+    ],
+    negatives: ['wilderness', 'summit trail', 'trailhead', 'hike', 'hiking', 'waterfall', 'elementary', 'middle school', 'school', 'junction', 'highway',
+      'road conditions', 'campground', 'camping', 'weather', 'snow report', 'snotel', 'webcam', 'lift tickets', 'season pass', 'jobs', 'homes for sale',
+      'real estate', 'hotel'],
+  },
   homewood: {
     short: 'Homewood',
     path: 'Homewood',

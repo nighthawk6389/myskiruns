@@ -1,0 +1,11 @@
+// Mt. Rose Ski Tahoe (Nevada), from its three trail maps: the whole mountain and the
+// beginner terrain as their 2025-26 editions have them, the Slide Bowl side as its
+// 2023-24 one. Their lines, names and symbols are vectors in an earlier PDF of each
+// drawing (skimap.org). The easier runs are drawn lines; most black and double-black
+// ones, The Chutes among them, have only a symbol and a name, and their overlay runs
+// down the middle of the painted slope. Names are as the maps print them. Ratings are
+// the printed symbols: a circle easiest, a square more difficult, a diamond advanced,
+// two diamonds expert. Climax Bowl prints no symbol: black, as the slopes beside it.
+// The seven glades have a name only. The two terrain parks, orange on the map, are
+// shown blue. Areas are the lifts that serve the runs, with Slide Bowl and The
+// Chutes; their tops the ground there. x/y/baseY/width are unused layout fields.

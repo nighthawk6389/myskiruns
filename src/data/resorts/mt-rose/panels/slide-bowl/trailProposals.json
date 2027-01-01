@@ -1,0 +1,318 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "main-lodge-return": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "MAIN LODGE RETURN",
+   "note": "its group"
+  },
+  "silver-dollar": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SILVER DOLLAR",
+   "note": "its group"
+  },
+  "wild-card": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "WILD CARD",
+   "note": "its group"
+  },
+  "beehive": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "BEEHIVE",
+   "note": "its group"
+  },
+  "cardiac-ridge": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "CARDIAC RIDGE",
+   "note": "its group"
+  },
+  "chaos": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "CHAOS",
+   "note": "its group"
+  },
+  "charge": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "CHARGE",
+   "note": "its group"
+  },
+  "cutthroat": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "CUTTHROAT",
+   "note": "its group"
+  },
+  "detonator": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "DETONATOR",
+   "note": "its group"
+  },
+  "el-cap": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "EL CAP",
+   "note": "its group"
+  },
+  "fuse": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "FUSE",
+   "note": "its group"
+  },
+  "hornets-nest": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "HORNET'S NEST",
+   "note": "its group"
+  },
+  "jackpot": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "JACKPOT",
+   "note": "its group"
+  },
+  "miller-time": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "MILLER TIME",
+   "note": "its group"
+  },
+  "nightmare": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "NIGHTMARE",
+   "note": "its group"
+  },
+  "saddle": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "SADDLE",
+   "note": "its group"
+  },
+  "tailings": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "TAILINGS",
+   "note": "its group"
+  },
+  "yellow-jacket": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "YELLOW JACKET",
+   "note": "its group"
+  },
+  "badlands": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "BADLANDS",
+   "note": "its group"
+  },
+  "big-bonanza": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BIG BONANZA",
+   "note": "its group"
+  },
+  "bonanza-traverse": {
+   "polylines": [
+    1,
+    2
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA TRAVERSE",
+   "note": "its group"
+  },
+  "bruces": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "BRUCE'S",
+   "note": "its group"
+  },
+  "central-pacific": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "CENTRAL PACIFIC",
+   "note": "its group"
+  },
+  "climax-bowl": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "CLIMAX BOWL",
+   "note": "its group"
+  },
+  "comstock-glade": {
+   "noLine": true,
+   "label": [
+    20.02,
+    47.82
+   ],
+   "confidence": "high"
+  },
+  "gold-run": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "GOLD RUN",
+   "note": "its group"
+  },
+  "high-traverse": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "HIGH TRAVERSE",
+   "note": "its group"
+  },
+  "little-red-glade": {
+   "noLine": true,
+   "label": [
+    32.14,
+    55.39
+   ],
+   "confidence": "high"
+  },
+  "log-flume": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LOG FLUME",
+   "note": "its group"
+  },
+  "macho-bowl": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "MACHO BOWL",
+   "note": "its group"
+  },
+  "mine-train": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "MINE TRAIN",
+   "note": "its group"
+  },
+  "olympic-trees": {
+   "noLine": true,
+   "label": [
+    35.16,
+    44.49
+   ],
+   "confidence": "high"
+  },
+  "outlaw": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "OUTLAW",
+   "note": "its group"
+  },
+  "overland-glade": {
+   "noLine": true,
+   "label": [
+    42.19,
+    36.42
+   ],
+   "confidence": "high"
+  },
+  "pioneer-glade": {
+   "noLine": true,
+   "label": [
+    67.88,
+    31.77
+   ],
+   "confidence": "high"
+  },
+  "race-arena": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "RACE ARENA",
+   "note": "its group"
+  },
+  "slide-bowl": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "SLIDE BOWL",
+   "note": "its group"
+  },
+  "sunrise-bowl": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE BOWL",
+   "note": "its group"
+  },
+  "washoe-zephyr": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "WASHOE ZEPHYR",
+   "note": "its group"
+  }
+ }
+}

@@ -199,6 +199,11 @@ export const RESORTS: ResortEntry[] = [
   oneMap('dodge-ridge', 'Dodge Ridge', 'California', () => import('./data/resorts/dodge-ridge/trails'), () => import('./data/resorts/dodge-ridge/trailPaths.json'),
     ['Dodge Ridge Mountain Resort', 'Dodge Ridge Ski Resort', 'Boulder Creek', 'Stanislaus National Forest', 'Pinecrest', 'Sonora', 'Strawberry', 'CA']),
   oneMap('sugar-bowl', 'Sugar Bowl', 'California', () => import('./data/resorts/sugar-bowl/trails'), () => import('./data/resorts/sugar-bowl/trailPaths.json'), ['Sugar Bowl Resort', 'Mt. Judah', 'Mt. Lincoln', 'Mt. Disney', "Crow's Nest", 'Donner Summit', 'Norden', 'Lake Tahoe', 'Truckee']),
+  panels('mt-rose', 'Mt. Rose Ski Tahoe', 'Nevada', () => import('./data/resorts/mt-rose/trails'), [
+    { id: 'main', name: 'Main map', paths: () => import('./data/resorts/mt-rose/panels/main/trailPaths.json') },
+    { id: 'slide-bowl', name: 'Slide Bowl', paths: () => import('./data/resorts/mt-rose/panels/slide-bowl/trailPaths.json') },
+    { id: 'beginner', name: 'Beginner terrain', paths: () => import('./data/resorts/mt-rose/panels/beginner/trailPaths.json') },
+  ], ['Mount Rose', 'Mt Rose', 'Slide Mountain', 'The Chutes', 'Winters Creek', 'Slide Bowl', 'Reno', 'Incline Village', 'Lake Tahoe', 'NV']),
   oneMap('homewood', 'Homewood', 'California', () => import('./data/resorts/homewood/trails'), () => import('./data/resorts/homewood/trailPaths.json'),
     ['Homewood Mountain Resort', 'Ski Homewood', 'Lake Tahoe', 'West Shore', 'Quail Face', 'Ellis Peak', 'Madden Village', 'Tahoma', 'Tahoe City']),
   oneMap('northstar', 'Northstar', 'California', () => import('./data/resorts/northstar/trails'), () => import('./data/resorts/northstar/trailPaths.json'), ['Northstar California', 'Lake Tahoe', 'Truckee']),
