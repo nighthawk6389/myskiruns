@@ -1281,6 +1281,19 @@ const RESORT_ADS = {
     negatives: ['hiking', 'superior hiking trail', 'mountain bike', 'alpine slide', 'snowmobile', 'summer', 'golf', 'lodge',
       'cabin', 'condo', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'welch-village': {
+    short: 'Welch Village',
+    path: 'Welch-Village',
+    area: 'East Slopes to Back Bowl',
+    names: ['welch village', 'welch village ski area', 'welch village mn'],
+    keywords: [
+      ['welch village ski runs', 'phrase'],
+      ['welch village back bowl', 'phrase'],
+    ],
+    // the town of Welch and its river tubing, the grape juice, the summer
+    negatives: ['tubing', 'cannon river', 'grape', 'juice', 'canoe', 'camping', 'campground', 'bike', 'biking', 'hiking', 'summer', 'golf', 'wedding',
+      'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass', 'discount'],
+  },
   'mt-hood-meadows': {
     short: 'Hood Meadows',
     path: 'Mt-Hood-Meadows',
@@ -2096,7 +2109,7 @@ const EAST_SITELINKS = {
   'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak', 'windham', 'belleayre'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
   Michigan: ['mount-bohemia', 'boyne-mountain', 'the-highlands', 'nubs-nob', 'snowriver', 'lutsen'],
-  Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],
+  Minnesota: ['lutsen', 'welch-village', 'mount-bohemia', 'boyne-mountain'],
 };
 const EAST_BEST_KNOWN = ['killington', 'stowe', 'sunday-river', 'sugarloaf', 'okemo', 'sugarbush', 'mont-tremblant'];
 const MAX_EAST_SITELINKS = 6;

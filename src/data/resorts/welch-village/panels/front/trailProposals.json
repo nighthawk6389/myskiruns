@@ -1,0 +1,327 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "annas-alley": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "ANNA'S ALLEY",
+   "note": "its group"
+  },
+  "bakkelyka": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "BAKKELYKA",
+   "note": "its group"
+  },
+  "cedar-fork": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "CEDAR FORK",
+   "note": "its group"
+  },
+  "chicken": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "CHICKEN",
+   "note": "its group"
+  },
+  "coulee": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "COULEE",
+   "note": "its group"
+  },
+  "crosstrail-left": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "CROSSTRAIL LEFT",
+   "note": "its group"
+  },
+  "crosstrail-right": {
+   "polylines": [
+    23,
+    24
+   ],
+   "confidence": "high",
+   "mapName": "CROSSTRAIL RIGHT",
+   "note": "its group"
+  },
+  "fowl-play": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "FOWL PLAY",
+   "note": "its group"
+  },
+  "jon-jon": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "JON JON",
+   "note": "its group"
+  },
+  "lift-face": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "LIFT FACE",
+   "note": "its group"
+  },
+  "long-way-home": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "LONG WAY HOME",
+   "note": "its group"
+  },
+  "lookout": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "LOOKOUT",
+   "note": "its group"
+  },
+  "nannys-knob": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "NANNY'S KNOB",
+   "note": "its group"
+  },
+  "nicolas-nook": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "NICOLA'S NOOK",
+   "note": "its group"
+  },
+  "pauls-trail": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "PAUL'S TRAIL",
+   "note": "its group"
+  },
+  "paulas-party": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "PAULA'S PARTY",
+   "note": "its group"
+  },
+  "sweeny": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "SWEENY",
+   "note": "its group"
+  },
+  "terrain-park": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TERRAIN PARK",
+   "note": "its group"
+  },
+  "triple-r": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE R",
+   "note": "its group"
+  },
+  "twister": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "TWISTER",
+   "note": "its group"
+  },
+  "wild-finale": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "WILD FINALE",
+   "note": "its group"
+  },
+  "amazing-grace": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "AMAZING GRACE",
+   "note": "its group"
+  },
+  "belle-creek-ridge": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BELLE CREEK RIDGE",
+   "note": "its group"
+  },
+  "cannon-ball": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "CANNON BALL",
+   "note": "its group"
+  },
+  "dans-dive": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "DAN'S DIVE",
+   "note": "its group"
+  },
+  "dike-run": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "DIKE RUN",
+   "note": "its group"
+  },
+  "dream-catcher": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "DREAM CATCHER",
+   "note": "its group"
+  },
+  "dream-crossing": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "DREAM CROSSING",
+   "note": "its group"
+  },
+  "duds-dream": {
+   "polylines": [
+    16,
+    17
+   ],
+   "confidence": "high",
+   "mapName": "DUD'S DREAM",
+   "note": "its group"
+  },
+  "harleys-east": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "HARLEY'S EAST",
+   "note": "its group"
+  },
+  "harleys-hollow": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "HARLEY'S HOLLOW",
+   "note": "its group"
+  },
+  "leapin-liz": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "LEAPIN LIZ",
+   "note": "its group"
+  },
+  "marthas-vineyard": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "MARTHA'S VINEYARD",
+   "note": "its group"
+  },
+  "mary-jane": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "MARY JANE",
+   "note": "its group"
+  },
+  "north-cut": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "NORTH CUT",
+   "note": "its group"
+  },
+  "petes-pike": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "PETE'S PIKE",
+   "note": "its group"
+  },
+  "rachels-run": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "RACHEL'S RUN",
+   "note": "its group"
+  },
+  "ski-bob": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "SKI BOB",
+   "note": "its group"
+  },
+  "sunrise-bowl": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SUNRISE BOWL",
+   "note": "its group"
+  },
+  "allies-alley": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ALLIE'S ALLEY",
+   "note": "its group"
+  }
+ }
+}

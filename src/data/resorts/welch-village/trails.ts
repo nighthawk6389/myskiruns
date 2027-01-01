@@ -1,0 +1,67 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Welch Village (Welch, Minnesota), from its 2026-27 trail maps: the front side and the Back Bowl, a panel each.
+// Names and ratings are the maps' own: a green circle, a blue square, a black diamond, two black diamonds, an
+// orange pill for the terrain park. Areas are the three the resort's snow report lists its runs under
+// (report.json), which rates one of them otherwise: North Cut, a black diamond on the map, is blue there.
+// Allie's Alley is on both maps. x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'west', name: 'West Slopes', elevation: 1032, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'east', name: 'East Slopes', elevation: 1029, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'back-bowl', name: 'Back Bowl', elevation: 1031, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'annas-alley', name: "Anna's Alley", difficulty: 'green', peak: 'west' },
+  { id: 'bakkelyka', name: 'Bakkelyka', difficulty: 'black', peak: 'west' },
+  { id: 'cedar-fork', name: 'Cedar Fork', difficulty: 'black', peak: 'west' },
+  { id: 'chicken', name: 'Chicken', difficulty: 'black', peak: 'west' },
+  { id: 'coulee', name: 'Coulee', difficulty: 'blue', peak: 'west' },
+  { id: 'crosstrail-left', name: 'Crosstrail Left', difficulty: 'black', peak: 'west' },
+  { id: 'crosstrail-right', name: 'Crosstrail Right', difficulty: 'black', peak: 'west' },
+  { id: 'fowl-play', name: 'Fowl Play', difficulty: 'green', peak: 'west' },
+  { id: 'jon-jon', name: 'Jon Jon', difficulty: 'black', peak: 'west' },
+  { id: 'lift-face', name: 'Lift Face', difficulty: 'black', peak: 'west' },
+  { id: 'long-way-home', name: 'Long Way Home', difficulty: 'green', peak: 'west' },
+  { id: 'lookout', name: 'Lookout', difficulty: 'blue', peak: 'west' },
+  { id: 'nannys-knob', name: "Nanny's Knob", difficulty: 'green', peak: 'west' },
+  { id: 'nicolas-nook', name: "Nicola's Nook", difficulty: 'blue', peak: 'west' },
+  { id: 'pauls-trail', name: "Paul's Trail", difficulty: 'green', peak: 'west' },
+  { id: 'paulas-party', name: "Paula's Party", difficulty: 'green', peak: 'west' },
+  { id: 'sweeny', name: 'Sweeny', difficulty: 'black', peak: 'west' },
+  { id: 'terrain-park', name: 'Terrain Park', difficulty: 'blue', peak: 'west', isTerrainPark: true },
+  { id: 'triple-r', name: 'Triple R', difficulty: 'blue', peak: 'west' },
+  { id: 'twister', name: 'Twister', difficulty: 'black', peak: 'west' },
+  { id: 'wild-finale', name: 'Wild Finale', difficulty: 'black', peak: 'west' },
+  { id: 'amazing-grace', name: 'Amazing Grace', difficulty: 'green', peak: 'east' },
+  { id: 'belle-creek-ridge', name: 'Belle Creek Ridge', difficulty: 'blue', peak: 'east' },
+  { id: 'cannon-ball', name: 'Cannon Ball', difficulty: 'black', peak: 'east' },
+  { id: 'dans-dive', name: "Dan's Dive", difficulty: 'black', peak: 'east' },
+  { id: 'dike-run', name: 'Dike Run', difficulty: 'blue', peak: 'east' },
+  { id: 'dream-catcher', name: 'Dream Catcher', difficulty: 'blue', peak: 'east' },
+  { id: 'dream-crossing', name: 'Dream Crossing', difficulty: 'black', peak: 'east' },
+  { id: 'duds-dream', name: "Dud's Dream", difficulty: 'black', peak: 'east' },
+  { id: 'harleys-east', name: "Harley's East", difficulty: 'green', peak: 'east' },
+  { id: 'harleys-hollow', name: "Harley's Hollow", difficulty: 'green', peak: 'east' },
+  { id: 'leapin-liz', name: 'Leapin Liz', difficulty: 'blue', peak: 'east' },
+  { id: 'marthas-vineyard', name: "Martha's Vineyard", difficulty: 'green', peak: 'east' },
+  { id: 'mary-jane', name: 'Mary Jane', difficulty: 'green', peak: 'east' },
+  { id: 'north-cut', name: 'North Cut', difficulty: 'black', peak: 'east' },
+  { id: 'petes-pike', name: "Pete's Pike", difficulty: 'black', peak: 'east' },
+  { id: 'rachels-run', name: "Rachel's Run", difficulty: 'blue', peak: 'east' },
+  { id: 'ski-bob', name: 'Ski Bob', difficulty: 'blue', peak: 'east', isTerrainPark: true },
+  { id: 'sunrise-bowl', name: 'Sunrise Bowl', difficulty: 'green', peak: 'east' },
+  { id: 'adams-abyss', name: "Adam's Abyss", difficulty: 'double-black', peak: 'back-bowl' },
+  { id: 'allies-alley', name: "Allie's Alley", difficulty: 'blue', peak: 'back-bowl' },
+  { id: 'and-seven', name: 'And Seven', difficulty: 'black', peak: 'back-bowl' },
+  { id: 'black-forest', name: 'Black Forest', difficulty: 'double-black', peak: 'back-bowl', isGlade: true },
+  { id: 'camryns-cove', name: "Camryn's Cove", difficulty: 'black', peak: 'back-bowl' },
+  { id: 'carters-cliff', name: 'Carters Cliff', difficulty: 'black', peak: 'back-bowl' },
+  { id: 'four-score', name: 'Four Score', difficulty: 'black', peak: 'back-bowl' },
+  { id: 'great-gorge', name: 'Great Gorge', difficulty: 'black', peak: 'back-bowl' },
+  { id: 'great-scott', name: 'Great Scott', difficulty: 'black', peak: 'back-bowl' },
+  { id: 'laurens-ledge', name: "Lauren's Ledge", difficulty: 'double-black', peak: 'back-bowl' },
+  { id: 'lucas-loop', name: 'Lucas Loop', difficulty: 'black', peak: 'back-bowl' },
+  { id: 'masons-basin', name: "Mason's Basin", difficulty: 'black', peak: 'back-bowl' },
+  { id: 'tylers-turn', name: "Tyler's Turn", difficulty: 'black', peak: 'back-bowl' },
+];

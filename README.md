@@ -5,9 +5,9 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-One hundred and thirty-three resorts so far, 14,272 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mad River Glen, Magic Mountain, Mount Snow,
+One hundred and thirty-four resorts so far, 14,324 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mad River Glen, Magic Mountain, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Windham Mountain, Belleayre, Holiday Valley, Greek Peak, Wildcat Mountain, Attitash, Cranmore, Loon Mountain, Bretton Woods, Cannon Mountain, Mount Sunapee, Ragged Mountain, Gunstock, Sunday River,
-Sugarloaf, Saddleback, Snowshoe, Mount Bohemia, Boyne Mountain, The Highlands, Nub's Nob, Snowriver, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
+Sugarloaf, Saddleback, Snowshoe, Mount Bohemia, Boyne Mountain, The Highlands, Nub's Nob, Snowriver, Granite Peak, Lutsen, Welch Village, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Sunlight, Powderhorn, Eldora, Monarch Mountain, Ski Cooper, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Red River, Ski Apache, Sunrise Park, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Bridger Bowl, Red Lodge Mountain, Discovery Ski Area, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Bogus Basin, Pebble Creek, Silver Mountain, Lookout Pass, Palisades Tahoe, Homewood, Sugar Bowl, Donner Ski Ranch, Northstar, Heavenly, Mt. Rose, Kirkwood, Bear Valley, Dodge Ridge, Mammoth Mountain, Big Bear, Mountain High, Mt. Bachelor, Mt.
@@ -121,6 +121,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Snowriver | Michigan | 72 (45 + 27) | 2 | the PDF's own strokes, one page with both mountains on it, a panel each; broken for their names and carried through them; checked against the resort's interactive map | `tools/trailmap/resorts/snowriver/regen.sh` |
 | Granite Peak | Wisconsin | 67 | 1 | the PDF's own strokes, broken for their names and carried through them; checked against the resort's interactive map | `tools/trailmap/resorts/granite-peak/regen.sh` |
 | Lutsen Mountains | Minnesota | 85 (32 + 53) | 2 | two vector PDFs, a painting each: strokes in the runs' colours and names as outlined letters, the runs around the base on both | `tools/trailmap/resorts/lutsen/regen.sh` |
+| Welch Village | Minnesota | 52 (40 + 12) | 2 | the front side's picture from the trail map page and the Back Bowl's from the PDF, both flat: lines found by their ink on copies at two scales (Monarch's way), joined through the names read on numbered tiles | `tools/trailmap/resorts/welch-village/regen.sh` |
 | Vail | Colorado | 194 (173 + 21) | 3 | three raster paintings (no PDF); raster line detection | `tools/trailmap/resorts/vail/regen.sh` |
 | Beaver Creek | Colorado | 168 (148 + 20) | 1 | PDF strokes, outlined names, each run's symbol on its line | `tools/trailmap/resorts/beaver-creek/regen.sh` |
 | Breckenridge | Colorado | 196 (157 + 39) | 1 | PDF strokes, and an older PDF's text | `tools/trailmap/resorts/breckenridge/regen.sh` |
@@ -504,7 +505,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 41,253 of 41,258 points (2027-01-01, all 133 resorts). The five misses are points where
+3. The hover check passes 41,412 of 41,417 points (2027-01-01, all 134 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

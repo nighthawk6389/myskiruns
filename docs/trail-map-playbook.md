@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and thirty-three resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and thirty-four resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and thirty-three resorts settled, so the next ones come out alike:
+What the one hundred and thirty-four resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -844,6 +844,7 @@ give the same.
 | [Granite Peak](#granite-peak) | one vector PDF: strokes broken for their names, outlined letters; terrain parks orange, fun slopes teal | Purgatory's: read by number, joined through the names | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a run that changes its colour; every line checked against the resort's interactive map |
 | [Snowriver](#snowriver) | one vector PDF with two mountains side by side on one page; strokes broken for their names, outlined letters | Granite Peak's, the page cut into a panel per mountain | `names.py` (`PANEL_OF`), `prepare.py`, `mountain_live.py` | one wide page that is better as two panels |
 | [Lutsen Mountains](#lutsen-mountains) | two vector PDFs, a painting each: 1.5 and 2 pt strokes broken for their names, letters as outlines, glades in brown | strokes and glyphs, auto-match, a dozen pieces a map read on crops | `prepare.py`, `mountain_report.py` | the same mountain drawn from both sides, its runs named on one map only |
+| [Welch Village](#welch-village) | two flat pictures, 1,500 and 1,275 px wide, lines broken for their symbols and names; the front side's thin lines printed in several shades | Monarch's: lines by their ink, a scale per map; `join_names.py` with points through the names that bend | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | a small web JPEG whose thin lines are found only with several shades per colour |
 | [Panorama](#panorama) | PDF strokes and text over two paintings, each line drawn on whole under its name; many runs with two arms or two ways round; the resort's daily snow report | Revelstoke's settings; OpenStreetMap's network (`osm_check.py topo`) and the other panel for the unlabelled ends; `GAPS` between a run's two tops | `regen.sh` | two paintings that show the same runs from opposite sides, runs in upper and lower halves of two colours |
 | [Kicking Horse](#kicking-horse) | PDF strokes, runs named only by the number in their symbol; a sheet of ridge photographs, windows on two shared artworks; the resort's grooming report | `prepare.py` reads each symbol's number (outlined digits or text) and each photograph by its drawing steps; `GROUPED`, `WHOLE_LINES`; `matte_pdf_layer.py --replace` | `regen.sh` | runs numbered with a key, never named; artwork placed several times and cropped |
 | [Fernie](#fernie) | this season's map only an image; last season's PDF of the same artwork, its lines filled outlines; runs named only by the number in their symbol; two insets; the resort's grooming report | the PDF's lines on the image by one offset (`K`, `OFFSET`), `pdf_outline_lines.py` by drawing steps, `symbols.json` read on crops, `GROUPED`, `WHOLE_LINES`; `ink_check.py` and `line_ink_diff.py` for what changed | `regen.sh` | a new season's map that is only an image, the old PDF of it at hand; insets that repeat the full map's runs |
@@ -3502,6 +3503,29 @@ mountain report's five parts of the two mountains · `tools/trailmap/resorts/sno
 - **Heights:** the ground at each lift's top (`lift_tops.py`).
 - **Checked:** every overlay on tiles of both panels (`overlay_tiles.py`), the two corrected joins again; hover 176 of 176; the app check; a rebuild from an empty
   work folder, byte for byte.
+
+## Welch Village
+
+52 trails (40 on the front side, 13 in the Back Bowl, Allie's Alley on both) · Minnesota · two panels: Front Side, Back Bowl · areas: the snow report's three ·
+`tools/trailmap/resorts/welch-village/`.
+
+- **Source:** the resort's trail map page (`https://www.welchvillage.com/trail-map/`; plain curl). The front side is the page's own JPEG, 1,500 px wide, shown as it is: the
+  PDF's first page holds a smaller copy. The Back Bowl is the picture on the PDF's second page, 1,584 px wide, cut out of its black frame: the page's own is half that. SHA-256 checked.
+  skimap.org 17333 and 21078 (2018, 2021) are an older drawing of the same runs: for reading, not for showing.
+- **Lines (`lines.py`):** by their ink (Monarch's way), on a copy of the front side twice the size and the Back Bowl as it is, so a unit is 1.5 px on one and 3 px on the other
+  (`SCALE` per panel). At this size the JPEG prints its thin green and blue lines in several shades: one shade each found only 9 green and 8 blue lines, where several find 26 and 23.
+- **Reading (`names.py`):** numbered tiles; a run is line, symbol, name, line. Where a name bends, points go through its letters: the join alone cut the corner.
+- **Where one run becomes the next:** by the older drawings and OpenStreetMap (`osm_check.py topo`), which has all the runs but Amazing Grace, Cannon Ball, Jon Jon, Ski Bob and the Terrain Park. Harley's Hollow ends where Dream Catcher, Dream
+  Crossing and Harley's East meet; Coulee and Paul's Trail begin where Triple R crosses Long Way Home; Crosstrail Right has two ways in and ends where Crosstrail Left and Twister
+  begin; the short line from Dud's Dream to Dan's Dive is Dud's Dream's. In the Back Bowl, Lauren's Ledge leaves Adam's Abyss, and Four Score leaves Lauren's Ledge.
+- **Sunrise Bowl** is printed twice, above and below where Mary Jane comes in: one run.
+- **Black Forest** has its two diamonds and its name in the trees, no line: a glade (OpenStreetMap: gladed), its line along the name.
+- **Parks:** the orange line beside the rope tow is the Terrain Park. Ski Bob is a blue run with two of the orange park pills on it, and nowhere else on the map has one: taken as the
+  second of the two terrain parks the trail map page counts, blue as its square and the snow report say.
+- **Truth:** the snow report (`trail_report.py`, `report.json`) has 53 rows: 52 are on the map, and the Magic Carpet is a lift there. One rating differs: North Cut, a black diamond on
+  the map, is blue in the report; the map's is kept. So are its Carters Cliff and Great Gorge (Carter's Cliff, The Great Gorge there).
+- **Heights:** the ground at the top of each area's highest lift (`lift_tops.py`); the resort gives the hill's summit as 1,060 ft.
+- **Checked:** every overlay on zoomed views of both maps; hover 159/159; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Lutsen Mountains
 

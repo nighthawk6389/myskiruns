@@ -321,6 +321,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'eagle', name: 'Ullr & Eagle', paths: () => import('./data/resorts/lutsen/panels/eagle/trailPaths.json') },
     { id: 'moose', name: 'Moose & Mystery', paths: () => import('./data/resorts/lutsen/panels/moose/trailPaths.json') },
   ], ['Lutsen', 'Eagle Mountain', 'Moose Mountain', 'Ullr Mountain', 'Mystery Mountain', 'Lake Superior', 'North Shore', 'Midwest', 'MN']),
+  panels('welch-village', 'Welch Village', 'Minnesota', () => import('./data/resorts/welch-village/trails'), [
+    { id: 'front', name: 'Front Side', paths: () => import('./data/resorts/welch-village/panels/front/trailPaths.json') },
+    { id: 'back', name: 'Back Bowl', paths: () => import('./data/resorts/welch-village/panels/back/trailPaths.json') },
+  ], ['Welch', 'Welch Village Ski Area', 'East Slopes', 'West Slopes', 'Back Bowl', 'Red Wing', 'Cannon Falls', 'Twin Cities', 'Midwest', 'MN']),
   oneMap('mt-hood-meadows', 'Mt. Hood Meadows', 'Oregon', () => import('./data/resorts/mt-hood-meadows/trails'), () => import('./data/resorts/mt-hood-meadows/trailPaths.json'),
     ['Mount Hood Meadows', 'Mt. Hood', 'Heather Canyon', 'Hood River Meadows', 'Portland']),
   oneMap('skibowl', 'Mt. Hood Skibowl', 'Oregon', () => import('./data/resorts/skibowl/trails'), () => import('./data/resorts/skibowl/trailPaths.json'),

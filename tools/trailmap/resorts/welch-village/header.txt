@@ -1,0 +1,5 @@
+// Welch Village (Welch, Minnesota), from its 2026-27 trail maps: the front side and the Back Bowl, a panel each.
+// Names and ratings are the maps' own: a green circle, a blue square, a black diamond, two black diamonds, an
+// orange pill for the terrain park. Areas are the three the resort's snow report lists its runs under
+// (report.json), which rates one of them otherwise: North Cut, a black diamond on the map, is blue there.
+// Allie's Alley is on both maps. x/y/baseY/width are unused layout fields.

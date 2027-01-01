@@ -1,0 +1,109 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "adams-abyss": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "ADAM'S ABYSS",
+   "note": "its group"
+  },
+  "allies-alley": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "ALLIE'S ALLEY",
+   "note": "its group"
+  },
+  "and-seven": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "AND SEVEN",
+   "note": "its group"
+  },
+  "black-forest": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "BLACK FOREST",
+   "note": "its group"
+  },
+  "camryns-cove": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CAMRYN'S COVE",
+   "note": "its group"
+  },
+  "carters-cliff": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "CARTERS CLIFF",
+   "note": "its group"
+  },
+  "four-score": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "FOUR SCORE",
+   "note": "its group"
+  },
+  "great-gorge": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "GREAT GORGE",
+   "note": "its group"
+  },
+  "great-scott": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "GREAT SCOTT",
+   "note": "its group"
+  },
+  "laurens-ledge": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "LAUREN'S LEDGE",
+   "note": "its group"
+  },
+  "lucas-loop": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "LUCAS LOOP",
+   "note": "its group"
+  },
+  "masons-basin": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "MASON'S BASIN",
+   "note": "its group"
+  },
+  "tylers-turn": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "TYLER'S TURN",
+   "note": "its group"
+  }
+ }
+}
