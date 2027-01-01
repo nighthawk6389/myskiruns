@@ -705,7 +705,7 @@ for a map in several panels, `--panel <id>` (`pdf_resort.py` and the tools built
 | `tools/trailmap/hover_check.cjs` | Hovers three points of every line and each marker in the real app and compares the tooltip with the trail's name (rendering, not geometry) |
 | `tools/app_check.cjs` | A resort in the real app: found by search, every panel loads with overlays, phone layout, no errors |
 | `tools/app_flows.cjs` | Phone flows (tap, mark, undo, summary, panels), two tabs, backups |
-| `tools/offline_check.cjs` | The service worker: first visit, offline reload, a never-opened resort, panels cached, a deploy, the load-error screen |
+| `tools/offline_check.cjs` | The service worker: first visit, offline reload, a never-opened resort (no signal, or a weak one), panels cached, a deploy, the load-error screen |
 | `tools/accounts_check.cjs`, `scripts/mockSupabase.cjs` | Accounts on two devices against a stand-in Supabase |
 | `tools/serve_dist.cjs` | Serves a build as Vercel does (cache headers, ETags, gzip), throttled on one shared link if asked |
 | `tools/trailmap/resort_files.py` | Where a resort's files are (for these tools) |

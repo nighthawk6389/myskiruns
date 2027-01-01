@@ -180,9 +180,9 @@ export function ImageMap({
   const containerRef = useRef<HTMLDivElement>(null);
   const [box, setBox] = useState({ w: 0, h: 0 });
   const [imageLoaded, setImageLoaded] = useState(false);
-  // 'offline': no connection and this map isn't cached yet; it loads once the
-  // connection is back. 'missing': the file isn't there.
-  const [imageError, setImageError] = useState<'offline' | 'missing' | null>(null);
+  // the map's failed loads in a row, and which try is on the page (0 the first):
+  // more failures than tries means it's waiting for the next one
+  const [imageFails, setImageFails] = useState(0);
   const [imageTry, setImageTry] = useState(0);
   // the first panel on screen has loaded: time to cache the others
   const [firstMapLoaded, setFirstMapLoaded] = useState(false);
@@ -243,15 +243,26 @@ export function ImageMap({
   // every panel of this resort's map, cached for use without signal
   useEffect(() => (firstMapLoaded ? keepForOffline(panels.map((p) => p.mapSrc)) : undefined), [firstMapLoaded, panels]);
 
+  // A map that didn't load is asked for again until it does: after a second,
+  // then less and less often, and at once when the connection comes back or the
+  // page is looked at again. Once isn't enough: a phone says it's online with a
+  // signal too weak for a map, and in the moment it reconnects the service
+  // worker can still be offline.
   useEffect(() => {
-    if (imageError !== 'offline') return;
-    const retry = () => {
-      setImageError(null);
-      setImageTry((n) => n + 1);
+    if (imageFails <= imageTry) return;
+    const retry = () => setImageTry(imageFails);
+    const seen = () => {
+      if (document.visibilityState === 'visible') retry();
     };
+    const t = setTimeout(retry, Math.min(15000, 1000 * 2 ** (imageFails - 1)));
     window.addEventListener('online', retry);
-    return () => window.removeEventListener('online', retry);
-  }, [imageError]);
+    document.addEventListener('visibilitychange', seen);
+    return () => {
+      clearTimeout(t);
+      window.removeEventListener('online', retry);
+      document.removeEventListener('visibilitychange', seen);
+    };
+  }, [imageFails, imageTry]);
 
   const zoomAt = useCallback(
     (factor: number, cx: number, cy: number) => {
@@ -435,7 +446,8 @@ export function ImageMap({
   const switchPanel = (id: string) => {
     setPanelId(id);
     setImageLoaded(false);
-    setImageError(null);
+    setImageFails(0);
+    setImageTry(0);
     setView(null);
     setSmooth(false);
   };
@@ -528,19 +540,15 @@ export function ImageMap({
         setMouseHover(null);
       }}
     >
-      {imageError === 'offline' && (
-        <div className={styles.placeholder}>
-          <div className={styles.placeholderTitle}>No connection</div>
+      {imageFails > 0 && (
+        <div className={styles.placeholder} role="status">
+          <div className={styles.placeholderTitle}>{navigator.onLine ? 'Weak connection' : 'No connection'}</div>
           <div className={styles.placeholderText}>
-            This map isn&apos;t saved on this device yet. It loads when you&apos;re back online, and stays
-            available offline after that. The trail list works now.
+            This map isn&apos;t saved on this device yet. It loads by itself{' '}
+            {navigator.onLine ? 'when the signal is strong enough' : "when you're back online"}, and stays available
+            offline after that. The trail list works now.
           </div>
-        </div>
-      )}
-      {imageError === 'missing' && (
-        <div className={styles.placeholder}>
-          <div className={styles.placeholderTitle}>Trail map image missing</div>
-          <div className={styles.placeholderCode}>public{panel.mapSrc}</div>
+          {import.meta.env.DEV && <div className={styles.placeholderCode}>public{panel.mapSrc}</div>}
         </div>
       )}
       <div className={`${styles.stage} ${smooth ? styles.smooth : ''}`} style={stageStyle}>
@@ -555,10 +563,11 @@ export function ImageMap({
             const a = img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : aspect;
             setAspect(a);
             setImageLoaded(true);
+            setImageFails(0);
             setFirstMapLoaded(true);
             startOffline();
           }}
-          onError={() => setImageError(navigator.onLine ? 'missing' : 'offline')}
+          onError={() => setImageFails(imageTry + 1)}
           style={{ visibility: imageLoaded ? 'visible' : 'hidden' }}
         />
         {showLines && <img src={panel.mapSrc.replace(/\.jpg$/, '-lines.png')} alt="" className={styles.overlay} draggable={false} />}
