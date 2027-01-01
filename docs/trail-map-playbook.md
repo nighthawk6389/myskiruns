@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and thirty-four resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and thirty-five resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and thirty-four resorts settled, so the next ones come out alike:
+What the one hundred and thirty-five resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -804,6 +804,7 @@ give the same.
 | [Discovery Ski Area](#discovery-ski-area) | a JPEG and a PDF of one flat painting: white slopes between trees, no line drawn, names printed over the snow; an inset | Mount Bohemia's: points read down the middle of every slope | `names.py` (`READING`), `prepare.py`, `check_lines.py`, `trail_report.py` | a painted map without lines, with an inset at its own scale |
 | [Bear Valley](#bear-valley) | a PDF of one flat picture holding two paintings, the lines painted in, the inks not the same on both | Red Mountain's: read on crops and routed; the runs drawn on both have a line on each | `prepare.py` (`INK` per panel, `CUT`), `trail_report.py`, `check_lines.py` | two paintings on one flat page, or a color with more than one ink |
 | [Mount Sunapee](#mount-sunapee) | one flat picture: white slopes between trees, no line drawn, names printed over the snow in a white halo | Mount Bohemia's: points read down every slope, here on an older edition of the same painting laid on it, whose names have no halo | `names.py`, `reading_crops.py`, `check_lines.py` | a painted map without lines whose overprint hides the slopes |
+| [Waterville Valley](#waterville-valley) | one flat picture: white slopes between trees, no line drawn, boxes of text over the painting | Mount Sunapee's: points read down every slope on an older edition laid on it; the picture itself put together from three editions | `painting.py`, `names.py`, `reading_crops.py`, `web_map.py`, `check_lines.py` | a small newest map with a larger older copy, and boxes to clear off the painting |
 | [Dodge Ridge](#dodge-ridge) | one flat picture of 2560 px: white slopes between trees, no line drawn; an older edition of the same painting three times as large | Mount Bohemia's: points read down every slope; the larger copy shown with this season's changes laid on it | `painting.py` (`CHANGED`), `names.py`, `reading_crops.py`, `check_lines.py` | a small picture of this season with a larger one of an earlier season; an interactive map with rough lines |
 | [The Summit at Snoqualmie](#the-summit-at-snoqualmie) | four flat JPEGs of six paintings: some runs drawn as lines, the others only a name and a symbol on the slope | Bear Valley's for the drawn lines, Mount Bohemia's for the slopes, read on the bare paintings older PDFs of the resort's hold | `names.py` (`down(...)`), `reading_crops.py` (`BARE`), `check_lines.py` | a map that draws only part of its runs, or whose older PDFs have the painting without the printing |
 | [Holiday Valley](#holiday-valley) | one flat picture: a third of the runs drawn as lines, the others a name and a symbol on the slope | Snoqualmie's, on a copy twice the size of the resort's own | `names.py` (`down(...)`), `reading_crops.py`, `check_lines.py` (against the report and OpenStreetMap) | a single map that draws only part of its runs |
@@ -4563,6 +4564,32 @@ Side · areas: the map's own bowls and sides, on the front the lifts · `tools/t
   The key counts 66 trails, as the app does. OpenStreetMap agrees with every rating.
 - **Heights:** the summit's as the map prints it, the others the ground at the tops of their chairs (`lift_tops.py`).
 - **Checked:** every overlay on close-ups of both editions, `check_lines.py`; hover 198/198; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Waterville Valley
+
+65 trails (one of them a glade) · New Hampshire · one map · areas: the map's two mountains, with the summit T-bar's slopes (High Country) and the learning slopes at the base apart ·
+`tools/trailmap/resorts/waterville-valley/`.
+
+- **Source:** the "Download trail map" link on the resort's snow report page (`https://www.waterville.com/snow-report-maps`; plain curl), a JPEG of 2250 x 1726 px, the 2025-26 edition. It is James
+  Niehues's painting, flat, with no line for a run but the two bands of the easiest ways down.
+- **The picture (`painting.py`), from three editions:** skimap.org 29918 (2024) is the same drawing at twice the size; this season's changes are laid on it (the night skiing's yellow ground with the
+  Exhibition T-bar and its park, the Tecumseh Express's line), found by comparing the two. The boxes beside and over the painting (the name, the statistics, the parking) are filled from
+  skimap.org 12818 (2016), which has none there. All three files are SHA-256 checked. Where the newest picture differs in one corner only, look at the whole of whatever it moved: the
+  lift's line was redrawn along all its length, and a smaller patch left its name doubled.
+- **Read on the 2016 edition:** the same painting under smaller names and without the bands (Mount Sunapee's way; half of 3,160 matches within 0.5 px): `reading_crops.py 2016`.
+- **Lines:** Mount Bohemia's method: points down the middle of each slope, joined straight and smoothed (`slope_trace.py`, `straight=True`).
+- **Whose a stretch is:** the resort's interactive map (`features.waterville.com/propmaps/`; `web_map.py`, `web.json`) has a line with its name for 65 runs, on the 2018 edition. They are too rough to
+  be overlays (they stop short at both ends, and Valley Run's crosses a lift) but say which slope a run is: `reading_crops.py --web`. With OpenStreetMap (`osm_overlay.py`, the lifts within 5 px)
+  they settle the rest; `names.py` lists each decision.
+- **High Country:** the new T-bar stands in the trees at the right, and the names beside it have moved one slope over: Scramble's old slope is under the lift now. The map's places, not the interactive one's.
+- **Names:** two misprints are put right by the snow report: GOVERNER'S RUN (twice) and PYSCHED. Pfosi's Pfolly is the resort's own.
+- **Markers:** Sugar Shack Glades, a name in the woods; Progression Park, the learning terrain on Leroy's Loop, green as that run is.
+- **Parks:** the orange pill stands by FunRun, Exhibition and Stillness. The two "POP-UP" pills (by Main Street and Lower Stillness) name nothing.
+- **Left out:** Pipeline Trail, the Nordic trail to the town; the woods marked only with a tree sign.
+- **Truth:** the snow report (`trail_report.py`, `report.json`) has 62 runs: all are on the map, every rating the same. Only there: three parks (Boardercross Course, Exhibition Terrain Park, Palmer's Way
+  Park). OpenStreetMap rates three otherwise (Rock Island, Sugar Shack Glades, Wayne Wong Way).
+- **Heights:** the resort's own for the summit, the others the ground at the tops of their lifts (`lift_tops.py`).
+- **Checked:** every overlay on close-ups, `check_lines.py`; hover 191/191; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Dodge Ridge
 

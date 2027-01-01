@@ -1,0 +1,517 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "hassle": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "HASSLE",
+   "note": "its group"
+  },
+  "main-street": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "MAIN STREET",
+   "note": "its group"
+  },
+  "ruthies-run": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "RUTHIE'S RUN",
+   "note": "its group"
+  },
+  "scramble": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SCRAMBLE",
+   "note": "its group"
+  },
+  "tree-line": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "TREE LINE",
+   "note": "its group"
+  },
+  "and-tyler-too": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "AND TYLER TOO",
+   "note": "its group"
+  },
+  "bail-out": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "BAIL OUT",
+   "note": "its group"
+  },
+  "ciao": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "CIAO",
+   "note": "its group"
+  },
+  "exhibition": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "its group"
+  },
+  "funrun": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "FUNRUN",
+   "note": "its group"
+  },
+  "gema": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "GEMA",
+   "note": "its group"
+  },
+  "grimes-way": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "GRIMES WAY",
+   "note": "its group"
+  },
+  "higher-ground": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "HIGHER GROUND",
+   "note": "its group"
+  },
+  "lower-bobbys-run": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BOBBY'S RUN",
+   "note": "its group"
+  },
+  "lower-old-tecumseh": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "LOWER OLD TECUMSEH",
+   "note": "its group"
+  },
+  "lower-periphery": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PERIPHERY",
+   "note": "its group"
+  },
+  "lower-sels-choice": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SEL'S CHOICE",
+   "note": "its group"
+  },
+  "lower-tippy": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TIPPY",
+   "note": "its group"
+  },
+  "lower-white-caps": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WHITE CAPS",
+   "note": "its group"
+  },
+  "no-grit": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "NO GRIT",
+   "note": "its group"
+  },
+  "oblivion": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "OBLIVION",
+   "note": "its group"
+  },
+  "old-tecumseh": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "OLD TECUMSEH",
+   "note": "its group"
+  },
+  "palmers-way": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "PALMER'S WAY",
+   "note": "its group"
+  },
+  "periphery": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "PERIPHERY",
+   "note": "its group"
+  },
+  "prestons-path": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "PRESTON'S PATH",
+   "note": "its group"
+  },
+  "psyched": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "PSYCHED",
+   "note": "its group"
+  },
+  "psyched-out": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "PSYCHED OUT",
+   "note": "its group"
+  },
+  "rock-island": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "ROCK ISLAND",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "siegel-street": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SIEGEL STREET",
+   "note": "its group"
+  },
+  "sugar-shack-glades": {
+   "noLine": true,
+   "label": [
+    48.88,
+    58.29
+   ],
+   "confidence": "high"
+  },
+  "sun-run": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SUN RUN",
+   "note": "its group"
+  },
+  "tangent": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "TANGENT",
+   "note": "its group"
+  },
+  "terrys-trail": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "TERRY'S TRAIL",
+   "note": "its group"
+  },
+  "the-boneyard": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "THE BONEYARD",
+   "note": "its group"
+  },
+  "the-chute": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "THE CHUTE",
+   "note": "its group"
+  },
+  "tippecanoe": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "TIPPECANOE",
+   "note": "its group"
+  },
+  "tommys-world-cup-run": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "TOMMY'S WORLD CUP RUN",
+   "note": "its group"
+  },
+  "true-grit": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "TRUE GRIT",
+   "note": "its group"
+  },
+  "upper-bobbys-run": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "UPPER BOBBY'S RUN",
+   "note": "its group"
+  },
+  "upper-sels-choice": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SEL'S CHOICE",
+   "note": "its group"
+  },
+  "upper-valley-run": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "UPPER VALLEY RUN",
+   "note": "its group"
+  },
+  "utter-abandon": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "UTTER ABANDON",
+   "note": "its group"
+  },
+  "valley-run": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "VALLEY RUN",
+   "note": "its group"
+  },
+  "white-caps": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "WHITE CAPS",
+   "note": "its group"
+  },
+  "bourbon-street": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "BOURBON STREET",
+   "note": "its group"
+  },
+  "calverts-crossing": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "CALVERT'S CROSSING",
+   "note": "its group"
+  },
+  "chandlers-way": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "CHANDLER'S WAY",
+   "note": "its group"
+  },
+  "clean-shaven": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "CLEAN SHAVEN",
+   "note": "its group"
+  },
+  "governors-run": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "GOVERNOR'S RUN",
+   "note": "its group"
+  },
+  "lower-stillness": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "LOWER STILLNESS",
+   "note": "its group"
+  },
+  "mean-jeans-ravine": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "MEAN JEAN'S RAVINE",
+   "note": "its group"
+  },
+  "pfosis-pfolly": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "PFOSI'S PFOLLY",
+   "note": "its group"
+  },
+  "piano-man": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "PIANO MAN",
+   "note": "its group"
+  },
+  "ruffled-feathers": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "RUFFLED FEATHERS",
+   "note": "its group"
+  },
+  "south-street": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH STREET",
+   "note": "its group"
+  },
+  "stillness": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "STILLNESS",
+   "note": "its group"
+  },
+  "wayne-wong-way": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "WAYNE WONG WAY",
+   "note": "its group"
+  },
+  "baseway": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "BASEWAY",
+   "note": "its group"
+  },
+  "kinderpark": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "KINDERPARK",
+   "note": "its group"
+  },
+  "leroys-loop": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "LEROY'S LOOP",
+   "note": "its group"
+  },
+  "revelation": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "REVELATION",
+   "note": "its group"
+  },
+  "stemtation": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "STEMTATION",
+   "note": "its group"
+  },
+  "the-pasture": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "THE PASTURE",
+   "note": "its group"
+  }
+ }
+}

@@ -202,6 +202,21 @@ const RESORT_ADS = {
       'hotel', 'hiking', 'hike', 'bike', 'biking', 'summer', 'wedding', 'hill climb', 'somerset', 'railway', 'solihull', 'surrey', 'school', 'belfast',
       'jobs', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass'],
   },
+  'waterville-valley': {
+    short: 'Waterville',
+    path: 'Waterville-NH',
+    area: 'Mt Tecumseh to Green Peak',
+    names: ['waterville valley', 'waterville valley resort', 'waterville valley nh'],
+    keywords: [
+      ['waterville ski map', 'phrase'],
+      ['waterville valley ski runs', 'phrase'],
+      ['mount tecumseh ski trails', 'phrase'],
+    ],
+    // the towns of Waterville in Maine and Washington, the climb up Mount Tecumseh, the town square, the ice arena, the golf and the summer
+    negatives: ['maine', 'washington', 'colby', 'hike', 'hiking', '4000 footer', 'town square', 'ice arena', 'hockey', 'golf', 'tennis', 'bike', 'biking',
+      'summer', 'campground', 'camping', 'wedding', 'lodging', 'hotel', 'condo', 'real estate', 'nordic', 'cross country', 'tubing', 'jobs', 'webcam',
+      'weather', 'snow report', 'lift tickets', 'season pass', 'discount'],
+  },
   'mount-sunapee': {
     short: 'Mount Sunapee',
     path: 'Mt-Sunapee',
@@ -2104,7 +2119,7 @@ const MAX_SITELINKS = 20;
 // Google shows at most 6.
 const EAST_SITELINKS = {
   Vermont: ['killington', 'stowe', 'okemo', 'sugarbush', 'jay-peak', 'stratton'],
-  'New Hampshire': ['bretton-woods', 'cannon', 'attitash', 'gunstock'],
+  'New Hampshire': ['bretton-woods', 'cannon', 'waterville-valley', 'attitash', 'gunstock'],
   Maine: ['sunday-river', 'sugarloaf'],
   'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak', 'windham', 'belleayre'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],

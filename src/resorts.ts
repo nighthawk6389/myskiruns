@@ -125,6 +125,8 @@ export const RESORTS: ResortEntry[] = [
     ['Gunstock Mountain Resort', 'Gilford', 'Laconia', 'Lakes Region', 'Lake Winnipesaukee', 'Belknap', 'Panorama', 'NH']),
   oneMap('mount-sunapee', 'Mount Sunapee', 'New Hampshire', () => import('./data/resorts/mount-sunapee/trails'), () => import('./data/resorts/mount-sunapee/trailPaths.json'),
     ['Mount Sunapee Resort', 'Mt. Sunapee', 'Lake Sunapee', 'Newbury', 'Sun Bowl', 'North Peak', 'South Peak', 'NH']),
+  oneMap('waterville-valley', 'Waterville Valley', 'New Hampshire', () => import('./data/resorts/waterville-valley/trails'), () => import('./data/resorts/waterville-valley/trailPaths.json'),
+    ['Waterville Valley Resort', 'Waterville', 'Mount Tecumseh', 'Mt. Tecumseh', 'Green Peak', 'High Country', 'Campton', 'White Mountains', 'NH']),
   oneMap('ragged', 'Ragged Mountain', 'New Hampshire', () => import('./data/resorts/ragged/trails'), () => import('./data/resorts/ragged/trailPaths.json'),
     ['Ragged Mountain Resort', 'Spear Mountain', 'Pinnacle Peak', 'Danbury', 'New London', 'NH']),
   oneMap('wildcat', 'Wildcat Mountain', 'New Hampshire', () => import('./data/resorts/wildcat/trails'), () => import('./data/resorts/wildcat/trailPaths.json')),

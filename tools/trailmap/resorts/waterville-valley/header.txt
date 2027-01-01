@@ -1,0 +1,6 @@
+// Waterville Valley (New Hampshire), from its 2025-26 trail map (waterville.com). The map paints its runs as white
+// slopes and draws no line for them, so each line is the middle of the run's slope, read run by run on zoomed crops of
+// the painting (names.py). Names are spelled as the map prints them, but for two misprints its snow report spells right
+// (Governor's Run, Psyched). Ratings are the printed symbols: a green circle, a blue square, a black diamond, two
+// diamonds expert. Areas are the map's two mountains, with the summit T-bar's slopes (High Country) and the learning
+// slopes at the base apart. x/y/baseY/width are unused layout fields.
