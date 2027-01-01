@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and thirty-two resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and thirty-three resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and thirty-two resorts settled, so the next ones come out alike:
+What the one hundred and thirty-three resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -838,6 +838,7 @@ give the same.
 | [Red River](#red-river) | three vector PDFs of one drawing: whole strokes in the ratings' colours under outlined names, no symbols; the resort's report with an interactive map | a point per printed name takes the stroke under it (`names.py`, `prepare.py`); `status_report.py --check` lays the interactive map's named paths over the lines | `regen.sh` | whole strokes under names that are outlines: nothing to join or match |
 | [Red Mountain](#red-mountain) | a PDF of three flattened paintings that show the same mountain from the front, the south and the north; a third of the runs on more than one | SilverStar's reading and routing; a run has its line on every painting that draws it, and a marker on one that only names it | `prepare.py` (`XREF`), `MARK_ON_EACH`, `MARK_DRAWN`, `check_lines.py` (`KINK`) | a map whose insets show the main map's runs again |
 | [Whitewater](#whitewater) | two PNGs of aerial photographs, every line and every name label in one of three exact inks, the labels laid on the lines | lines and labels by their ink, a label's middle line a part of its run; `join_names.py`; four panels | `lines.py`, `names.py`, `check_lines.py` | names on pills of the line's own colour; a photograph with shadows as black as the ink |
+| [Magic Mountain](#magic-mountain) | one flat picture, 3,000 px wide, every name in a white tag outlined in its line's colour and laid on the line | Whitewater's: lines and tags by their ink, a tag's middle line a part of its run; `join_names.py` | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | pointed name tags on the lines; dark trees that pass for black lines |
 | [Mount Bohemia](#mount-bohemia) | four JPEGs (6200 px wide) of white slopes between trees, no line drawn, each run's name printed over the snow | points read down the middle of every slope on grid crops, joined straight and smoothed; no tracer, as the names hide what it would follow | `names.py` (`READING`), `prepare.py`, `check_lines.py` (`OFF`, `KINK`) | a map of painted slopes without lines whose names cover them |
 | [Boyne Mountain](#boyne-mountain) | a PDF of one flat picture, each name white on a pill of its line's colour; the interactive map's SVG draws the same map | Solitude's, in one short `prepare.py`: the SVG's thin strokes run on under the names, each moved onto the picture's own ink; the glades and terrain parks read on crops | `names.py`, `prepare.py` (`on_ink`), `check_lines.py` | a resorts-interactive.com map whose lines run on under their names |
 | [Granite Peak](#granite-peak) | one vector PDF: strokes broken for their names, outlined letters; terrain parks orange, fun slopes teal | Purgatory's: read by number, joined through the names | `lines.py`, `names.py`, `prepare.py`, `mountain_live.py` | a run that changes its colour; every line checked against the resort's interactive map |
@@ -4656,6 +4657,31 @@ Alpental Frontside, Edelweiss Bowl · areas: the four ski areas · `tools/trailm
   OpenStreetMap has 55 of the 61 names, every rating the same.
 - **Heights:** the map's own for the four chairs; the ground at the mid station, at the top of Moody's and at Callie's Corner for the rest.
 - **Checked:** every overlay on zoomed views of the whole map; hover 195/195; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Magic Mountain
+
+52 trails (11 glades) · Vermont, at Londonderry (not the theme park in California) · one map · areas: the lifts the runs are reached from ·
+`tools/trailmap/resorts/magic-mountain/`.
+
+- **Source:** "Full Resolution Map" on the resort's trail map page (`https://www.magicmtn.com/trail-map`; plain curl), a PDF made in December 2025: one flat picture, 3,000 px wide,
+  shown as it is. SHA-256 checked. skimap.org 44134 is the same file. 20813, the 2021 edition, is 11,628 px wide but another layout of the names and lines: for reading, not for showing.
+- **Lines and tags (`lines.py`):** every run is a thin line with a tag laid on it, a white box with pointed ends outlined in the line's colour (Whitewater's way). Tags are
+  the white shapes of that size; a tag's middle line is a part of its run. The picture's dark trees pass for black lines: one that starts at no tag must be 60 px long.
+  Two small tags (Betwixt, Enchanted Forest) aren't found: Betwixt has points of its own.
+- **Reading (`names.py`):** numbered tiles; a run is line, tag, line.
+- **A tag with no line** stands in the trees: a glade, its line along the tag. With Twilight Zone and Goniff Glade they are eleven, the resort's own "11 Glades (on map)"; its snow
+  report marks eight of them with a tree, OpenStreetMap the other three as gladed.
+- **A tag beside a line** points at it: Magician, Potter, Rabbit Run, Thorner's Corner, Enchanted Forest.
+- **A blue square with a black diamond in it** (Trick, Upper Wizard) is blue, as the snow report lists Upper Wizard; part of each is drawn black. Green Line, two black diamonds, ends
+  in blue below 33rd & 3rd: one run, by its tag.
+- **Where one run becomes the next:** by OpenStreetMap (`osm_check.py topo`): Lower Magic Carpet begins where the Wand leaves, Black Line at the Witch. Lower Magic Carpet's tag is
+  printed twice: one run.
+- **Left out:** the thin blue line from Heart of Magician across Black Line and Red Line to the Wand, new on this map: no tag, and no name in OpenStreetMap. The uphill route's
+  orange dots, and the terrain park's pill, which has no name.
+- **Truth:** the snow report (`trail_report.py`, `report.json`) has 44 trails: 43 are on the map, every rating the same (it writes Show Off; the map's Show-Off is kept). Middle Magic Carpet
+  is only there. Nine are only on the map (Trick, Pitch Black, 33rd & 3rd, Little Dipper, Rabbit Run, Thorner's Corner and three glades); OpenStreetMap has all but Abracadabra and Rabbit Run.
+- **Heights:** the resort's own for the summit; the ground at the tops of the Green Chair and the tow (`lift_tops.py`).
+- **Checked:** every overlay on zoomed views of the whole map; hover 156/156; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Ragged Mountain
 

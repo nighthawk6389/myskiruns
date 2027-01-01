@@ -1,0 +1,6 @@
+// Magic Mountain (Londonderry, Vermont), from its trail map of December 2025, the one on its site in January
+// 2027. Names and ratings are the map's own, each on a tag laid on its run: a green circle, a blue square, a
+// black diamond, two black diamonds. A blue square with a black diamond in it (Trick, Upper Wizard) is blue, as
+// the resort's snow report (report.json) has it. Glades are the eleven the resort counts on its map. Areas are
+// the lifts the runs are reached from.
+// x/y/baseY/width are unused layout fields.

@@ -5,7 +5,7 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-One hundred and thirty-two resorts so far, 14,220 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mad River Glen, Mount Snow,
+One hundred and thirty-three resorts so far, 14,272 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mad River Glen, Magic Mountain, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Windham Mountain, Belleayre, Holiday Valley, Greek Peak, Wildcat Mountain, Attitash, Cranmore, Loon Mountain, Bretton Woods, Cannon Mountain, Mount Sunapee, Ragged Mountain, Gunstock, Sunday River,
 Sugarloaf, Saddleback, Snowshoe, Mount Bohemia, Boyne Mountain, The Highlands, Nub's Nob, Snowriver, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
 Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Sunlight, Powderhorn, Eldora, Monarch Mountain, Ski Cooper, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Red River, Ski Apache, Sunrise Park, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
@@ -91,6 +91,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Bolton Valley | Vermont | 80 | 1 | a vector PDF: strokes down the easier runs, a white shape of its own for every slope; the middle of the slope where no line is drawn | `tools/trailmap/resorts/bolton-valley/regen.sh` |
 | Pico Mountain | Vermont | 60 | 1 | a PDF of one flat picture: its lines read on crops and routed along their ink, points read down the middle of the eight gladed woods; whose a line is, by the resort's interactive map | `tools/trailmap/resorts/pico/regen.sh` |
 | Mad River Glen | Vermont | 65 | 1 | one flat picture 14,758 px wide: its lines found by their ink on a copy a third the size, its dashes strung together, joined through the names read on numbered tiles | `tools/trailmap/resorts/mad-river-glen/regen.sh` |
+| Magic Mountain | Vermont | 52 | 1 | one flat picture 3,000 px wide: its lines and the name tags laid on them found by their ink (Whitewater's way), read on numbered tiles | `tools/trailmap/resorts/magic-mountain/regen.sh` |
 | Mount Snow | Vermont | 85 (78 + 7) | 1 | this season's map an image only; the 2023-24 export's strokes and the 2024-25 uphill map's names as text registered on it, each run rated by its name's colour | `tools/trailmap/resorts/mount-snow/regen.sh` |
 | Stratton | Vermont | 116 (97 + 19) | 1 | the 2026-27 PDF's page rendered (its lines and names outlined); the 2020-21 export's strokes, text and symbols registered on it, the changes since read on crops | `tools/trailmap/resorts/stratton/regen.sh` |
 | Whiteface | New York | 98 (95 + 3) | 1 | PDF strokes and text (skimap.org) | `tools/trailmap/resorts/whiteface/regen.sh` |
@@ -503,7 +504,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 41,097 of 41,102 points (2027-01-01, all 132 resorts). The five misses are points where
+3. The hover check passes 41,253 of 41,258 points (2027-01-01, all 133 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

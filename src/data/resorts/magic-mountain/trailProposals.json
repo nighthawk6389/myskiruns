@@ -1,0 +1,422 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bailout": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "BAILOUT",
+   "note": "its group"
+  },
+  "betwixt": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BETWIXT",
+   "note": "its group"
+  },
+  "black-line": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BLACK LINE",
+   "note": "its group"
+  },
+  "black-magic": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "BLACK MAGIC",
+   "note": "its group"
+  },
+  "broomstick": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "BROOMSTICK",
+   "note": "its group"
+  },
+  "enchanted-forest": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "ENCHANTED FOREST",
+   "note": "its group"
+  },
+  "goniff-glade": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "GONIFF GLADE",
+   "note": "its group"
+  },
+  "heart-of-magician": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "HEART OF MAGICIAN",
+   "note": "its group"
+  },
+  "link": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LINK",
+   "note": "its group"
+  },
+  "lower-magician": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MAGICIAN",
+   "note": "its group"
+  },
+  "lower-wizard": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "LOWER WIZARD",
+   "note": "its group"
+  },
+  "magician": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "MAGICIAN",
+   "note": "its group"
+  },
+  "medium": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "MEDIUM",
+   "note": "its group"
+  },
+  "pitch-black": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "PITCH BLACK",
+   "note": "its group"
+  },
+  "pixie-dust": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "PIXIE DUST",
+   "note": "its group"
+  },
+  "potter": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "POTTER",
+   "note": "its group"
+  },
+  "red-line": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "RED LINE",
+   "note": "its group"
+  },
+  "slide-of-hans": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SLIDE OF HANS",
+   "note": "its group"
+  },
+  "sorcerer": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "SORCERER",
+   "note": "its group"
+  },
+  "seance": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "S\u00c9ANCE",
+   "note": "its group"
+  },
+  "talisman": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "TALISMAN",
+   "note": "its group"
+  },
+  "the-hallows": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "THE HALLOWS",
+   "note": "its group"
+  },
+  "the-wardrobe": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "THE WARDROBE",
+   "note": "its group"
+  },
+  "trick": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "TRICK",
+   "note": "its group"
+  },
+  "twilight-zone": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "TWILIGHT ZONE",
+   "note": "its group"
+  },
+  "up-your-sleeve": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "UP YOUR SLEEVE",
+   "note": "its group"
+  },
+  "upper-magic-carpet": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "UPPER MAGIC CARPET",
+   "note": "its group"
+  },
+  "upper-wizard": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WIZARD",
+   "note": "its group"
+  },
+  "voodoo": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "VOODOO",
+   "note": "its group"
+  },
+  "white-out": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "WHITE OUT",
+   "note": "its group"
+  },
+  "witch": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "WITCH",
+   "note": "its group"
+  },
+  "33rd-3rd": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "33RD & 3RD",
+   "note": "its group"
+  },
+  "carumba": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "CARUMBA",
+   "note": "its group"
+  },
+  "disappearing-act": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "DISAPPEARING ACT",
+   "note": "its group"
+  },
+  "green-line": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "GREEN LINE",
+   "note": "its group"
+  },
+  "hocus-pocus": {
+   "polylines": [
+    48,
+    49
+   ],
+   "confidence": "high",
+   "mapName": "HOCUS POCUS",
+   "note": "its group"
+  },
+  "kinderspiel": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "KINDERSPIEL",
+   "note": "its group"
+  },
+  "lower-magic-carpet": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MAGIC CARPET",
+   "note": "its group"
+  },
+  "lower-redline": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "LOWER REDLINE",
+   "note": "its group"
+  },
+  "mystery": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "MYSTERY",
+   "note": "its group"
+  },
+  "phoenix": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "PHOENIX",
+   "note": "its group"
+  },
+  "show-off": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "SHOW-OFF",
+   "note": "its group"
+  },
+  "thorners-corner": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "THORNER'S CORNER",
+   "note": "its group"
+  },
+  "trudys-run": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "TRUDY'S RUN",
+   "note": "its group"
+  },
+  "vertigo": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "VERTIGO",
+   "note": "its group"
+  },
+  "wand": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "WAND",
+   "note": "its group"
+  },
+  "warlock": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "WARLOCK",
+   "note": "its group"
+  },
+  "white-kitten": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "WHITE KITTEN",
+   "note": "its group"
+  },
+  "white-tiger": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "WHITE TIGER",
+   "note": "its group"
+  },
+  "abracadabra": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "ABRACADABRA",
+   "note": "its group"
+  },
+  "little-dipper": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "LITTLE DIPPER",
+   "note": "its group"
+  },
+  "rabbit-run": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "RABBIT RUN",
+   "note": "its group"
+  }
+ }
+}

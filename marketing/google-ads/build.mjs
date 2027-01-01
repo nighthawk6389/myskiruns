@@ -138,6 +138,22 @@ const RESORT_ADS = {
     negatives: ['ohio', 'mad river mountain', 'canoe', 'kayak', 'swimming', 'hiking', 'hike', 'tubing', 'bike', 'biking', 'summer', 'sticker', 'shirt', 'poster',
       'shares', 'coop', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass', 'lodging', 'hotel', 'wedding', 'real estate'],
   },
+  'magic-mountain': {
+    short: 'Magic Mtn',
+    path: 'Magic-Mountain',
+    area: 'Red Chair to Black Line',
+    // bare "magic mountain" is the Six Flags park in California
+    names: ['magic mountain vermont', 'magic mountain ski area', 'magic mountain vt'],
+    keywords: [
+      ['magic mountain ski runs', 'phrase'],
+      ['magic mountain black line', 'phrase'],
+      ['londonderry vt skiing', 'phrase'],
+    ],
+    // the theme park and its rides, Disney's mountains, the card games and the songs; the tubing, the summer and the mountain's shares
+    negatives: ['six flags', 'california', 'valencia', 'roller coaster', 'coaster', 'rides', 'theme park', 'amusement', 'water park', 'hurricane harbor', 'fright fest',
+      'disney', 'pokemon', 'song', 'lyrics', 'tubing', 'hiking', 'bike', 'biking', 'summer', 'wedding', 'lodging', 'hotel', 'inn', 'real estate', 'shares', 'jobs',
+      'webcam', 'weather', 'snow report', 'lift tickets', 'season pass', 'discount'],
+  },
   'smugglers-notch': {
     short: 'Smuggs',
     path: 'Smugglers-Notch',
