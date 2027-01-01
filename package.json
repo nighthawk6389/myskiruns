@@ -20,6 +20,7 @@
     "ads:build": "node --experimental-strip-types marketing/google-ads/build.mjs"
   },
   "dependencies": {
+    "@fontsource/national-park": "^6.0.2",
     "@supabase/supabase-js": "^2.117.2",
     "@vercel/analytics": "^2.0.1",
     "@vercel/functions": "^3.9.11",
