@@ -1,0 +1,81 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Pico Mountain (Killington, Vermont), from its 2026-27 trail map (picomountain.com), one flat picture painted by James
+// Niehues with the lines, symbols and names printed over it. Each overlay is routed along the printed line, and straight
+// on under the run's name and symbol; the eight gladed runs (a red tree) have no line: theirs is the middle of their
+// woods, read on zoomed crops (names.py). Names are spelled as the map prints them; the resort's status page writes the
+// uppers and lowers the other way round (Giant Killer - Upper). A Slope is printed twice, a double diamond from the top
+// and the blue run below it. Lower Gold Rush has no name on the map: it is the status page's. Ratings are the lines'
+// colours, two diamonds expert; an orange oval is freestyle terrain. Areas are the status page's. x/y/baseY/width are
+// unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'bonanza', name: 'Bonanza', elevation: 2061, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'knomes-knoll', name: 'Knomes Knoll', elevation: 2375, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'little-pico', name: 'Little Pico', elevation: 2617, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'outpost', name: 'Outpost', elevation: 2769, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'golden', name: 'Golden', elevation: 2834, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'summit', name: 'Summit', elevation: 3967, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'bonanza-1', name: 'Bonanza 1', difficulty: 'green', peak: 'bonanza' },
+  { id: 'bonanza-2', name: 'Bonanza 2', difficulty: 'green', peak: 'bonanza' },
+  { id: 'glm', name: 'GLM', difficulty: 'green', peak: 'bonanza' },
+  { id: 'ace-of-clubs', name: 'Ace of Clubs', difficulty: 'blue', peak: 'knomes-knoll' },
+  { id: 'lift-line', name: 'Lift Line', difficulty: 'blue', peak: 'knomes-knoll' },
+  { id: 'sundowner', name: 'Sundowner', difficulty: 'blue', peak: 'knomes-knoll' },
+  { id: 'the-draw', name: 'The Draw', difficulty: 'green', peak: 'knomes-knoll' },
+  { id: 'triple-slope', name: 'Triple Slope', difficulty: 'green', peak: 'knomes-knoll' },
+  { id: 'a-slope', name: 'A Slope', difficulty: 'double-black', peak: 'little-pico' },
+  { id: 'a-slope-blue', name: 'A Slope', difficulty: 'blue', peak: 'little-pico' },
+  { id: 'a-slope-cutoff', name: 'A Slope Cutoff', difficulty: 'blue', peak: 'little-pico' },
+  { id: 'b-slope', name: 'B Slope', difficulty: 'black', peak: 'little-pico' },
+  { id: 'b-slope-cutoff', name: 'B Slope Cutoff', difficulty: 'blue', peak: 'little-pico' },
+  { id: 'bushwacker', name: 'Bushwacker', difficulty: 'green', peak: 'little-pico' },
+  { id: 'c-slope', name: 'C Slope', difficulty: 'blue', peak: 'little-pico' },
+  { id: 'exhibition', name: 'Exhibition', difficulty: 'black', peak: 'little-pico' },
+  { id: 'home-run', name: 'Home Run', difficulty: 'blue', peak: 'little-pico' },
+  { id: 'peekaboo', name: 'Peekaboo', difficulty: 'black', peak: 'little-pico' },
+  { id: 'bronco', name: 'Bronco', difficulty: 'black', peak: 'outpost' },
+  { id: 'doozie', name: 'Doozie', difficulty: 'black', peak: 'outpost', isGlade: true },
+  { id: 'lasso', name: 'Lasso', difficulty: 'black', peak: 'outpost' },
+  { id: 'outlaw', name: 'Outlaw', difficulty: 'black', peak: 'outpost', isGlade: true },
+  { id: 'outpost-run', name: 'Outpost Run', difficulty: 'green', peak: 'outpost' },
+  { id: 'pipeline', name: 'Pipeline', difficulty: 'black', peak: 'outpost' },
+  { id: 'sidewinder', name: 'Sidewinder', difficulty: 'black', peak: 'outpost' },
+  { id: 'stampede', name: 'Stampede', difficulty: 'blue', peak: 'outpost' },
+  { id: 'that-a-way', name: 'That A Way', difficulty: 'blue', peak: 'outpost' },
+  { id: 'wrangler', name: 'Wrangler', difficulty: 'black', peak: 'outpost' },
+  { id: 'expressway', name: 'Expressway', difficulty: 'blue', peak: 'golden' },
+  { id: 'fools-gold', name: 'Fools Gold', difficulty: 'blue', peak: 'golden' },
+  { id: 'gold-rush', name: 'Gold Rush', difficulty: 'green', peak: 'golden' },
+  { id: 'lower-gold-rush', name: 'Lower Gold Rush', difficulty: 'blue', peak: 'golden' },
+  { id: 'lower-pike', name: 'Lower Pike', difficulty: 'blue', peak: 'golden' },
+  { id: 'panhandler', name: 'Panhandler', difficulty: 'blue', peak: 'golden', isTerrainPark: true },
+  { id: 'prospector', name: 'Prospector', difficulty: 'blue', peak: 'golden', isTerrainPark: true },
+  { id: 'swinger', name: 'Swinger', difficulty: 'green', peak: 'golden' },
+  { id: 'birch-glades', name: 'Birch Glades', difficulty: 'blue', peak: 'summit' },
+  { id: 'birch-woods', name: 'Birch Woods', difficulty: 'black', peak: 'summit', isGlade: true },
+  { id: 'charlies-highway', name: "Charlie's Highway", difficulty: 'blue', peak: 'summit' },
+  { id: 'easy-street', name: 'Easy Street', difficulty: 'blue', peak: 'summit' },
+  { id: 'forty-niner', name: 'Forty-Niner', difficulty: 'blue', peak: 'summit' },
+  { id: 'lower-giant-killer', name: 'Lower Giant Killer', difficulty: 'blue', peak: 'summit' },
+  { id: 'lower-k-a', name: 'Lower K.A.', difficulty: 'blue', peak: 'summit' },
+  { id: 'lower-sunset-71', name: 'Lower Sunset 71', difficulty: 'blue', peak: 'summit' },
+  { id: 'mid-k-a', name: 'Mid K.A.', difficulty: 'blue', peak: 'summit' },
+  { id: 'mid-pike', name: 'Mid Pike', difficulty: 'blue', peak: 'summit' },
+  { id: 'mid-pike-glades', name: 'Mid Pike Glades', difficulty: 'blue', peak: 'summit', isGlade: true },
+  { id: 'poma-loop', name: 'Poma Loop', difficulty: 'blue', peak: 'summit' },
+  { id: 'poma-woods', name: 'Poma Woods', difficulty: 'black', peak: 'summit', isGlade: true },
+  { id: 'summit-glade-east', name: 'Summit Glade East', difficulty: 'black', peak: 'summit' },
+  { id: 'summit-glade-west', name: 'Summit Glade West', difficulty: 'black', peak: 'summit' },
+  { id: 'summit-glades', name: 'Summit Glades', difficulty: 'black', peak: 'summit' },
+  { id: 'sunset-71', name: 'Sunset 71', difficulty: 'blue', peak: 'summit' },
+  { id: 'sunset-schuss', name: 'Sunset Schuss', difficulty: 'blue', peak: 'summit' },
+  { id: 'sunset-woods', name: 'Sunset Woods', difficulty: 'black', peak: 'summit', isGlade: true },
+  { id: 'upper-giant-killer', name: 'Upper Giant Killer', difficulty: 'double-black', peak: 'summit' },
+  { id: 'upper-k-a', name: 'Upper K.A.', difficulty: 'black', peak: 'summit' },
+  { id: 'upper-k-a-glades', name: 'Upper K.A. Glades', difficulty: 'black', peak: 'summit', isGlade: true },
+  { id: 'upper-pike', name: 'Upper Pike', difficulty: 'black', peak: 'summit' },
+  { id: 'upper-pike-glades', name: 'Upper Pike Glades', difficulty: 'black', peak: 'summit', isGlade: true },
+];

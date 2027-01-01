@@ -1,0 +1,489 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "bonanza-1": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA 1",
+   "note": "its group"
+  },
+  "bonanza-2": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "BONANZA 2",
+   "note": "its group"
+  },
+  "glm": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GLM",
+   "note": "its group"
+  },
+  "ace-of-clubs": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ACE OF CLUBS",
+   "note": "its group"
+  },
+  "lift-line": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "LIFT LINE",
+   "note": "its group"
+  },
+  "sundowner": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SUNDOWNER",
+   "note": "its group"
+  },
+  "the-draw": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "THE DRAW",
+   "note": "its group"
+  },
+  "triple-slope": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE SLOPE",
+   "note": "its group"
+  },
+  "a-slope": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "A SLOPE",
+   "note": "its group"
+  },
+  "a-slope-blue": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "A SLOPE (BLUE)",
+   "note": "its group"
+  },
+  "a-slope-cutoff": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "A SLOPE CUTOFF",
+   "note": "its group"
+  },
+  "b-slope": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "B SLOPE",
+   "note": "its group"
+  },
+  "b-slope-cutoff": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "B SLOPE CUTOFF",
+   "note": "its group"
+  },
+  "bushwacker": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "BUSHWACKER",
+   "note": "its group"
+  },
+  "c-slope": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "C SLOPE",
+   "note": "its group"
+  },
+  "exhibition": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "EXHIBITION",
+   "note": "its group"
+  },
+  "home-run": {
+   "polylines": [
+    14,
+    15
+   ],
+   "confidence": "high",
+   "mapName": "HOME RUN",
+   "note": "its group"
+  },
+  "peekaboo": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "PEEKABOO",
+   "note": "its group"
+  },
+  "bronco": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "BRONCO",
+   "note": "its group"
+  },
+  "doozie": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "DOOZIE",
+   "note": "its group"
+  },
+  "lasso": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "LASSO",
+   "note": "its group"
+  },
+  "outlaw": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "OUTLAW",
+   "note": "its group"
+  },
+  "outpost-run": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "OUTPOST RUN",
+   "note": "its group"
+  },
+  "pipeline": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "PIPELINE",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "stampede": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "STAMPEDE",
+   "note": "its group"
+  },
+  "that-a-way": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "THAT A WAY",
+   "note": "its group"
+  },
+  "wrangler": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "WRANGLER",
+   "note": "its group"
+  },
+  "expressway": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "EXPRESSWAY",
+   "note": "its group"
+  },
+  "fools-gold": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "FOOLS GOLD",
+   "note": "its group"
+  },
+  "gold-rush": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "GOLD RUSH",
+   "note": "its group"
+  },
+  "lower-gold-rush": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GOLD RUSH",
+   "note": "its group"
+  },
+  "lower-pike": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PIKE",
+   "note": "its group"
+  },
+  "panhandler": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "PANHANDLER",
+   "note": "its group"
+  },
+  "prospector": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "PROSPECTOR",
+   "note": "its group"
+  },
+  "swinger": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "SWINGER",
+   "note": "its group"
+  },
+  "birch-glades": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "BIRCH GLADES",
+   "note": "its group"
+  },
+  "birch-woods": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "BIRCH WOODS",
+   "note": "its group"
+  },
+  "charlies-highway": {
+   "polylines": [
+    62,
+    63
+   ],
+   "confidence": "high",
+   "mapName": "CHARLIE'S HIGHWAY",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "forty-niner": {
+   "polylines": [
+    37,
+    38
+   ],
+   "confidence": "high",
+   "mapName": "FORTY-NINER",
+   "note": "its group"
+  },
+  "lower-giant-killer": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GIANT KILLER",
+   "note": "its group"
+  },
+  "lower-k-a": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "LOWER K.A.",
+   "note": "its group"
+  },
+  "lower-sunset-71": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SUNSET 71",
+   "note": "its group"
+  },
+  "mid-k-a": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "MID K.A.",
+   "note": "its group"
+  },
+  "mid-pike": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "MID PIKE",
+   "note": "its group"
+  },
+  "mid-pike-glades": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "MID PIKE GLADES",
+   "note": "its group"
+  },
+  "poma-loop": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "POMA LOOP",
+   "note": "its group"
+  },
+  "poma-woods": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "POMA WOODS",
+   "note": "its group"
+  },
+  "summit-glade-east": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "SUMMIT GLADE EAST",
+   "note": "its group"
+  },
+  "summit-glade-west": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "SUMMIT GLADE WEST",
+   "note": "its group"
+  },
+  "summit-glades": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "SUMMIT GLADES",
+   "note": "its group"
+  },
+  "sunset-71": {
+   "polylines": [
+    42,
+    43
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET 71",
+   "note": "its group"
+  },
+  "sunset-schuss": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET SCHUSS",
+   "note": "its group"
+  },
+  "sunset-woods": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET WOODS",
+   "note": "its group"
+  },
+  "upper-giant-killer": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GIANT KILLER",
+   "note": "its group"
+  },
+  "upper-k-a": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "UPPER K.A.",
+   "note": "its group"
+  },
+  "upper-k-a-glades": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "UPPER K.A. GLADES",
+   "note": "its group"
+  },
+  "upper-pike": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "UPPER PIKE",
+   "note": "its group"
+  },
+  "upper-pike-glades": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "UPPER PIKE GLADES",
+   "note": "its group"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+// Pico Mountain (Killington, Vermont), from its 2026-27 trail map (picomountain.com), one flat picture painted by James
+// Niehues with the lines, symbols and names printed over it. Each overlay is routed along the printed line, and straight
+// on under the run's name and symbol; the eight gladed runs (a red tree) have no line: theirs is the middle of their
+// woods, read on zoomed crops (names.py). Names are spelled as the map prints them; the resort's status page writes the
+// uppers and lowers the other way round (Giant Killer - Upper). A Slope is printed twice, a double diamond from the top
+// and the blue run below it. Lower Gold Rush has no name on the map: it is the status page's. Ratings are the lines'
+// colours, two diamonds expert; an orange oval is freestyle terrain. Areas are the status page's. x/y/baseY/width are
+// unused layout fields.

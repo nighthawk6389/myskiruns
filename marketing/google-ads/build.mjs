@@ -108,6 +108,21 @@ const RESORT_ADS = {
     negatives: ['nordic', 'cross country', 'backcountry', 'bike park', 'mountain biking', 'bike', 'summer', 'hiking', 'falls', 'potholes', 'uphill', 'wedding',
       'lift tickets', 'lodging', 'hotel', 'condo', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'road conditions', 'season pass'],
   },
+  pico: {
+    short: 'Pico Mountain',
+    path: 'Pico-Mountain',
+    area: 'Little Pico to Outpost',
+    names: ['pico mountain', 'pico mountain vermont', 'pico'],
+    keywords: [
+      ['pico mountain ski runs', 'phrase'],
+      ['pico vermont ski map', 'phrase'],
+      ['pico mountain glades', 'phrase'],
+    ],
+    // the volcano in the Azores and the trails to the shelter and the peak, and the other things of that name
+    negatives: ['azores', 'portugal', 'volcano', 'island', 'hiking', 'hike', 'climb', 'long trail', 'appalachian trail', 'shelter', 'boulevard', 'de gallo',
+      'projector', 'vr', 'fitness center', 'uphill', 'summer', 'bike', 'lodging', 'hotel', 'condo', 'wedding', 'real estate', 'jobs', 'webcam',
+      'weather', 'snow report', 'lift tickets', 'season pass'],
+  },
   'smugglers-notch': {
     short: 'Smuggs',
     path: 'Smugglers-Notch',

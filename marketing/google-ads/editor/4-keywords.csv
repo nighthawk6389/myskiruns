@@ -212,6 +212,22 @@ Trail Maps,Bolton Valley,bolton valley resort ski map,Phrase,Enabled
 Trail Maps,Bolton Valley,bolton valley ski runs,Phrase,Enabled
 Trail Maps,Bolton Valley,bolton valley glades,Phrase,Enabled
 Trail Maps,Bolton Valley,bolton valley night skiing map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain trail map,Exact,Enabled
+Trail Maps,Pico Mountain,pico mountain ski map,Exact,Enabled
+Trail Maps,Pico Mountain,pico mountain trail map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain ski map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain ski trails,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain trail list,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain run map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain vermont trail map,Exact,Enabled
+Trail Maps,Pico Mountain,pico mountain vermont trail map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain vermont ski map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico trail map,Exact,Enabled
+Trail Maps,Pico Mountain,pico trail map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico ski map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain ski runs,Phrase,Enabled
+Trail Maps,Pico Mountain,pico vermont ski map,Phrase,Enabled
+Trail Maps,Pico Mountain,pico mountain glades,Phrase,Enabled
 Trail Maps,Smugglers' Notch,smugglers notch trail map,Exact,Enabled
 Trail Maps,Smugglers' Notch,smugglers notch ski map,Exact,Enabled
 Trail Maps,Smugglers' Notch,smugglers notch trail map,Phrase,Enabled

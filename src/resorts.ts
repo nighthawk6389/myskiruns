@@ -128,6 +128,8 @@ export const RESORTS: ResortEntry[] = [
     ['Saddleback Mountain', 'Rangeley', 'Kennebago', 'Casablanca', 'ME']),
   oneMap('bolton-valley', 'Bolton Valley', 'Vermont', () => import('./data/resorts/bolton-valley/trails'), () => import('./data/resorts/bolton-valley/trailPaths.json'),
     ['Bolton Valley Resort', 'Bolton', 'Burlington', 'Timberline', 'VT']),
+  oneMap('pico', 'Pico Mountain', 'Vermont', () => import('./data/resorts/pico/trails'), () => import('./data/resorts/pico/trailPaths.json'),
+    ['Pico', 'Pico Peak', 'Little Pico', 'Outpost', 'Killington', 'Mendon', 'Rutland', 'VT']),
   oneMap('smugglers-notch', "Smugglers' Notch", 'Vermont', () => import('./data/resorts/smugglers-notch/trails'), () => import('./data/resorts/smugglers-notch/trailPaths.json')),
   panels('whistler-blackcomb', 'Whistler Blackcomb', 'British Columbia', () => import('./data/resorts/whistler-blackcomb/trails'), [
     { id: 'main', name: 'Both mountains', paths: () => import('./data/resorts/whistler-blackcomb/panels/main/trailPaths.json') },
