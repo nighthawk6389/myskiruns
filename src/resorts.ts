@@ -215,6 +215,10 @@ export const RESORTS: ResortEntry[] = [
     { id: 'bear-mountain', name: 'Bear Mountain', paths: () => import('./data/resorts/big-bear/panels/bear-mountain/trailPaths.json') },
     { id: 'snow-valley', name: 'Snow Valley', paths: () => import('./data/resorts/big-bear/panels/snow-valley/trailPaths.json') },
   ], ['Big Bear Mountain Resort', 'Snow Summit', 'Bear Mountain', 'Snow Valley', 'Big Bear Lake']),
+  panels('mountain-high', 'Mountain High', 'California', () => import('./data/resorts/mountain-high/trails'), [
+    { id: 'east-west', name: 'East & West', paths: () => import('./data/resorts/mountain-high/panels/east-west/trailPaths.json') },
+    { id: 'north', name: 'North', paths: () => import('./data/resorts/mountain-high/panels/north/trailPaths.json') },
+  ], ['Mountain High Resort', 'Mt. High', 'Mtn High', 'Wrightwood', 'Angeles Crest', 'San Gabriel Mountains', 'Table Mountain', 'Ski Sunrise', 'Los Angeles', 'CA']),
   oneMap('jackson-hole', 'Jackson Hole', 'Wyoming', () => import('./data/resorts/jackson-hole/trails'), () => import('./data/resorts/jackson-hole/trailPaths.json'), ['Jackson Hole Mountain Resort', 'Teton Village', 'Jackson']),
   oneMap('snowbird', 'Snowbird', 'Utah', () => import('./data/resorts/snowbird/trails'), () => import('./data/resorts/snowbird/trailPaths.json'), ['Snowbird Ski Resort', 'Little Cottonwood Canyon', 'Mineral Basin', 'Salt Lake City']),
   panels('arapahoe-basin', 'Arapahoe Basin', 'Colorado', () => import('./data/resorts/arapahoe-basin/trails'), [

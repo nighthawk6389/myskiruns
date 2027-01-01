@@ -1,0 +1,8 @@
+// Mountain High (Wrightwood, California), from the resort's two trail maps of 2019, painted by
+// James Niehues: the East and West Resorts on one, the North Resort on the other. They name 59
+// runs, the number ski sites give for it. Every line was read on zoomed crops (names.py) and routed
+// along the drawn one. Names are as the map prints them; the dashes seen inside some are the
+// run's own line between two words. Ratings are the printed symbols, two diamonds expert;
+// Howard's Run has a blue square by its name and a green dot on its lower half: the harder.
+// Areas are the three resorts of one ticket, with each one's height as its map of 2017-18 prints
+// it. x/y/baseY/width are unused layout fields.

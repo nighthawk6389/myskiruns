@@ -1,0 +1,85 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "cascade": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "its group"
+  },
+  "diamondback": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "DIAMONDBACK",
+   "note": "its group"
+  },
+  "howards-run": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "HOWARD'S RUN",
+   "note": "its group"
+  },
+  "lower-round-a-bout": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ROUND-A-BOUT",
+   "note": "its group"
+  },
+  "purgatory": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "PURGATORY",
+   "note": "its group"
+  },
+  "round-a-bout": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "ROUND-A-BOUT",
+   "note": "its group"
+  },
+  "show-off": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "SHOW OFF",
+   "note": "its group"
+  },
+  "ski-more-highway": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "SKI MORE HIGHWAY",
+   "note": "its group"
+  },
+  "solitude": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SOLITUDE",
+   "note": "its group"
+  },
+  "waags-woe": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "WAAG'S WOE",
+   "note": "its group"
+  }
+ }
+}

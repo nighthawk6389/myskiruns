@@ -1,0 +1,398 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "boardwalk": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "BOARDWALK",
+   "note": "its group"
+  },
+  "canyon": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "CANYON",
+   "note": "its group"
+  },
+  "catalina": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "CATALINA",
+   "note": "its group"
+  },
+  "colt-45": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "COLT .45",
+   "note": "its group"
+  },
+  "cut-off": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CUT OFF",
+   "note": "its group"
+  },
+  "first-tracks": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "FIRST TRACKS",
+   "note": "its group"
+  },
+  "goldrush": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GOLDRUSH",
+   "note": "its group"
+  },
+  "magnum": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "MAGNUM",
+   "note": "its group"
+  },
+  "olympic-bowl": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "OLYMPIC BOWL",
+   "note": "its group"
+  },
+  "rangers": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "RANGERS",
+   "note": "its group"
+  },
+  "route-66": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "ROUTE 66",
+   "note": "its group"
+  },
+  "sepps": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "SEPPS'",
+   "note": "its group"
+  },
+  "stampede": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "STAMPEDE",
+   "note": "its group"
+  },
+  "sundance": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "SUNDANCE",
+   "note": "its group"
+  },
+  "sunset": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET",
+   "note": "its group"
+  },
+  "wildcard": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "WILDCARD",
+   "note": "its group"
+  },
+  "back-fire": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "BACK FIRE",
+   "note": "its group"
+  },
+  "backdraft": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "BACKDRAFT",
+   "note": "its group"
+  },
+  "borderline": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BORDERLINE",
+   "note": "its group"
+  },
+  "burn-out": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "BURN OUT",
+   "note": "its group"
+  },
+  "calamity": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "CALAMITY",
+   "note": "its group"
+  },
+  "catch-ya-later": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "CATCH YA LATER",
+   "note": "its group"
+  },
+  "conquest": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "CONQUEST",
+   "note": "its group"
+  },
+  "creek-side": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "CREEK SIDE",
+   "note": "its group"
+  },
+  "crest-trail": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "CREST TRAIL",
+   "note": "its group"
+  },
+  "cruiser": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "CRUISER",
+   "note": "its group"
+  },
+  "dragon": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "DRAGON",
+   "note": "its group"
+  },
+  "drop-in": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "DROP IN",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "freefall": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "FREEFALL",
+   "note": "its group"
+  },
+  "gunslinger": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "GUNSLINGER",
+   "note": "its group"
+  },
+  "headwall": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "HEADWALL",
+   "note": "its group"
+  },
+  "hot-shot": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "HOT SHOT",
+   "note": "its group"
+  },
+  "hunts": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "HUNTS",
+   "note": "its group"
+  },
+  "inferno-ridge": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "INFERNO RIDGE",
+   "note": "its group"
+  },
+  "lower-chisolm": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CHISOLM",
+   "note": "its group"
+  },
+  "o2": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "O2",
+   "note": "its group"
+  },
+  "pipeline": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "PIPELINE",
+   "note": "its group"
+  },
+  "silverspur": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "SILVERSPUR",
+   "note": "its group"
+  },
+  "smokeout": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "SMOKEOUT",
+   "note": "its group"
+  },
+  "sunnyside": {
+   "polylines": [
+    33,
+    34
+   ],
+   "confidence": "high",
+   "mapName": "SUNNYSIDE",
+   "note": "its group"
+  },
+  "the-pocket": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "THE POCKET",
+   "note": "its group"
+  },
+  "the-wedge": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "THE WEDGE",
+   "note": "its group"
+  },
+  "trestles": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "TRESTLES",
+   "note": "its group"
+  },
+  "upper-chisolm": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CHISOLM",
+   "note": "its group"
+  },
+  "vertigo": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "VERTIGO",
+   "note": "its group"
+  },
+  "wild-fire": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "WILD FIRE",
+   "note": "its group"
+  },
+  "woodworth-gulch": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "WOODWORTH GULCH",
+   "note": "its group"
+  },
+  "wyatt": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "WYATT",
+   "note": "its group"
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and fifteen resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and sixteen resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and fifteen resorts settled, so the next ones come out alike:
+What the one hundred and sixteen resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -817,6 +817,7 @@ give the same.
 | [SilverStar](#silverstar) | a PDF of three flattened paintings with every line and name painted in, the lines in exact inks the painting has too | the map read on crops (`names.py`), each line routed between the points on the distance from its ink; three panels | `prepare.py` (`snap`, the corridor), `check_lines.py` | flattened paintings with solid lines about 5 px wide and names set in gaps of the lines |
 | [Taos Ski Valley](#taos-ski-valley) | one JPEG of 2138x1463 px holding two paintings, the whole mountain and its ridges larger; lines 2-3 px wide, every double diamond dashed | SilverStar's reading and routing, on a copy enlarged three times; dashed lines held to the points read on them | `prepare.py` (`ZOOM`, `DASHED`), `report.py --plan` | a small image with thin or dashed lines |
 | [Ski Cooper](#ski-cooper) | two JPEGs of 1920 px, one painting each; lines 2-3 px wide, three traverses dashed | Taos's: read on crops, routed on a threefold copy | `names.py`, `prepare.py`, `check_lines.py` (against the report and OpenStreetMap) | two small images with thin lines, one panel each |
+| [Mountain High](#mountain-high) | two PNGs of 1260 px, lines 2-4 px wide; an older, larger photo of the print | Ski Cooper's: read on crops, routed on a threefold copy; the photo for the lettering, OpenStreetMap's network for the shared stretches | `names.py`, `prepare.py`, `check_lines.py` | a resort whose own site turns robots away, a line of two colours under one name |
 | [Ski Santa Fe](#ski-santa-fe) | this season's PDF one flattened image; the 2019-20 vector PDF of the artwork: whole strokes, broken at every name; outlined names | registration (recipe D), then Purgatory's reading and joining | `lines.py`, `names.py`, `prepare.py`, `trail_report.py` | a flattened map with an older vector export whose names are outlines |
 | [Angel Fire](#angel-fire) | this season's map an image; a vector PDF of the artwork two years older: whole strokes, names as text on bars in the run's colour | registration (recipe D); the lines changed since routed along the image's own | `prepare.py` (`Way`) | an image whose older PDF differs in some lines |
 | [Red River](#red-river) | three vector PDFs of one drawing: whole strokes in the ratings' colours under outlined names, no symbols; the resort's report with an interactive map | a point per printed name takes the stroke under it (`names.py`, `prepare.py`); `status_report.py --check` lays the interactive map's named paths over the lines | `regen.sh` | whole strokes under names that are outlines: nothing to join or match |
@@ -2704,6 +2705,27 @@ Basin · areas: the trail report's three · `tools/trailmap/resorts/ski-cooper/`
 - **Heights:** the summit's as printed; each of the three areas has runs from it.
 - **Checked:** every overlay on tiles of both maps (`overlay_tiles.py`), `check_lines.py` (off its ink only in the gaps of the dashed lines, and where the
   lift's name or a freestyle mark covers a line); hover 195/195; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Mountain High
+
+59 trails, every one with a line · California · two panels: East & West (49), North (10) · areas: the three resorts on one ticket ·
+`tools/trailmap/resorts/mountain-high/`.
+
+- **Source:** skimap.org's 16310 (East & West, 1258 x 930) and 16311 (North, 1260 x 938): PNGs of the resort's maps of 2019 (James Niehues), the newest
+  there. www.mthigh.com's robots.txt turns every robot away, so its own page is not read: look at skimap.org for a newer edition. The maps name 59
+  runs, the number ski sites still give for it in 2026-27. SHA-256 checked. Two px of rim are cut off the left edge; the JPEGs are quality 95, as the pictures are small.
+- **Older editions:** a photo of the print of 2017-18 (26156, 4328 px) and maps of 2008 (2669, 2670). The photo is the one to read the lettering on, and
+  names the halves (East on the left, West on the right) and the heights. It also has Coffeys Chutes, McKays Glades, Pier Shot, 4Runner, The Reef and
+  North's Glades, which the map of 2019 dropped: left out.
+- **Lines (Ski Cooper's way):** read on gridded crops in px of the picture, routed on a threefold copy (`prepare.py`). Names, symbols, orange terrain marks
+  and lamps are joined straight, and so is a line where a lift crosses it at a low angle: the route slips along the lift there.
+- **Dashes in a name** are the run's own line between two words (Wild-Fire, Hot-Shot, Creek-Side, in the line's colour): left out. Round-A-Bout's are its own.
+- **Shared stretches** by OpenStreetMap's network (`osm_check.py topo`) and the lines, listed in `names.py`: the bend beside The Pocket is Catch Ya
+  Later's, Inferno Ridge runs on to Back Fire's diamond, Sunnyside has two tops. OpenStreetMap has 34 of the 59, all rated alike.
+- **Two ratings:** Howard's Run is a blue line with a square by its name and a green one with a dot below: the harder (`'green'` in its line in `names.py` is
+  where the ink changes).
+- **Checked:** every overlay on tiles of both panels (`overlay_tiles.py`), the straightened ones again; `check_lines.py` (off its ink only under a lift and under
+  Ski More Highway's name); the hover check, 177 of 177 points; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Taos Ski Valley
 

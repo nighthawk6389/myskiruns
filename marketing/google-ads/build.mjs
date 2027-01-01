@@ -694,6 +694,21 @@ const RESORT_ADS = {
     negatives: ['summer', 'mountain bike', 'bike park', 'hiking', 'cabin', 'cabins', 'rental', 'lodging', 'hotel',
       'zoo', 'jobs', 'wedding', 'fishing', 'new york', 'harriman', 'state park', 'bridge'],
   },
+  'mountain-high': {
+    short: 'Mountain High',
+    path: 'Mountain-High',
+    area: 'East, West and North',
+    // the bare name is a figure of speech, a song and a film's title: only with the resort's or its town's
+    names: ['mountain high resort', 'mountain high ski resort', 'mountain high wrightwood', 'mt high'],
+    keywords: [
+      ['mountain high trail map', 'phrase'],
+      ['mountain high ski runs', 'phrase'],
+      ['wrightwood ski', 'phrase'],
+    ],
+    // the songs, the tubing and the bike park, the town's summer and lodging
+    negatives: ['song', 'lyrics', 'rocky mountain high', 'river deep', 'chords', 'movie', 'tubing', 'bike park', 'mountain bike', 'summer', 'hiking', 'disc golf',
+      'cabin', 'cabins', 'lodging', 'hotel', 'real estate', 'jobs', 'school', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass'],
+  },
   'jackson-hole': {
     short: 'Jackson Hole',
     path: 'Jackson-Hole',
