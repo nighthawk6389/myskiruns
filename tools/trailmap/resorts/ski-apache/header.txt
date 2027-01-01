@@ -1,0 +1,5 @@
+// Ski Apache (Alto, New Mexico), from its trail map by Senan Gorman: the picture in the 2020 PDF, whose drawing the 2024
+// edition repeats. Lines, names and ratings are the map's own: a green circle, a blue square, a black diamond (it has no
+// double diamond); the three orange terrain parks are shown blue. SBT on the map is the Sierra Blanca Trail. South Face, Baby
+// Bear and Competition Park are names with no line: markers. Areas are the lift each run is skied from. x/y/baseY/width are
+// unused layout fields.

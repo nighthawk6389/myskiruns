@@ -261,6 +261,8 @@ export const RESORTS: ResortEntry[] = [
   ], ['Taos', 'TSV', 'Kachina Peak', 'Highline Ridge', 'West Basin', 'Sangre de Cristo', 'NM']),
   oneMap('ski-santa-fe', 'Ski Santa Fe', 'New Mexico', () => import('./data/resorts/ski-santa-fe/trails'), () => import('./data/resorts/ski-santa-fe/trailPaths.json'), ['Santa Fe Ski Basin', 'Santa Fe', 'Tesuque Peak', 'Millennium', 'Hyde Park', 'Sangre de Cristo', 'NM']),
   oneMap('angel-fire', 'Angel Fire', 'New Mexico', () => import('./data/resorts/angel-fire/trails'), () => import('./data/resorts/angel-fire/trailPaths.json'), ['Angel Fire Resort', 'Agua Fria Peak', 'Moreno Valley', 'Enchanted Circle', 'Sangre de Cristo', 'NM']),
+  oneMap('ski-apache', 'Ski Apache', 'New Mexico', () => import('./data/resorts/ski-apache/trails'), () => import('./data/resorts/ski-apache/trailPaths.json'),
+    ['Ruidoso', 'Alto', 'Sierra Blanca', 'Apache Bowl', 'Apache Arrow', 'Mescalero Apache', 'Sacramento Mountains', 'NM']),
   panels('red-river', 'Red River', 'New Mexico', () => import('./data/resorts/red-river/trails'), [
     { id: 'front-side', name: 'Front Side', paths: () => import('./data/resorts/red-river/panels/front-side/trailPaths.json') },
     { id: 'backside', name: 'Backside', paths: () => import('./data/resorts/red-river/panels/backside/trailPaths.json') },

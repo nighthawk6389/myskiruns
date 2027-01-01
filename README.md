@@ -5,10 +5,10 @@ overlay on the map, with its name and rating, so you tap the run you just skied 
 works offline on the mountain, installs to a phone's home screen, and can sync your trips between devices with an
 optional account. Live at **[www.myskiruns.app](https://www.myskiruns.app)**.
 
-One hundred and twenty resorts so far, 13,503 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mount Snow,
+One hundred and twenty-one resorts so far, 13,563 trails: Killington, Stowe, Okemo, Sugarbush, Jay Peak, Smugglers' Notch, Bolton Valley, Pico Mountain, Mount Snow,
 Stratton, Whiteface, Gore Mountain, Hunter Mountain, Holiday Valley, Greek Peak, Wildcat Mountain, Attitash, Loon Mountain, Bretton Woods, Cannon Mountain, Mount Sunapee, Ragged Mountain, Gunstock, Sunday River,
 Sugarloaf, Saddleback, Snowshoe, Mount Bohemia, Boyne Mountain, The Highlands, Snowriver, Granite Peak, Lutsen, Vail, Beaver Creek, Breckenridge, Keystone, Arapahoe Basin, Loveland, Copper Mountain, Winter Park, Steamboat,
-Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Sunlight, Powderhorn, Monarch Mountain, Ski Cooper, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Red River, Sunrise Park, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
+Snowmass, Aspen Mountain, Aspen Highlands, Buttermilk, Telluride, Crested Butte, Purgatory, Sunlight, Powderhorn, Monarch Mountain, Ski Cooper, Wolf Creek, Taos, Ski Santa Fe, Angel Fire, Red River, Ski Apache, Sunrise Park, Park City, Deer Valley, Snowbasin, Alta, Snowbird,
 Brighton, Solitude, Powder Mountain, Big Sky, Whitefish Mountain, Great Divide, Bridger Bowl, Red Lodge Mountain, Discovery Ski Area, Jackson Hole, Grand Targhee, Schweitzer,
 Sun Valley, Bogus Basin, Silver Mountain, Palisades Tahoe, Homewood, Sugar Bowl, Northstar, Heavenly, Mt. Rose, Kirkwood, Bear Valley, Dodge Ridge, Mammoth Mountain, Big Bear, Mountain High, Mt. Bachelor, Mt.
 Hood Meadows, Mt. Hood Skibowl, Crystal Mountain, Stevens Pass, The Summit at Snoqualmie, 49 Degrees North, Alyeska, Whistler Blackcomb, Sun Peaks, Revelstoke, Big White, SilverStar, Red Mountain, Whitewater,
@@ -140,6 +140,7 @@ fonttools`) and Node; the browser checks use Playwright (in the Claude Code sand
 | Ski Santa Fe | New Mexico | 89 | 1 | the map PDF, one flattened image; the 2019-20 vector PDF of the same artwork registered on it: every name read on crops, its lines joined through the printed names | `tools/trailmap/resorts/ski-santa-fe/regen.sh` |
 | Angel Fire | New Mexico | 96 | 1 | the 2026-27 map, an image; the November 2024 vector PDF of the same artwork registered on it: its strokes, its names as text on bars in the run's colour; the 18 lines redrawn or hidden since routed along the image's own | `tools/trailmap/resorts/angel-fire/regen.sh` |
 | Red River | New Mexico | 67 | 3 | three vector PDFs of one drawing, the front side, the backside and the base larger: every run a stroke in its rating's colour, named by the name read on it | `tools/trailmap/resorts/red-river/regen.sh` |
+| Ski Apache | New Mexico | 60 | 1 | one flat picture, taken out of its PDF: its lines read on crops and routed along their ink (Pico's way) | `tools/trailmap/resorts/ski-apache/regen.sh` |
 | Park City Mountain | Utah | 345 (252 + 93) | 1 | PDF strokes, outlined names, a redrawn inset | `tools/trailmap/resorts/park-city/regen.sh` |
 | Deer Valley | Utah | 213 (187 + 26) | 1 | the 2026-27 web map's strokes and outlined names on the print of it; checked against the interactive map | `tools/trailmap/resorts/deer-valley/regen.sh` |
 | Snowbasin | Utah | 125 (119 + 6) | 1 | PDF strokes (a few as filled outlines) and text over a painting | `tools/trailmap/resorts/snowbasin/regen.sh` |
@@ -491,7 +492,7 @@ the playbook's [Part 5](docs/trail-map-playbook.md#part-5-what-we-tried-and-what
    Part 4](docs/trail-map-playbook.md#auditing-on-crops-or-the-human-review-page)).
 2. **Shared tooling:** a legend file per map feeding the extraction and the readers' prompts; readers run from a
    script instead of an interactive session ([playbook, Part 5](docs/trail-map-playbook.md#scaling-to-many-maps)).
-3. The hover check passes 38,950 of 38,955 points (2027-01-01, all 120 resorts). The five misses are points where
+3. The hover check passes 39,124 of 39,129 points (2027-01-01, all 121 resorts). The five misses are points where
    two trails' overlays meet or share a stretch, where either name is right: Stowe 2, Beaver Creek 1,
    Mt. Bachelor 1, Park City 1 (each resort's numbers are in the playbook's Part 3).
 4. Whiteface's decisions are still keyed by piece id, valid for its exact source file (the rebuild checks its

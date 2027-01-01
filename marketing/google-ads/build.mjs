@@ -940,6 +940,21 @@ const RESORT_ADS = {
     negatives: ['gallery', 'art', 'opera', 'museum', 'plaza', 'spa', 'hiking', 'aspen viewing', 'fall colors', 'summer', 'hotel',
       'lodging', 'condo', 'real estate', 'bus', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'ski-apache': {
+    short: 'Ski Apache',
+    path: 'Ski-Apache',
+    area: 'Apache Bowl to Elk Ridge',
+    names: ['ski apache', 'ski apache resort', 'ski apache ruidoso', 'ski apache nm'],
+    keywords: [
+      ['ruidoso ski trail map', 'phrase'],
+      ['ruidoso ski runs', 'phrase'],
+      ['sierra blanca ski area', 'phrase'],
+    ],
+    // the casino hotel of the same owners, the zip line, the village and the summer; the software and the helicopter
+    negatives: ['casino', 'inn of the mountain gods', 'zipline', 'zip line', 'windrider', 'software', 'server', 'helicopter', 'tribe', 'tubing',
+      'hiking', 'bike', 'biking', 'summer', 'fishing', 'cabin', 'cabins', 'lodging', 'hotel', 'jobs', 'webcam', 'weather', 'snow report',
+      'road conditions', 'lift tickets', 'season pass'],
+  },
   'angel-fire': {
     short: 'Angel Fire',
     path: 'Angel-Fire',

@@ -1,0 +1,43 @@
+{
+ "reviews": {
+  "south-face": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A name and a blue square on the open slope between Apache Bowl and the gondola, with no line drawn: marker at the square",
+   "at": "2027-01-01T13:50:27.000Z",
+   "by": "claude",
+   "labelAt": [
+    60.1,
+    23.81
+   ]
+  },
+  "baby-bear": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "A name and a black diamond between Bear and the Elk lift, with no line drawn: marker at the diamond",
+   "at": "2027-01-01T13:50:27.000Z",
+   "by": "claude",
+   "labelAt": [
+    22.07,
+    69.44
+   ]
+  },
+  "competition-park": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "An orange box over the foot of Capitan Heavy, with no line drawn: marker at its pill",
+   "at": "2027-01-01T13:50:27.000Z",
+   "by": "claude",
+   "labelAt": [
+    46.18,
+    85.38
+   ]
+  }
+ }
+}

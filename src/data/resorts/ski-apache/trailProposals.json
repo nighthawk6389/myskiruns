@@ -1,0 +1,464 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "apache-bowl": {
+   "polylines": [
+    1,
+    2
+   ],
+   "confidence": "high",
+   "mapName": "APACHE BOWL",
+   "note": "its group"
+  },
+  "game-trail": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "GAME TRAIL",
+   "note": "its group"
+  },
+  "upper-deep-freeze": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "UPPER DEEP FREEZE",
+   "note": "its group"
+  },
+  "ambush": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "AMBUSH",
+   "note": "its group"
+  },
+  "burger": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "BURGER",
+   "note": "its group"
+  },
+  "chair-1-liftline": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "CHAIR 1 LIFTLINE",
+   "note": "its group"
+  },
+  "chino": {
+   "polylines": [
+    7,
+    8
+   ],
+   "confidence": "high",
+   "mapName": "CHINO",
+   "note": "its group"
+  },
+  "chute": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "its group"
+  },
+  "dead-end": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "DEAD END",
+   "note": "its group"
+  },
+  "east-meadows": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "EAST MEADOWS",
+   "note": "its group"
+  },
+  "east-of-east": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "EAST OF EAST",
+   "note": "its group"
+  },
+  "geronimo": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GERONIMO",
+   "note": "its group"
+  },
+  "gondola-lift-line": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "GONDOLA LIFT LINE",
+   "note": "its group"
+  },
+  "incredible": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "INCREDIBLE",
+   "note": "its group"
+  },
+  "lower-peebles": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PEEBLES",
+   "note": "its group"
+  },
+  "meadows": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "MEADOWS",
+   "note": "its group"
+  },
+  "moonshine-gulch": {
+   "polylines": [
+    22,
+    23
+   ],
+   "confidence": "high",
+   "mapName": "MOONSHINE GULCH",
+   "note": "its group"
+  },
+  "moonshine-terrain-park": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "MOONSHINE TERRAIN PARK",
+   "note": "its group"
+  },
+  "rover": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "ROVER",
+   "note": "its group"
+  },
+  "screaming-eagle": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "SCREAMING EAGLE",
+   "note": "its group"
+  },
+  "sierra-blanca": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SIERRA BLANCA",
+   "note": "its group"
+  },
+  "sierra-blanca-trail": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "SIERRA BLANCA TRAIL",
+   "note": "its group"
+  },
+  "the-face": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "THE FACE",
+   "note": "its group"
+  },
+  "the-terrible": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "THE TERRIBLE",
+   "note": "its group"
+  },
+  "trench": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "TRENCH",
+   "note": "its group"
+  },
+  "upper-peebles": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "UPPER PEEBLES",
+   "note": "its group"
+  },
+  "upper-spruce": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SPRUCE",
+   "note": "its group"
+  },
+  "wild-onion": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "WILD ONION",
+   "note": "its group"
+  },
+  "caliente": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "CALIENTE",
+   "note": "its group"
+  },
+  "lincoln-lift-line": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "LINCOLN LIFT LINE",
+   "note": "its group"
+  },
+  "lower-snow-park": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SNOW PARK",
+   "note": "its group"
+  },
+  "mescalero": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "MESCALERO",
+   "note": "its group"
+  },
+  "roys-run": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "ROY'S RUN",
+   "note": "its group"
+  },
+  "smokey-bear-trail": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "SMOKEY BEAR TRAIL",
+   "note": "its group"
+  },
+  "snow-park": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "SNOW PARK",
+   "note": "its group"
+  },
+  "upper-snow-park": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "UPPER SNOW PARK",
+   "note": "its group"
+  },
+  "bambi": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "BAMBI",
+   "note": "its group"
+  },
+  "bear": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "BEAR",
+   "note": "its group"
+  },
+  "buckhorn": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "BUCKHORN",
+   "note": "its group"
+  },
+  "bull-run": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "BULL RUN",
+   "note": "its group"
+  },
+  "cliff": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "CLIFF",
+   "note": "its group"
+  },
+  "elk-liftline": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "ELK LIFTLINE",
+   "note": "its group"
+  },
+  "elk-ridge": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "ELK RIDGE",
+   "note": "its group"
+  },
+  "lower-deep-freeze": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "LOWER DEEP FREEZE",
+   "note": "its group"
+  },
+  "oscars": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "OSCAR'S",
+   "note": "its group"
+  },
+  "ramp": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "RAMP",
+   "note": "its group"
+  },
+  "ring-tail": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "RING TAIL",
+   "note": "its group"
+  },
+  "sunny-side": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SUNNY SIDE",
+   "note": "its group"
+  },
+  "capitan-heavy": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "CAPITAN HEAVY",
+   "note": "its group"
+  },
+  "capitan-lite": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "CAPITAN LITE",
+   "note": "its group"
+  },
+  "top-notch": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "TOP NOTCH",
+   "note": "its group"
+  },
+  "bunny": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "BUNNY",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "easy-street-terrain-park": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET TERRAIN PARK",
+   "note": "its group"
+  },
+  "lower-moonshine": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LOWER MOONSHINE",
+   "note": "its group"
+  },
+  "lower-spruce": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SPRUCE",
+   "note": "its group"
+  },
+  "triple-chair-7-lift-line": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "TRIPLE CHAIR 7 LIFT LINE",
+   "note": "its group"
+  }
+ }
+}
