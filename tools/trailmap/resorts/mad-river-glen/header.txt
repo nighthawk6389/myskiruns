@@ -1,0 +1,7 @@
+// Mad River Glen (Fayston, Vermont), from its 2026-27 trail map, James Niehues's painting as one flat picture, at the full size the resort
+// keeps of it. Its drawn lines are found by their ink (lines.py) and read run by run on zoomed crops (names.py).
+// Names are the map's, in capitals there, spelled as on the resort's conditions page (report.json), which lists the same trails. The map
+// prints no symbols: ratings are the colours of the lines and names, by its key green for novices, blue for intermediates and black for
+// experts. Snail, Periwinkle, Robin and Wren are each printed twice, green above and blue below: two runs of one name; "Robin/Wren", the
+// top those two share, is printed so. Areas are the parts of the mountain the conditions page lists its trails under.
+// x/y/baseY/width are unused layout fields.

@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and twenty-eight resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and twenty-nine resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and twenty-eight resorts settled, so the next ones come out alike:
+What the one hundred and twenty-nine resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -807,6 +807,7 @@ give the same.
 | [The Summit at Snoqualmie](#the-summit-at-snoqualmie) | four flat JPEGs of six paintings: some runs drawn as lines, the others only a name and a symbol on the slope | Bear Valley's for the drawn lines, Mount Bohemia's for the slopes, read on the bare paintings older PDFs of the resort's hold | `names.py` (`down(...)`), `reading_crops.py` (`BARE`), `check_lines.py` | a map that draws only part of its runs, or whose older PDFs have the painting without the printing |
 | [Holiday Valley](#holiday-valley) | one flat picture: a third of the runs drawn as lines, the others a name and a symbol on the slope | Snoqualmie's, on a copy twice the size of the resort's own | `names.py` (`down(...)`), `reading_crops.py`, `check_lines.py` (against the report and OpenStreetMap) | a single map that draws only part of its runs |
 | [Pico](#pico) | a PDF of one flat picture, its lines drawn in the painting; glades a red tree and a name on the woods | Holiday Valley's: read points routed along the ink; whose a line is, by the interactive map | `names.py`, `reading_crops.py`, `check_lines.py` | a clean flat print, or an interactive map whose own lines are too rough to use |
+| [Mad River Glen](#mad-river-glen) | one flat picture of 14,758 px, flat inks, lines 14 px wide broken at every name, some dashed, some fading out; a rating is a colour | Skibowl's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`PALEST`, `dashes`), `names.py`, `prepare.py`, `trail_report.py` | a WordPress site's map: take `-scaled` off its address for the full-size picture |
 | [Ragged Mountain](#ragged-mountain) | a PDF of one flat picture; the newest copy the same drawing at half the size | Pico's: read points routed along the ink; an older painting and OpenStreetMap's network for whose a line is | `names.py`, `prepare.py`, `check_lines.py` | a newest edition that is small: compare it with the older, sharper one first |
 | [Gunstock](#gunstock) | one flat print of 2024 with lines and names; this season's web map, the same painting bare, with a line per run | Pico's: read points routed along the print's ink; the web map for the runs the print leaves out, the new slope and whose a line is | `web_map.py`, `web.json`, `names.py` (`web(...)`), `prepare.py` (`NEW_SLOPE`), `check_lines.py` (`FAR`) | a print and a web map of one painting, neither complete |
 | [Ski Apache](#ski-apache) | a PDF of one flat picture, its lines drawn in it; the newest copy the same drawing smaller, an inset over part of it | Pico's: read points routed along the ink; an older artist's map and OpenStreetMap for whose a nameless line is | `names.py`, `prepare.py` (`PICTURE`), `check_lines.py` | the sharpest whole copy may be an older PDF's own picture |
@@ -4602,6 +4603,30 @@ Alpental Frontside, Edelweiss Bowl · areas: the four ski areas · `tools/trailm
 - **Heights:** the summit as printed (3,967 ft), the others the ground at the top of each lift (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), the corrected ones again; `check_lines.py` (its KINKs are Bushwacker's hairpin and Sunset 71's corner); hover 180/180; the app
   check; a rebuild from an empty work folder, byte for byte.
+
+## Mad River Glen
+
+65 trails (3 glades) · Vermont · one map · areas: the parts of the mountain the resort's conditions page lists its trails under · `tools/trailmap/resorts/mad-river-glen/`.
+
+- **Source:** the 2026-27 map, James Niehues's painting as one flat JPEG. The trail map page (`https://www.madriverglen.com/trail-maps/`; robots.txt turns away a list of
+  named robots, plain curl works) links it at 2,560 px, a name ending in `-scaled.jpg`: WordPress's smaller copy. **The same address without `-scaled` is the picture as
+  it was uploaded, 14,758 px wide** (85 MB). Try that on any WordPress site. skimap.org 51007 is the small copy; 23079, 21578 and 13961 are older editions.
+- **Lines (`lines.py`):** Mt. Hood Skibowl's method: three flat inks, lines 14 px wide broken at every name, found on a copy a third the size; before that, at full size,
+  the dashed "easiest way down" lines, bar by bar. Only the mountain is read, without the title and the notices. Some lines fade into the snow towards an end: each ink has
+  its faded shades, and the palest, which the painting's shadows have too, counts only where it runs on from a surer line (`PALEST`). Most marks found are painted
+  trees and letters: no run has them, which does no harm.
+- **Reading (`names.py`):** numbered tiles with the long lines only; a point on each part, joined through the letters (`join_names.py`). Partridge, Lower Panther, Easy Way,
+  One Way and Robin/Wren are printed along a bend: points of their own. Rockefellers, the top of Half Moon and Callie's Corner have no line: the stretch along the name.
+- **Ratings:** the map prints no symbols. Its key gives the colours: green for novices, blue for intermediates, black for experts.
+- **One name, two colours:** Snail, Periwinkle, Robin and Wren are each printed in green and in blue on two lines: two runs of a name (`DISPLAY`), as OpenStreetMap has them. The
+  conditions page lists each once, blue. "Robin/Wren", the top those two share, is a run of that name.
+- **Whose line:** by OpenStreetMap (`osm_check.py topo`): Ferret begins at Broadway, above Moody's; Quacky II goes on below Quacky III; Chipmunk passes under the Sunnyside Chair; Beaver
+  forks above Bunny. The black stub from Broadway to Moody's name is Moody's, the blue one up to Catamount's name Catamount's. "Upper" above "Waterfall" is Upper Waterfall.
+- **Left out:** the short blue line from Lower Gazelle across to Porcupine: no edition, list or OpenStreetMap names it.
+- **Truth:** the conditions page (`trail_report.py`, `report.json`) has 60 trails, all on the map, with the same rating; the other five here are the four second halves and Robin/Wren.
+  OpenStreetMap has 55 of the 61 names, every rating the same.
+- **Heights:** the map's own for the four chairs; the ground at the mid station, at the top of Moody's and at Callie's Corner for the rest.
+- **Checked:** every overlay on zoomed views of the whole map; hover 195/195; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Ragged Mountain
 

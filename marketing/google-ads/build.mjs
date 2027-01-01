@@ -123,6 +123,21 @@ const RESORT_ADS = {
       'projector', 'vr', 'fitness center', 'uphill', 'summer', 'bike', 'lodging', 'hotel', 'condo', 'wedding', 'real estate', 'jobs', 'webcam',
       'weather', 'snow report', 'lift tickets', 'season pass'],
   },
+  'mad-river-glen': {
+    short: 'Mad River',
+    path: 'Mad-River-Glen',
+    area: 'Single Chair & Sunnyside',
+    // bare "mad river" is a river, a canoe maker and Ohio's Mad River Mountain
+    names: ['mad river glen', 'mad river glen vermont'],
+    keywords: [
+      ['mad river glen ski runs', 'phrase'],
+      ['mad river glen paradise trail', 'phrase'],
+      ['mad river valley ski map', 'phrase'],
+    ],
+    // the ski area in Ohio, the canoes, the swimming holes and the walks; the co-op's shares and stickers
+    negatives: ['ohio', 'mad river mountain', 'canoe', 'kayak', 'swimming', 'hiking', 'hike', 'tubing', 'bike', 'biking', 'summer', 'sticker', 'shirt', 'poster',
+      'shares', 'coop', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets', 'season pass', 'lodging', 'hotel', 'wedding', 'real estate'],
+  },
   'smugglers-notch': {
     short: 'Smuggs',
     path: 'Smugglers-Notch',

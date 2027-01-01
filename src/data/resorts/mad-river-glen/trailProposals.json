@@ -1,0 +1,532 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "antelope": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "ANTELOPE",
+   "note": "its group"
+  },
+  "catamount": {
+   "polylines": [
+    5,
+    6
+   ],
+   "confidence": "high",
+   "mapName": "CATAMOUNT",
+   "note": "its group"
+  },
+  "catamount-bowl": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "CATAMOUNT BOWL",
+   "note": "its group"
+  },
+  "chute": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "CHUTE",
+   "note": "its group"
+  },
+  "creamery": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "CREAMERY",
+   "note": "its group"
+  },
+  "donkey": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "DONKEY",
+   "note": "its group"
+  },
+  "fall-line": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "FALL LINE",
+   "note": "its group"
+  },
+  "lower-antelope": {
+   "polylines": [
+    2,
+    3
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ANTELOPE",
+   "note": "its group"
+  },
+  "lynx": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "LYNX",
+   "note": "its group"
+  },
+  "marten": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "MARTEN",
+   "note": "its group"
+  },
+  "paradise": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "PARADISE",
+   "note": "its group"
+  },
+  "upper-antelope": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "UPPER ANTELOPE",
+   "note": "its group"
+  },
+  "beaver": {
+   "polylines": [
+    14,
+    15
+   ],
+   "confidence": "high",
+   "mapName": "BEAVER",
+   "note": "its group"
+  },
+  "broadway": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "BROADWAY",
+   "note": "its group"
+  },
+  "lift-line": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LIFT LINE",
+   "note": "its group"
+  },
+  "upper-glade": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "UPPER GLADE",
+   "note": "its group"
+  },
+  "bunny": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "BUNNY",
+   "note": "its group"
+  },
+  "canyon": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CANYON",
+   "note": "its group"
+  },
+  "chipmunk": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "CHIPMUNK",
+   "note": "its group"
+  },
+  "chipmunk-bowl": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "CHIPMUNK BOWL",
+   "note": "its group"
+  },
+  "easy-way": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "EASY WAY",
+   "note": "its group"
+  },
+  "ferret": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "FERRET",
+   "note": "its group"
+  },
+  "grand-canyon": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "GRAND CANYON",
+   "note": "its group"
+  },
+  "lower-beaver": {
+   "polylines": [
+    40,
+    41
+   ],
+   "confidence": "high",
+   "mapName": "LOWER BEAVER",
+   "note": "its group"
+  },
+  "lower-gazelle": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GAZELLE",
+   "note": "its group"
+  },
+  "lower-glade": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "LOWER GLADE",
+   "note": "its group"
+  },
+  "lower-lift-line": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LIFT LINE",
+   "note": "its group"
+  },
+  "lower-panther": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PANTHER",
+   "note": "its group"
+  },
+  "moodys": {
+   "polylines": [
+    30,
+    31
+   ],
+   "confidence": "high",
+   "mapName": "MOODY'S",
+   "note": "its group"
+  },
+  "one-way": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "ONE WAY",
+   "note": "its group"
+  },
+  "periwinkle-green": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "PERIWINKLE (GREEN)",
+   "note": "its group"
+  },
+  "periwinkle": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "PERIWINKLE",
+   "note": "its group"
+  },
+  "periwinkle-bowl": {
+   "polylines": [
+    37,
+    38
+   ],
+   "confidence": "high",
+   "mapName": "PERIWINKLE BOWL",
+   "note": "its group"
+  },
+  "porcupine": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "PORCUPINE",
+   "note": "its group"
+  },
+  "rockefellers": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "ROCKEFELLERS",
+   "note": "its group"
+  },
+  "s-turn": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "S-TURN",
+   "note": "its group"
+  },
+  "snail-green": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "SNAIL (GREEN)",
+   "note": "its group"
+  },
+  "snail": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "SNAIL",
+   "note": "its group"
+  },
+  "upper-waterfall": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "UPPER WATERFALL",
+   "note": "its group"
+  },
+  "waterfall": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "WATERFALL",
+   "note": "its group"
+  },
+  "fox": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "FOX",
+   "note": "its group"
+  },
+  "gazelle": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "GAZELLE",
+   "note": "its group"
+  },
+  "gazelle-glades": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "GAZELLE GLADES",
+   "note": "its group"
+  },
+  "panther": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "PANTHER",
+   "note": "its group"
+  },
+  "partridge": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "PARTRIDGE",
+   "note": "its group"
+  },
+  "quacky": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "QUACKY",
+   "note": "its group"
+  },
+  "quacky-ii": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "QUACKY II",
+   "note": "its group"
+  },
+  "quacky-iii": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "QUACKY III",
+   "note": "its group"
+  },
+  "slalom-hill": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "SLALOM HILL",
+   "note": "its group"
+  },
+  "vixen": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "VIXEN",
+   "note": "its group"
+  },
+  "duck": {
+   "polylines": [
+    63,
+    64
+   ],
+   "confidence": "high",
+   "mapName": "DUCK",
+   "note": "its group"
+  },
+  "lark": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "LARK",
+   "note": "its group"
+  },
+  "loon": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "LOON",
+   "note": "its group"
+  },
+  "robin": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "ROBIN",
+   "note": "its group"
+  },
+  "robin-green": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "ROBIN (GREEN)",
+   "note": "its group"
+  },
+  "robin-wren": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "ROBIN/WREN",
+   "note": "its group"
+  },
+  "wren": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "WREN",
+   "note": "its group"
+  },
+  "wren-green": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "WREN (GREEN)",
+   "note": "its group"
+  },
+  "eatons-run": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "EATON'S RUN",
+   "note": "its group"
+  },
+  "grasshopper": {
+   "polylines": [
+    69
+   ],
+   "confidence": "high",
+   "mapName": "GRASSHOPPER",
+   "note": "its group"
+  },
+  "half-moon": {
+   "polylines": [
+    70
+   ],
+   "confidence": "high",
+   "mapName": "HALF MOON",
+   "note": "its group"
+  },
+  "lower-cricket": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CRICKET",
+   "note": "its group"
+  },
+  "race-hill": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "RACE HILL",
+   "note": "its group"
+  },
+  "upper-cricket": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "UPPER CRICKET",
+   "note": "its group"
+  },
+  "callies-corner": {
+   "polylines": [
+    71
+   ],
+   "confidence": "high",
+   "mapName": "CALLIE'S CORNER",
+   "note": "its group"
+  }
+ }
+}
