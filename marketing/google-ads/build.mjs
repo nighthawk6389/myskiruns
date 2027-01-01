@@ -1025,6 +1025,20 @@ const RESORT_ADS = {
     negatives: ['czech', 'prague', 'crystal', 'hiking', 'mountain bike', 'summer', 'spa', 'nordic', 'cabin', 'hostel', 'yurt',
       'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
   },
+  'boyne-mountain': {
+    short: 'Boyne Mountain',
+    path: 'Boyne-Mountain',
+    area: 'Superbowl to Disciples Ridge',
+    names: ['boyne mountain', 'boyne mountain resort', 'boyne mountain ski resort'],
+    keywords: [
+      ['boyne mountain ski runs', 'phrase'],
+      ['boyne ski map', 'phrase'],
+    ],
+    // the waterpark, the bridge, the golf, the summer and its bike park, the towns, lodging
+    negatives: ['avalanche bay', 'waterpark', 'water park', 'skybridge', 'sky bridge', 'golf', 'bike', 'biking', 'zipline', 'summer', 'hiking',
+      'boyne city', 'lodging', 'hotel', 'condo', 'cabin', 'wedding', 'real estate', 'jobs', 'webcam', 'weather', 'snow report', 'lift tickets',
+      'season pass'],
+  },
   'granite-peak': {
     short: 'Granite Peak',
     path: 'Granite-Peak',
@@ -1746,8 +1760,8 @@ const EAST_SITELINKS = {
   Maine: ['sunday-river', 'sugarloaf'],
   'New York': ['whiteface', 'gore'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
-  Michigan: ['mount-bohemia', 'lutsen'],
-  Minnesota: ['mount-bohemia', 'lutsen'],
+  Michigan: ['mount-bohemia', 'boyne-mountain', 'lutsen'],
+  Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],
 };
 const EAST_BEST_KNOWN = ['killington', 'stowe', 'sunday-river', 'sugarloaf', 'okemo', 'sugarbush', 'mont-tremblant'];
 const MAX_EAST_SITELINKS = 6;

@@ -1,0 +1,529 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "daves-glade": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "DAVE'S GLADE",
+   "note": "its group"
+  },
+  "escape": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "ESCAPE",
+   "note": "its group"
+  },
+  "fis": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "FIS",
+   "note": "its group"
+  },
+  "shortcut": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "SHORTCUT",
+   "note": "its group"
+  },
+  "superbowl": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "SUPERBOWL",
+   "note": "its group"
+  },
+  "topnotch": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "TOPNOTCH",
+   "note": "its group"
+  },
+  "boynehof-pass": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "BOYNEHOF PASS",
+   "note": "its group"
+  },
+  "cold-springs": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "COLD SPRINGS",
+   "note": "its group"
+  },
+  "easy-does-it": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "EASY DOES-IT",
+   "note": "its group"
+  },
+  "glade": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "GLADE",
+   "note": "its group"
+  },
+  "idiots-delight": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "IDIOT'S DELIGHT",
+   "note": "its group"
+  },
+  "steins-mambo": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "STEIN'S MAMBO",
+   "note": "its group"
+  },
+  "the-meadows": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "THE MEADOWS",
+   "note": "its group"
+  },
+  "thunder": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "THUNDER",
+   "note": "its group"
+  },
+  "aurora": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "AURORA",
+   "note": "its group"
+  },
+  "hemlock": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "HEMLOCK",
+   "note": "its group"
+  },
+  "pierson": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "PIERSON",
+   "note": "its group"
+  },
+  "victor": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "VICTOR",
+   "note": "its group"
+  },
+  "center-mclouth": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CENTER MCLOUTH",
+   "note": "its group"
+  },
+  "express": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "EXPRESS",
+   "note": "its group"
+  },
+  "north-boyne": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "NORTH BOYNE",
+   "note": "its group"
+  },
+  "north-mclouth": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "NORTH MCLOUTH",
+   "note": "its group"
+  },
+  "nose-dive": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "NOSE DIVE",
+   "note": "its group"
+  },
+  "south-mclouth": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "SOUTH MCLOUTH",
+   "note": "its group"
+  },
+  "the-bowl": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "THE BOWL",
+   "note": "its group"
+  },
+  "boyneland": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "BOYNELAND",
+   "note": "its group"
+  },
+  "easy-street": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "EASY STREET",
+   "note": "its group"
+  },
+  "fritzs-terrain-park": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "FRITZ'S TERRAIN PARK",
+   "note": "its group"
+  },
+  "patty-lane": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "PATTY LANE",
+   "note": "its group"
+  },
+  "bobsled": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BOBSLED",
+   "note": "its group"
+  },
+  "deer-run": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "DEER RUN",
+   "note": "its group"
+  },
+  "kirchers-corner": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "KIRCHER'S CORNER",
+   "note": "its group"
+  },
+  "millers-time": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "MILLER'S TIME",
+   "note": "its group"
+  },
+  "ramshead": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "RAMSHEAD",
+   "note": "its group"
+  },
+  "ramshead-terrain-park": {
+   "polylines": [
+    66
+   ],
+   "confidence": "high",
+   "mapName": "RAMSHEAD TERRAIN PARK",
+   "note": "its group"
+  },
+  "audies-alley": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "AUDIE'S ALLEY",
+   "note": "its group"
+  },
+  "be-keen": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "BE KEEN",
+   "note": "its group"
+  },
+  "black-diamond-rush": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "BLACK DIAMOND RUSH",
+   "note": "its group"
+  },
+  "campbells-alley-terrain-park": {
+   "polylines": [
+    67
+   ],
+   "confidence": "high",
+   "mapName": "CAMPBELL'S ALLEY TERRAIN PARK",
+   "note": "its group"
+  },
+  "chmielew-ski-skier-boarder-cross-course": {
+   "polylines": [
+    68
+   ],
+   "confidence": "high",
+   "mapName": "CHMIELEW-SKI SKIER/BOARDER CROSS COURSE",
+   "note": "its group"
+  },
+  "crazy-mustache": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "CRAZY MUSTACHE",
+   "note": "its group"
+  },
+  "devils-dive": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "DEVIL'S DIVE",
+   "note": "its group"
+  },
+  "docs-canal": {
+   "polylines": [
+    50,
+    51,
+    52
+   ],
+   "confidence": "high",
+   "mapName": "DOC'S CANAL",
+   "note": "its group"
+  },
+  "donnas-delight": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "DONNA'S DELIGHT",
+   "note": "its group"
+  },
+  "easy-access": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "EASY ACCESS",
+   "note": "its group"
+  },
+  "grices-way": {
+   "polylines": [
+    40,
+    41
+   ],
+   "confidence": "high",
+   "mapName": "GRICE'S WAY",
+   "note": "its group"
+  },
+  "hemingway": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "HEMINGWAY",
+   "note": "its group"
+  },
+  "hildas-hideaway": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "HILDA'S HIDEAWAY",
+   "note": "its group"
+  },
+  "klaus-laufen": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "KLAUS' LAUFEN",
+   "note": "its group"
+  },
+  "kunkles-cut": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "KUNKLE'S CUT",
+   "note": "its group"
+  },
+  "mr-moll": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "MR. MOLL",
+   "note": "its group"
+  },
+  "mrs-ks": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "MRS. K'S",
+   "note": "its group"
+  },
+  "pritchards-pass": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "PRITCHARD'S PASS",
+   "note": "its group"
+  },
+  "rons-run": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "RON'S RUN",
+   "note": "its group"
+  },
+  "shepherds-glade": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SHEPHERD'S GLADE",
+   "note": "its group"
+  },
+  "te-bowl": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "TE-BOWL",
+   "note": "its group"
+  },
+  "to-disciples-ridge": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "TO DISCIPLES RIDGE",
+   "note": "its group"
+  },
+  "zippies": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "ZIPPIE'S",
+   "note": "its group"
+  },
+  "in-to-the-woods": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "IN TO THE WOODS",
+   "note": "its group"
+  },
+  "johnny-mac": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "JOHNNY MAC",
+   "note": "its group"
+  },
+  "pats-knob": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "PAT'S KNOB",
+   "note": "its group"
+  },
+  "see-no-land": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "SEE-NO-LAND",
+   "note": "its group"
+  },
+  "skop-ski": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "SKOP SKI",
+   "note": "its group"
+  },
+  "wesley-o": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "WESLEY O",
+   "note": "its group"
+  },
+  "william-j": {
+   "polylines": [
+    58,
+    59
+   ],
+   "confidence": "high",
+   "mapName": "WILLIAM J",
+   "note": "its group"
+  }
+ }
+}

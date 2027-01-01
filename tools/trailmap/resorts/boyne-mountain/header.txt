@@ -1,0 +1,10 @@
+// Boyne Mountain (Boyne Falls, Michigan), from the trail map the resort links in the
+// 2026-27 season, an edition of October 2023: one flat picture of James Niehues's
+// painting, shown without its key. The lines are the resort's interactive map's, which
+// draws the same map with every run's line, name and symbol in a group of its own. Names
+// and ratings are the map's: a green circle, a blue square, a black diamond, two diamonds
+// expert. Three glades are a name and a symbol with no line: theirs is along the name.
+// The four terrain parks are hatched strips, drawn down their middle, and count as blue
+// (the map gives them a size, no rating). The map names no parts of the mountain: areas
+// are the lifts that serve the runs.
+// x/y/baseY/width are unused layout fields.

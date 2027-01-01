@@ -1,0 +1,90 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Boyne Mountain (Boyne Falls, Michigan), from the trail map the resort links in the
+// 2026-27 season, an edition of October 2023: one flat picture of James Niehues's
+// painting, shown without its key. The lines are the resort's interactive map's, which
+// draws the same map with every run's line, name and symbol in a group of its own. Names
+// and ratings are the map's: a green circle, a blue square, a black diamond, two diamonds
+// expert. Three glades are a name and a symbol with no line: theirs is along the name.
+// The four terrain parks are hatched strips, drawn down their middle, and count as blue
+// (the map gives them a size, no rating). The map names no parts of the mountain: areas
+// are the lifts that serve the runs.
+// x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'superbowl', name: 'Superbowl', elevation: 1120, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'meadows', name: 'Meadows', elevation: 1136, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'victor-hemlock', name: 'Victor & Hemlock', elevation: 1148, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'mountain-express', name: 'Mountain Express', elevation: 1153, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'boyneland', name: 'Boyneland', elevation: 893, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'ramshead', name: 'Ramshead', elevation: 1148, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'disciples-ridge', name: 'Disciples Ridge', elevation: 1128, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'alpine', name: 'Alpine', elevation: 1139, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: 'daves-glade', name: "Dave's Glade", difficulty: 'black', peak: 'superbowl', isGlade: true },
+  { id: 'escape', name: 'Escape', difficulty: 'green', peak: 'superbowl' },
+  { id: 'fis', name: 'FIS', difficulty: 'black', peak: 'superbowl' },
+  { id: 'shortcut', name: 'Shortcut', difficulty: 'blue', peak: 'superbowl' },
+  { id: 'superbowl', name: 'Superbowl', difficulty: 'black', peak: 'superbowl' },
+  { id: 'topnotch', name: 'Topnotch', difficulty: 'green', peak: 'superbowl' },
+  { id: 'boynehof-pass', name: 'Boynehof Pass', difficulty: 'green', peak: 'meadows' },
+  { id: 'cold-springs', name: 'Cold Springs', difficulty: 'green', peak: 'meadows' },
+  { id: 'easy-does-it', name: 'Easy Does-It', difficulty: 'green', peak: 'meadows' },
+  { id: 'glade', name: 'Glade', difficulty: 'blue', peak: 'meadows', isGlade: true },
+  { id: 'idiots-delight', name: "Idiot's Delight", difficulty: 'black', peak: 'meadows' },
+  { id: 'steins-mambo', name: "Stein's Mambo", difficulty: 'blue', peak: 'meadows' },
+  { id: 'the-meadows', name: 'The Meadows', difficulty: 'black', peak: 'meadows' },
+  { id: 'thunder', name: 'Thunder', difficulty: 'blue', peak: 'meadows' },
+  { id: 'aurora', name: 'Aurora', difficulty: 'blue', peak: 'victor-hemlock' },
+  { id: 'hemlock', name: 'Hemlock', difficulty: 'black', peak: 'victor-hemlock' },
+  { id: 'pierson', name: 'Pierson', difficulty: 'blue', peak: 'victor-hemlock' },
+  { id: 'victor', name: 'Victor', difficulty: 'blue', peak: 'victor-hemlock' },
+  { id: 'center-mclouth', name: 'Center McLouth', difficulty: 'black', peak: 'mountain-express' },
+  { id: 'express', name: 'Express', difficulty: 'blue', peak: 'mountain-express' },
+  { id: 'north-boyne', name: 'North Boyne', difficulty: 'blue', peak: 'mountain-express' },
+  { id: 'north-mclouth', name: 'North McLouth', difficulty: 'black', peak: 'mountain-express' },
+  { id: 'nose-dive', name: 'Nose Dive', difficulty: 'double-black', peak: 'mountain-express' },
+  { id: 'south-mclouth', name: 'South McLouth', difficulty: 'black', peak: 'mountain-express' },
+  { id: 'the-bowl', name: 'The Bowl', difficulty: 'blue', peak: 'mountain-express' },
+  { id: 'boyneland', name: 'Boyneland', difficulty: 'green', peak: 'boyneland' },
+  { id: 'easy-street', name: 'Easy Street', difficulty: 'green', peak: 'boyneland' },
+  { id: 'fritzs-terrain-park', name: "Fritz's Terrain Park", difficulty: 'blue', peak: 'boyneland', isTerrainPark: true },
+  { id: 'patty-lane', name: 'Patty Lane', difficulty: 'blue', peak: 'boyneland' },
+  { id: 'bobsled', name: 'Bobsled', difficulty: 'blue', peak: 'ramshead' },
+  { id: 'deer-run', name: 'Deer Run', difficulty: 'green', peak: 'ramshead' },
+  { id: 'kirchers-corner', name: "Kircher's Corner", difficulty: 'green', peak: 'ramshead' },
+  { id: 'millers-time', name: "Miller's Time", difficulty: 'green', peak: 'ramshead' },
+  { id: 'ramshead', name: 'Ramshead', difficulty: 'green', peak: 'ramshead' },
+  { id: 'ramshead-terrain-park', name: 'Ramshead Terrain Park', difficulty: 'blue', peak: 'ramshead', isTerrainPark: true },
+  { id: 'audies-alley', name: "Audie's Alley", difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'be-keen', name: 'Be Keen', difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'black-diamond-rush', name: 'Black Diamond Rush', difficulty: 'black', peak: 'disciples-ridge' },
+  { id: 'campbells-alley-terrain-park', name: "Campbell's Alley Terrain Park", difficulty: 'blue', peak: 'disciples-ridge', isTerrainPark: true },
+  { id: 'chmielew-ski-skier-boarder-cross-course', name: 'Chmielew-ski Skier/Boarder Cross Course', difficulty: 'blue', peak: 'disciples-ridge', isTerrainPark: true },
+  { id: 'crazy-mustache', name: 'Crazy Mustache', difficulty: 'black', peak: 'disciples-ridge' },
+  { id: 'devils-dive', name: "Devil's Dive", difficulty: 'double-black', peak: 'disciples-ridge' },
+  { id: 'docs-canal', name: "Doc's Canal", difficulty: 'blue', peak: 'disciples-ridge' },
+  { id: 'donnas-delight', name: "Donna's Delight", difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'easy-access', name: 'Easy Access', difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'grices-way', name: "Grice's Way", difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'hemingway', name: 'Hemingway', difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'hildas-hideaway', name: "Hilda's Hideaway", difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'klaus-laufen', name: "Klaus' Laufen", difficulty: 'black', peak: 'disciples-ridge' },
+  { id: 'kunkles-cut', name: "Kunkle's Cut", difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'mr-moll', name: 'Mr. Moll', difficulty: 'blue', peak: 'disciples-ridge' },
+  { id: 'mrs-ks', name: "Mrs. K's", difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'pritchards-pass', name: "Pritchard's Pass", difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'rons-run', name: "Ron's Run", difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'shepherds-glade', name: "Shepherd's Glade", difficulty: 'black', peak: 'disciples-ridge', isGlade: true },
+  { id: 'te-bowl', name: 'Te-Bowl', difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'to-disciples-ridge', name: 'To Disciples Ridge', difficulty: 'green', peak: 'disciples-ridge' },
+  { id: 'zippies', name: "Zippie's", difficulty: 'blue', peak: 'disciples-ridge' },
+  { id: 'in-to-the-woods', name: 'In To The Woods', difficulty: 'green', peak: 'alpine' },
+  { id: 'johnny-mac', name: 'Johnny Mac', difficulty: 'green', peak: 'alpine' },
+  { id: 'pats-knob', name: "Pat's Knob", difficulty: 'blue', peak: 'alpine' },
+  { id: 'see-no-land', name: 'See-No-Land', difficulty: 'blue', peak: 'alpine' },
+  { id: 'skop-ski', name: 'Skop Ski', difficulty: 'green', peak: 'alpine' },
+  { id: 'wesley-o', name: 'Wesley O', difficulty: 'green', peak: 'alpine' },
+  { id: 'william-j', name: 'William J', difficulty: 'green', peak: 'alpine' },
+];
