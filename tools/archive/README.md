@@ -200,6 +200,7 @@ Wrappers and early versions of tools now in the repo: the hover check runs (`too
 |---|---|
 | `along.py` | For a piece: the arc length of each label projected on it and of each junction (another piece's end on it). |
 | `audit_sheets.py` | Audit sheets: each trail's overlay (orange) over its crop, other trails thin cyan, 2 per sheet. python3 audit_sheets.py --image src.png --paths trailPaths.json --trails trails.ts --out dir [--only id,id] [--per 2] |
+| `final.sh` | final.sh ID ID_WORK: every last check of a new resort: types, tests, build, lint, a clean rebuild compared byte for byte, the hover, app and search checks (paths of its session's scratch folder) |
 | `hover_all.sh` | Hover check of every resort on the scratch build (superseded by tools/trailmap/hover_all.sh) |
 | `hover_bs.sh` | Hover check of Big Sky's three panels |
 | `hover_every.sh` | Hover check of every resort and panel then (superseded by tools/trailmap/hover_all.sh) |
@@ -209,7 +210,9 @@ Wrappers and early versions of tools now in the repo: the hover check runs (`too
 | `hover_pt.sh` | Hover check of Palisades Tahoe's three panels |
 | `hover_some.sh` | hover_some.sh RESORT[:PANEL]... : serve dist-hover on 4199, hover-check each, stop the server by PID |
 | `hover_wb.sh` | Hover check of Whistler Blackcomb's three panels |
+| `ov.py` | ov.py ID OUT ZOOM x0,y0,x1,y1...: crops of a one-map resort's app image with every overlay and its id on it |
 | `pair.sh` | pair.sh RID x0,y0,x1,y1 zoom out.png : plain crop / crop with pieces and names, side by side |
+| `rank45.py` | The resorts of a saved copy of Wikipedia's North American list by number of trails, those the app has marked: the order new ones were added in |
 | `piece_sheet.py` | Contact sheets: each piece alone (magenta) on its own crop, other pieces thin grey, symbols tagged with names. |
 | `regen_all.sh` | rerun every other PDF resort's regen.sh (with images) and report whether git sees any change |
 | `region_audit.py` | Region audit: every overlay drawn in its own colour with its trail name tagged on it, over zoomed regions of the map, to compare with the printed labels. python3 region_audit.py --image src.png --paths trailPaths.json --trails trails.ts --o… |
