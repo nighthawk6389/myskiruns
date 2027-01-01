@@ -2019,7 +2019,10 @@ side) · `tools/trailmap/resorts/jackson-hole/`.
   not in the report: Laramie Bowl, the Eagle's Rest park.
 - **Decisions:** none per piece: each line is one of the reading. Lines given as read where a route strayed
   (Thunder's beside Hoops Gap's label, Crowheart's lower part beside the trees' shadows, Cowboy Couloir's short line
-  through its two-line label). Markers: the bowls, faces and chutes printed with no line (Tensleep Bowl, Headwall,
+  through its two-line label). The seven the home page's picture draws (Rendezvous Trail, Lower Sublette Ridge, both
+  Gros Ventres, the three Werners) are given as read too, to 2 or 3 px: drawn that bold, each step a route took
+  (across the boundary's orange dots, out along the slow zones' hatching and back) showed. Two were cut short: Gros
+  Ventre (Lower) runs from Gros Ventre's end to Eagle's Rest Cutoff, Werner to the Teewinot lift. Markers: the bowls, faces and chutes printed with no line (Tensleep Bowl, Headwall,
   the Shots, the Hobacks, Casper and Cheyenne Bowls, Greybull, Moccasin, Fremont...), the glades (Grizzly and
   Washakie), the parks and the Stash.
 - **Checked:** every overlay on crops (`overlay_audit.py`, 27 sheets of lines and 6 of markers, every cell read;

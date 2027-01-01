@@ -39,7 +39,7 @@ const MOUNTAINS = [
   { id: 'palisades-tahoe', map: 'palisades-tahoe-palisades', box: [28, 0, 56, 84] },
   { id: 'stowe', map: 'stowe', box: [20, 10, 62, 62] },
 ];
-const TILE = { width: 560, height: 420, quality: 60 };
+const TILE = { width: 620, height: 465, quality: 60 };
 
 const mapFile = (m) => at('public/maps', `${m}.jpg`);
 const sha = (f) => createHash('sha256').update(fs.readFileSync(f)).digest('hex');
@@ -116,7 +116,7 @@ function crop([l, t, w, h], W, H, aspect) {
   };
   fs.writeFileSync(at('src/components/HomePage/home.json'), `${JSON.stringify({ _generated: 'by tools/make_home_assets.cjs: do not edit', hero, mountains }, null, 1)}\n`);
   if (sheet) {
-    const tiles = await Promise.all(MOUNTAINS.map(async (m, i) => ({ input: await sharp(path.join(out, `${m.id}.webp`)).toBuffer(), left: (i % 4) * 570, top: Math.floor(i / 4) * 430 })));
-    await sharp({ create: { width: 2280, height: 860, channels: 3, background: '#fff' } }).composite(tiles).jpeg({ quality: 80 }).toFile(sheet);
+    const tiles = await Promise.all(MOUNTAINS.map(async (m, i) => ({ input: await sharp(path.join(out, `${m.id}.webp`)).toBuffer(), left: (i % 4) * (TILE.width + 10), top: Math.floor(i / 4) * (TILE.height + 10) })));
+    await sharp({ create: { width: 4 * (TILE.width + 10), height: 2 * (TILE.height + 10), channels: 3, background: '#fff' } }).composite(tiles).jpeg({ quality: 80 }).toFile(sheet);
   }
 })();

@@ -185,7 +185,7 @@ export function HomePage({ onChoose }: HomePageProps) {
                       onChoose(m.id);
                     }}
                   >
-                    <img src={`/home/${m.id}.webp`} alt="" width={560} height={420} loading="lazy" />
+                    <img src={`/home/${m.id}.webp`} alt="" width={620} height={465} loading="lazy" />
                     <span className={styles.name}>{r.name}</span>
                     <span className={styles.where}>
                       {r.region}, <span>{m.runs} runs</span>
