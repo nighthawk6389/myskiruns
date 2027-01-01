@@ -864,6 +864,19 @@ const RESORT_ADS = {
     negatives: ['gorge', 'college', 'valley', 'texas', 'louisiana', 'fishing', 'atv', 'jeep', 'hiking', 'tubing', 'zip line', 'summer', 'disc golf', 'cabin',
       'cabins', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions', 'mardi gras'],
   },
+  'sunrise-park': {
+    short: 'Sunrise Park',
+    path: 'Sunrise-Park',
+    area: 'Cyclone Circle runs',
+    // bare "sunrise" is the time of day, and "sunrise park" any town's park: only with skiing, the resort or the state
+    names: ['sunrise ski resort', 'sunrise park resort', 'sunrise ski park'],
+    keywords: [
+      ['sunrise arizona ski map', 'phrase'],
+      ['sunrise az ski runs', 'phrase'],
+    ],
+    negatives: ['time', 'sunset', 'florida', 'apartments', 'zipline', 'alpine coaster', 'mountain bike', 'tubing', 'hiking', 'summer',
+      'fishing', 'camping', 'casino', 'cabin', 'lodging', 'hotel', 'real estate', 'jobs', 'webcam', 'weather', 'road conditions'],
+  },
   'mount-snow': {
     short: 'Mount Snow',
     path: 'Mount-Snow',

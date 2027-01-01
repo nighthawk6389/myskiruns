@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and six resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and seven resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -68,7 +68,7 @@ outlines or only paint, and whether the names are text, outlined glyphs or only 
 | a painting with no lines, names as text | every run traced along its painted cut by trace readers (Part 4) | Jay Peak | Jay Peak |
 | only raster images, but an interactive map whose SVG draws the same artwork (Alterra's resorts-interactive.com) | `vicomap.py parse --detail`: its lines, letters and symbols grouped by trail; registered on the image, each line routed onto the image's own line, named by its group (`GROUPED`); the print's redrawn spots traced (`trace_ink.py`) | Steamboat, Solitude (its PDF one flattened image; the lines lie on the print's within a pixel: kept as they are, not routed; the runs rated by their colour, `COLOR_SYMBOL`), Snowshoe (the print's inset registered apart, `WT_AFFINE`; the parks and glades in no group, `EXTRA`), Loon (an image whose painting draws no lines, each run a cut through the trees: the lines kept as they are, Solitude's `prepare.py` with `ROUTE` off; the symbols are the interactive map's own fills, equal-sided, `symbol_shape()`) | Steamboat |
 | a PDF with names as text and symbols as fills over a painting, but no trail lines drawn; an interactive map of the same painting | `vicomap.py parse`: its lines, registered on the painting and kept as they are (nothing printed to route them onto), named by their group (`GROUPED`); `pdf_labels.py` names spelled as the groups; symbols from the fills by colour | Mammoth (two panels, two interactive maps) | Mammoth |
-| only raster images | `raster_lines.py` + `raster_symbols.py` (or `lineDetector.mjs`; or `ink_lines.py` where lines stand clear of names and symbols, as on Cannon's and Red Lodge's; Silver Mountain's `far` for lines 2 px wide), pieces named on review tiles or by readers | Vail (three panels), Killington's 2025-26 map | Vail |
+| only raster images | `raster_lines.py` + `raster_symbols.py` (or `lineDetector.mjs`; or `ink_lines.py` where lines stand clear of names and symbols, as on Cannon's and Red Lodge's; Silver Mountain's `far` for lines 2 px wide, Sunrise Park's `STUB` for very short ones), pieces named on review tiles or by readers | Vail (three panels), Killington's 2025-26 map | Vail |
 | only images, runs painted as slopes with no line (names along them), and an interactive map whose SVG groups each run's letters and symbol | the groups' letters and symbols registered on the print (`register_pages.py --ref`), what they lack read on crops (`names.py`); each run's overlay the stretch along its printed name (`LABEL_LINE`), the few drawn lines routed on the print | Schweitzer (two panels) | Schweitzer; Heavenly for a map whose runs have no line |
 | only images, one print drawing each run's line and the others painting runs with no line, and an interactive map per panel whose groups hold each run's symbols and an older line (no letters) | each SVG registered on its print (`register_pages.py --ref`), the groups' symbols placed on it, a label at each; where the print draws lines, its own (colour masks, `raster_lines.py`'s clean and skeleton pieces; the black kept only near an interactive-map black line, the trees left out), named by the symbol at each run's top; where it draws none, the groups' lines as they are (Mammoth's), with the stretch along the printed name (`LABEL_LINE`) for a run in no group or with a stub of a line; what the groups lack read on crops (`names.py`) | Big Bear (three panels: Snow Summit drawn, Bear Mountain and Snow Valley painted) | Big Bear; Mammoth, Schweitzer |
 | only small web JPEGs, lines blurred into the painting or in casings; or one good image whose lines are too thin and faint for detection | the map read on zoomed crops: each name, its symbol, its run's line as waypoints (`names.py`), each line routed along the painted one (`route_trace.py`), the pieces named by the reading (`GROUPED`) | Jackson Hole (one PNG, rated by the names' colours), Snowbird (one JPEG, its PDF the same image); Whitefish Mountain's until its 2026-27 PDFs | Snowbird; Jackson Hole for a map rated by colour |
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and six resorts settled, so the next ones come out alike:
+What the one hundred and seven resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -800,6 +800,7 @@ give the same.
 | [Stevens Pass](#stevens-pass) | one PDF page of two 100 dpi paintings (Front Side, Mill Valley) under strokes and outlined names; no trail report | `pdf_resort.py` per panel, glyph sheets, the lifts as areas read on the map | `regen.sh` | one page of two paintings at different scales |
 | [Mt. Hood Meadows](#mt-hood-meadows) | this season's map a JPEG; last season's vector PDF of the artwork: strokes, outlined names and symbols | registration, the redrawn lines routed on the image, `pdf_resort.py`, glyph sheets (Beaver Creek's font), the lifts as areas read on the map | `regen.sh` | strokes and glyph names; the resort's trail list as an API |
 | [Mt. Hood Skibowl](#mt-hood-skibowl) | one flat picture of 6691 px, flat inks, lines 20 px wide broken at every name and symbol, some of them dashed | Cannon's: `ink_lines.py` on a copy a third the size, the dashes strung together, then `join_names.py` | `lines.py` (`THIN`, `dashes`, `letters`), `names.py`, `prepare.py`, `check_lines.py` | a flat map much larger than usual, or with dashed runs |
+| [Sunrise Park](#sunrise-park) | one flat JPEG of 2500 px, flat inks, lines 3 px wide broken at every name and symbol, many of them stubs; the resort's snow report lists every run | Cannon's: `ink_lines.py`, down to 9 px for the two inks no letter has, then `join_names.py` | `lines.py` (`STUB`, `STUBS`), `names.py`, `prepare.py`, `check_lines.py` | a flat map with many lines no longer than a symbol |
 | [Loveland](#loveland) | this season's map a small JPEG; the 2015-16 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken for their names, the names live text | registration, the old page rendered with this season's changes laid over it, auto-match, the master plan for where one run ends and the next begins | `prepare.py`, `lift_report.py` | a small image whose older PDF still has the lines; bowls named between their two edges |
 | [Marmot Basin](#marmot-basin) | this season's map a flattened JPEG; the 2017-18 vector PDF of the artwork (skimap.org): whole 3 pt strokes, every run a number on its line | registration, each stroke named by the number on it, the redrawn lines routed on the image | `prepare.py`, `checks/redrawn.py`, `status_report.py` | an older PDF with whole, numbered lines: no auto-match, the names read once per number |
 | [Homewood](#homewood) | this season's map a flat JPEG; the 2017 vector PDF of the artwork (skimap.org): 1.5 pt strokes broken at every name and symbol, outlined names | registration, the redrawn lines by their ink, then `join_names.py` | `lines.py` (`REG`, `GONE`, `NEW`), `names.py`, `prepare.py`, `check_lines.py` | a flat map with an older vector PDF, most of whose lines have not moved |
@@ -3532,6 +3533,26 @@ map) · `tools/trailmap/resorts/mt-hood-meadows/`.
 - **Heights:** Skibowl Peak's and Tom Dick Peak's from the map; the other three chairs' tops from the ground (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), redrawn after the corrections; `check_lines.py`, which leaves only the gaps between two diamonds, a sign and trees;
   hover 214/214; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Sunrise Park
+
+65 trails (two of them glades) · Arizona · one map · areas: its three mountains, Sunrise Peak, Apache Peak and Cyclone Circle, as the resort's list groups them · `tools/trailmap/resorts/sunrise-park/`.
+
+- **Source:** the map on the resort's own trails page (`https://sunrise.ski/winter/trails-and-camera/`), a JPEG of 2500x1406 px, shown as it is. It was made for 2024-25 and is still the one the page shows this
+  season. SHA-256 checked. skimap.org has the same file (map 30558) and older editions, all flat; 21260 of 2021 is the same drawing.
+- **Lines (`lines.py`):** Cannon's method (`ink_lines.py`), in green, blue and black. The inks are the lines' own middles: set a few shades off, the tool found no blue line at all. No letter is green or blue, so those two
+  are looked for down to 9 px (`STUB`); a black mark that short could be a letter. What is shorter still, and three chutes that run into each other (Ronnie's Dream, Suicide, Twilight), is read off zoomed crops (`STUBS`).
+- **Joined (`names.py`, `join_names.py`):** numbered tiles; every run is one line carried through its symbols and names, but Apache Pass, which crosses Loafer to Lower Spruce Ridge and leaves it again lower down: two.
+- **Second symbols:** three runs go on under a symbol of another rating, and the resort's list has each lower part as a run: Lower Spruce Ridge (green; the map prints Spruce Ridge again), Lower Lupe's Rainbow
+  (black) and Lower Quakie (blue; no name printed at either).
+- **Whose line:** Eagle Feather goes straight on under its name and Young Girl curves away beside it, as the 2021 map draws both whole. Lonestar takes the short blue stretch below Phoenician and Easy Out the green loop
+  around it. Eclipse has the line it shares with the three chutes. Power Line begins where Spruce Ridge's line breaks, and ends with its name, above the stretch hatched as closed.
+- **Truth:** the resort's snow report lists 67 trails by mountain: our 65, every one with the map's rating, and Bunny Hill and Wildman's Way, which the map does not print. OpenStreetMap has 49 of the names, some
+  misspelt; it rates Clear Cut, Quakie and Lupe's Rainbow otherwise, where the map and the resort agree.
+- **Names** as the map prints them: Rooster Pass (the list: Rooster's Pass). Quakie is a glade by the list, "Quakie (Glade)".
+- **Heights:** the three peaks', as printed.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_lines.py`, which leaves Lonestar's blue stretch, three short crossings under lifts' names, and lettering; hover 195/195; the app check; a
+  rebuild from an empty work folder, byte for byte.
 
 ## Sun Valley
 

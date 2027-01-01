@@ -1,0 +1,526 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "apache-pass": {
+   "polylines": [
+    0,
+    1
+   ],
+   "confidence": "high",
+   "mapName": "APACHE PASS",
+   "note": "its group"
+  },
+  "arrowhead": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "ARROWHEAD",
+   "note": "its group"
+  },
+  "aspen-trail": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ASPEN TRAIL",
+   "note": "its group"
+  },
+  "bonito": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "BONITO",
+   "note": "its group"
+  },
+  "bootleg": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "BOOTLEG",
+   "note": "its group"
+  },
+  "clear-cut": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "CLEAR CUT",
+   "note": "its group"
+  },
+  "crown-dancer": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "CROWN DANCER",
+   "note": "its group"
+  },
+  "dezs": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "DEZ'S",
+   "note": "its group"
+  },
+  "evergreen": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "EVERGREEN",
+   "note": "its group"
+  },
+  "fairway": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "FAIRWAY",
+   "note": "its group"
+  },
+  "going-home": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "GOING HOME",
+   "note": "its group"
+  },
+  "jacksons-alley": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "JACKSON'S ALLEY",
+   "note": "its group"
+  },
+  "loafer": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LOAFER",
+   "note": "its group"
+  },
+  "lodgeview": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "LODGEVIEW",
+   "note": "its group"
+  },
+  "lower-crown-dancer": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CROWN DANCER",
+   "note": "its group"
+  },
+  "lower-lupe": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LUPE",
+   "note": "its group"
+  },
+  "lower-spruce-ridge": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "LOWER SPRUCE RIDGE",
+   "note": "its group"
+  },
+  "lupe": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "LUPE",
+   "note": "its group"
+  },
+  "maverick": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "MAVERICK",
+   "note": "its group"
+  },
+  "nastar": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "NASTAR",
+   "note": "its group"
+  },
+  "no-name": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "NO NAME",
+   "note": "its group"
+  },
+  "pinedale": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "PINEDALE",
+   "note": "its group"
+  },
+  "power-line": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "POWER LINE",
+   "note": "its group"
+  },
+  "quakie": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "QUAKIE",
+   "note": "its group"
+  },
+  "reggies-run": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "REGGIE'S RUN",
+   "note": "its group"
+  },
+  "rooster-pass": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "ROOSTER PASS",
+   "note": "its group"
+  },
+  "rustler": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "RUSTLER",
+   "note": "its group"
+  },
+  "sidewinder": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER",
+   "note": "its group"
+  },
+  "sidewinder-glade": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "SIDEWINDER GLADE",
+   "note": "its group"
+  },
+  "spruce-ridge": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "SPRUCE RIDGE",
+   "note": "its group"
+  },
+  "sugar": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "SUGAR",
+   "note": "its group"
+  },
+  "sunshine": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "SUNSHINE",
+   "note": "its group"
+  },
+  "superstition": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "SUPERSTITION",
+   "note": "its group"
+  },
+  "apache-drum": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "APACHE DRUM",
+   "note": "its group"
+  },
+  "cartwheel-hill": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "CARTWHEEL HILL",
+   "note": "its group"
+  },
+  "deer-valley": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "DEER VALLEY",
+   "note": "its group"
+  },
+  "eagle-feather": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "EAGLE FEATHER",
+   "note": "its group"
+  },
+  "elk-horn": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "ELK HORN",
+   "note": "its group"
+  },
+  "geronimo": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "GERONIMO",
+   "note": "its group"
+  },
+  "lower-lupes-rainbow": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "LOWER LUPE'S RAINBOW",
+   "note": "its group"
+  },
+  "lower-quakie": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "LOWER QUAKIE",
+   "note": "its group"
+  },
+  "lupes-rainbow": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "LUPE'S RAINBOW",
+   "note": "its group"
+  },
+  "midway-alley": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "MIDWAY ALLEY",
+   "note": "its group"
+  },
+  "red-valley": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "RED VALLEY",
+   "note": "its group"
+  },
+  "shorty": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "SHORTY",
+   "note": "its group"
+  },
+  "sunset-meadow": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "SUNSET MEADOW",
+   "note": "its group"
+  },
+  "twister": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "TWISTER",
+   "note": "its group"
+  },
+  "wikieup": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "WIKIEUP",
+   "note": "its group"
+  },
+  "young-girl": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "YOUNG GIRL",
+   "note": "its group"
+  },
+  "chubasco": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "CHUBASCO",
+   "note": "its group"
+  },
+  "cyclone-alley": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "CYCLONE ALLEY",
+   "note": "its group"
+  },
+  "dennys-way": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "DENNY'S WAY",
+   "note": "its group"
+  },
+  "easy-out": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "EASY OUT",
+   "note": "its group"
+  },
+  "eclipse": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "ECLIPSE",
+   "note": "its group"
+  },
+  "falling-star": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "FALLING STAR",
+   "note": "its group"
+  },
+  "hurricane-ridge": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "HURRICANE RIDGE",
+   "note": "its group"
+  },
+  "lonestar": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "LONESTAR",
+   "note": "its group"
+  },
+  "lower-tempest": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "LOWER TEMPEST",
+   "note": "its group"
+  },
+  "phoenician": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "PHOENICIAN",
+   "note": "its group"
+  },
+  "ronnies-dream": {
+   "polylines": [
+    60
+   ],
+   "confidence": "high",
+   "mapName": "RONNIE'S DREAM",
+   "note": "its group"
+  },
+  "suicide": {
+   "polylines": [
+    61
+   ],
+   "confidence": "high",
+   "mapName": "SUICIDE",
+   "note": "its group"
+  },
+  "tempest": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "TEMPEST",
+   "note": "its group"
+  },
+  "thunder": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "THUNDER",
+   "note": "its group"
+  },
+  "twilight": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "TWILIGHT",
+   "note": "its group"
+  },
+  "typhoon": {
+   "polylines": [
+    65
+   ],
+   "confidence": "high",
+   "mapName": "TYPHOON",
+   "note": "its group"
+  }
+ }
+}

@@ -245,6 +245,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'backside', name: 'Backside', paths: () => import('./data/resorts/red-river/panels/backside/trailPaths.json') },
     { id: 'base-camp', name: 'Base Camp', paths: () => import('./data/resorts/red-river/panels/base-camp/trailPaths.json') },
   ], ['Red River Ski & Summer Area', 'Red River Ski Area', 'Ski Tip', 'Enchanted Circle', 'Sangre de Cristo', 'NM']),
+  oneMap('sunrise-park', 'Sunrise Park', 'Arizona', () => import('./data/resorts/sunrise-park/trails'), () => import('./data/resorts/sunrise-park/trailPaths.json'),
+    ['Sunrise Park Resort', 'Sunrise Ski Park', 'Sunrise Peak', 'Apache Peak', 'Cyclone Circle', 'White Mountains', 'Greer', 'Pinetop', 'AZ']),
   oneMap('mount-snow', 'Mount Snow', 'Vermont', () => import('./data/resorts/mount-snow/trails'), () => import('./data/resorts/mount-snow/trailPaths.json'),
     ['Mt. Snow', 'Carinthia', 'Sunbrook', 'North Face', 'West Dover']),
   oneMap('stratton', 'Stratton', 'Vermont', () => import('./data/resorts/stratton/trails'), () => import('./data/resorts/stratton/trailPaths.json'),

@@ -1,0 +1,5 @@
+// Sunrise Park Resort (Greer, Arizona), from its trail map (made for 2024-25, the one the resort shows this season). The
+// lines are the map's drawn ones, found by their ink (lines.py) and read run by run on zoomed crops (names.py). Names are spelled
+// as the map prints them; the lower parts of Spruce Ridge, Lupe's Rainbow and Quakie, each under a second symbol, have the
+// names of the resort's own list of trails (its snow report). Ratings are the printed symbols: a green circle, a blue square, a
+// black diamond, two black diamonds (experts only). Areas are the three mountains. x/y/baseY/width are unused layout fields.
