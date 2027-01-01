@@ -1,0 +1,103 @@
+.search {
+  margin: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  /* 16px: iOS zooms the page into smaller inputs */
+  font-size: 16px;
+}
+
+.list {
+  list-style: none;
+  max-height: min(420px, 60vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 4px 6px;
+}
+
+.group {
+  list-style: none;
+}
+
+.region {
+  padding: 8px 8px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.option {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: var(--text-primary);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.active {
+  background: var(--bg-tertiary);
+}
+
+.optionName {
+  flex: 1;
+  min-width: 0;
+}
+
+.optionRegion {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.check {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.trailIcon {
+  width: 20px;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 12px;
+}
+
+.more {
+  padding: 6px 10px 10px 38px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.empty {
+  padding: 12px 10px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* the home page's list */
+.light {
+  --bg-tertiary: #d9e6f6;
+  --text-primary: #10233f;
+  --text-secondary: #4a5d78;
+  --text-muted: #4a5d78;
+  background: #fff;
+}
+
+.light .region {
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.light .option {
+  font-size: 17px;
+}
+
+.light .optionRegion {
+  font-size: 14px;
+}

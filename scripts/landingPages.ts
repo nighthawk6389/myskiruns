@@ -217,7 +217,7 @@ export function privacyPage(): string {
 <h1>Privacy</h1>
 <p class="lede">The short version: your trips stay on your device unless you sign in, and we count visits and ad results.</p>
 <h2>Your trips</h2>
-<p>Trips and the runs you mark are saved on your device. If you sign in, which is optional, your email address and your trips are also saved to your account so they stay in step across your devices. You can delete the account, and the trips saved in it, in the app.</p>
+<p>Trips, the runs you mark and the last mountain you opened are saved on your device. If you sign in, which is optional, your email address and your trips are also saved to your account so they stay in step across your devices. You can delete the account, and the trips saved in it, in the app.</p>
 <h2>Ratings, marked runs and reports</h2>
 <p>When you rate a run's conditions, mark a run or report a problem with a map, the app sends that run with a random number that stands for your device, so each device counts once. A report also has where on the map you tapped and the note you write, if any. Your name and email address are not sent with it.</p>
 <h2>Counting visits</h2>

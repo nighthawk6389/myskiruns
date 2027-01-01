@@ -266,9 +266,10 @@ src/                     the app (React 19 + TypeScript + Vite)
   resorts.ts             the resort registry: one entry per resort, each loaded on demand
   data/resorts/<id>/     each resort's trail list and overlays (above)
   components/            ImageMap (the map, overlays, tap sheet), TrailList, TripBar, StatsPanel, TripSummary,
-                         ResortPicker, FilterBar, Account
+                         HomePage, ResortPicker, FilterBar, Account
   trips/                 trips on the device (store.ts), the merge rules (log.ts), the account sync (sync.ts)
   account/ hooks/        sign-in and session; trips, filters, conditions
+  home.ts                when the home page shows and when a map does
   resortSearch.ts        the picker's search; offline.ts: when to start the service worker
   detection/             Killington's original line detector's ground truth (docs/killington.md)
 public/                  the map images (maps/), the service worker (sw.js), icons, manifest
@@ -310,6 +311,8 @@ work/                    git-ignored: downloads and intermediate files of the pi
 | `node tools/app_check.cjs <url> --resort <id>` | a resort in the real app: found by the search, every panel loads with overlays, phone layout |
 | `node tools/app_flows.cjs [dist]` | phone flows (tap, mark, undo, summary, panels), two tabs, backups |
 | `node tools/make_og_assets.cjs` | redraw the link previews' fixed pictures (`public/og/`) |
+| `node tools/home_check.cjs <url>` | the home page on a desktop and a phone: someone new sees it, its search, mountains and runs open the map, Back and reload, and everyone else goes straight to a map; saves its pictures |
+| `node tools/make_home_assets.cjs` | cut the home page's pictures and run lines again (`public/home/`, `src/components/HomePage/home.json`): after one of its maps changes (`npm test` says so) |
 | `node tools/search_check.cjs <url>` | the search across resorts: a trail's name lists it at every resort, picking one opens its resort on it, `?trail=` links, mark reports sent |
 | `node tools/report_check.cjs <url> [--resort <id>]` | "Something wrong?": a report sent from a tapped trail (with where the tap was), a missing trail, a failed send, a `?trail=` link, on a desktop and a phone |
 | `node tools/recap_check.cjs <url> --resort <id>` | "Share your day": both cards drawn (saved to look at), the link copied and opened in a fresh browser, read-only, on a desktop and a phone |
@@ -444,6 +447,15 @@ writes to `dist/preview/<id>.json` (`vite.config.ts`). `tools/make_og_assets.cjs
 picture and the badge in a map picture's corner). To see what a service will show, paste a link into
 [opengraph.xyz](https://www.opengraph.xyz) or Facebook's Sharing Debugger.
 
+## The home page
+
+Someone new, at an address that names no resort, gets the home page (`src/components/HomePage/`): what the site does, a
+search over every resort and trail, eight well-known mountains and a real map with a day's runs marked on it. Everyone
+else goes straight to a map: an address with `?resort=` (ads, search results, shared links) or a shared day, and a device
+with a last resort or trips on it (`src/home.ts` has the rules, `tests/home.test.ts` checks them). The ⛷ on a map's
+header goes back to it (`/?home`), and so does the browser's Back. No resort's map or data loads with it: its pictures
+are small pieces cut from the maps by `tools/make_home_assets.cjs`. Its typeface is National Park (SIL Open Font License), served from the site.
+
 ## Analytics
 
 Vercel Web Analytics counts page views of the app and of every landing page, with no cookies, and a few events (`src/analytics.ts`):
@@ -453,7 +465,7 @@ before it is counted. Only builds made on Vercel send anything, so local builds 
 
 Resort opened, Run tapped and Run marked also say how the visit began (`from`, `src/arrival.ts`): `ad: <campaign>` (the
 ads' `utm_campaign`), `trail map page` (a click through from a landing page), `shared day`, `home page` (an address with no
-resort in it, so the resort shown is the last one used or the first in the list, not one the visitor asked for) or `link`
+resort in it: a resort picked on the home page, or the last one used) or `link`
 (an address that names a resort). Vercel splits page views by campaign only on a
 paid add-on; these counts do it without one.
 `tools/counting_check.cjs` checks what is sent.

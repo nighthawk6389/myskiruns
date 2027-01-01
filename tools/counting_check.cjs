@@ -1,5 +1,5 @@
 // What a visit sends to Vercel Web Analytics (src/analytics.ts, src/arrival.ts, scripts/landingPages.ts), in the real
-// app on a desktop and a phone: the landing pages count their visits; Resort opened, Run tapped (once a visit) and Run
+// app on a desktop and a phone: the landing pages count their visits; the home page opens no resort by itself; Resort opened, Run tapped (once a visit) and Run
 // marked say the resort and how the visit began. Vercel's script is stood in for here, so nothing is sent: what the
 // page hands it is read instead.
 //
@@ -58,8 +58,23 @@ async function run(browser, device) {
   await page.goto(`${base}/`, { waitUntil: 'load', referer: undefined });
   await loaded();
   const home = await named('Resort opened');
-  ok(`${device}: opened on the home page`, home.length === 1 && JSON.parse(home[0]).from === 'home page', home.join(' '));
+  ok(`${device}: opened at the last resort used, on the plain address`, home.length === 1 && JSON.parse(home[0]).from === 'home page', home.join(' '));
   await page.screenshot({ path: path.join(out, `${device}-home.png`) });
+
+  // someone new: the home page opens no resort by itself, and the one picked there is counted as from it
+  const first = await (await browser.newContext({ ...DEVICES[device], serviceWorkers: 'block' })).newPage();
+  await first.context().route((u) => u.hostname !== 'localhost', (r) => r.abort());
+  await first.context().route('**/_vercel/insights/script.js', (r) => r.fulfill({ contentType: 'text/javascript', body: '' }));
+  await first.context().route('**/api/region', (r) => r.fulfill({ json: { ask: false } }));
+  const openedThere = () => first.evaluate(() => (window.vaq ?? []).filter((a) => a[0] === 'event' && a[1].name === 'Resort opened').map((a) => a[1].data));
+  await first.goto(`${base}/`, { waitUntil: 'networkidle' });
+  const before = await openedThere();
+  await first.locator('section[aria-labelledby=mountains] a').first().click();
+  await first.locator('[data-map-ui]').first().waitFor();
+  await first.waitForTimeout(500);
+  const after = await openedThere();
+  ok(`${device}: a resort picked on the home page`, before.length === 0 && JSON.stringify(after) === '[{"resort":"vail","from":"home page"}]', JSON.stringify(after));
+  await first.context().close();
 
   // from an ad: two taps on runs, then one marked
   await page.goto(base + AD, { waitUntil: 'load' });
