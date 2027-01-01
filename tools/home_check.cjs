@@ -79,6 +79,20 @@ async function run(browser, device) {
     is(`at ${w}px everything starts at one edge`, new Set(edges).size === 1, edges.join(', '));
     is(`at ${w}px "Start with a mountain you know" ends on more than one word`, last > 1, `${last}`);
   }
+  // the hint in the search box is whole, on the narrowest phones too
+  for (const w of device === 'phone' ? [320, 360, 375, 390] : [1280]) {
+    await page.setViewportSize({ ...DEVICES[device].viewport, width: w });
+    // (typed in at the hint's size for a moment: the browser then says whether it overflows, its clear button counted)
+    const [need, room] = await box(page).evaluate((e) => {
+      e.style.fontSize = getComputedStyle(e, '::placeholder').fontSize;
+      e.value = e.placeholder;
+      const size = [e.scrollWidth, e.clientWidth];
+      e.value = '';
+      e.style.fontSize = '';
+      return size;
+    });
+    is(`at ${w}px the search box shows its whole hint`, need <= room, `${need} of ${room}px`);
+  }
   await page.setViewportSize(DEVICES[device].viewport);
 
   // the search: open on a click, closed by Escape and a click outside

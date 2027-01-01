@@ -9,6 +9,7 @@ import { TrailSheet, type SheetTrail } from './TrailSheet';
 import { reportProblem } from '../../reports';
 import type { Conditions } from '../../hooks/useConditions';
 import { topTags } from '../../conditionTags';
+import { PanelTabs } from './PanelTabs';
 import styles from './ImageMap.module.css';
 
 const MAX_ZOOM = 6;
@@ -640,74 +641,70 @@ export function ImageMap({
         )}
       </div>
 
-      {panels.length > 1 && (
-        <div className={styles.panelTabs} role="group" aria-label="Trail map" data-map-ui>
-          {panels.map((p) => (
-            <button
-              key={p.id}
-              className={`${styles.panelTab} ${p === panel ? styles.panelTabOn : ''}`}
-              aria-pressed={p === panel}
-              onClick={() => {
-                if (p === panel) return;
-                pendingFocus.current = null;
-                switchPanel(p.id);
-                setSheet(null);
-                onHoverTrail(null);
-              }}
-            >
-              {p.name}
-            </button>
-          ))}
-        </div>
-      )}
+      {/* on a phone one row at the top, the buttons under the tabs where both don't fit */}
+      <div className={styles.controls}>
+        {panels.length > 1 && (
+          <PanelTabs
+            panels={panels}
+            current={panel.id}
+            onPick={(id) => {
+              if (id === panel.id) return;
+              pendingFocus.current = null;
+              switchPanel(id);
+              setSheet(null);
+              onHoverTrail(null);
+            }}
+          />
+        )}
 
-      <div className={styles.zoomControls} data-map-ui>
-        {SHOW_LINES_TOGGLE && (
+        <div className={styles.zoomControls} data-map-ui>
+          {SHOW_LINES_TOGGLE && (
+            <button
+              className={styles.zoomBtn}
+              onClick={() => setShowLines((s) => !s)}
+              title="Show detected trail lines"
+              aria-pressed={showLines}
+              style={{ fontSize: 15 }}
+            >
+              〰
+            </button>
+          )}
           <button
             className={styles.zoomBtn}
-            onClick={() => setShowLines((s) => !s)}
-            title="Show detected trail lines"
-            aria-pressed={showLines}
-            style={{ fontSize: 15 }}
+            onClick={() => {
+              setSmooth(true);
+              zoomAt(1.5, box.w / 2, box.h / 2);
+            }}
+            aria-label="Zoom in"
+            title="Zoom in"
           >
-            〰
+            +
           </button>
-        )}
-        <button
-          className={styles.zoomBtn}
-          onClick={() => {
-            setSmooth(true);
-            zoomAt(1.5, box.w / 2, box.h / 2);
-          }}
-          aria-label="Zoom in"
-          title="Zoom in"
-        >
-          +
-        </button>
-        <button
-          className={styles.zoomBtn}
-          onClick={() => {
-            setSmooth(true);
-            zoomAt(1 / 1.5, box.w / 2, box.h / 2);
-          }}
-          aria-label="Zoom out"
-          title="Zoom out"
-        >
-          −
-        </button>
-        <button
-          className={styles.zoomBtn}
-          onClick={() => {
-            setSmooth(true);
-            setView({ k: 1, tx: 0, ty: 0 });
-          }}
-          aria-label="Show the whole map"
-          title="Show the whole map"
-        >
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-            <path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4" />
-          </svg>
-        </button>
+          <button
+            className={styles.zoomBtn}
+            onClick={() => {
+              setSmooth(true);
+              zoomAt(1 / 1.5, box.w / 2, box.h / 2);
+            }}
+            aria-label="Zoom out"
+            title="Zoom out"
+          >
+            −
+          </button>
+          <button
+            className={styles.zoomBtn}
+            onClick={() => {
+              setSmooth(true);
+              setView({ k: 1, tx: 0, ty: 0 });
+            }}
+            aria-label="Show the whole map"
+            title="Show the whole map"
+          >
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+              <path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4" />
+            </svg>
+          </button>
+        </div>
       </div>
 
       {showHint && imageLoaded && !sheet && !toast && (
