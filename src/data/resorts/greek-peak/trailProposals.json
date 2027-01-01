@@ -1,0 +1,454 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "als-way": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "AL'S WAY",
+   "note": "its group"
+  },
+  "cristys-run": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "CRISTY'S RUN",
+   "note": "its group"
+  },
+  "down-n-dirty": {
+   "polylines": [
+    46,
+    47
+   ],
+   "confidence": "high",
+   "mapName": "DOWN N' DIRTY",
+   "note": "its group"
+  },
+  "east-meadow": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "EAST MEADOW",
+   "note": "its group"
+  },
+  "elysian-fields": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "ELYSIAN FIELDS",
+   "note": "its group"
+  },
+  "iliad": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "ILIAD",
+   "note": "its group"
+  },
+  "karyatis-way": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "KARYATIS WAY",
+   "note": "its group"
+  },
+  "keres": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "KERES",
+   "note": "its group"
+  },
+  "lower-platonic": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "LOWER PLATONIC",
+   "note": "its group"
+  },
+  "lower-thanatos": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "LOWER THANATOS",
+   "note": "its group"
+  },
+  "meadow": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "MEADOW",
+   "note": "its group"
+  },
+  "nemesis": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "NEMESIS",
+   "note": "its group"
+  },
+  "odyssey": {
+   "polylines": [
+    50
+   ],
+   "confidence": "high",
+   "mapName": "ODYSSEY",
+   "note": "its group"
+  },
+  "olympian": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "OLYMPIAN",
+   "note": "its group"
+  },
+  "platonic": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "PLATONIC",
+   "note": "its group"
+  },
+  "spartan": {
+   "polylines": [
+    51
+   ],
+   "confidence": "high",
+   "mapName": "SPARTAN",
+   "note": "its group"
+  },
+  "stoic": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "STOIC",
+   "note": "its group"
+  },
+  "thanatos": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "THANATOS",
+   "note": "its group"
+  },
+  "wendys-way": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "WENDY'S WAY",
+   "note": "its group"
+  },
+  "aesops-glade": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "AESOP'S GLADE",
+   "note": "its group"
+  },
+  "atlas": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "ATLAS",
+   "note": "its group"
+  },
+  "castor": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "CASTOR",
+   "note": "its group"
+  },
+  "castor-connection": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "CASTOR CONNECTION",
+   "note": "its group"
+  },
+  "epicurus": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "EPICURUS",
+   "note": "its group"
+  },
+  "khione": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "KHIONE",
+   "note": "its group"
+  },
+  "lower-atlas": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ATLAS",
+   "note": "its group"
+  },
+  "lower-castor": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "LOWER CASTOR",
+   "note": "its group"
+  },
+  "lower-freebird": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "LOWER FREEBIRD",
+   "note": "its group"
+  },
+  "lower-pollux": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "LOWER POLLUX",
+   "note": "its group"
+  },
+  "middle-pollux": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "MIDDLE POLLUX",
+   "note": "its group"
+  },
+  "trident": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "TRIDENT",
+   "note": "its group"
+  },
+  "upper-pollux": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "UPPER POLLUX",
+   "note": "its group"
+  },
+  "zephyr": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "ZEPHYR",
+   "note": "its group"
+  },
+  "arcadian-gate": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "ARCADIAN GATE",
+   "note": "its group"
+  },
+  "electra": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "ELECTRA",
+   "note": "its group"
+  },
+  "hercules": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "HERCULES",
+   "note": "its group"
+  },
+  "labyrinth-glade": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "LABYRINTH GLADE",
+   "note": "its group"
+  },
+  "lower-electra": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ELECTRA",
+   "note": "its group"
+  },
+  "lower-poseidon": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "LOWER POSEIDON",
+   "note": "its group"
+  },
+  "lower-zeus": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ZEUS",
+   "note": "its group"
+  },
+  "marathon": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "MARATHON",
+   "note": "its group"
+  },
+  "medusa": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "MEDUSA",
+   "note": "its group"
+  },
+  "trojan": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "TROJAN",
+   "note": "its group"
+  },
+  "upper-mars-hill": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "UPPER MARS HILL",
+   "note": "its group"
+  },
+  "zeus": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "ZEUS",
+   "note": "its group"
+  },
+  "alsos-glade": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "ALSOS GLADE",
+   "note": "its group"
+  },
+  "arethusa-way": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "ARETHUSA WAY",
+   "note": "its group"
+  },
+  "crisaean-way": {
+   "polylines": [
+    1
+   ],
+   "confidence": "high",
+   "mapName": "CRISAEAN WAY",
+   "note": "its group"
+  },
+  "lower-arcadian-gate": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "LOWER ARCADIAN GATE",
+   "note": "its group"
+  },
+  "mars-hill": {
+   "polylines": [
+    2
+   ],
+   "confidence": "high",
+   "mapName": "MARS HILL",
+   "note": "its group"
+  },
+  "mars-hill-connection": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "MARS HILL CONNECTION",
+   "note": "its group"
+  },
+  "upper-poseidon": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "UPPER POSEIDON",
+   "note": "its group"
+  },
+  "alpha": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "ALPHA",
+   "note": "its group"
+  },
+  "east-alpha": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "EAST ALPHA",
+   "note": "its group"
+  },
+  "lambi": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "LAMBI",
+   "note": "its group"
+  },
+  "ligo": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "LIGO",
+   "note": "its group"
+  }
+ }
+}

@@ -1630,6 +1630,21 @@ const RESORT_ADS = {
     negatives: ['hiking', 'mountain bike', 'summer', 'fall', 'foliage', 'hotel', 'lodging', 'cabins', 'rental', 'jobs',
       'webcam', 'wedding', 'garnet', 'al gore', 'movie'],
   },
+  'greek-peak': {
+    short: 'Greek Peak',
+    path: 'Greek-Peak',
+    area: 'Visions Express to Lift 5',
+    names: ['greek peak', 'greek peak mountain resort', 'greek peak ny'],
+    keywords: [
+      ['greek peak ski runs', 'phrase'],
+      ['greek peak ski slopes', 'phrase'],
+      ['cortland ny skiing', 'phrase'],
+    ],
+    // the lodge, its indoor waterpark and the spa, the tubing, the coaster and the summer; Greece's mountains and the merchandise shop
+    negatives: ['hope lake', 'waterpark', 'water park', 'cascades', 'spa', 'lodging', 'hotel', 'condo', 'campground', 'tubing', 'coaster', 'zipline',
+      'ropes course', 'outdoor center', 'summer', 'hiking', 'bike', 'biking', 'wedding', 'birthday', 'greece', 'olympus', 'merch', 'jobs', 'webcam',
+      'weather', 'snow report', 'lift tickets', 'season pass'],
+  },
   'holiday-valley': {
     short: 'Holiday Valley',
     path: 'Holiday-Valley',
@@ -1865,7 +1880,7 @@ const EAST_SITELINKS = {
   Vermont: ['killington', 'stowe', 'okemo', 'sugarbush', 'jay-peak', 'stratton'],
   'New Hampshire': ['bretton-woods', 'cannon', 'attitash'],
   Maine: ['sunday-river', 'sugarloaf'],
-  'New York': ['whiteface', 'gore', 'holiday-valley'],
+  'New York': ['whiteface', 'gore', 'holiday-valley', 'greek-peak'],
   Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
   Michigan: ['mount-bohemia', 'boyne-mountain', 'the-highlands', 'snowriver', 'lutsen'],
   Minnesota: ['lutsen', 'mount-bohemia', 'boyne-mountain'],

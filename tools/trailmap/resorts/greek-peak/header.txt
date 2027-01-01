@@ -1,0 +1,6 @@
+// Greek Peak (Cortland, New York), from its 2026-27 winter trail map, one flat image. The map draws its runs as white,
+// cream (night skiing) and grey (shaded) slopes with no line for them, so each line is the middle of the run's slope,
+// read run by run on zoomed crops (names.py). Names are spelled as the map prints them (Crisaean Way, Down n' Dirty).
+// Ratings are the printed symbols: a green circle, a blue square, a black diamond, two diamonds expert. The eleven
+// glades are the names the map letters with a brown shadow. Areas are the lifts that serve them.
+// x/y/baseY/width are unused layout fields.

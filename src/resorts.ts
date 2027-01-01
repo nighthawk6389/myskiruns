@@ -416,6 +416,8 @@ export const RESORTS: ResortEntry[] = [
     ['Gore', 'North Creek Ski Bowl', 'Little Gore Mountain', 'Burnt Ridge Mountain', 'Bear Mountain', 'Topridge', 'North Creek', 'Adirondacks', 'ORDA', 'NY']),
   oneMap('holiday-valley', 'Holiday Valley', 'New York', () => import('./data/resorts/holiday-valley/trails'), () => import('./data/resorts/holiday-valley/trailPaths.json'),
     ['Holiday Valley Resort', 'Ellicottville', 'SnowPine', 'Tannenbaum', 'Spruce Lake', 'Yodeler', 'Cattaraugus County', 'Western New York', 'Buffalo', 'NY']),
+  oneMap('greek-peak', 'Greek Peak', 'New York', () => import('./data/resorts/greek-peak/trails'), () => import('./data/resorts/greek-peak/trailPaths.json'),
+    ['Greek Peak Mountain Resort', 'Cortland', 'Virgil', 'Ithaca', 'Hope Lake', 'Visions Express', 'Finger Lakes', 'Central New York', 'NY']),
 ];
 
 export const DEFAULT_RESORT = RESORTS[0];

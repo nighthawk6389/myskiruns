@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and eighteen resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and nineteen resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and eighteen resorts settled, so the next ones come out alike:
+What the one hundred and nineteen resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -767,6 +767,7 @@ give the same.
 | [Kirkwood](#kirkwood) | a PDF with live names and symbols and no lines at all; the 2022-23 one has the same painting four times as sharp, bare | every run's slope from points read on crops (`slopes.py`): cuts between trees by `slope_trace.py`, open slopes the points themselves; `osm_overlay.py` for which cut is whose | `regen.sh` | runs painted with no line anywhere, and OpenStreetMap's runs to say where they go |
 | [Saddleback](#saddleback) | a PDF with live names and symbols, its painting bare, no lines but three dotted traverses; last season's picture has the painting twice as sharp under its overprint | Kirkwood's: points read on crops, `slope_trace.py`; the sharper picture used where nothing was printed on it | `painting.py`, `names.py`, `printed_list.py` | a sharper copy of the painting that is only to be had printed over |
 | [The Highlands](#the-highlands) | a PDF with live names and vector symbols, its painting bare, no lines; its 2023 PDF has the painting half as large again | Saddleback's: points read on crops, every run as read; OpenStreetMap's runs laid over the map for which slope is whose | `names.py`, `prepare.py`, `check_lines.py` | a slope too wide or too narrow for the tracer: read the points and keep them |
+| [Greek Peak](#greek-peak) | one flat PNG, no lines; the cut to the mountain and the full page are one drawing | The Highlands': points read on crops, every run as read; a curve through the points of the winding glades | `names.py`, `prepare.py`, `check_lines.py` | the smoothing that suits a slope cuts the turns of a narrow path |
 | [Sugar Bowl](#sugar-bowl) | this season's print only a small flattened image; the resort's own interactive map, two SVGs over a painting, a group per run numbered as its conditions page numbers it | `compose_layers.cjs` for the image (the painting from last season's PDF), `prepare.py` reads each group's line, name and symbol, `GROUPED`; `LABEL_LINE` for names with no line | `regen.sh` | an interactive map that is the resort's own SVG (not Alterra's), run ids shared with the snow report |
 | [49 Degrees North](#49-degrees-north) | the resort's own interactive map: a painting, an SVG with a group per run, an image of the names; a small downloadable JPEG with one run more | Sugar Bowl's composing and `GROUPED`, the names and symbols read on the image | `names.py`, `prepare.py`, `trail_status.py`, `checks/symbols.py` | an interactive map whose names are an image |
 | [Northstar](#northstar) | PDF lines as filled outlines holding several runs, names as white glyphs haloed in the line's colour | `pdf_outline_lines.py` centre lines, the halo's colour as the rating, cuts at each junction | `regen.sh` | one outline for several runs |
@@ -3189,6 +3190,32 @@ Voodoo's two peaks · `tools/trailmap/resorts/mount-bohemia/`.
 - **Heights:** the ground at the top of each area's lift (`lift_tops.py`).
 - **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`); `check_lines.py`; hover 168 of 168; the app check; a rebuild from an empty work
   folder, byte for byte.
+
+## Greek Peak
+
+56 trails (11 glades) · New York · one map · areas: its lifts with runs (Visions Express & Lift 1, Lift 2, Lift 4, Lift 5, Lift 3 & the carpets) ·
+`tools/trailmap/resorts/greek-peak/`.
+
+- **Source:** greekpeak.net/ski-ride/current-conditions/ (plain curl) shows the 2026-27 map as a PNG cut to the mountain (2166 × 820) and links the full
+  page (2166 × 1390, with the key, the roads and the lake; skimap.org's 45684 is the same file). The two are one drawing px for px. The cut has trees where
+  the full page's key begins but a transparent sky: `prepare.py` lays it over the full page's top for the sky. No PDF, no interactive map.
+- **The map:** trees, slopes, names, symbols and red lifts in one flat picture, no line for a run. White is a slope, cream one lit for night skiing, grey
+  one in shade. Purple dashes are the uphill route; an orange pill is freestyle terrain on a named run, never a run of its own.
+- **Route (The Highlands'):** points read down each slope on gridded crops (`reading_crops.py`, `names.py`), joined and smoothed.
+- **Winding paths:** the smoothing cut the corners of the glades' narrow white paths and of Medusa's by half their width and more. Those seven runs are
+  `C`, a curve through the points (`prepare.py`'s `curve`), read at zoom 5 to 8.
+- **Glades:** the map letters eleven names with a brown shadow and counts eleven glades in its key: those. Nemesis, Spartan, Down n' Dirty, Keres,
+  Thanatos, Trident and Lower Freebird say nothing of it in their names. Four have no path: a line from the run above, along the name, to the run below.
+- **Which slope is whose:** OpenStreetMap's runs laid over the map between its six lifts' ends (`osm_overlay.py`); `names.py` lists what they settled.
+- **Printed twice:** ten runs, one each. Down n' Dirty is in two woods either side of Al's Way: two lines, one run.
+- **Names:** as printed (Crisaean Way, Down n' Dirty, Epicurus, Arcadian Gate); the trail report has Crisaen Way, Epicurus Way and Upper Arcadian Gate.
+- **Truth:** the key counts 45 trails and 11 glades, 56 together, as read. The resort's trail report lists 57 and rates them as the map does, 21 green, 15
+  blue and 5 expert; its 16 black have Al's Way Lower and Trident Lower, which the map doesn't name, and not Lower Freebird, which it does.
+  OpenStreetMap rates one otherwise, Wendy's Way blue.
+- **No name:** the slope from Lift 4's base down to Lift 3's top. It stays without an overlay.
+- **Heights:** the ground at the top of each area's lift (`lift_tops.py`), the higher of two.
+- **Checked:** every overlay on tiles of the whole map (`overlay_tiles.py`), the winding ones again on closer crops; `check_lines.py`; HOVER; the app check;
+  a rebuild from an empty work folder, byte for byte.
 
 ## Granite Peak
 
