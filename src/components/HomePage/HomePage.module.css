@@ -411,6 +411,16 @@
 }
 
 @media (max-width: 380px) {
+  /* room for the whole hint; what is typed keeps its size (under 16px an iPhone zooms in) */
+  .input {
+    padding-inline: 48px 12px;
+    background-position-x: 15px;
+  }
+
+  .input::placeholder {
+    font-size: clamp(15px, 4.6vw, 17px);
+  }
+
   .tag {
     padding: 4px 6px 5px;
     font-size: 12px;

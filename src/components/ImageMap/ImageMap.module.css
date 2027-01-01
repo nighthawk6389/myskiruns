@@ -95,21 +95,54 @@ svg.overlay {
   color: var(--text-primary);
 }
 
+/* the tabs and the zoom buttons: each in its own corner, but on a phone */
+.controls {
+  display: contents;
+}
+
 /* a resort drawn on several panels (Vail): which one is shown */
 .panelTabs {
   position: absolute;
   top: 12px;
   left: 12px;
-  display: flex;
-  gap: 2px;
-  padding: 3px;
+  max-width: calc(100% - 24px);
+  overflow: hidden;
   border-radius: 10px;
   background: rgba(15, 23, 42, 0.9);
   border: 1px solid var(--border);
   z-index: 6;
 }
 
+/* slides sideways when the names don't all fit, fading out where there are more */
+.panelRow {
+  --before: 0px;
+  --after: 0px;
+  position: relative;
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  touch-action: pan-x;
+  mask-image: linear-gradient(to right, transparent, #000 var(--before), #000 calc(100% - var(--after)), transparent);
+}
+
+.moreBefore {
+  --before: 44px;
+}
+
+.moreAfter {
+  --after: 44px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .panelRow {
+    scroll-behavior: smooth;
+  }
+}
+
 .panelTab {
+  flex: none;
   min-height: 34px;
   padding: 6px 12px;
   border: 0;
@@ -628,13 +661,25 @@ svg.overlay {
     top: 68px;
   }
 
-  .panelTabs {
+  .controls {
+    position: absolute;
     top: 8px;
     left: 8px;
-    /* clear of the zoom buttons; scrolls sideways on the narrowest phones */
-    max-width: calc(100% - 68px);
-    overflow-x: auto;
-    touch-action: pan-x;
+    right: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
+    pointer-events: none;
+  }
+
+  .controls > * {
+    pointer-events: auto;
+  }
+
+  .panelTabs {
+    position: static;
+    max-width: 100%;
   }
 
   .panelTab {
@@ -643,9 +688,8 @@ svg.overlay {
   }
 
   .zoomControls {
-    top: 8px;
-    bottom: auto;
-    right: 8px;
+    position: static;
+    margin-left: auto;
     gap: 8px;
   }
 
@@ -667,4 +711,10 @@ svg.overlay {
   stroke-linejoin: round;
   paint-order: stroke;
   pointer-events: none;
+}
+
+@media (max-width: 380px) {
+  .panelTab {
+    padding-inline: 8px;
+  }
 }

@@ -33,6 +33,8 @@ async function phone(browser, [width, height], opts = {}) {
   // as on the site, where the votes are shared
   await page.route('**/api/conditions*', (r) => r.fulfill({ json: { trails: {} } }));
   page.on('pageerror', (e) => ok(`${width}: no errors`, false, e.message));
+  // the map's part of the page: what holds the drawing that zooms
+  await page.addInitScript(() => { window.mapArea = () => [...document.images].find((i) => (i.getAttribute('src') || '').startsWith('/maps/')).parentElement.parentElement; });
   page.shot = (name) => page.screenshot({ path: path.join(out, `${width}-${name}.png`) });
   return page;
 }
@@ -91,7 +93,7 @@ async function opened(browser, size, wait) {
     });
     const whole = await page.evaluate(() => {
       const img = [...document.images].find((i) => (i.getAttribute('src') || '').startsWith('/maps/')).getBoundingClientRect();
-      const area = document.querySelector('[data-map-ui]').parentElement.getBoundingClientRect();
+      const area = mapArea().getBoundingClientRect();
       return { x: (area.left - img.left) / img.width, y: (area.top - img.top) / img.height, w: area.width / img.width, h: area.height / img.height };
     });
     const { segments } = JSON.parse(fs.readFileSync(path.join(root, `src/data/resorts/${hero.id}/trailPaths.json`), 'utf8')).trails[RUN];
@@ -139,6 +141,42 @@ async function trip(browser, size) {
   await page.context().close();
 }
 
+/** A resort's maps: their names whole and clear of the zoom buttons, or sliding sideways with a sign of it. */
+async function tabs(browser, size) {
+  const page = await phone(browser, size);
+  const row = page.getByRole('group', { name: 'Trail map' });
+  const look = () => row.evaluate((e) => {
+    const r = e.getBoundingClientRect();
+    const zoom = document.querySelector('[aria-label="Zoom in"]').getBoundingClientRect();
+    const whole = (t) => { const b = t.getBoundingClientRect(); return b.left >= r.left - 1 && b.right <= r.right + 1; };
+    const fade = getComputedStyle(e);
+    return {
+      whole: [...e.children].filter(whole).length, of: e.children.length,
+      chosen: whole(e.querySelector('[aria-pressed="true"]')),
+      apart: zoom.top >= r.bottom || zoom.left >= r.right, inside: r.right <= innerWidth,
+      fades: [fade.getPropertyValue('--before'), fade.getPropertyValue('--after')].map((v) => parseFloat(v) > 0),
+      left: [e.scrollLeft > 4, e.scrollWidth - e.clientWidth - e.scrollLeft > 4],
+    };
+  });
+  for (const id of ['vail', 'whitefish', 'big-sky', 'big-bear', 'stevens-pass']) {
+    await page.goto(`${base}?resort=${id}`);
+    await row.waitFor();
+    const t = await look();
+    ok(`${size[0]}: ${id}'s maps are all named in full, clear of the zoom buttons`, t.whole === t.of && t.apart && t.inside && !t.fades.includes(true), `${t.whole} of ${t.of}`);
+  }
+  // six of them: too many for any phone
+  await page.goto(`${base}?resort=snoqualmie`);
+  await mapIn(page);
+  for (const name of ['Summit West', 'Hidden Valley', 'Edelweiss Bowl', 'Summit West']) {
+    await row.getByRole('button', { name }).evaluate((e) => e.click());
+    await page.waitForTimeout(900);
+    const t = await look();
+    ok(`${size[0]}: Snoqualmie's ${name} comes into sight when chosen, and the row fades where there are more`, t.chosen && t.apart && t.fades.join() === t.left.join() && t.fades.includes(true), `fades ${t.fades.join('/')}, more ${t.left.join('/')}`);
+    await page.shot(`8-tabs-${name.toLowerCase().replace(' ', '-')}`);
+  }
+  await page.context().close();
+}
+
 async function sheetAndSizes(browser, size) {
   const page = await phone(browser, size);
   await page.goto(`${base}?resort=stowe`);
@@ -179,7 +217,7 @@ async function sheetAndSizes(browser, size) {
 
   // a tap in the middle of each name drawn on the map: that run first
   const names = await page.evaluate(() => {
-    const area = document.querySelector('[data-map-ui]').parentElement;
+    const area = mapArea();
     const a = area.getBoundingClientRect();
     return [...area.querySelectorAll('svg text')].map((t) => { const r = t.getBoundingClientRect(); return { name: t.textContent, x: r.left + r.width / 2, y: r.top + r.height / 2 }; })
       .filter((t) => t.x > a.left + 10 && t.x < a.right - 60 && t.y > a.top + 60 && t.y < a.bottom - 50);
@@ -231,7 +269,7 @@ async function sheetAndSizes(browser, size) {
 (async () => {
   const browser = await chromium.launch();
   await Promise.all(WIDTHS.map(async (size) => {
-    await Promise.all([search(browser, size), trip(browser, size), sheetAndSizes(browser, size)]);
+    await Promise.all([search(browser, size), trip(browser, size), sheetAndSizes(browser, size), tabs(browser, size)]);
     await Promise.all([opened(browser, size, 0), opened(browser, size, 600)]);
   }));
   await browser.close();
