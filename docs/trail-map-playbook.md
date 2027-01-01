@@ -1,6 +1,6 @@
 # Trail map playbook: from a resort's map to clickable, named trails
 
-How the app's one hundred and eight resorts got their overlays, written so the next resort (or the next season of one of
+How the app's one hundred and nine resorts got their overlays, written so the next resort (or the next season of one of
 these) can be done the same way, faster. It is for whoever does that work: a person, or Claude in a session like
 the ones that built these.
 
@@ -386,7 +386,7 @@ What the tools would do, untried:
 
 ## Conventions for the judgment calls
 
-What the one hundred and eight resorts settled, so the next ones come out alike:
+What the one hundred and nine resorts settled, so the next ones come out alike:
 
 - **Names.** The mountain's own, kept whatever they are (the owner's rule, 2026-12-31; Great Divide's slur among them). As the resort's trail report spells them where it lists the run (the map prints capitals,
   abbreviations, `10TH MTN`, `MID-MTN`); otherwise as printed, typos fixed (Whiteface's "High County Road",
@@ -835,6 +835,7 @@ give the same.
 | [Mont-Tremblant](#mont-tremblant) | one PDF, two paintings, names and numbers in outlined letters | `pdf_resort.py` per panel, `letters.json`, `NO_STRETCH_BESIDE`; OpenStreetMap for the branches | `regen.sh` | artwork placed twice on the page, runs of two ratings, glades with and without a line |
 | [Mont-Sainte-Anne](#mont-sainte-anne) | two PDFs, one of them with a plan of the summit: strokes, names as text; the resort's report | `prepare.py` names each line by the letters lying on it (`ON`), the few printed off theirs by a point on it (`BESIDE`); `check_lines.py` | `regen.sh` | lines that run on whole under their names, no numbers in the symbols |
 | [Bromont](#bromont) | one PDF of two paintings and a summit inset: strokes, names as text, every run numbered in its symbol and in a key; the resort's report | `prepare.py` reads the white numbers in the symbols, `GROUPED`, `ON_CIRCLE`, `MATCH_ENDS`; pointed names kept to check the numbers (`check_lines.py`) | `regen.sh` | runs numbered in their symbols, their names in gaps of their lines or at the end of a pointer |
+| [Mont Orford](#mont-orford) | a JPEG of 1440 px; the 2021-22 PDF of the same drawing: strokes, names as text, runs numbered in their symbols; the resort's own list by number | the old page edited as a PDF into this season's map and rendered sharp; strokes read on numbered tiles, joined through the names | `painting.py`, `lines.py`, `names.py`, `check_lines.py` (`OFF`, `LIST`) | a small picture of this season whose older PDF is the same drawing in vectors |
 | [Gore](#gore) | this season's PDF flattened; the 2022-23 export with live strokes, outlined names and the bare painting as an image | registration, then the slopes without a line traced on the bare painting (`slope_trace.py`); OpenStreetMap for the junctions | `regen.sh` | half the runs drawn with no line |
 
 ## Killington
@@ -4429,6 +4430,29 @@ map's seven sides, the columns of its key · `tools/trailmap/resorts/bromont/`.
 - **Checked:** every overlay on the three maps, tile by tile (`overlay_tiles.py`); `check_lines.py`: every number on its
   own run's line, every pointer at its own run's but Plattsburgh's and Trenton's, which end where two lines meet; hover
   386/386; the app check; a rebuild from an empty work folder, byte for byte.
+
+## Mont Orford
+
+65 trails (19 glades, 3 snow parks) · Quebec · one map · areas: the four mountainsides of the resort's list · `tools/trailmap/resorts/mont-orford/`.
+
+- **Source:** this season's map is a JPEG of 1440x728 px on `https://montorford.com/en-ca/winter/maps-of-the-mountain/` (plain curl). Last season's PDF on the same site prints the map flat at 1760 px, with
+  its key live. skimap.org's map 21460, the 2021-22 PDF, is the same drawing with its runs, names, numbers and signs as vectors: laid on the JPEG (median 0.38 pt off), every line, number, symbol and name
+  is the same on close-ups.
+- **The app's image** is that 2021-22 page brought up to this season and rendered at 2.8 px/pt (`painting.py`). Gone: the purple dots and pale bands along the glades, the titles, the plan of the base. New:
+  the blue glade signs, the black and gold park signs, the third snow park (Découverte) with its dots, the signs at the two mogul fields; the park and mogul signs are the key's in the 2025-26 PDF. The
+  painting is the 2019 PDF's (map 17292), 2381 px wide to the newer one's 1463, in the newer one's colours. All four files are SHA-256 checked.
+- **Lines:** 130 strokes of 1.52 pt in green, blue and black, broken at each name. Numbered on tiles (`line_tiles.py`) and read run by run (`names.py`), joined through the letters
+  (`join_names.py`). All 130 are named.
+- **Lines without a name of their own,** settled by OpenStreetMap's runs: the green line from Balade's foot to the base is 4 KM's, and the one along the foot of lift 5 is Le Lien's.
+- **Two runs' names crossing:** Lacroix passes through NICOLAS FONTAINE's letters, and the joining ran along them: a point read between its two strokes keeps it straight. Express's two strokes overlap:
+  the first is cut where the second begins.
+- **A run in two colours** keeps its upper symbol's rating, as the resort's list has it: Super and Maxi turn blue at the foot, Grande Coulée green.
+- **Snow parks:** areas of dots with a sign and no number. Familial has a slope of its own: a line down its middle. Principal (over Magog and Familiale) and Découverte (over Accès) are markers at their signs.
+  "Sous-bois des Légendes" is the sign of a group of glades, not a run.
+- **Truth:** the resort's conditions page (`trail_report.py`, `report.json`): the same 62 numbers and three parks. It rates three runs otherwise (Super and Rochers Jumeaux one diamond, two on the map; La 45
+  black, blue on the map) and spells six otherwise, such as Jean-d'Avignon: the map's stay. The glades are the list's.
+- **Heights:** the three summits' as the 2021-22 map prints them.
+- **Checked:** every overlay on close-ups, `check_lines.py`; hover 191/191; the app check; a rebuild from an empty work folder, byte for byte.
 
 ## Gore
 

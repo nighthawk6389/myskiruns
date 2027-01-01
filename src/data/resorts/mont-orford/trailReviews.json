@@ -1,0 +1,30 @@
+{
+ "reviews": {
+  "parc-a-neige-decouverte": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "An area of dots over other runs, with no line drawn: marker at its sign",
+   "at": "2027-01-01T00:47:38.000Z",
+   "by": "claude",
+   "labelAt": [
+    44.09,
+    44.75
+   ]
+  },
+  "parc-a-neige-principal": {
+   "status": "no-line",
+   "polylines": [],
+   "drawn": [],
+   "mapDifficulty": null,
+   "note": "An area of dots over other runs, with no line drawn: marker at its sign",
+   "at": "2027-01-01T00:47:38.000Z",
+   "by": "claude",
+   "labelAt": [
+    48.56,
+    59.21
+   ]
+  }
+ }
+}

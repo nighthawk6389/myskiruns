@@ -1,0 +1,513 @@
+{
+ "_note": "Per-trail line proposals from reading numbered map tiles. Reviews in trailReviews.json override these.",
+ "trails": {
+  "4-km": {
+   "polylines": [
+    0
+   ],
+   "confidence": "high",
+   "mapName": "4 KM",
+   "note": "its group"
+  },
+  "arcade": {
+   "polylines": [
+    16
+   ],
+   "confidence": "high",
+   "mapName": "ARCADE",
+   "note": "its group"
+  },
+  "balade": {
+   "polylines": [
+    20
+   ],
+   "confidence": "high",
+   "mapName": "BALADE",
+   "note": "its group"
+  },
+  "belette": {
+   "polylines": [
+    29
+   ],
+   "confidence": "high",
+   "mapName": "BELETTE",
+   "note": "its group"
+  },
+  "boise": {
+   "polylines": [
+    18
+   ],
+   "confidence": "high",
+   "mapName": "BOIS\u00c9",
+   "note": "its group"
+  },
+  "chevreuil": {
+   "polylines": [
+    27
+   ],
+   "confidence": "high",
+   "mapName": "CHEVREUIL",
+   "note": "its group"
+  },
+  "connection": {
+   "polylines": [
+    12
+   ],
+   "confidence": "high",
+   "mapName": "CONNECTION",
+   "note": "its group"
+  },
+  "contour": {
+   "polylines": [
+    1,
+    2
+   ],
+   "confidence": "high",
+   "mapName": "CONTOUR",
+   "note": "its group"
+  },
+  "diversion": {
+   "polylines": [
+    8
+   ],
+   "confidence": "high",
+   "mapName": "DIVERSION",
+   "note": "its group"
+  },
+  "escapade": {
+   "polylines": [
+    17
+   ],
+   "confidence": "high",
+   "mapName": "ESCAPADE",
+   "note": "its group"
+  },
+  "express": {
+   "polylines": [
+    11
+   ],
+   "confidence": "high",
+   "mapName": "EXPRESS",
+   "note": "its group"
+  },
+  "grande-coulee": {
+   "polylines": [
+    4
+   ],
+   "confidence": "high",
+   "mapName": "GRANDE COUL\u00c9E",
+   "note": "its group"
+  },
+  "inter": {
+   "polylines": [
+    15
+   ],
+   "confidence": "high",
+   "mapName": "INTER",
+   "note": "its group"
+  },
+  "lentre-deux": {
+   "polylines": [
+    7
+   ],
+   "confidence": "high",
+   "mapName": "L'ENTRE-DEUX",
+   "note": "its group"
+  },
+  "linitiation": {
+   "polylines": [
+    14
+   ],
+   "confidence": "high",
+   "mapName": "L'INITIATION",
+   "note": "its group"
+  },
+  "lintrepide": {
+   "polylines": [
+    23
+   ],
+   "confidence": "high",
+   "mapName": "L'INTR\u00c9PIDE",
+   "note": "its group"
+  },
+  "lorignal": {
+   "polylines": [
+    28
+   ],
+   "confidence": "high",
+   "mapName": "L'ORIGNAL",
+   "note": "its group"
+  },
+  "lecureuil": {
+   "polylines": [
+    21
+   ],
+   "confidence": "high",
+   "mapName": "L'\u00c9CUREUIL",
+   "note": "its group"
+  },
+  "maxi": {
+   "polylines": [
+    9
+   ],
+   "confidence": "high",
+   "mapName": "MAXI",
+   "note": "its group"
+  },
+  "mini-passe": {
+   "polylines": [
+    25
+   ],
+   "confidence": "high",
+   "mapName": "MINI-PASSE",
+   "note": "its group"
+  },
+  "parc-a-neige-familial": {
+   "polylines": [
+    30
+   ],
+   "confidence": "high",
+   "mapName": "PARC \u00c0 NEIGE FAMILIAL",
+   "note": "its group"
+  },
+  "passe": {
+   "polylines": [
+    24
+   ],
+   "confidence": "high",
+   "mapName": "PASSE",
+   "note": "its group"
+  },
+  "passe-de-lours": {
+   "polylines": [
+    22
+   ],
+   "confidence": "high",
+   "mapName": "PASSE DE L'OURS",
+   "note": "its group"
+  },
+  "passe-a-liguori": {
+   "polylines": [
+    26
+   ],
+   "confidence": "high",
+   "mapName": "PASSE \u00c0 LIGUORI",
+   "note": "its group"
+  },
+  "passe-partout": {
+   "polylines": [
+    6
+   ],
+   "confidence": "high",
+   "mapName": "PASSE-PARTOUT",
+   "note": "its group"
+  },
+  "petit-canyon": {
+   "polylines": [
+    19
+   ],
+   "confidence": "high",
+   "mapName": "PETIT CANYON",
+   "note": "its group"
+  },
+  "porc-epic": {
+   "polylines": [
+    13
+   ],
+   "confidence": "high",
+   "mapName": "PORC-\u00c9PIC",
+   "note": "its group"
+  },
+  "rochers-jumeaux": {
+   "polylines": [
+    10
+   ],
+   "confidence": "high",
+   "mapName": "ROCHERS JUMEAUX",
+   "note": "its group"
+  },
+  "super": {
+   "polylines": [
+    3
+   ],
+   "confidence": "high",
+   "mapName": "SUPER",
+   "note": "its group"
+  },
+  "trois-ruisseaux": {
+   "polylines": [
+    5
+   ],
+   "confidence": "high",
+   "mapName": "TROIS-RUISSEAUX",
+   "note": "its group"
+  },
+  "acces": {
+   "polylines": [
+    39
+   ],
+   "confidence": "high",
+   "mapName": "ACC\u00c8S",
+   "note": "its group"
+  },
+  "adams": {
+   "polylines": [
+    31
+   ],
+   "confidence": "high",
+   "mapName": "ADAMS",
+   "note": "its group"
+  },
+  "bowen": {
+   "polylines": [
+    34
+   ],
+   "confidence": "high",
+   "mapName": "BOWEN",
+   "note": "its group"
+  },
+  "familiale": {
+   "polylines": [
+    36
+   ],
+   "confidence": "high",
+   "mapName": "FAMILIALE",
+   "note": "its group"
+  },
+  "foret-magique": {
+   "polylines": [
+    42
+   ],
+   "confidence": "high",
+   "mapName": "FOR\u00caT MAGIQUE",
+   "note": "its group"
+  },
+  "gagnon": {
+   "polylines": [
+    35
+   ],
+   "confidence": "high",
+   "mapName": "GAGNON",
+   "note": "its group"
+  },
+  "jean-davignon": {
+   "polylines": [
+    40
+   ],
+   "confidence": "high",
+   "mapName": "JEAN-DAVIGNON",
+   "note": "its group"
+  },
+  "lalternative": {
+   "polylines": [
+    38
+   ],
+   "confidence": "high",
+   "mapName": "L'ALTERNATIVE",
+   "note": "its group"
+  },
+  "la-45": {
+   "polylines": [
+    46
+   ],
+   "confidence": "high",
+   "mapName": "LA 45",
+   "note": "its group"
+  },
+  "lievre": {
+   "polylines": [
+    43
+   ],
+   "confidence": "high",
+   "mapName": "LI\u00c8VRE",
+   "note": "its group"
+  },
+  "magnum": {
+   "polylines": [
+    32
+   ],
+   "confidence": "high",
+   "mapName": "MAGNUM",
+   "note": "its group"
+  },
+  "magog": {
+   "polylines": [
+    41
+   ],
+   "confidence": "high",
+   "mapName": "MAGOG",
+   "note": "its group"
+  },
+  "mitaine": {
+   "polylines": [
+    44
+   ],
+   "confidence": "high",
+   "mapName": "MITAINE",
+   "note": "its group"
+  },
+  "passe-45": {
+   "polylines": [
+    45
+   ],
+   "confidence": "high",
+   "mapName": "PASSE 45",
+   "note": "its group"
+  },
+  "pente-douce": {
+   "polylines": [
+    33
+   ],
+   "confidence": "high",
+   "mapName": "PENTE DOUCE",
+   "note": "its group"
+  },
+  "petite-coulee": {
+   "polylines": [
+    37
+   ],
+   "confidence": "high",
+   "mapName": "PETITE-COUL\u00c9E",
+   "note": "its group"
+  },
+  "boogie": {
+   "polylines": [
+    56
+   ],
+   "confidence": "high",
+   "mapName": "BOOGIE",
+   "note": "its group"
+  },
+  "dubreuil": {
+   "polylines": [
+    57
+   ],
+   "confidence": "high",
+   "mapName": "DUBREUIL",
+   "note": "its group"
+  },
+  "labrecque": {
+   "polylines": [
+    55
+   ],
+   "confidence": "high",
+   "mapName": "LABRECQUE",
+   "note": "its group"
+  },
+  "lacroix": {
+   "polylines": [
+    54
+   ],
+   "confidence": "high",
+   "mapName": "LACROIX",
+   "note": "its group"
+  },
+  "lloyd-langlois": {
+   "polylines": [
+    52
+   ],
+   "confidence": "high",
+   "mapName": "LLOYD LANGLOIS",
+   "note": "its group"
+  },
+  "nicolas-fontaine": {
+   "polylines": [
+    53
+   ],
+   "confidence": "high",
+   "mapName": "NICOLAS FONTAINE",
+   "note": "its group"
+  },
+  "passe-montagne": {
+   "polylines": [
+    47
+   ],
+   "confidence": "high",
+   "mapName": "PASSE MONTAGNE",
+   "note": "its group"
+  },
+  "sasquatch": {
+   "polylines": [
+    50,
+    51
+   ],
+   "confidence": "high",
+   "mapName": "SASQUATCH",
+   "note": "its group"
+  },
+  "sherbrooke": {
+   "polylines": [
+    48
+   ],
+   "confidence": "high",
+   "mapName": "SHERBROOKE",
+   "note": "its group"
+  },
+  "slalom": {
+   "polylines": [
+    49
+   ],
+   "confidence": "high",
+   "mapName": "SLALOM",
+   "note": "its group"
+  },
+  "cascade": {
+   "polylines": [
+    59
+   ],
+   "confidence": "high",
+   "mapName": "CASCADE",
+   "note": "its group"
+  },
+  "descente": {
+   "polylines": [
+    64
+   ],
+   "confidence": "high",
+   "mapName": "DESCENTE",
+   "note": "its group"
+  },
+  "grande-allee": {
+   "polylines": [
+    60,
+    61
+   ],
+   "confidence": "high",
+   "mapName": "GRANDE-ALL\u00c9E",
+   "note": "its group"
+  },
+  "le-lien": {
+   "polylines": [
+    63
+   ],
+   "confidence": "high",
+   "mapName": "LE LIEN",
+   "note": "its group"
+  },
+  "ookpic": {
+   "polylines": [
+    62
+   ],
+   "confidence": "high",
+   "mapName": "OOKPIC",
+   "note": "its group"
+  },
+  "petite-ourse": {
+   "polylines": [
+    65,
+    66
+   ],
+   "confidence": "high",
+   "mapName": "PETITE OURSE",
+   "note": "its group"
+  },
+  "toussiski": {
+   "polylines": [
+    58
+   ],
+   "confidence": "high",
+   "mapName": "TOUSSISKI",
+   "note": "its group"
+  }
+ }
+}

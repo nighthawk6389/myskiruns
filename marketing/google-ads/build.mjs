@@ -1481,6 +1481,20 @@ const RESORT_ADS = {
     negatives: ['parc aquatique', 'water park', 'velo', 'bike', 'mountain bike', 'golf', 'hotel', 'chalet', 'spa',
       'condo', 'camping', 'equestre', 'horse', 'randonnee', 'hiking', 'webcam', 'emploi', 'jobs', 'meteo'],
   },
+  'mont-orford': {
+    short: 'Mont Orford',
+    path: 'Mont-Orford',
+    area: 'Orford, Giroux & Alfred',
+    // bare "orford" is towns in Suffolk, Tasmania and New Hampshire: only with the mountain
+    names: ['mont orford', 'ski mont orford', 'mount orford'],
+    keywords: [
+      ['carte des pistes mont orford', 'phrase'],
+      ['plan des pistes mont orford', 'phrase'],
+    ],
+    // the national park and its campgrounds and hikes, the music center, lodging, the gondola in summer
+    negatives: ['parc national', 'national park', 'camping', 'randonnee', 'hiking', 'velo', 'bike', 'golf', 'musique', 'music', 'festival',
+      'hotel', 'chalet', 'condo', 'spa', 'ete', 'summer', 'automne', 'webcam', 'emploi', 'jobs', 'meteo', 'weather'],
+  },
   gore: {
     short: 'Gore Mountain',
     path: 'Gore-Mountain',
@@ -1717,7 +1731,7 @@ const EAST_SITELINKS = {
   'New Hampshire': ['bretton-woods', 'cannon', 'attitash'],
   Maine: ['sunday-river', 'sugarloaf'],
   'New York': ['whiteface', 'gore'],
-  Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont'],
+  Quebec: ['mont-tremblant', 'mont-sainte-anne', 'bromont', 'mont-orford'],
   Michigan: ['mount-bohemia', 'lutsen'],
   Minnesota: ['mount-bohemia', 'lutsen'],
 };

@@ -385,6 +385,8 @@ export const RESORTS: ResortEntry[] = [
     { id: 'west', name: 'Côte Ouest & Midi', paths: () => import('./data/resorts/bromont/panels/west/trailPaths.json') },
     { id: 'summit', name: 'Summit', paths: () => import('./data/resorts/bromont/panels/summit/trailPaths.json') },
   ], ['Ski Bromont', "Bromont, montagne d'expériences", 'Mont Brome', 'Mont Soleil', 'Versant du Village', 'Versant du Lac', 'Eastern Townships', "Cantons-de-l'Est", 'Québec', 'Canada', 'QC']),
+  oneMap('mont-orford', 'Mont Orford', 'Quebec', () => import('./data/resorts/mont-orford/trails'), () => import('./data/resorts/mont-orford/trailPaths.json'),
+    ['Ski Mont Orford', 'Orford', 'Mount Orford', 'Mont Giroux', 'Giroux Nord', 'Giroux Est', 'Mont Alfred-Desrochers', 'Magog', 'Sherbrooke', 'Eastern Townships', "Cantons-de-l'Est", 'Québec', 'Canada', 'QC']),
   oneMap('gore', 'Gore Mountain', 'New York', () => import('./data/resorts/gore/trails'), () => import('./data/resorts/gore/trailPaths.json'),
     ['Gore', 'North Creek Ski Bowl', 'Little Gore Mountain', 'Burnt Ridge Mountain', 'Bear Mountain', 'Topridge', 'North Creek', 'Adirondacks', 'ORDA', 'NY']),
 ];

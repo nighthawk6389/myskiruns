@@ -1,0 +1,9 @@
+// Mont Orford (Quebec), from its 2026-27 trail map, whose drawing the 2021-22
+// PDF has in vectors. Every run carries its number in its symbol (a circle
+// easy, a square difficult, a diamond very difficult, two extremely
+// difficult), and its name along its line or on a leader. A run whose line
+// turns an easier colour at its foot keeps one rating, its upper symbol's, as
+// in the resort's list: Super, Maxi and Grande Coulée. The glades are the
+// list's. The snow parks are areas of dots, rated as in the list. The areas
+// are the list's four mountainsides.
+// x/y/baseY/width are unused layout fields.

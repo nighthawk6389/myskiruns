@@ -1,0 +1,85 @@
+import type { Trail, PeakData } from '../../../types';
+
+// Mont Orford (Quebec), from its 2026-27 trail map, whose drawing the 2021-22
+// PDF has in vectors. Every run carries its number in its symbol (a circle
+// easy, a square difficult, a diamond very difficult, two extremely
+// difficult), and its name along its line or on a leader. A run whose line
+// turns an easier colour at its foot keeps one rating, its upper symbol's, as
+// in the resort's list: Super, Maxi and Grande Coulée. The glades are the
+// list's. The snow parks are areas of dots, rated as in the list. The areas
+// are the list's four mountainsides.
+// x/y/baseY/width are unused layout fields.
+export const peaks: PeakData[] = [
+  { id: 'orford', name: 'Mont Orford', elevation: 2789, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'giroux-nord', name: 'Mont Giroux Nord', elevation: 2067, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'giroux-est', name: 'Mont Giroux Est', elevation: 2067, x: 0, y: 0, baseY: 0, width: 0 },
+  { id: 'alfred-desrochers', name: 'Mont Alfred-Desrochers', elevation: 2083, x: 0, y: 0, baseY: 0, width: 0 },
+];
+
+export const trails: Trail[] = [
+  { id: '4-km', name: '4 KM', difficulty: 'green', peak: 'orford' },
+  { id: 'arcade', name: 'Arcade', difficulty: 'blue', peak: 'orford', isGlade: true },
+  { id: 'balade', name: 'Balade', difficulty: 'blue', peak: 'orford' },
+  { id: 'belette', name: 'Belette', difficulty: 'green', peak: 'orford', isGlade: true },
+  { id: 'boise', name: 'Boisé', difficulty: 'green', peak: 'orford', isGlade: true },
+  { id: 'chevreuil', name: 'Chevreuil', difficulty: 'double-black', peak: 'orford', isGlade: true },
+  { id: 'connection', name: 'Connection', difficulty: 'green', peak: 'orford' },
+  { id: 'contour', name: 'Contour', difficulty: 'double-black', peak: 'orford' },
+  { id: 'diversion', name: 'Diversion', difficulty: 'black', peak: 'orford' },
+  { id: 'escapade', name: 'Escapade', difficulty: 'blue', peak: 'orford', isGlade: true },
+  { id: 'express', name: 'Express', difficulty: 'double-black', peak: 'orford' },
+  { id: 'grande-coulee', name: 'Grande Coulée', difficulty: 'blue', peak: 'orford' },
+  { id: 'inter', name: 'Inter', difficulty: 'green', peak: 'orford' },
+  { id: 'lentre-deux', name: "L'Entre-Deux", difficulty: 'black', peak: 'orford' },
+  { id: 'linitiation', name: "L'Initiation", difficulty: 'green', peak: 'orford' },
+  { id: 'lintrepide', name: "L'Intrépide", difficulty: 'double-black', peak: 'orford' },
+  { id: 'lorignal', name: "L'Orignal", difficulty: 'double-black', peak: 'orford', isGlade: true },
+  { id: 'lecureuil', name: "L'Écureuil", difficulty: 'double-black', peak: 'orford', isGlade: true },
+  { id: 'maxi', name: 'Maxi', difficulty: 'black', peak: 'orford' },
+  { id: 'mini-passe', name: 'Mini-Passe', difficulty: 'green', peak: 'orford' },
+  { id: 'parc-a-neige-familial', name: 'Parc à neige familial', difficulty: 'blue', peak: 'orford', isTerrainPark: true },
+  { id: 'passe', name: 'Passe', difficulty: 'green', peak: 'orford' },
+  { id: 'passe-de-lours', name: "Passe de l'Ours", difficulty: 'double-black', peak: 'orford', isGlade: true },
+  { id: 'passe-a-liguori', name: 'Passe à Liguori', difficulty: 'blue', peak: 'orford' },
+  { id: 'passe-partout', name: 'Passe-Partout', difficulty: 'green', peak: 'orford' },
+  { id: 'petit-canyon', name: 'Petit Canyon', difficulty: 'double-black', peak: 'orford', isGlade: true },
+  { id: 'porc-epic', name: 'Porc-Épic', difficulty: 'double-black', peak: 'orford', isGlade: true },
+  { id: 'rochers-jumeaux', name: 'Rochers Jumeaux', difficulty: 'double-black', peak: 'orford' },
+  { id: 'super', name: 'Super', difficulty: 'double-black', peak: 'orford' },
+  { id: 'trois-ruisseaux', name: 'Trois-Ruisseaux', difficulty: 'black', peak: 'orford' },
+  { id: 'acces', name: 'Accès', difficulty: 'green', peak: 'giroux-nord' },
+  { id: 'adams', name: 'Adams', difficulty: 'blue', peak: 'giroux-nord' },
+  { id: 'bowen', name: 'Bowen', difficulty: 'blue', peak: 'giroux-nord' },
+  { id: 'familiale', name: 'Familiale', difficulty: 'green', peak: 'giroux-nord' },
+  { id: 'foret-magique', name: 'Forêt magique', difficulty: 'green', peak: 'giroux-nord', isGlade: true },
+  { id: 'gagnon', name: 'Gagnon', difficulty: 'green', peak: 'giroux-nord' },
+  { id: 'jean-davignon', name: 'Jean-Davignon', difficulty: 'blue', peak: 'giroux-nord' },
+  { id: 'lalternative', name: "L'Alternative", difficulty: 'green', peak: 'giroux-nord' },
+  { id: 'la-45', name: 'La 45', difficulty: 'blue', peak: 'giroux-nord' },
+  { id: 'lievre', name: 'Lièvre', difficulty: 'green', peak: 'giroux-nord', isGlade: true },
+  { id: 'magnum', name: 'Magnum', difficulty: 'black', peak: 'giroux-nord' },
+  { id: 'magog', name: 'Magog', difficulty: 'blue', peak: 'giroux-nord' },
+  { id: 'mitaine', name: 'Mitaine', difficulty: 'green', peak: 'giroux-nord' },
+  { id: 'parc-a-neige-decouverte', name: 'Parc à neige Découverte', difficulty: 'green', peak: 'giroux-nord', isTerrainPark: true },
+  { id: 'parc-a-neige-principal', name: 'Parc à neige principal', difficulty: 'black', peak: 'giroux-nord', isTerrainPark: true },
+  { id: 'passe-45', name: 'Passe 45', difficulty: 'green', peak: 'giroux-nord' },
+  { id: 'pente-douce', name: 'Pente Douce', difficulty: 'green', peak: 'giroux-nord' },
+  { id: 'petite-coulee', name: 'Petite-Coulée', difficulty: 'green', peak: 'giroux-nord' },
+  { id: 'boogie', name: 'Boogie', difficulty: 'double-black', peak: 'giroux-est', isGlade: true },
+  { id: 'dubreuil', name: 'Dubreuil', difficulty: 'double-black', peak: 'giroux-est', isGlade: true },
+  { id: 'labrecque', name: 'Labrecque', difficulty: 'double-black', peak: 'giroux-est', isGlade: true },
+  { id: 'lacroix', name: 'Lacroix', difficulty: 'double-black', peak: 'giroux-est', isGlade: true },
+  { id: 'lloyd-langlois', name: 'Lloyd Langlois', difficulty: 'double-black', peak: 'giroux-est', isGlade: true },
+  { id: 'nicolas-fontaine', name: 'Nicolas Fontaine', difficulty: 'double-black', peak: 'giroux-est', isGlade: true },
+  { id: 'passe-montagne', name: 'Passe Montagne', difficulty: 'green', peak: 'giroux-est' },
+  { id: 'sasquatch', name: 'Sasquatch', difficulty: 'black', peak: 'giroux-est' },
+  { id: 'sherbrooke', name: 'Sherbrooke', difficulty: 'black', peak: 'giroux-est' },
+  { id: 'slalom', name: 'Slalom', difficulty: 'blue', peak: 'giroux-est' },
+  { id: 'cascade', name: 'Cascade', difficulty: 'blue', peak: 'alfred-desrochers' },
+  { id: 'descente', name: 'Descente', difficulty: 'blue', peak: 'alfred-desrochers' },
+  { id: 'grande-allee', name: 'Grande-Allée', difficulty: 'blue', peak: 'alfred-desrochers' },
+  { id: 'le-lien', name: 'Le Lien', difficulty: 'green', peak: 'alfred-desrochers' },
+  { id: 'ookpic', name: 'Ookpic', difficulty: 'blue', peak: 'alfred-desrochers' },
+  { id: 'petite-ourse', name: 'Petite Ourse', difficulty: 'blue', peak: 'alfred-desrochers', isGlade: true },
+  { id: 'toussiski', name: 'Toussiski', difficulty: 'green', peak: 'alfred-desrochers' },
+];
