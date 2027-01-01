@@ -34,6 +34,8 @@ interface ImageMapProps {
   skiedEver: Set<string>;
   hoveredTrail: string | null;
   onToggleTrail: (id: string) => void;
+  /** A tap or click on the map found a run. */
+  onTapTrail?: () => void;
   onHoverTrail: (id: string | null) => void;
   /** show the "tap a trail" hint (nothing marked on this trip yet) */
   showHint: boolean;
@@ -166,6 +168,7 @@ export function ImageMap({
   skiedEver,
   hoveredTrail,
   onToggleTrail,
+  onTapTrail,
   onHoverTrail,
   showHint,
   conditions,
@@ -409,6 +412,7 @@ export function ImageMap({
     tapAt.current = fitW ? { x: ((p.x - cv.tx) / (cv.k * fitW)) * 100, y: ((p.y - cv.ty) / (cv.k * fitH)) * 100 } : null;
     const hits = pick(p.x, p.y, e.pointerType === 'mouse' ? PICK_RADIUS_MOUSE : PICK_RADIUS_TOUCH);
     setSheet(hits.length ? hits : null);
+    if (hits.length) onTapTrail?.();
     onHoverTrail(hits[0]?.trail.id ?? null);
   };
 

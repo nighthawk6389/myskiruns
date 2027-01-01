@@ -446,10 +446,17 @@ picture and the badge in a map picture's corner). To see what a service will sho
 
 ## Analytics
 
-Vercel Web Analytics counts page views, with no cookies, and a few events (`src/analytics.ts`):
-Resort opened, Run marked, Trail found, Problem reported, Trip created, Summary opened, Share dialog opened, Recap shared (how: image, image saved,
+Vercel Web Analytics counts page views of the app and of every landing page, with no cookies, and a few events (`src/analytics.ts`):
+Resort opened, Run tapped (the first tap on a run on the map in a visit), Run marked, Trail found, Problem reported, Trip created, Summary opened, Share dialog opened, Recap shared (how: image, image saved,
 link, link copied, text), Recap viewed, Recap: track your own. A shared day's link has its trip taken out of the URL
 before it is counted. Only builds made on Vercel send anything, so local builds and the browser checks don't.
+
+Resort opened, Run tapped and Run marked also say how the visit began (`from`, `src/arrival.ts`): `ad: <campaign>` (the
+ads' `utm_campaign`), `trail map page` (a click through from a landing page), `shared day`, `home page` (an address with no
+resort in it, so the resort shown is the last one used or the first in the list, not one the visitor asked for) or `link`
+(an address that names a resort). Vercel splits page views by campaign only on a
+paid add-on; these counts do it without one.
+`tools/counting_check.cjs` checks what is sent.
 
 The Google tag (`scripts/googleTag.ts`: Tag Manager container GTM-P7M3VBMK, for Google Ads) is on the app and every
 landing page, also only in builds made on Vercel. `public/google-choice.js` loads it, once the visitor's answer or place

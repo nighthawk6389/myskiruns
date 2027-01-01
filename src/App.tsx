@@ -15,7 +15,7 @@ import { RecapView } from './components/RecapView/RecapView';
 import { Credit } from './components/Credit/Credit';
 import { decodeRecap } from './recap/link';
 import { countRunMarked } from './adGoal';
-import { ANALYTICS_ON, track } from './analytics';
+import { ANALYTICS_ON, ARRIVED, track, trackFirst } from './analytics';
 import { reportMark } from './marks';
 import styles from './App.module.css';
 
@@ -234,7 +234,7 @@ function ResortApp({
   const toggle = (id: string) => {
     const marking = !skiedTrails.has(id);
     if (marking) {
-      track('Run marked', { resort: resort.id });
+      track('Run marked', { resort: resort.id, from: ARRIVED });
       countRunMarked();
     }
     reportMark(resort.id, id, marking);
@@ -249,7 +249,7 @@ function ResortApp({
     setSummaryOpen(true);
   };
 
-  useEffect(() => track('Resort opened', { resort: resort.id }), [resort.id]);
+  useEffect(() => track('Resort opened', { resort: resort.id, from: ARRIVED }), [resort.id]);
 
   // a trail found by the search across resorts: zoom to it and open its sheet
   const focusTrailId = focus?.trailId;
@@ -310,6 +310,7 @@ function ResortApp({
             skiedEver={skiedEver}
             hoveredTrail={hoveredTrail}
             onToggleTrail={toggle}
+            onTapTrail={() => trackFirst('Run tapped', { resort: resort.id, from: ARRIVED })}
             onHoverTrail={setHoveredTrail}
             showHint={skiedTrails.size === 0}
             conditions={conditions}
