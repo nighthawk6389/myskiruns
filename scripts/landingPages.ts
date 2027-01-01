@@ -76,6 +76,11 @@ ul.runs a{text-decoration:none}ul.runs a:hover{text-decoration:underline}.i{disp
 footer{color:var(--muted);font-size:13px;padding-top:24px;padding-bottom:32px;border-top:1px solid var(--line);margin-top:40px}
 `;
 
+/** Counts a visit to these pages, as the app's own (src/analytics.ts): Vercel Web Analytics, no cookies, and only in
+ * builds made on Vercel. */
+export const VISIT_COUNT = '<script defer src="/_vercel/insights/script.js"></script>';
+const visitCount = () => (process.env.VERCEL ? `\n${VISIT_COUNT}` : '');
+
 function shell(o: { title: string; description: string; path: string; image: string; body: string; jsonLd: unknown[] }): string {
   const url = `${SITE}${o.path}`;
   return `<!doctype html>
@@ -83,7 +88,7 @@ function shell(o: { title: string; description: string; path: string; image: str
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-${googleTag()}
+${googleTag()}${visitCount()}
 <title>${esc(o.title)}</title>
 <meta name="description" content="${esc(o.description)}" />
 <link rel="canonical" href="${esc(url)}" />
@@ -203,7 +208,7 @@ ${othersList(all)}
   return shell({ title, description, path: '/trail-maps/', image: `${SITE}/og/default.jpg`, body, jsonLd: [] });
 }
 
-/** What the site stores and counts. Keep it true: src/analytics.ts, src/adGoal.ts, scripts/googleTag.ts, src/account/,
+/** What the site stores and counts. Keep it true: src/analytics.ts, src/arrival.ts, src/adGoal.ts, scripts/googleTag.ts, src/account/,
  * public/google-choice.js, api/_lib/region.ts, api/_lib/season.ts, api/_lib/conditions.ts and api/_lib/reports.ts are what it describes. */
 export function privacyPage(): string {
   const title = 'Privacy | My Ski Runs';
@@ -216,7 +221,7 @@ export function privacyPage(): string {
 <h2>Ratings, marked runs and reports</h2>
 <p>When you rate a run's conditions, mark a run or report a problem with a map, the app sends that run with a random number that stands for your device, so each device counts once. A report also has where on the map you tapped and the note you write, if any. Your name and email address are not sent with it.</p>
 <h2>Counting visits</h2>
-<p>Vercel Web Analytics counts page views and a few actions, such as opening a resort or marking a run. It uses no cookies.</p>
+<p>Vercel Web Analytics counts page views and a few actions, such as opening a resort, tapping a run on the map or marking one. With some of them it notes the resort and how the visit began: from one of our ads, one of our trail map pages, a shared day, a link or the home page. It uses no cookies.</p>
 <h2>Measuring our ads</h2>
 <p>We advertise on Google, and Google's tag shows us which ads bring people who use the app. It sets cookies, and Google receives the address of the page you open and details such as your browser and IP address. When you mark your first run in a visit, the tag tells Google that a run was marked, and that message doesn't say which one. We tell Google not to use any of this to personalize the ads you see. The tag doesn't run on the page of a shared day.</p>
 <p>In the United States, and in Canada outside Quebec, the tag runs unless you turn it off. Everywhere else we ask first, and nothing loads from Google unless you allow it. If your browser sends the Global Privacy Control signal, we take that as a no. To tell which applies to you, we look up the country and the state or province of your IP address, and keep nothing from that lookup.</p>
